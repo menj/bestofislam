@@ -4,6 +4,15 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.160.0] - 2026-11-29
+
+No feature removed and no public identifier renamed.
+
+### Fixed
+- is-allah-baal-or-hubal: Quran 41:37 and 17:81 now quoted in the A. Yusuf Ali wording as printed on the Quranic Arabic Corpus ("Do not prostrate to the sun and the moon"; "Truth has (now) arrived, and Falsehood perished").
+- a-god-who-hates: Ibn Kathir on 33:37 is quoted from his Arabic text: he passes over the reports "because they are not sound" (*li-ʿadam ṣiḥḥatihā*). The Ibn Hajar sentence, not checked against his text, is removed.
+- Checked against the primary texts this round: the Yusuf Ali wording of twenty verses in the 1.155.0 and 1.159.0 articles, and Bukhari 2478, 3364, 3365, 4043, 4287, 6944 and 7348, Muslim 2328, Tirmidhi 3895 and Ahmad 12614.
+
 ## [1.159.0] - 2026-11-29
 
 No feature removed and no public identifier renamed.
