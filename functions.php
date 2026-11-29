@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BOI_VERSION', '1.156.0' );
+define( 'BOI_VERSION', '1.157.0' );
 define( 'BOI_DIR', get_stylesheet_directory() );
 define( 'BOI_URI', get_stylesheet_directory_uri() );
 
@@ -238,6 +238,16 @@ function boi_enqueue_assets() {
 	);
 
 	if ( is_front_page() ) {
+		wp_enqueue_script(
+			'boi-hero-stack',
+			BOI_URI . '/assets/js/hero-stack.js',
+			array(),
+			BOI_VERSION,
+			array( 'in_footer' => true, 'strategy' => 'defer' )
+		);
+	}
+
+	if ( is_front_page() || ( function_exists( 'boi_is_questions_page' ) && boi_is_questions_page() ) ) {
 		wp_enqueue_script(
 			'boi-questions',
 			BOI_URI . '/assets/js/questions.js',

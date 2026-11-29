@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.157.0
+
+Replace the theme files. The FAQ page (`/faq/`) gains the full list of questions below its text, and the front page links to it. An owner who removed or renamed the FAQ page gets the old front-page disclosure instead.
+
 ## Upgrading to 1.156.0
 
 Replace the theme files. `BOI_GLOSSARY_VERSION` is 27, so the Glossary sync rewrites the 327 changed entries a batch at a time over the next page loads; an entry you have edited keeps your text. The articles whose notes or wording changed refresh where unedited, unless `BOI_DISABLE_CONTENT_SYNC` is set.

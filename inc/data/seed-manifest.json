@@ -36,7 +36,7 @@
         "content\/crucifixion-quran.json": "82a8fa0c9e9ec9dd2d1b4ec9e8e04dc3",
         "content\/crusades-facts.json": "b2197dc3a16a5ded0c45cba91d0d6549",
         "content\/deuteronomy-prophecy-and-the-paraclete.json": "109675ae1be6b0d126cb9507ebfdf213",
-        "content\/did-abraham-build-the-kaaba.json": "15cbd941f213f37311812b1634c17df8",
+        "content\/did-abraham-build-the-kaaba.json": "cdafebf2da70cc7e274fb0d87f0f79f9",
         "content\/did-jesus-fast.json": "998c128e66cc4309d12fe0f869d52bbb",
         "content\/did-jesus-pray-to-whom.json": "e8afadfcc4c09a2b6012177ce036ebd0",
         "content\/did-muhammad-perform-miracles.json": "2f232121faadaf3fc36f6f3f2229a6aa",
@@ -87,7 +87,7 @@
         "content\/indonesian-conversion-stories.json": "5c78ff18b38baaa76e269b23294406fa",
         "content\/instruments-islamic-world.json": "b5a4e3e55f1a8c93e1878e62c0458933",
         "content\/is-allah-a-deceiver-makr.json": "186e522cd06759c711b9939be2bf2a77",
-        "content\/is-allah-baal-or-hubal.json": "6aead81e75a671eaf667ae7e42168f09",
+        "content\/is-allah-baal-or-hubal.json": "b262a64d5f8146cd390839cf04df79eb",
         "content\/is-the-cross-a-pagan-symbol.json": "6a6e486e0792582c5afcc3d5c46f259f",
         "content\/is-yahweh-satan.json": "ba123f4968885fe79683245ac305cf6c",
         "content\/is-yahweh-the-same-as-allah.json": "3292b65a5867d13a348189bcf284ceed",
@@ -124,7 +124,7 @@
         "content\/matthew-fulfilment-quotations-checked.json": "ed09b6cc31680ee25004fc88269ea963",
         "content\/medina-jewish-tribes-and-qurayza.json": "57a3dae373d9235abb69ca583dc179cb",
         "content\/messenger-to-every-nation.json": "9254794fc79d6ec483227bc38484894b",
-        "content\/monogenes-only-begotten.json": "95348bcbd563b547f67018795bfc90a8",
+        "content\/monogenes-only-begotten.json": "506e0a0962c69014b038db253478a0be",
         "content\/moon-craters.json": "b218051ceee021ef1cfede99e56dc3a2",
         "content\/morality-without-god.json": "2808503a44c4cebcdd9dccf9ccf6ac69",
         "content\/mosques-adapt-to-place.json": "57ed7d7d0895b63a4d21e1546c4f63c1",
@@ -207,7 +207,7 @@
         "content\/slavery-in-islam.json": "cfb8120d357d563f2f5495ee4c51e536",
         "content\/sons-of-god-in-the-bible.json": "c73019d6501d2cfec646e760772a77dc",
         "content\/sun-muddy-spring-and-fixed-earth.json": "b769a49fb2710cd2f2ec8801e5435012",
-        "content\/synagogues-in-the-quran-and-islamic-history.json": "81f5a005f422cb79ea6a5b73094f82e6",
+        "content\/synagogues-in-the-quran-and-islamic-history.json": "5be8c686dab3700328a57c34b7a05ff1",
         "content\/talmud-midrash-apocrypha-borrowing.json": "00003cb3daad9fcaa04e7699810cb881",
         "content\/taqiyya-myths.json": "7f4175983323919f70e12eb99427d512",
         "content\/temporary-marriage-mutah.json": "9d224df31a6fe701764d211a7009f547",
@@ -227,7 +227,7 @@
         "content\/western-scholars-of-islam.json": "b6e18017678ab83144fab69cb0abd74f",
         "content\/what-former-muslims-testimonies-show.json": "58826a86d55842279db594d0c950fc57",
         "content\/what-the-pagans-of-mecca-said-about-allah.json": "d69e258fab63d3d134e23f5457b58eaa",
-        "content\/what-the-talmud-says-about-jesus.json": "1b19ed333eb6c4fe8c51a0269086b1b3",
+        "content\/what-the-talmud-says-about-jesus.json": "4aa0d8da24176174dfa1b6eba6cebf5f",
         "content\/when-a-stranger-online-calls-islam-a-cult.json": "58967793f0b900c9bdf9c5b31de57317",
         "content\/where-did-jesus-say-he-is-god.json": "4bc8456ead228611b3fb17e13c850e9a",
         "content\/where-is-the-injil.json": "f02cb6857f7d5cba45586c7d51a75ebf",
@@ -249,5 +249,5 @@
         "inc\/data\/seed.json": "d3fb8c55c4b8c6ca1c56c7296d57b980",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "879d70040bfd8e3fc73b5954a8a96f3a"
+    "checksum": "c6dd0fcfaf5dba5a429599768764f4a6"
 }

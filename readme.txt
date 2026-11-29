@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.156.0
+Stable tag: 1.157.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -164,6 +164,12 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.157.0 =
+* The FAQ page holds every question answered; the front page shows the featured questions as a teaser with a button to it.
+* The hero cycles through several articles, cards and background together.
+* The strip under the hero shows four facts of the faith, each linked to its explanation.
+* Every article carries a featured image and two inline images, now checked before release.
 
 = 1.156.0 =
 * Glossary entries now give the invocation of peace after the first mention of the Prophet, and 327 entries were edited to the site's writing standard. Web addresses in the article notes are now links.
@@ -533,6 +539,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.157.0 =
+Replace the theme files. The FAQ page shows every question; nothing to configure.
 
 = 1.156.0 =
 Replace the theme files. The Glossary updates the changed entries over the next page loads, where you have not edited them.
