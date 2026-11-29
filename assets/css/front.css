@@ -668,6 +668,21 @@
 	text-decoration: none;
 }
 
+/* Featured questions rotate one at a time (assets/js/questions-rotate.js). */
+.boi-objections--cols .boi-objection {
+	transition: opacity 0.3s ease;
+}
+
+.boi-objections--cols .boi-objection.is-changing {
+	opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.boi-objections--cols .boi-objection {
+		transition: none;
+	}
+}
+
 /* The FAQ page: every question, grouped by theme, after the page's text. */
 .boi-faq-questions {
 	margin-block-start: 2.5rem;

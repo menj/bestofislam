@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.158.0] - 2026-11-29
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Front-page questions rotate (`assets/js/questions-rotate.js`): each visit shows a random selection from every answered question, and every eight seconds one closed question gives way to another. The band carries the pool in `data-pool`. Nothing changes while a question is open, while the pointer or focus is in the band, or while the tab is hidden; reduced motion keeps the shuffled selection still.
+
 ## [1.157.0] - 2026-11-29
 
 No feature removed. The front page is no longer typed FAQPage; the FAQ page is.

@@ -206,7 +206,26 @@ function boi_render_objections() {
 		$columns[ $i % 2 ] .= $html;
 	}
 
-	$band = '' === $columns[0] ? '' : '<div class="boi-objections boi-objections--cols"><div class="boi-objections__col">' . $columns[0] . '</div><div class="boi-objections__col">' . $columns[1] . '</div></div>';
+	// Every answered question travels with the band, so
+	// assets/js/questions-rotate.js can show a changing selection.
+	$pool = array();
+
+	foreach ( boi_questions() as $group ) {
+		foreach ( $group['items'] as $item ) {
+			$post = boi_question_post( $item );
+
+			if ( $post ) {
+				$pool[] = array(
+					'q'     => $item['q'],
+					'a'     => $item['a'],
+					'href'  => get_permalink( $post ),
+					'title' => sprintf( /* translators: %s: title. */ __( 'Full answer: %s', 'bestofislam' ), get_the_title( $post ) ),
+				);
+			}
+		}
+	}
+
+	$band = '' === $columns[0] ? '' : '<div class="boi-objections boi-objections--cols" data-pool="' . esc_attr( wp_json_encode( $pool ) ) . '"><div class="boi-objections__col">' . $columns[0] . '</div><div class="boi-objections__col">' . $columns[1] . '</div></div>';
 
 	return $band . $more;
 }

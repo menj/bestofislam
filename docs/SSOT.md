@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.157.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.158.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -399,7 +399,7 @@ sentences, and every answer links to the article that argues it in full.
 The list in `inc/data/questions.json` is the only copy, read by `inc/questions.php`.
 Every question, with its anchor, lives on the FAQ page (`/faq/`), after the
 page's own text (owner's decision, 2026-11-27). The front-page band is a teaser:
-the featured questions and a button to the FAQ page. Each article's panel links
+a rotating selection of the questions and a button to the FAQ page. Each article's panel links
 to the answers there. An answer corrected in the list is corrected everywhere,
 including the Markdown export used for replies elsewhere.
 
