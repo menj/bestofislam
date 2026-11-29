@@ -8,6 +8,8 @@ and `.claude/FARUQI.md` touch the same point, they agree; FARUQI.md still comes 
 
 ## 1. The spine
 
+**Hard rule (owner, 2026-11-29): never concede any point to an Islamophobe or critic of Islam.** No "the critic is right that", no "to be fair", no soft verdict that grants his conclusion, no sentence that adopts his frame. A fact the sources establish is stated in our own frame and turned against his argument. A verdict is never weaker than the evidence allows; where the evidence is incomplete, the burden of proof is shown to lie with the critic.
+
 The work answers claims and refuses to grant the opponent's frame. A fact the
 evidence supports is stated as a fact, and the argument built on it is then
 answered; the critic's argument is never conceded (FARUQI.md).

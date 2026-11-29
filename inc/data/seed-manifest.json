@@ -1,7 +1,7 @@
 {
     "files": {
         "content\/a-father-says-this-is-islam.json": "223172fff55f7c47fdb7ab3b468590ef",
-        "content\/a-god-who-hates.json": "244c85e31713a1a69fddb426947c7fb6",
+        "content\/a-god-who-hates.json": "06ab4717501250642d9283093c71afa1",
         "content\/abrogation-and-the-sword-verse.json": "0f4fb25aeaed723c9e006a4154da31f2",
         "content\/adam-and-eve-in-genesis-and-the-quran.json": "ac94b3897c477e4e26cb2471a7fb0b18",
         "content\/aisha-sheep-report-stoning-and-suckling-verses.json": "5331fea43afe7603078687d18a834a46",
@@ -37,7 +37,7 @@
         "content\/crucifixion-quran.json": "25c5d4b93fb293bfb44a5e8e017caef7",
         "content\/crusades-facts.json": "f2a9e862ed4e54bc4d87c59816c0a825",
         "content\/deuteronomy-prophecy-and-the-paraclete.json": "109675ae1be6b0d126cb9507ebfdf213",
-        "content\/did-abraham-build-the-kaaba.json": "cdafebf2da70cc7e274fb0d87f0f79f9",
+        "content\/did-abraham-build-the-kaaba.json": "aa7f65af818710f9ed65f0c9363fbc09",
         "content\/did-jesus-fast.json": "998c128e66cc4309d12fe0f869d52bbb",
         "content\/did-jesus-pray-to-whom.json": "e8afadfcc4c09a2b6012177ce036ebd0",
         "content\/did-muhammad-perform-miracles.json": "2f232121faadaf3fc36f6f3f2229a6aa",
@@ -187,8 +187,8 @@
         "content\/ridda-wars-abu-bakr-fadak.json": "8b129412ee2824c0efc7f7d574361c3f",
         "content\/sadness-and-depression-in-islam.json": "707884c9b8f2cda5a4f31a75646a430e",
         "content\/safiyya-and-the-women-captured-in-war.json": "03254255b23e861308309b48e1e9dcc2",
-        "content\/sam-shamoun-on-two-podcasts.json": "5b641cec925f205bf01b3ecff0904dae",
-        "content\/sam-shamoun-under-oath.json": "38c144b6daf75b0b12bb8032a0839913",
+        "content\/sam-shamoun-on-two-podcasts.json": "f64497007be154fa0eaac99a73a66753",
+        "content\/sam-shamoun-under-oath.json": "8586b2e7e896260b6ce8c1888b4e1147",
         "content\/same-god.json": "1e2d6fcf2396760c8b10e68aa1f3b775",
         "content\/satanic-verses-report.json": "cc4d30d5950ae5ccbe865d42e5899a45",
         "content\/saul-of-tarsus-before-conversion.json": "ec2b837402547d1b8fb521bd3803b644",
@@ -208,7 +208,7 @@
         "content\/slavery-in-islam.json": "e21055290610d05bf43af20470c7ec88",
         "content\/sons-of-god-in-the-bible.json": "c73019d6501d2cfec646e760772a77dc",
         "content\/sun-muddy-spring-and-fixed-earth.json": "00d26104d973fb0f1b7a34e523e53367",
-        "content\/synagogues-in-the-quran-and-islamic-history.json": "5be8c686dab3700328a57c34b7a05ff1",
+        "content\/synagogues-in-the-quran-and-islamic-history.json": "835a936946e565c8efbb01d7c222e10c",
         "content\/talmud-midrash-apocrypha-borrowing.json": "d40f81368530655312af253999f282e7",
         "content\/taqiyya-myths.json": "ece8559ba2a9a6b90ca851b562159119",
         "content\/temporary-marriage-mutah.json": "9d224df31a6fe701764d211a7009f547",
@@ -250,5 +250,5 @@
         "inc\/data\/seed.json": "2a8a9da7c287e06827e6ba885726cb2b",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "26fc150dd37bc7265e79bf672c84b654"
+    "checksum": "59335c86910596726e4f008d3bf1d255"
 }

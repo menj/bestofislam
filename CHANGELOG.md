@@ -4,6 +4,14 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.161.0] - 2026-11-29
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- The owner's hard rule, never to concede a point to an Islamophobe or critic of Islam, is written into `.claude/VOICE.md` section 1 and `.claude/CLAUDE.md`.
+- Wording that granted a critic's frame is rewritten: did-abraham-build-the-kaaba (the closing entry now shows the critic's double standard on archaeology, and its verdict is firm), synagogues-in-the-quran-and-islamic-history (al-Hakim's order is stated as acting against 22:40), a-god-who-hates (Paradise verdict firm), sam-shamoun-on-two-podcasts (the cliff passage verdict firm) and sam-shamoun-under-oath (the income entry verdict firm).
+
 ## [1.160.0] - 2026-11-29
 
 No feature removed and no public identifier renamed.
