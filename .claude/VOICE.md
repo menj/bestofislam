@@ -91,6 +91,8 @@ get the surrounding-context check without exception. A citation that cannot be
 found is treated as suspect until confirmed, and is corrected, replaced or cut.
 The ledger of checks is `docs/CITATIONS.md`.
 
+Al-Maktaba al-Shamila (owner's rule, 2026-11-29): a page of shamela.ws is linked from the citation, with "Arabic text" as the anchor, and the site is never named in visible text. No "Shamela text", no "verified on Shamela", no bare shamela.ws address.
+
 ## 6. Excerpt and abstract
 
 The owner set this on 2026-11-23: the Excerpt and the Abstract are different texts with different readers.
