@@ -1,7 +1,7 @@
 {
     "files": {
         "content\/a-father-says-this-is-islam.json": "223172fff55f7c47fdb7ab3b468590ef",
-        "content\/a-god-who-hates.json": "dca594b4a42978b261513d1895b8ab43",
+        "content\/a-god-who-hates.json": "244c85e31713a1a69fddb426947c7fb6",
         "content\/abrogation-and-the-sword-verse.json": "0f4fb25aeaed723c9e006a4154da31f2",
         "content\/adam-and-eve-in-genesis-and-the-quran.json": "ac94b3897c477e4e26cb2471a7fb0b18",
         "content\/aisha-sheep-report-stoning-and-suckling-verses.json": "5331fea43afe7603078687d18a834a46",
@@ -88,7 +88,7 @@
         "content\/indonesian-conversion-stories.json": "5c78ff18b38baaa76e269b23294406fa",
         "content\/instruments-islamic-world.json": "b5a4e3e55f1a8c93e1878e62c0458933",
         "content\/is-allah-a-deceiver-makr.json": "21e7446d15df1add9a817aa4583d0363",
-        "content\/is-allah-baal-or-hubal.json": "b262a64d5f8146cd390839cf04df79eb",
+        "content\/is-allah-baal-or-hubal.json": "d41f220722e3d2826e63d086164c0b30",
         "content\/is-the-cross-a-pagan-symbol.json": "6a6e486e0792582c5afcc3d5c46f259f",
         "content\/is-yahweh-satan.json": "ba123f4968885fe79683245ac305cf6c",
         "content\/is-yahweh-the-same-as-allah.json": "64d3af4cc6e970c831447febe856b174",
@@ -250,5 +250,5 @@
         "inc\/data\/seed.json": "2a8a9da7c287e06827e6ba885726cb2b",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "ccf4d249094354e3b8615dcc0b705b1b"
+    "checksum": "26fc150dd37bc7265e79bf672c84b654"
 }
