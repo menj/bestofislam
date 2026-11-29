@@ -4,6 +4,14 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.159.0] - 2026-11-29
+
+No feature removed and no public identifier renamed.
+
+### Added
+- a-god-who-hates: "A God who hates": 10 attacks on Islam, checked against the sources, in the Islamophobia section. The attacks are stated in our words, with no author or reviewer named. Answered from Quran 5:32, 35:15 and 9:72 (Yusuf Ali), Sahih Muslim 2328, Musnad Ahmad 12614, al-Mustadrak 2802, Tirmidhi 3895, Ibn Kathir and Ibn Hajar on 33:37, Encyclopaedia Iranica on the Samanid Persian translation of al-Tabari, al-Faruqi's *Al Tawhid*, the 2018 Supreme Court of Pakistan acquittal of Asia Bibi and the Pakistan Penal Code, and John 4:9 (ESV). Images: two Quran folios from Commons and a Pixabay photograph.
+- Tag description for Blasphemy.
+
 ## [1.158.0] - 2026-11-29
 
 No feature removed and no public identifier renamed.

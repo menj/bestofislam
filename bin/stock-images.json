@@ -2572,5 +2572,27 @@
     "caption": "Codex Sinaiticus, a fourth-century copy of the Greek Bible, one of the manuscripts behind modern translations of John."
    }
   ]
+ },
+ "a-god-who-hates": {
+  "featured": {
+   "src": "commons",
+   "id": "File:Folio Blue Quran Met 2004.88.jpg",
+   "alt": "A folio of the Blue Quran, gold Kufic script on indigo parchment.",
+   "caption": "A folio of the Blue Quran, North Africa, ninth to tenth century. The Arabic alone is the Quran; translations are aids to understanding it."
+  },
+  "inline": [
+   {
+    "src": "commons",
+    "id": "File:Folio from a Koran (8th-9th century).jpg",
+    "alt": "A folio of an early Quran in brown Kufic script.",
+    "caption": "A folio of a Quran of the eighth or ninth century. The command of 5:32 is addressed to every soul."
+   },
+   {
+    "src": "pixabay",
+    "id": "5385902",
+    "alt": "An open Quran lit by a beam of light.",
+    "caption": "An open Quran. Verse 33:35 promises the same forgiveness and the same reward to believing men and believing women."
+   }
+  ]
  }
 }

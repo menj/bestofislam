@@ -7995,5 +7995,33 @@
     "source": "https://commons.wikimedia.org/wiki/File:Kaaba_during_the_Hajj_-_1886.jpg"
    }
   ]
+ },
+ "a-god-who-hates": {
+  "featured": {
+   "file": "a-god-who-hates.avif",
+   "alt": "A folio of the Blue Quran, gold Kufic script on indigo parchment.",
+   "caption": "A folio of the Blue Quran, North Africa, ninth to tenth century. The Arabic alone is the Quran; translations are aids to understanding it.",
+   "artist": "Unknown author",
+   "licence": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Folio_Blue_Quran_Met_2004.88.jpg"
+  },
+  "inline": [
+   {
+    "file": "a-god-who-hates-1.avif",
+    "alt": "A folio of an early Quran in brown Kufic script.",
+    "caption": "A folio of a Quran of the eighth or ninth century. The command of 5:32 is addressed to every soul.",
+    "artist": "Unknown in Abbasid dynasty",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Folio_from_a_Koran_(8th-9th_century).jpg"
+   },
+   {
+    "file": "a-god-who-hates-2.avif",
+    "alt": "An open Quran lit by a beam of light.",
+    "caption": "An open Quran. Verse 33:35 promises the same forgiveness and the same reward to believing men and believing women.",
+    "artist": "shzern",
+    "licence": "Pixabay licence",
+    "source": "https://pixabay.com/photos/quran-light-recite-spirituality-5385902/"
+   }
+  ]
  }
 }

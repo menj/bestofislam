@@ -1,6 +1,7 @@
 {
     "files": {
         "content\/a-father-says-this-is-islam.json": "223172fff55f7c47fdb7ab3b468590ef",
+        "content\/a-god-who-hates.json": "c56fe93fe5ee0c35497f84ebaafdb3c2",
         "content\/abrogation-and-the-sword-verse.json": "04a45969bd7a9e8d83b3526cb3d2a593",
         "content\/adam-and-eve-in-genesis-and-the-quran.json": "ac94b3897c477e4e26cb2471a7fb0b18",
         "content\/aisha-sheep-report-stoning-and-suckling-verses.json": "7a00bdfe22ebb638fdd7de466462c16b",
@@ -246,8 +247,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "521412aedfba29a09902c76b8981c99b",
         "content\/women-in-the-prophets-life.json": "413288f3b1e6cf491c6548ba12486e6b",
         "content\/women-leading-prayer.json": "f1193c41b06dfef865a67d1291ed7f10",
-        "inc\/data\/seed.json": "d3fb8c55c4b8c6ca1c56c7296d57b980",
+        "inc\/data\/seed.json": "2a8a9da7c287e06827e6ba885726cb2b",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "c6dd0fcfaf5dba5a429599768764f4a6"
+    "checksum": "ff15e87977df28036b57bf18656ec017"
 }

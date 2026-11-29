@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.159.0
+
+Replace the theme files. `boi_create_listicles()` creates the new article on the next admin visit.
+
 ## Upgrading to 1.158.0
 
 Replace the theme files. Nothing else changes.
