@@ -12,6 +12,9 @@ No feature removed and no public identifier renamed.
 - a-god-who-hates: "A God who hates": 10 attacks on Islam, checked against the sources, in the Islamophobia section. The attacks are stated in our words, with no author or reviewer named. Answered from Quran 5:32, 35:15 and 9:72 (Yusuf Ali), Sahih Muslim 2328, Musnad Ahmad 12614, al-Mustadrak 2802, Tirmidhi 3895, Ibn Kathir and Ibn Hajar on 33:37, Encyclopaedia Iranica on the Samanid Persian translation of al-Tabari, al-Faruqi's *Al Tawhid*, the 2018 Supreme Court of Pakistan acquittal of Asia Bibi and the Pakistan Penal Code, and John 4:9 (ESV). Images: two Quran folios from Commons and a Pixabay photograph.
 - Tag description for Blasphemy.
 
+### Changed
+- Notes in 125 articles and glossary files no longer name al-Maktaba al-Shamila. Each page of shamela.ws is linked from its citation with the anchor "Arabic text", and visible addresses and "(Shamela text)" are gone (`.claude/VOICE.md` section 5, owner's rule).
+
 ## [1.158.0] - 2026-11-29
 
 No feature removed and no public identifier renamed.
