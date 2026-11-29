@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.156.0
+
+Replace the theme files. The FAQ page (`/faq/`) gains the full list of questions below its text, and the front page links to it. An owner who removed or renamed the FAQ page gets the old front-page disclosure instead.
+
 ## Upgrading to 1.155.0
 
 Replace the theme files. `boi_create_listicles()` creates the five new articles as published posts on the next admin visit, and fills in the empty Ishmael tag description.

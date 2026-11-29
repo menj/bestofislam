@@ -4,6 +4,19 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.156.0] - 2026-11-27
+
+No feature removed. The front page is no longer typed FAQPage; the FAQ page is.
+
+### Changed
+- Questions answered: every question, grouped by theme and with its anchor, is shown on the FAQ page (`/faq/`) after the page's own text (`boi_questions_page_content()`). The front-page band shows the featured questions and a button, "See all 45 questions answered", to the FAQ page. Article panels, the footer link and the end of the reading order link there. The FAQPage markup and the Question nodes move to the FAQ page. Without a published FAQ page the band falls back to the old disclosure.
+- Hero: the three cards cycle through up to eight listicles every seven seconds (`assets/js/hero-stack.js`), and the background and its credit change with them to each article's featured image. The selection is cached for an hour. Pauses on hover and focus; does not run for reduced motion.
+- The strip under the hero shows four facts of the faith, each linked: 114 surahs, 6,236 verses in the Kufan count, 25 prophets named in the Quran, 5 pillars. The site statistics, including "0 ads or trackers", are gone.
+
+### Added
+- SSOT D73: every article has a featured image and two inline images, enforced by `bin/check-content.py`. The owner's Pixabay and Pexels keys are recorded there on the owner's order.
+- Two inline images each for the five articles of 1.155.0.
+
 ## [1.155.0] - 2026-11-27
 
 No feature removed and no public identifier renamed.
