@@ -38,7 +38,16 @@
   "articles": [
    "western-scholars-of-islam"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "caetani-leone.avif",
+   "alt": "Leone Caetani",
+   "artist": "Unknown photographer",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Photo_of_Prince_Leone_Caetani.jpg",
+   "width": 800,
+   "height": 1088
+  }
  },
  {
   "slug": "cair",
@@ -801,6 +810,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=8468#fadc48"
     }
    ]
+  },
+  "portrait": {
+   "file": "crescent.avif",
+   "alt": "A crescent moon in the evening sky",
+   "artist": "Kanenori",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/moon-crescent-moon-universe-crater-7362632/",
+   "width": 800,
+   "height": 533
   }
  },
  {

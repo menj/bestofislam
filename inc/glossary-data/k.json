@@ -483,7 +483,16 @@
   "articles": [],
   "aliases": [
    "Kubrawi"
-  ]
+  ],
+  "portrait": {
+   "file": "kubrawiyya.avif",
+   "alt": "A mausoleum at Kunya-Urgench, the town of Najm al-Din Kubra",
+   "artist": "Roland Lin",
+   "licence": "CC BY-SA 3.0 igo",
+   "source": "https://commons.wikimedia.org/wiki/File:Kunya-Urgench-130377.jpg",
+   "width": 800,
+   "height": 531
+  }
  },
  {
   "slug": "kufr",

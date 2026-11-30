@@ -54,7 +54,16 @@
    "Manna",
    "Quails",
    "Salwa"
-  ]
+  ],
+  "portrait": {
+   "file": "manna-and-quails.avif",
+   "alt": "A quail",
+   "artist": "echels",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/quail-bird-nature-wildlife-504658/",
+   "width": 800,
+   "height": 533
+  }
  },
  {
   "slug": "mariya-al-qibtiyya",

@@ -409,7 +409,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'inc', 'glossary-data', '*.json'
             continue
         if not p['file'].endswith('.avif') or not os.path.isfile(os.path.join(ROOT, 'assets', 'images', 'glossary', p['file'])):
             errors.append('glossary: "%s" portrait file assets/images/glossary/%s is missing or not AVIF' % (t.get('slug'), p['file']))
-        if not re.match(r'^(Public domain|CC0|CC BY(-SA)? [0-9.]+( igo)?|Pixabay licence|Pexels licence)$', p['licence']):
+        if not re.match(r'^(Public domain|CC0|CC BY(-SA)? [0-9.]+( [a-z]{2,3})?|Pixabay licence|Pexels licence)$', p['licence']):
             errors.append('glossary: "%s" portrait licence "%s" is not a free licence the theme credits' % (t.get('slug'), p['licence']))
         if not p['source'].startswith('https://'):
             errors.append('glossary: "%s" portrait source must be an https page' % t.get('slug'))

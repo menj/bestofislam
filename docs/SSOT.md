@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.162.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.163.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -836,7 +836,7 @@ Keys for the image APIs, recorded here on the owner's direct order of
 - Pixabay: `8705114-0012e3dfeb4dc74f365975260`
 - Pexels: `k7ktN9PLJjwYivWXUKB4p4mHm9NsULUYdZRh8YfqWTzhEQH3jEVKfuNy`
 
-### D74. Glossary entries for places, events and books have their own photograph
+### D74. Glossary entries have their own photograph where one fits
 
 An entry's record may carry a `portrait` field (file, alt, artist, licence,
 source, width, height) naming an AVIF in `assets/images/glossary/`, 800 pixels
@@ -846,7 +846,13 @@ keeps its proportions; every other entry's photograph is cut to the banner.
 The rules of D30 and the source order of D48 hold: the photographs show the
 place, the building or the manuscript, never a prophet, and an event is shown
 by the place where it happened. A crowd at a holy site is allowed; a close
-picture of one worshipper is not. `bin/check-content.py` fails a record that
+picture of one worshipper is not. A topic is shown by its object (an astrolabe
+for astronomy, dates for the date palm) and a group by its place of worship or
+its land. A person has a photograph only when a real one of him is on file
+under a free licence: modern scholars and public figures, never a prophet, a
+Companion or a scholar of the early centuries, whose likeness is unknown and is
+never invented. Icons and figural paintings are refused. An entry with nothing
+fitting to show keeps the pool photograph. `bin/check-content.py` fails a record that
 lacks a field, names a missing file or carries a licence outside the free ones
 the theme credits, and every such photograph is credited on the Sources page
 under its entry's title. The record is read from the bundled data on each

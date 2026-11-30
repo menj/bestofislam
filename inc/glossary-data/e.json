@@ -37,6 +37,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=158#c7b074"
     }
    ]
+  },
+  "portrait": {
+   "file": "earth.avif",
+   "alt": "The earth seen from space",
+   "artist": "Vishal8110",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/space-earth-planet-globe-6703759/",
+   "width": 800,
+   "height": 450
   }
  },
  {
@@ -60,7 +69,16 @@
   ],
   "aliases": [
    "Earthquake"
-  ]
+  ],
+  "portrait": {
+   "file": "earthquakes.avif",
+   "alt": "A road split by an earthquake",
+   "artist": "Kiwi_Lisa",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/road-earthquake-damage-crack-3513113/",
+   "width": 800,
+   "height": 1200
+  }
  },
  {
   "slug": "east-and-west",
@@ -97,6 +115,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=6295#3be435"
     }
    ]
+  },
+  "portrait": {
+   "file": "east-and-west.avif",
+   "alt": "Sunrise over the desert",
+   "artist": "KevinSchmid",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/namibia-africa-desert-nature-4965456/",
+   "width": 800,
+   "height": 1200
   }
  },
  {
@@ -153,6 +180,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=3894#e99c9c"
     }
    ]
+  },
+  "portrait": {
+   "file": "eclipse.avif",
+   "alt": "A total solar eclipse",
+   "artist": "Astrobobo",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/eclipse-solar-sun-moon-astronomy-4545727/",
+   "width": 800,
+   "height": 534
   }
  },
  {
@@ -252,7 +288,16 @@
   "articles": [
    "where-is-the-injil"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "ehrman-bart.avif",
+   "alt": "Bart D. Ehrman in 2012",
+   "artist": "Dan Sears",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bart-d-ehrman-2012-wikipedia.jpg",
+   "width": 800,
+   "height": 944
+  }
  },
  {
   "slug": "eid",
@@ -365,7 +410,16 @@
   "aliases": [
    "Gestation",
    "Creation Of Man"
-  ]
+  ],
+  "portrait": {
+   "file": "embryology.avif",
+   "alt": "Early human embryos under a microscope",
+   "artist": "ZEISS Microscopy",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Early_human_embryos_(27872285595).jpg",
+   "width": 800,
+   "height": 634
+  }
  },
  {
   "slug": "enemies",

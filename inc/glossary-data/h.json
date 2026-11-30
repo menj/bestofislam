@@ -125,7 +125,16 @@
    "Husseini, Mufti Haj Amin El-",
    "Amin Al-Husayni",
    "Waffen SS"
-  ]
+  ],
+  "portrait": {
+   "file": "haj-amin-al-husseini-and-the-handschar.avif",
+   "alt": "Haj Amin al-Husseini meeting Adolf Hitler in Berlin on 28 November 1941",
+   "artist": "Government Press Office (Israel)",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:THE_GRAND_MUFTI_OF_JERUSALEM_CALLING_ON_ADOLPH_HITLER._%D7%A4%D7%92%D7%99%D7%A9%D7%AA_%D7%94%D7%9E%D7%95%D7%A4%D7%AA%D7%99_%D7%90%D7%9E%D7%99%D7%9F_%D7%90%D7%98%D7%9C_%D7%97%D7%95%D7%A1%D7%99%D7%99%D7%A0%D7%99_%D7%9E%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_%D7%A2%D7%9D_%D7%9E%D7%A0%D7%94%D7%99%D7%92_%D7%92%D7%A8%D7%9E%D7%A0%D7%99%D7%94_%D7%90%D7%93%D7%95%D7%9C%D7%A3_%D7%94%D7%99%D7%98%D7%9C%D7%A8,_%D7%91%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%94.D193-096.jpg",
+   "width": 800,
+   "height": 533
+  }
  },
  {
   "slug": "hajar",
@@ -1221,7 +1230,16 @@
   "aliases": [
    "Hui People",
    "Dungan"
-  ]
+  ],
+  "portrait": {
+   "file": "hui.avif",
+   "alt": "The Niujie Mosque in Beijing, built in the Chinese style",
+   "artist": "Vmenkov",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Niujie_Mosque_-_CIMG3716.JPG",
+   "width": 800,
+   "height": 600
+  }
  },
  {
   "slug": "hukm",

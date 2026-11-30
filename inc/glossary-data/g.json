@@ -95,7 +95,16 @@
   "articles": [
    "western-scholars-of-islam"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "geiger-abraham.avif",
+   "alt": "Abraham Geiger",
+   "artist": "Unknown photographer",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Geiger_a.jpg",
+   "width": 800,
+   "height": 1127
+  }
  },
  {
   "slug": "genetics-and-heredity",
@@ -120,7 +129,16 @@
    "Genetics",
    "Heredity",
    "Resemblance"
-  ]
+  ],
+  "portrait": {
+   "file": "genetics-and-heredity.avif",
+   "alt": "A model of the DNA double helix",
+   "artist": "PublicDomainPictures",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/dna-biology-science-dna-helix-163710/",
+   "width": 800,
+   "height": 450
+  }
  },
  {
   "slug": "genocide",
@@ -325,6 +343,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=727#cbf49d"
     }
    ]
+  },
+  "portrait": {
+   "file": "golden-calf.avif",
+   "alt": "A canyon through the mountains of Sinai",
+   "artist": "Vyacheslav Argenberg",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sinai,_Egypt,_Canyon_through_the_mountains,_majestic_desert_landscape.jpg",
+   "width": 800,
+   "height": 533
   }
  },
  {
