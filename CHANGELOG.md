@@ -4,6 +4,18 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.167.0] - 2026-12-01
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- 55 more classical citations in the Notes of 35 articles link to the printed page of the Arabic text (SSOT D75), each page checked for the passage cited:
+  - Ibn Sa'd, *al-Tabaqat*; Ibn al-Qayyim, *Zad al-Ma'ad*, *Ahkam ahl al-dhimma* and *al-Turuq al-hukmiyya*; Ibn Taymiyya, *Majmu' al-Fatawa*, *al-Jawab al-sahih*, *al-Sarim al-maslul*, *Minhaj al-sunna* and *al-Wasitiyya*;
+  - al-Nawawi on Sahih Muslim, *al-Majmu'* and *Riyad al-salihin*; Ibn Hajar, *Fath al-Bari*; al-Suyuti, *al-Itqan* and *al-Hawi*;
+  - the commentaries of al-Razi, al-Zamakhshari and al-Baghawi on the verses cited.
+- Two page numbers taken from other printings now give the linked edition: Rayhana in Ibn Sa'd (vol. 8, p. 102) and Abu Ubayda's report in *Zad al-Ma'ad* (vol. 1, p. 111).
+- Four notes that named the source sites in their visible text ("the OpenITI text of the Shamela edition", "on altafsir.com") now link the page instead.
+
 ## [1.166.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.
