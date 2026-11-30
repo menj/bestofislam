@@ -222,7 +222,16 @@
    "kutub"
   ],
   "articles": [],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "dead-sea-scrolls.avif",
+   "alt": "The caves at Qumran in the Judaean Desert, where the scrolls were found",
+   "artist": "SuperJew",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Qumran_Caves_04.jpg",
+   "width": 800,
+   "height": 602
+  }
  },
  {
   "slug": "death",

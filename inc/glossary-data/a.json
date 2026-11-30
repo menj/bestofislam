@@ -895,7 +895,16 @@
   "articles": [
    "jesus-not-god"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "adoptionism.avif",
+   "alt": "The opening of the Gospel of Matthew in Papyrus 1, an early Greek manuscript",
+   "artist": "Penn Museum",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Papyrus_1_-_recto.jpg",
+   "width": 800,
+   "height": 941
+  }
  },
  {
   "slug": "adoration",
@@ -2177,6 +2186,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=17729#4585e0"
     }
    ]
+  },
+  "portrait": {
+   "file": "animals.avif",
+   "alt": "An Arabian oryx in the desert",
+   "artist": "Charles J. Sharp",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
+   "width": 800,
+   "height": 689
   }
  },
  {
@@ -2249,6 +2267,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=4776#61ea24"
     }
    ]
+  },
+  "portrait": {
+   "file": "ant.avif",
+   "alt": "An ant on a leaf",
+   "artist": "AJC1",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Angry_Ant_(Explored)_(31456859231).jpg",
+   "width": 800,
+   "height": 699
   }
  },
  {
@@ -2330,6 +2357,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=4951#28f851"
     }
    ]
+  },
+  "portrait": {
+   "file": "apes.avif",
+   "alt": "A Barbary macaque with her young in Gouraya National Park, Algeria",
+   "artist": "Hamza-sia",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Barbary_macaque_in_Cap_Carbon_(Gouraya_National_Park).jpg",
+   "width": 800,
+   "height": 531
   }
  },
  {
@@ -2558,6 +2594,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=310#3dac2d"
     }
    ]
+  },
+  "portrait": {
+   "file": "arabic.avif",
+   "alt": "A marble inscription in thuluth script, Mehr-Abad Mosque, Bonab",
+   "artist": "Maftouhi",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Marble_Inscription_in_Thuluth_style,_Mehr-Abad_Mosque,_Bonab.jpg",
+   "width": 800,
+   "height": 449
   }
  },
  {
@@ -2628,6 +2673,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=310#3dac2d"
     }
    ]
+  },
+  "portrait": {
+   "file": "arabs.avif",
+   "alt": "The sandstone valley of Wadi Rum in southern Jordan",
+   "artist": "Jorge Láscar",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wadi_Rum,_the_valley_where_T._E._Lawrence_(Lawrence_of_Arabia)_passed_by_during_the_Arab_Revolt_(12465357034).jpg",
+   "width": 800,
+   "height": 531
   }
  },
  {
@@ -2818,7 +2872,16 @@
   "articles": [],
   "aliases": [
    "Armor"
-  ]
+  ],
+  "portrait": {
+   "file": "armour.avif",
+   "alt": "A medieval coat of chain mail in the Military Museum, Belgrade",
+   "artist": "Gmihail",
+   "licence": "CC BY-SA 3.0 rs",
+   "source": "https://commons.wikimedia.org/wiki/File:Serbian_midleaged_chain_mail,_Military_Museum,_Belgrade.jpg",
+   "width": 800,
+   "height": 800
+  }
  },
  {
   "slug": "armstrong-neil",
@@ -2840,7 +2903,16 @@
   "articles": [
    "western-scholars-of-islam"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "armstrong-neil.avif",
+   "alt": "Neil Armstrong in his NASA portrait of 1964",
+   "artist": "NASA",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Astronaut_Neil_A._Armstrong_(1964).jpg",
+   "width": 800,
+   "height": 1000
+  }
  },
  {
   "slug": "arthur-jeffery",
@@ -3046,7 +3118,16 @@
    "qibla-change",
    "instruments-islamic-world"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "astronomy.avif",
+   "alt": "A brass planispheric astrolabe",
+   "artist": "Pom²",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Astrolabe_planisf%C3%A9rique.jpg",
+   "width": 800,
+   "height": 1148
+  }
  },
  {
   "slug": "atoms",
@@ -3071,7 +3152,16 @@
   ],
   "aliases": [
    "Dharra"
-  ]
+  ],
+  "portrait": {
+   "file": "atoms.avif",
+   "alt": "A scanning tunnelling microscope image of a single manganese atom",
+   "artist": "National Institute of Standards and Technology",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Scanning_tunneling_microscope;_Semiconductor;_Spintronics_(5884298881).jpg",
+   "width": 800,
+   "height": 1408
+  }
  },
  {
   "slug": "atonement-and-repentance",

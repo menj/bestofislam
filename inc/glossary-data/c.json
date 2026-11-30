@@ -38,7 +38,16 @@
   "articles": [
    "western-scholars-of-islam"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "caetani-leone.avif",
+   "alt": "Leone Caetani",
+   "artist": "Unknown photographer",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Photo_of_Prince_Leone_Caetani.jpg",
+   "width": 800,
+   "height": 1088
+  }
  },
  {
   "slug": "cair",

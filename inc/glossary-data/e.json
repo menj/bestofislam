@@ -288,7 +288,16 @@
   "articles": [
    "where-is-the-injil"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "ehrman-bart.avif",
+   "alt": "Bart D. Ehrman in 2012",
+   "artist": "Dan Sears",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bart-d-ehrman-2012-wikipedia.jpg",
+   "width": 800,
+   "height": 944
+  }
  },
  {
   "slug": "eid",
@@ -401,7 +410,16 @@
   "aliases": [
    "Gestation",
    "Creation Of Man"
-  ]
+  ],
+  "portrait": {
+   "file": "embryology.avif",
+   "alt": "Early human embryos under a microscope",
+   "artist": "ZEISS Microscopy",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Early_human_embryos_(27872285595).jpg",
+   "width": 800,
+   "height": 634
+  }
  },
  {
   "slug": "enemies",

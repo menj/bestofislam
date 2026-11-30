@@ -4,6 +4,21 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.163.0] - 2026-11-30
+
+No feature removed and no public identifier renamed.
+
+### Added
+- Forty-one more Glossary entries show a photograph of their own (SSOT D74), bringing the total to 74:
+  - 26 topics: an astrolabe for astronomy, dates, the crescent moon, an eclipse, rain, iron ore, the Qumran caves for the Dead Sea Scrolls, Papyrus 47 for Alpha and Omega, and others;
+  - 9 groups: al-Azhar, Hagia Sophia for the Byzantines, the Niujie Mosque for the Hui, a Cham mosque in Cambodia, Saint Catherine's Monastery, the Ben Ezra Synagogue and others;
+  - 6 modern figures, each from a genuine photograph: Neil Armstrong, James L. Barton, Leone Caetani, Bart D. Ehrman, Abraham Geiger, and the 1941 meeting of Haj Amin al-Husseini with Hitler.
+- The photographs come from Wikimedia Commons and Pixabay under free licences and are credited under each image and on the Sources page. Icons and figural paintings were refused, and no prophet, Companion or early scholar is given a likeness.
+
+### Changed
+- `bin/check-content.py` accepts a Creative Commons licence adapted to a country's law (for example CC BY-SA 3.0 de).
+- Three large photographs (the Kaaba, the earthquake and the dates) are re-encoded smaller.
+
 ## [1.162.0] - 2026-11-30
 
 No feature removed and no public identifier renamed.

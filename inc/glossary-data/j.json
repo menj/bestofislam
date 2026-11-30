@@ -72,7 +72,16 @@
   "articles": [],
   "aliases": [
    "Jadid"
-  ]
+  ],
+  "portrait": {
+   "file": "jadidism.avif",
+   "alt": "The Azimov Mosque in Kazan",
+   "artist": "Vyacheslav Kirillin",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Azimov_Mosque_(2023-04-15)_08.jpg",
+   "width": 800,
+   "height": 600
+  }
  },
  {
   "slug": "jafar-al-sadiq",
@@ -254,6 +263,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=2996#9f40bc"
     }
    ]
+  },
+  "portrait": {
+   "file": "jews.avif",
+   "alt": "The Ben Ezra Synagogue in Old Cairo",
+   "artist": "Faris knight",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ben_Ezra_Synagogue-1.jpg",
+   "width": 800,
+   "height": 600
   }
  },
  {
