@@ -4,6 +4,16 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.165.0] - 2026-11-30
+
+No feature removed and no public identifier renamed.
+
+### Added
+- New article, "Sam Shamoun against himself: 16 contradictions in two interviews" (`sam-shamoun-against-himself`). It sets sixteen pairs of his own statements from the PBD Podcast (episode 684) and the Bryce Crawford Podcast (episode 182) side by side, each linked to its time in the video, and holds him to the test of Quran 4:82 that he sets the Quran. It has a featured image and two inline images (a studio microphone, the Birmingham Quran manuscript and the Leningrad Codex), an abstract and its related articles.
+
+### Changed
+- `sam-shamoun-on-two-podcasts` and `sam-shamoun-under-oath` link to the new article; the second also gives the other article its current title and count of claims.
+
 ## [1.164.0] - 2026-11-30
 
 No feature removed and no public identifier renamed.
