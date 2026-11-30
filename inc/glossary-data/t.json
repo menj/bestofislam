@@ -62,7 +62,16 @@
    "Jalalan",
    "Al-Jalalan",
    "Jalalayn"
-  ]
+  ],
+  "portrait": {
+   "file": "tafsir-al-jalalayn.avif",
+   "alt": "An illuminated opening page of a Quran copied with a commentary",
+   "artist": "Unknown copyist",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Quran_-_Google_Art_Project.jpg",
+   "width": 800,
+   "height": 1389
+  }
  },
  {
   "slug": "tahrif",

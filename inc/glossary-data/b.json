@@ -96,7 +96,16 @@
   "articles": [],
   "aliases": [
    "Babar's Will"
-  ]
+  ],
+  "portrait": {
+   "file": "baburs-will.avif",
+   "alt": "The Babri Masjid in Ayodhya, photographed in the nineteenth century",
+   "artist": "Samuel Bourne",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Babri_Masjid.jpg",
+   "width": 800,
+   "height": 589
+  }
  },
  {
   "slug": "baca",
@@ -460,7 +469,16 @@
    "kutub"
   ],
   "articles": [],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "bhavishya-purana.avif",
+   "alt": "A Sanskrit Purana manuscript in Devanagari script, copied in 1674",
+   "artist": "Ms Sarah Welch",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1674_CE_Prayag_Snana_Vidhi,_Puranas_manuscript,_Sanskrit,_Devanagari_sample_iii.jpg",
+   "width": 800,
+   "height": 302
+  }
  },
  {
   "slug": "bible",

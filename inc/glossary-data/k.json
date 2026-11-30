@@ -268,7 +268,16 @@
   "aliases": [
    "Khaibar",
    "Khayba"
-  ]
+  ],
+  "portrait": {
+   "file": "khaybar.avif",
+   "alt": "The deserted old town of Khaybar among its palm groves",
+   "artist": "Hardscarf",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Khaybar_-_deserted_houses.jpg",
+   "width": 800,
+   "height": 533
+  }
  },
  {
   "slug": "khidr",

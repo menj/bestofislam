@@ -2554,7 +2554,16 @@
   "articles": [],
   "aliases": [
    "Arabic-English"
-  ]
+  ],
+  "portrait": {
+   "file": "arabic-dictionaries.avif",
+   "alt": "The opening pages of a manuscript of al-Fīrūzābādī’s dictionary al-Qāmūs al-Muḥīṭ",
+   "artist": "Khalili Collections",
+   "licence": "CC BY-SA 3.0 igo",
+   "source": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_Hajj_and_Arts_of_Pilgrimage_mss_0236_fol_0b-1a.jpg",
+   "width": 800,
+   "height": 612
+  }
  },
  {
   "slug": "arabs",
@@ -2616,7 +2625,16 @@
    "five-pillars-explained",
    "hajj-rites-explained"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "arafat.avif",
+   "alt": "Pilgrims covering the plain and the Mount of Mercy at Arafat",
+   "artist": "Omar Chatriwala, Al Jazeera English",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pilgrims_cover_Arafat%27s_roads,_plains_and_mountain_-_Flickr_-_Al_Jazeera_English.jpg",
+   "width": 800,
+   "height": 534
+  }
  },
  {
   "slug": "arafat-yasser",
@@ -2965,7 +2983,16 @@
   "aliases": [
    "Assassination",
    "Assassinations"
-  ]
+  ],
+  "portrait": {
+   "file": "assassination-of-the-poets.avif",
+   "alt": "The Prophet’s Mosque in Medina, seen past the palm groves",
+   "artist": "Meshari Alawfi",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Al-Masjid_an_Nabawi.jpg",
+   "width": 800,
+   "height": 1192
+  }
  },
  {
   "slug": "astronomy",
