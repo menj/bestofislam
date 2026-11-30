@@ -121,7 +121,16 @@
   "articles": [],
   "aliases": [
    "Canaanites"
-  ]
+  ],
+  "portrait": {
+   "file": "canaan.avif",
+   "alt": "The Jordan valley, in an early twentieth-century photograph",
+   "artist": "Benno Rothenberg",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jordan_Valley_(997008137431905171.jpg",
+   "width": 800,
+   "height": 795
+  }
  },
  {
   "slug": "cave-of-hira",
@@ -150,7 +159,16 @@
    "Hira, Mt.",
    "Mount Hira",
    "Jabal Al-Nour"
-  ]
+  ],
+  "portrait": {
+   "file": "cave-of-hira.avif",
+   "alt": "Jabal al-Nur, the mountain of the cave of Hira, near Mecca",
+   "artist": "Wal N.",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jabbal_An-Nour_-_Makkah_(2241558560).jpg",
+   "width": 800,
+   "height": 600
+  }
  },
  {
   "slug": "cham",
@@ -271,7 +289,16 @@
   "articles": [
    "islam-in-china"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "china.avif",
+   "alt": "The prayer hall of the Great Mosque of Xi’an",
+   "artist": "沈澄心",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Xi%27an_20240808_112.jpg",
+   "width": 800,
+   "height": 600
+  }
  },
  {
   "slug": "christians",
@@ -839,7 +866,16 @@
   "articles": [
    "crusades-facts"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "crusades.avif",
+   "alt": "Krak des Chevaliers, a Crusader castle in Syria",
+   "artist": "Ergo and Nev1",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Krak_des_Chevaliers_landscape_(cropped).jpg",
+   "width": 800,
+   "height": 436
+  }
  },
  {
   "slug": "curses-and-cursing",

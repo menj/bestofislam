@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.161.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.162.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -835,6 +835,22 @@ Keys for the image APIs, recorded here on the owner's direct order of
 
 - Pixabay: `8705114-0012e3dfeb4dc74f365975260`
 - Pexels: `k7ktN9PLJjwYivWXUKB4p4mHm9NsULUYdZRh8YfqWTzhEQH3jEVKfuNy`
+
+### D74. Glossary entries for places, events and books have their own photograph
+
+An entry's record may carry a `portrait` field (file, alt, artist, licence,
+source, width, height) naming an AVIF in `assets/images/glossary/`, 800 pixels
+wide. The entry then shows that image in place of a photograph drawn from the
+shared pool for its kind (`inc/glossary-images.json`). A person's portrait
+keeps its proportions; every other entry's photograph is cut to the banner.
+The rules of D30 and the source order of D48 hold: the photographs show the
+place, the building or the manuscript, never a prophet, and an event is shown
+by the place where it happened. A crowd at a holy site is allowed; a close
+picture of one worshipper is not. `bin/check-content.py` fails a record that
+lacks a field, names a missing file or carries a licence outside the free ones
+the theme credits, and every such photograph is credited on the Sources page
+under its entry's title. The record is read from the bundled data on each
+request, so a new photograph needs no Glossary version bump.
 
 ### D64. Articles speak in the editorial voice, and every citation is checked
 

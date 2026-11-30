@@ -183,7 +183,16 @@
   "aliases": [
    "Hajarul Aswad",
    "Black Stone"
-  ]
+  ],
+  "portrait": {
+   "file": "hajar-al-aswad.avif",
+   "alt": "The Black Stone in its silver frame on the corner of the Kaaba",
+   "artist": "Noor Mohammad Siam",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%B0%E0%A7%87_%E0%A6%86%E0%A6%B8%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A6.jpg",
+   "width": 800,
+   "height": 1067
+  }
  },
  {
   "slug": "hajj",
@@ -1128,7 +1137,16 @@
    "Hudaybiyyah, Truce Of",
    "Pledge Of The Tree",
    "Bay'at Al-Ridwan"
-  ]
+  ],
+  "portrait": {
+   "file": "hudaybiyya.avif",
+   "alt": "The ruined old mosque at al-Hudaybiyya, west of Mecca",
+   "artist": "Kelantan Jottings",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Udaobiyah_Old_2_(4254883403).jpg",
+   "width": 800,
+   "height": 600
+  }
  },
  {
   "slug": "hudud",
@@ -2225,6 +2243,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=3008#4621a5"
     }
    ]
+  },
+  "portrait": {
+   "file": "hijrah.avif",
+   "alt": "The Quba Mosque in Medina at night",
+   "artist": "Diego Delso",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mezquita_de_Quba,_Medina,_Arabia_Saudita,_2025-05-22,_DD_16-18_HDR.jpg",
+   "width": 800,
+   "height": 657
   }
  },
  {

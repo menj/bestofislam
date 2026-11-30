@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.162.0
+
+Replace the theme files. The new photographs are read from the bundled Glossary data, so every entry shows its own at once, edited or not.
+
 ## Upgrading to 1.161.0
 
 Replace the theme files. The five reworded articles update where the owner has not edited them.

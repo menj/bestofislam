@@ -65,7 +65,16 @@
   ],
   "aliases": [
    "Babylon"
-  ]
+  ],
+  "portrait": {
+   "file": "babel.avif",
+   "alt": "The ruins of Babylon in Iraq",
+   "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruins_of_Babylon,_Mesopotamia,_Iraq.jpg",
+   "width": 800,
+   "height": 533
+  }
  },
  {
   "slug": "baburs-will",
@@ -87,7 +96,16 @@
   "articles": [],
   "aliases": [
    "Babar's Will"
-  ]
+  ],
+  "portrait": {
+   "file": "baburs-will.avif",
+   "alt": "The Babri Masjid in Ayodhya, photographed in the nineteenth century",
+   "artist": "Samuel Bourne",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Babri_Masjid.jpg",
+   "width": 800,
+   "height": 589
+  }
  },
  {
   "slug": "baca",
@@ -184,7 +202,16 @@
   "articles": [],
   "aliases": [
    "Battle Of Badr"
-  ]
+  ],
+  "portrait": {
+   "file": "badr.avif",
+   "alt": "The plain of Badr, south-west of Medina",
+   "artist": "Richard Mortel",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:General_view_of_the_battlefield_and_burial_ground_of_Badr,_Saudi_Arabia,_site_of_the_historic_battle_between_the_Prophet_Muhammad_and_the_Quraysh_in_624_(6).jpg",
+   "width": 800,
+   "height": 533
+  }
  },
  {
   "slug": "bahira",
@@ -442,7 +469,16 @@
    "kutub"
   ],
   "articles": [],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "bhavishya-purana.avif",
+   "alt": "A Sanskrit Purana manuscript in Devanagari script, copied in 1674",
+   "artist": "Ms Sarah Welch",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1674_CE_Prayag_Snana_Vidhi,_Puranas_manuscript,_Sanskrit,_Devanagari_sample_iii.jpg",
+   "width": 800,
+   "height": 302
+  }
  },
  {
   "slug": "bible",
@@ -1446,6 +1482,15 @@
   "faruqi": {
    "page": 25,
    "term": "AL BAYT"
+  },
+  "portrait": {
+   "file": "bayt-al.avif",
+   "alt": "The al-Aqsa Mosque in Jerusalem",
+   "artist": "Godot13",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Al-Aqsa_Mosque_(NE_exposure).jpg",
+   "width": 800,
+   "height": 430
   }
  },
  {

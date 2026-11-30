@@ -770,8 +770,9 @@ function boi_glossary_entry_image( $kind, $slug ) {
 /**
  * An entry's own portrait, when its record in inc/glossary-data/ carries a
  * "portrait" field, rather than a photo drawn from the shared stock pool for
- * its kind. Used for named individuals whose own likeness is on file, with a
- * verified source and licence, rather than a generic photograph.
+ * its kind. Used for a named individual whose own likeness is on file, and
+ * for a place, a building, a book or an event with a photograph of its own,
+ * each with a verified source and licence.
  *
  * @param string $slug Entry slug.
  * @return array|null Record shaped like a boi_glossary_images() pool entry
@@ -1080,9 +1081,10 @@ function boi_render_term_hero() {
 		return '';
 	}
 
-	// A person's own portrait keeps its proportions; only the stock photos are
-	// cut to a banner, which would crop a face to its chin.
-	$class = boi_glossary_entry_portrait( $post->post_name ) ? 'boi-term-hero alignwide boi-term-hero--portrait' : 'boi-term-hero alignwide';
+	// A person's own portrait keeps its proportions; the stock photos and an
+	// entry's own photograph of a place, a book or a building are cut to a
+	// banner, which would crop a face to its chin.
+	$class = ( 'person' === $type && boi_glossary_entry_portrait( $post->post_name ) ) ? 'boi-term-hero alignwide boi-term-hero--portrait' : 'boi-term-hero alignwide';
 
 	return '<figure class="' . esc_attr( $class ) . '"><img src="' . esc_url( $image['url'] ) . '" alt="" width="' . (int) $image['width'] . '" height="' . (int) $image['height'] . '" decoding="async"><figcaption>' . boi_glossary_credit( $image ) . '</figcaption></figure>'; // phpcs:ignore WordPress.Security.EscapeOutput
 }

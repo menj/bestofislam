@@ -4,6 +4,18 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.162.0] - 2026-11-30
+
+No feature removed and no public identifier renamed.
+
+### Added
+- Glossary entries for places, events and books show a photograph of their own in place of one drawn from the shared pool: the Kaaba, the Sacred Mosque, al-Aqsa, the Dome of the Rock, Badr, Jabal al-Nur, Jerusalem, Cordoba, Babylon, the Quba Mosque, an early Kufic Quran, a manuscript of al-Qamus al-Muhit and others (SSOT D74). Every photograph is from Wikimedia Commons under a free licence, shows a place, a building or a manuscript and never a prophet, and is credited beneath the image and on the Sources page.
+- `bin/check-content.py` checks every entry's own photograph: each credit field filled, the AVIF present, a free licence and an https source.
+
+### Changed
+- Only a person's portrait keeps the narrow portrait layout; an entry's own photograph of a place, a book or an event is cut to the banner like the pool photographs.
+- The Sources page credits each entry's own photograph under the entry's title; the portrait of Isma'il Raji al-Faruqi was missing from it until now.
+
 ## [1.161.0] - 2026-11-29
 
 No feature removed and no public identifier renamed.
