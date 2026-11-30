@@ -2006,7 +2006,16 @@
   ],
   "aliases": [
    "Spain"
-  ]
+  ],
+  "portrait": {
+   "file": "andalus-al.avif",
+   "alt": "The double arches of the Great Mosque of Cordoba",
+   "artist": "Richard Mortel",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Cordoba,_interior,_8th_-_10th_centuries_(38)_(29721130342).jpg",
+   "width": 800,
+   "height": 533
+  }
  },
  {
   "slug": "angels",
@@ -2473,7 +2482,16 @@
    "ezra-and-mary",
    "quran-preservation-reddit"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "arabia.avif",
+   "alt": "Sand dunes in the Arabian desert",
+   "artist": "Krzysztof Ziarnek, Kenraiz",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ar-Rub%27_Al-Khali_(Oman)_kz03.jpg",
+   "width": 800,
+   "height": 600
+  }
  },
  {
   "slug": "arabic",
@@ -3809,6 +3827,15 @@
   "faruqi": {
    "page": 64,
    "term": "AL BAYT AL ḤARĀM"
+  },
+  "portrait": {
+   "file": "al-bayt-al-haram.avif",
+   "alt": "The Sacred Mosque in Mecca at night, seen from above",
+   "artist": "Wurzelgnohm",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Masjidul-HaramAerialView_(cropped).jpg",
+   "width": 800,
+   "height": 600
   }
  },
  {

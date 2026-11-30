@@ -394,6 +394,27 @@ if '--summary' in sys.argv:
         print('  %-28s %d' % (name, n))
 
 
+# An entry's own photograph (the "portrait" field, D30): every credit field is
+# filled, the licence is a free one, the file is the AVIF it names, and the
+# source is a page that can be checked.
+PORTRAIT_KEYS = ('file', 'alt', 'artist', 'licence', 'source', 'width', 'height')
+for path in sorted(glob.glob(os.path.join(ROOT, 'inc', 'glossary-data', '*.json'))):
+    for t in json.load(open(path, encoding='utf-8')):
+        p = t.get('portrait')
+        if p is None:
+            continue
+        missing = [k for k in PORTRAIT_KEYS if not p.get(k)]
+        if missing:
+            errors.append('glossary: "%s" portrait lacks %s' % (t.get('slug'), ', '.join(missing)))
+            continue
+        if not p['file'].endswith('.avif') or not os.path.isfile(os.path.join(ROOT, 'assets', 'images', 'glossary', p['file'])):
+            errors.append('glossary: "%s" portrait file assets/images/glossary/%s is missing or not AVIF' % (t.get('slug'), p['file']))
+        if not re.match(r'^(Public domain|CC0|CC BY(-SA)? [0-9.]+( igo)?|Pixabay licence|Pexels licence)$', p['licence']):
+            errors.append('glossary: "%s" portrait licence "%s" is not a free licence the theme credits' % (t.get('slug'), p['licence']))
+        if not p['source'].startswith('https://'):
+            errors.append('glossary: "%s" portrait source must be an https page' % t.get('slug'))
+
+
 # The seed manifest: the content sync stops removals and waits for a new checksum when a bundled file
 # differs from it. Regenerate with: php bin/seed-manifest.php
 import hashlib
