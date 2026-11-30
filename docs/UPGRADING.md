@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.167.0
+
+Replace the theme files. The articles whose notes changed update where the owner has not edited them; an edited article keeps its own notes.
+
 ## Upgrading to 1.166.0
 
 Replace the theme files. On the first request the theme adds the section "Best of Islam: caching and compression" to the site's `.htaccess` (Apache only). If the host's cache or CDN already sets these headers, define `BOI_BROWSER_CACHING` false in `wp-config.php` first.
