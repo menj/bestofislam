@@ -120,7 +120,16 @@
    "Genetics",
    "Heredity",
    "Resemblance"
-  ]
+  ],
+  "portrait": {
+   "file": "genetics-and-heredity.avif",
+   "alt": "A model of the DNA double helix",
+   "artist": "PublicDomainPictures",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/dna-biology-science-dna-helix-163710/",
+   "width": 800,
+   "height": 450
+  }
  },
  {
   "slug": "genocide",

@@ -37,6 +37,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=158#c7b074"
     }
    ]
+  },
+  "portrait": {
+   "file": "earth.avif",
+   "alt": "The earth seen from space",
+   "artist": "Vishal8110",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/space-earth-planet-globe-6703759/",
+   "width": 800,
+   "height": 450
   }
  },
  {
@@ -60,7 +69,16 @@
   ],
   "aliases": [
    "Earthquake"
-  ]
+  ],
+  "portrait": {
+   "file": "earthquakes.avif",
+   "alt": "A road split by an earthquake",
+   "artist": "Kiwi_Lisa",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/road-earthquake-damage-crack-3513113/",
+   "width": 800,
+   "height": 1200
+  }
  },
  {
   "slug": "east-and-west",
@@ -97,6 +115,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=6295#3be435"
     }
    ]
+  },
+  "portrait": {
+   "file": "east-and-west.avif",
+   "alt": "Sunrise over the desert",
+   "artist": "KevinSchmid",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/namibia-africa-desert-nature-4965456/",
+   "width": 800,
+   "height": 1200
   }
  },
  {
@@ -153,6 +180,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=3894#e99c9c"
     }
    ]
+  },
+  "portrait": {
+   "file": "eclipse.avif",
+   "alt": "A total solar eclipse",
+   "artist": "Astrobobo",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/eclipse-solar-sun-moon-astronomy-4545727/",
+   "width": 800,
+   "height": 534
   }
  },
  {

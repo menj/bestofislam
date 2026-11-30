@@ -113,7 +113,16 @@
    "Hydrology",
    "Rain",
    "Water"
-  ]
+  ],
+  "portrait": {
+   "file": "water-cycle.avif",
+   "alt": "Rain falling from storm clouds",
+   "artist": "r-q",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/thunderstorm-rain-double-rainbow-10356765/",
+   "width": 800,
+   "height": 505
+  }
  },
  {
   "slug": "wa-akhiru-dawana-anna-al-hamda-lillahi-rabb-al-alamin",

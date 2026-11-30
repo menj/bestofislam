@@ -378,6 +378,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=310#3dac2d"
     }
    ]
+  },
+  "portrait": {
+   "file": "bedouin.avif",
+   "alt": "Camels crossing desert dunes",
+   "artist": "Wolfgang_Hasselmann",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/camels-sand-dunes-desert-sahara-4134934/",
+   "width": 800,
+   "height": 533
   }
  },
  {
@@ -614,7 +623,16 @@
   "aliases": [
    "Botany",
    "Plants"
-  ]
+  ],
+  "portrait": {
+   "file": "biology.avif",
+   "alt": "Plant cells under a microscope",
+   "artist": "PiotrZakrzewski",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/the-drug-biology-microscope-5197172/",
+   "width": 800,
+   "height": 533
+  }
  },
  {
   "slug": "birth",
@@ -637,7 +655,16 @@
    "women-in-the-prophets-life",
    "quranic-stories-and-history"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "birth.avif",
+   "alt": "The feet of a newborn baby",
+   "artist": "elizabethannphotolv",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/newborn-baby-feet-young-delicate-1399155/",
+   "width": 800,
+   "height": 533
+  }
  },
  {
   "slug": "birth-rate",

@@ -1305,7 +1305,16 @@
    "Ahmadiyyah",
    "Ghulam Ahmad",
    "Mirza Ghulam Ahmad"
-  ]
+  ],
+  "portrait": {
+   "file": "ahmadiyya.avif",
+   "alt": "The Fazl Mosque in London, opened in 1926",
+   "artist": "Ceddyfresse",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Fazl_Moschee.JPG",
+   "width": 800,
+   "height": 1067
+  }
  },
  {
   "slug": "aisha-bint-abi-bakr",
@@ -1414,7 +1423,16 @@
   "articles": [],
   "aliases": [
    "Al-Azhar, University Of"
-  ]
+  ],
+  "portrait": {
+   "file": "al-azhar.avif",
+   "alt": "The courtyard and a minaret of al-Azhar Mosque, Cairo",
+   "artist": "Cumali Önal",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Architectural_views_and_courtyard_details_of_the_Al-Azhar_Mosque_in_Cairo_from_2026_01.jpg",
+   "width": 800,
+   "height": 1422
+  }
  },
  {
   "slug": "al-aziz",
@@ -1834,7 +1852,16 @@
   "articles": [
    "jesus-not-god"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "alpha-and-omega.avif",
+   "alt": "A page of Revelation in Papyrus 47, a third-century Greek manuscript",
+   "artist": "Chester Beatty Library",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Dublin,_Chester_Beatty_Ms_Chester_Beatty_III_Papyrus_47_fol._7r_Rev_13,16-14.jpg",
+   "width": 800,
+   "height": 1161
+  }
  },
  {
   "slug": "amana",
