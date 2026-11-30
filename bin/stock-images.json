@@ -2594,5 +2594,27 @@
     "caption": "An open Quran. Verse 33:35 promises the same forgiveness and the same reward to believing men and believing women."
    }
   ]
+ },
+ "sam-shamoun-against-himself": {
+  "featured": {
+   "src": "pixabay",
+   "id": 1844798,
+   "alt": "A condenser microphone in a shock mount.",
+   "caption": "A studio microphone. He made both sets of statements in podcast interviews, four months apart."
+  },
+  "inline": [
+   {
+    "src": "commons",
+    "id": "File:Birmingham Quran manuscript full.jpg",
+    "alt": "Two leaves of the Birmingham Quran manuscript, written in Hijazi script.",
+    "caption": "The Birmingham Quran manuscript, radiocarbon-dated to between 568 and 645. He calls different wording in the Quran contradiction, and different wording in the Bible a translation issue."
+   },
+   {
+    "src": "commons",
+    "id": "File:Leningrad Codex Folio 008a.jpg",
+    "alt": "A page of the Leningrad Codex, written in three columns of Hebrew.",
+    "caption": "The Leningrad Codex, the oldest complete manuscript of the Hebrew Bible, copied in 1008. He said he would never read the Old Testament if Jesus had not bound him to it."
+   }
+  ]
  }
 }

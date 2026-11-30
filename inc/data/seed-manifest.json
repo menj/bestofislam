@@ -187,8 +187,9 @@
         "content\/ridda-wars-abu-bakr-fadak.json": "95f035283d6e74519eba26a9a97901bf",
         "content\/sadness-and-depression-in-islam.json": "c6cde38baf1c98ae8a9e6ece67f01dc4",
         "content\/safiyya-and-the-women-captured-in-war.json": "93712f6d846dc288e7a0dc90b7586292",
-        "content\/sam-shamoun-on-two-podcasts.json": "371b7b16fecbbd9960ad7b290b420199",
-        "content\/sam-shamoun-under-oath.json": "02716e79964027d82a64a0749079594b",
+        "content\/sam-shamoun-against-himself.json": "054492b0257260a75abff0b54c0635c3",
+        "content\/sam-shamoun-on-two-podcasts.json": "4c13a5c3a5a800fbaa2bd1316af11e81",
+        "content\/sam-shamoun-under-oath.json": "1f34500ae6c5903e796e73187bb0d8a8",
         "content\/same-god.json": "fd2ca336575365132189cc61d97e5fb3",
         "content\/satanic-verses-report.json": "3a72609b60db2347a62ac9d1a4afc577",
         "content\/saul-of-tarsus-before-conversion.json": "9c61e51ff8c8b821fb5664a0b9792426",
@@ -247,8 +248,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "443e2aaad3c02cbca29745de47a4baa0",
         "content\/women-in-the-prophets-life.json": "e9434f1df822f456da3344b323aab6a7",
         "content\/women-leading-prayer.json": "e98917a707d36f6bf15f9ca94f0a5188",
-        "inc\/data\/seed.json": "2a8a9da7c287e06827e6ba885726cb2b",
+        "inc\/data\/seed.json": "13b9cc73dc4a2a1fb995c7bb25037cac",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "0e19ff38d648e494d84b33eb653d25f6"
+    "checksum": "197ff2026f23fc5e85bfad09f1a07b20"
 }

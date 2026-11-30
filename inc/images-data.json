@@ -8023,5 +8023,33 @@
     "source": "https://pixabay.com/photos/quran-light-recite-spirituality-5385902/"
    }
   ]
+ },
+ "sam-shamoun-against-himself": {
+  "featured": {
+   "file": "sam-shamoun-against-himself.avif",
+   "alt": "A condenser microphone in a shock mount.",
+   "caption": "A studio microphone. He made both sets of statements in podcast interviews, four months apart.",
+   "artist": "Pexels",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/audio-microphone-1844798/"
+  },
+  "inline": [
+   {
+    "file": "sam-shamoun-against-himself-1.avif",
+    "alt": "Two leaves of the Birmingham Quran manuscript, written in Hijazi script.",
+    "caption": "The Birmingham Quran manuscript, radiocarbon-dated to between 568 and 645. He calls different wording in the Quran contradiction, and different wording in the Bible a translation issue.",
+    "artist": "Unknown copyist",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Birmingham_Quran_manuscript_full.jpg"
+   },
+   {
+    "file": "sam-shamoun-against-himself-2.avif",
+    "alt": "A page of the Leningrad Codex, written in three columns of Hebrew.",
+    "caption": "The Leningrad Codex, the oldest complete manuscript of the Hebrew Bible, copied in 1008. He said he would never read the Old Testament if Jesus had not bound him to it.",
+    "artist": "Unknown copyist; scan by USC Dornsife",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Leningrad_Codex_Folio_008a.jpg"
+   }
+  ]
  }
 }

@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.165.0
+
+Replace the theme files. `boi_create_listicles()` creates the new article on the next admin visit, and the two other Shamoun articles take their new cross-link where the owner has not edited them.
+
 ## Upgrading to 1.164.0
 
 Replace the theme files. The articles whose notes changed update where the owner has not edited them; an edited article keeps its own notes.
