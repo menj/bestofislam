@@ -29,7 +29,16 @@
    "Kabah",
    "Sacred House",
    "Qibla"
-  ]
+  ],
+  "portrait": {
+   "file": "kaaba.avif",
+   "alt": "The Kaaba in the Sacred Mosque, Mecca",
+   "artist": "Adli Wahid",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Kaaba_during_Hajj_-_edited.jpg",
+   "width": 800,
+   "height": 561
+  }
  },
  {
   "slug": "kafir",

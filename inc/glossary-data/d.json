@@ -899,7 +899,16 @@
   "articles": [
    "dome-inscriptions"
   ],
-  "aliases": []
+  "aliases": [],
+  "portrait": {
+   "file": "dome-of-the-rock.avif",
+   "alt": "The Dome of the Rock in Jerusalem",
+   "artist": "Diego Delso",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Dome_of_the_Rock,_Jerusalem5.jpg",
+   "width": 800,
+   "height": 551
+  }
  },
  {
   "slug": "domestic-discipline",

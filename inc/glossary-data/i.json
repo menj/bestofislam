@@ -1159,7 +1159,16 @@
    "Isra'",
    "Journey (The, By Night)",
    "Mi'raj"
-  ]
+  ],
+  "portrait": {
+   "file": "isra-and-miraj.avif",
+   "alt": "The al-Aqsa Mosque and its minaret, Jerusalem",
+   "artist": "Paul Arps from The Netherlands",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Al-Aqsa_mosque_(8682155875).jpg",
+   "width": 800,
+   "height": 600
+  }
  },
  {
   "slug": "israel",
@@ -1782,6 +1791,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=22306#165d57"
     }
    ]
+  },
+  "portrait": {
+   "file": "isra-al.avif",
+   "alt": "The al-Aqsa Mosque at sunset",
+   "artist": "Ruby1619",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Al-Qibli_Chapel_20140816-IMG_0159.jpg",
+   "width": 800,
+   "height": 533
   }
  },
  {

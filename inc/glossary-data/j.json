@@ -205,7 +205,16 @@
     "page": 64,
     "term": "AL QUDS or BAYT AL MAQDIS"
    }
-  ]
+  ],
+  "portrait": {
+   "file": "jerusalem.avif",
+   "alt": "The Old City walls and the Tower of David, Jerusalem",
+   "artist": "Pudelek",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Old_City_Walls_and_Tower_of_David_in_Jerusalem_(2019)_01.jpg",
+   "width": 800,
+   "height": 523
+  }
  },
  {
   "slug": "jews",
@@ -535,7 +544,16 @@
   "aliases": [
    "Al-Judi",
    "Mount Judi"
-  ]
+  ],
+  "portrait": {
+   "file": "judi.avif",
+   "alt": "The Cudi mountains in south-eastern Turkey",
+   "artist": "Timo Roller",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cudi-dagh-tr-1829.jpg",
+   "width": 800,
+   "height": 473
+  }
  },
  {
   "slug": "junayd-al-baghdadi",

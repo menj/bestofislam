@@ -408,6 +408,22 @@ function boi_render_image_credits() {
 		}
 	}
 
+	// An entry's own photograph, under the entry's title.
+	if ( function_exists( 'boi_glossary_terms' ) ) {
+		foreach ( boi_glossary_terms() as $term ) {
+			if ( empty( $term['portrait']['file'] ) ) {
+				continue;
+			}
+			$items .= sprintf(
+				'<li><strong>%1$s</strong>: %2$s. %3$s.%4$s</li>',
+				esc_html( sprintf( /* translators: %s: glossary entry title. */ __( 'Glossary, %s', 'bestofislam' ), $term['title'] ) ),
+				esc_html( $term['portrait']['artist'] ),
+				esc_html( $term['portrait']['licence'] ),
+				boi_credit_source_link( $term['portrait'] )
+			);
+		}
+	}
+
 	return '<ul class="boi-credits">' . $items . '</ul>';
 }
 

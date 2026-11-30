@@ -219,7 +219,16 @@
   ],
   "aliases": [
    "Plagues Of Egypt"
-  ]
+  ],
+  "portrait": {
+   "file": "egypt.avif",
+   "alt": "Sailing boats on the Nile",
+   "artist": "Vyacheslav Argenberg",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nile_River,_Boats_and_feluccas,_Aswan,_Egypt.jpg",
+   "width": 800,
+   "height": 533
+  }
  },
  {
   "slug": "ehrman-bart",
