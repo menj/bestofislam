@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BOI_VERSION', '1.165.0' );
+define( 'BOI_VERSION', '1.166.0' );
 define( 'BOI_DIR', get_stylesheet_directory() );
 define( 'BOI_URI', get_stylesheet_directory_uri() );
 
@@ -60,6 +60,7 @@ $boi_load = array(
 	BOI_DIR . '/inc/error-page-static.php',
 	BOI_DIR . '/inc/lock.php',
 	BOI_DIR . '/inc/dev-files.php',
+	BOI_DIR . '/inc/llms.php',
 	BOI_DIR . '/inc/security-headers.php',
 	BOI_DIR . '/inc/security.php',
 );
@@ -424,7 +425,8 @@ add_action( 'wp_enqueue_scripts', 'boi_enqueue_assets' );
  * @return string[] Style handles.
  */
 function boi_deferred_style_handles() {
-	$handles = array( 'boi-back-to-top' );
+	// The reading progress bar starts at zero width, so its rules can wait too.
+	$handles = array( 'boi-back-to-top', 'boi-reading-progress' );
 
 	if ( is_front_page() || is_singular( 'post' ) ) {
 		$handles[] = 'boi-footer';

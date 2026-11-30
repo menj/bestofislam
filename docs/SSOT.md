@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.165.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.166.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -26,7 +26,7 @@ runs a separate theme.
 | Votes table | `{prefix}_boi_votes` |
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
 | Drop-in marker | `Best of Islam error drop-in` (`BOI_ERR_MARKER`); static copies in `wp-content/bestofislam-errors/` |
-| wp-config switches | `BOI_SECURITY_LOCK`, `BOI_HIDE_LOGIN`, `BOI_KEEP_DEV_FILES`, `BOI_BLOCK_DIRECT_FILES` (README, Constants) |
+| wp-config switches | `BOI_SECURITY_LOCK`, `BOI_HIDE_LOGIN`, `BOI_KEEP_DEV_FILES`, `BOI_BLOCK_DIRECT_FILES`, `BOI_BROWSER_CACHING` (README, Constants) |
 | Served documents | `readme.txt` and `CHANGELOG.md`, which the Theme Options footer links. On Apache every other Markdown file is refused by the theme `.htaccess`; on Nginx only if the host adds the rules in the README. `docs/` stays on a live server since 1.128.0, refused there by the theme `.htaccess` (D52) |
 | Release zip | Built by `.github/workflows/package.yml` (`rsync` with exclusions, then `zip`); a local `git archive` of a clean checkout gives the same files, since `.gitattributes` export-ignores `.github`, `.githooks`, `.gitattributes`, `.gitignore`, `.editorconfig`, `bin`, `tests` and `/.claude` |
 
@@ -857,6 +857,19 @@ lacks a field, names a missing file or carries a licence outside the free ones
 the theme credits, and every such photograph is credited on the Sources page
 under its entry's title. The record is read from the bundled data on each
 request, so a new photograph needs no Glossary version bump.
+
+### D76. The theme sets browser caching, compression and image weight
+
+A PageSpeed report on the front page (mobile, 2026-12-01) scored performance at 62, with the largest paint at 10.1 seconds. Static files had no cache lifetime, the pages were sent uncompressed, the card and hero images were AVIF renditions at WordPress's default quality (about 210 KB at 768 pixels), and `/llms.txt` timed out. The theme therefore:
+
+- writes a third `.htaccess` section, "Best of Islam: caching and compression", through the same sync as the security sections (`BOI_BROWSER_CACHING` false leaves it out);
+- makes AVIF renditions at quality 50 and renders the featured images already in the library again once, by WP-Cron;
+- gives grid cards their real `sizes` and the mobile hero the 768 rendition;
+- subsets the Latin fonts;
+- defers the reading-progress stylesheet;
+- serves `/llms.txt` from the database.
+
+The tracking scripts of the Google plugins and the server's response time are the host's and the plugins' to fix, and the README lists them.
 
 ### D75. Citations in the Notes link to their sources
 
