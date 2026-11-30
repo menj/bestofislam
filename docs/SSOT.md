@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.167.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.168.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -867,7 +867,8 @@ A PageSpeed report on the front page (mobile, 2026-12-01) scored performance at 
 - gives grid cards their real `sizes` and the mobile hero the 768 rendition;
 - subsets the Latin fonts;
 - defers the reading-progress stylesheet;
-- serves `/llms.txt` from the database.
+- serves `/llms.txt` from the database;
+- (1.168.0, from the desktop report) fits the card `sizes` hint to the grid's columns, and holds every transition while the deferred stylesheets apply.
 
 The tracking scripts of the Google plugins and the server's response time are the host's and the plugins' to fix, and the README lists them.
 

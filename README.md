@@ -4,7 +4,7 @@ A child theme of Twenty Twenty-Five (1.5) for bestofislam.org, a publication of
 numbered arguments: each article states the objections to Islam in their own
 terms and answers them from the Quran, the hadith and the historical record.
 
-Version 1.167.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme, with no plugins required. See `docs/SSOT.md`
+Version 1.168.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme, with no plugins required. See `docs/SSOT.md`
 for the decisions behind the design, `CHANGELOG.md` for the history,
 `docs/UPGRADING.md` for updates and `docs/CREDITS.md` for credits.
 
@@ -116,6 +116,13 @@ From a PageSpeed report on the front page (mobile, 2026-12-01, performance 62), 
 - **Reading progress bar.** Its stylesheet loads after first paint.
 - **`/llms.txt`.** It is served from the database (`inc/llms.php`), where it had timed out on a full 404 page.
 
+The desktop report of the same day (performance 83) still showed 1.161.0 on the live site, so most of its items are the ones above. Two were new, and 1.168.0 changed them:
+
+- **Card images on desktop.** The `sizes` hint now follows the grid's columns (`boi_card_image_sizes()`). A desktop card image is about 250 pixels wide, and the old hint of 600 pixels had it fetch the 768 rendition; it now takes the 300 one.
+- **Transitions at load.** When `assets/js/deferred-styles.js` switches on the footer and the other held-back stylesheets, the root carries `boi-styles-loading` until they have applied, and `listicle.css` holds every transition while it does. The colours those sheets set had animated in on 32 elements.
+
+`listicle.css` (41 KB) still blocks the first paint on the front page, where the report counts 32 KB of it as unused. The header and footer use its rules, so splitting it is left for a later release.
+
 The rest of that report is outside the theme: Google Tag Manager and Google News `publisher.js` (Site Kit and the News plugin), core's navigation block stylesheet, and the server's 670 ms first byte.
 
 ## Authoring a listicle
@@ -201,7 +208,7 @@ The theme's own filters:
 |---|---|
 | `boi_author_same_as` | Profile addresses in the author's `sameAs` |
 | `boi_avif_quality` | Quality of the AVIF renditions WordPress makes of an upload (default 50) |
-| `boi_card_image_sizes` | The `sizes` hint for card images in the query grids (default `(max-width: 781px) calc(100vw - 2rem), 600px`) |
+| `boi_card_image_sizes` | The `sizes` hint for card images in the query grids (default `(max-width: 600px) calc(100vw - 4.5rem), (max-width: 900px) calc(50vw - 3rem), (max-width: 1280px) calc(33vw - 2.5rem), 270px`) |
 | `boi_cl_guards`, `boi_cl_post_types` | Longer names never linked, so a shorter phrase inside them is not taken ("Ismail al Faruqi"); the post types that get contextual links |
 | `boi_contextual_links_enabled`, `boi_contextual_links_map` | Switch contextual links off for one post; change the phrase map |
 | `boi_deferred_style_handles` | Styles loaded after first paint |
@@ -370,7 +377,7 @@ python3 bin/build-related.py                         # rebuild inc/related-artic
 python3 bin/convert-images.py                        # every image to AVIF
 python3 bin/commons-api.py info "File:Name.jpg"      # a Commons file's licence and author
 sh bin/install-hooks.sh                              # run the image scripts before each commit
-git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.167.0.zip HEAD   # the committed files: commit the release first
+git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.168.0.zip HEAD   # the committed files: commit the release first
 ```
 
 Every PHP script in `tests/` and `bin/` exits unless PHP runs it from the command line. CI runs `checks.yml` (content checks and PHP syntax), `images.yml` (Commons swaps and AVIF conversion, committed back) and `package.yml` on GitHub. The release zip is the one `package.yml` builds: it copies the checkout with `rsync`, leaving out `.git`, `.github`, `.githooks`, `/.claude`, `/.gitattributes`, `/.gitignore`, `/.editorconfig`, `bin`, `tests` and `dist`, then zips `dist/bestofislam`. The `git archive` line above gives the same files for a clean checkout, since `.gitattributes` export-ignores the same paths. `.gitattributes` keeps `.github`, `.githooks`, `.gitattributes`, `.gitignore`, `.editorconfig`, `bin`, `tests` and `.claude` out of the zip.

@@ -630,6 +630,11 @@ add_action( 'init', 'boi_schedule_subsizes', 40 );
  * loses the fetchpriority="high" WordPress gives it, which competed with the
  * hero image, the front page's largest paint (1.166.0).
  *
+ * The grids have a 17rem minimum column inside the 76rem wide size, so a
+ * card image is at most about 530 pixels wide in one column, 380 in two,
+ * 330 in three and 250 in four. The hint follows those steps, and a desktop
+ * at one pixel per point takes the 300 rendition (1.168.0).
+ *
  * @param string $html  Block output.
  * @param array  $block Parsed block.
  * @return string
@@ -639,7 +644,7 @@ function boi_card_image_sizes( $html, $block ) {
 		return $html;
 	}
 
-	$sizes = (string) apply_filters( 'boi_card_image_sizes', '(max-width: 781px) calc(100vw - 2rem), 600px' );
+	$sizes = (string) apply_filters( 'boi_card_image_sizes', '(max-width: 600px) calc(100vw - 4.5rem), (max-width: 900px) calc(50vw - 3rem), (max-width: 1280px) calc(33vw - 2.5rem), 270px' );
 	// A lazy image keeps the "auto" WordPress 6.7 puts first, so browsers that
 	// support it can use the laid-out width.
 	if ( false !== strpos( $html, 'loading="lazy"' ) ) {

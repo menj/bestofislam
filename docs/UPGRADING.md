@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.168.0
+
+Replace the theme files. Nothing needs doing. A child theme that filters `boi_card_image_sizes` keeps its own value.
+
 ## Upgrading to 1.167.0
 
 Replace the theme files. The articles whose notes changed update where the owner has not edited them; an edited article keeps its own notes.

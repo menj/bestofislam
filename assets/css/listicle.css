@@ -319,6 +319,15 @@
 	}
 }
 
+/* While assets/js/deferred-styles.js switches on the stylesheets held back
+   from the first paint, nothing transitions: the colours those sheets set
+   would otherwise animate in as the page loads (1.168.0). */
+.boi-styles-loading *,
+.boi-styles-loading *::before,
+.boi-styles-loading *::after {
+	transition: none !important;
+}
+
 /* Query grids. Core renders each result as a list item with no styling of its
    own, so the cards on the front page, the archives and the index are built
    here rather than repeated in every template. */
