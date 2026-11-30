@@ -4,6 +4,15 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.161.0] - 2026-11-29
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- The owner's hard rule, never to concede a point to an Islamophobe or critic of Islam, is written into `.claude/VOICE.md` section 1 and `.claude/CLAUDE.md`.
+- The concession framing is purged site-wide. About 45 passages in 40 articles and 9 abstracts that granted a critic a point ("a fair objection", "that is correct", "he is right", "an honest admission", "the questioner may take this much", soft "moderate", "mixed" or "thin" verdicts on Islam's own case) are rewritten to answer the critic from the sources. Among them: muhammad-never-wrote-it-down, seal-of-the-prophets, torah-on-the-cushion-hadith, muhammad-false-prophet-claim, natural-world-verses, quran-word-kitab-meanings (3:93), satanic-verses-report, haman-anachronism, prophets-marriages-zaynab-and-others, taqiyya-myths, child-marriage-in-islam and race-in-quran-and-hadith. Quotations, and critics conceding our points, are unchanged.
+- Wording that granted a critic's frame is rewritten: did-abraham-build-the-kaaba (the closing entry now shows the critic's double standard on archaeology, and its verdict is firm), synagogues-in-the-quran-and-islamic-history (al-Hakim's order is stated as acting against 22:40), a-god-who-hates (Paradise verdict firm), sam-shamoun-on-two-podcasts (the cliff passage verdict firm) and sam-shamoun-under-oath (the income entry verdict firm).
+
 ## [1.160.0] - 2026-11-29
 
 No feature removed and no public identifier renamed.
