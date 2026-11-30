@@ -4,6 +4,27 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.166.0] - 2026-12-01
+
+No feature removed and no public identifier renamed.
+
+### Added
+- The section "Best of Islam: caching and compression" in the site's `.htaccess`:
+  - `mod_deflate` compresses text responses;
+  - `mod_expires` and `mod_headers` give images, fonts, CSS and JavaScript a year in the browser cache.
+  - `BOI_BROWSER_CACHING` false leaves it out.
+  - Test: `tests/htaccess-perf-test.php`.
+- `/llms.txt`, built from the database (`inc/llms.php`). It lists the main pages and every published article by category. It is cached for twelve hours and rebuilt when a post is saved.
+- `bin/subset-fonts.sh`, which subsets the Latin text fonts.
+- Filters `boi_avif_quality`, `boi_card_image_sizes` and `boi_subsizes_batch`.
+
+### Changed
+- WordPress makes AVIF renditions at quality 50. The featured images already in the library are rendered again once, four at a time by WP-Cron, which also gives them the `boi-lead` size.
+- The front-page hero uses the 768 rendition on narrow screens. Before, it used the 1024 one.
+- Card images in the query grids have a `sizes` hint of their real width, and the first card no longer takes `fetchpriority="high"`.
+- The Latin text fonts (EB Garamond, Platypi, Vollkorn, Ysabeau Office) drop Cyrillic and other unused scripts: 1.60 MB to 1.19 MB in all.
+- The reading progress stylesheet loads after first paint.
+
 ## [1.165.0] - 2026-11-30
 
 No feature removed and no public identifier renamed.

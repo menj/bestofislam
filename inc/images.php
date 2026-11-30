@@ -522,3 +522,131 @@ function boi_image_status() {
 
 	return array( $attached, $total );
 }
+
+/**
+ * Quality for the AVIF renditions WordPress makes of an upload (1.166.0).
+ * At WordPress's default a 768-wide card weighed about 210 KB on the front
+ * page; at 50 the same picture is under a third of that with no visible
+ * loss at the sizes it is shown. Filterable as boi_avif_quality.
+ *
+ * @param int    $quality   Quality WordPress would use.
+ * @param string $mime_type Output type.
+ * @return int
+ */
+function boi_avif_quality( $quality, $mime_type = '' ) {
+	return 'image/avif' === $mime_type ? (int) apply_filters( 'boi_avif_quality', 50 ) : $quality;
+}
+add_filter( 'wp_editor_set_quality', 'boi_avif_quality', 10, 2 );
+
+/**
+ * The quality the theme's featured images were last rendered at, as stored
+ * in boi_subsizes_quality. When it differs from boi_avif_quality(), the
+ * renditions of every featured image the theme added are made again, a few
+ * at a time by WP-Cron, so a site that took its images under an earlier
+ * release gets the smaller files (and the boi-lead size) without any action.
+ *
+ * @return bool Whether work remains.
+ */
+function boi_regenerate_subsizes() {
+	$want = (string) boi_avif_quality( 0, 'image/avif' );
+
+	if ( get_option( 'boi_subsizes_quality' ) === $want ) {
+		return false;
+	}
+
+	if ( ! boi_images_lock_take() ) {
+		return true;
+	}
+
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+
+	$map  = array_values( array_unique( array_map( 'intval', (array) get_option( 'boi_image_attachments', array() ) ) ) );
+	$done = array_map( 'intval', (array) get_option( 'boi_subsizes_done', array() ) );
+	$left = array_values( array_diff( $map, $done ) );
+
+	foreach ( array_slice( $left, 0, (int) apply_filters( 'boi_subsizes_batch', 4 ) ) as $id ) {
+		$file = function_exists( 'wp_get_original_image_path' ) ? wp_get_original_image_path( $id ) : '';
+		$file = $file ? $file : get_attached_file( $id );
+
+		if ( $file && file_exists( $file ) ) {
+			$meta = wp_generate_attachment_metadata( $id, $file );
+			if ( $meta && ! is_wp_error( $meta ) ) {
+				wp_update_attachment_metadata( $id, $meta );
+			}
+		}
+
+		$done[] = $id;
+	}
+
+	$remaining = count( array_diff( $map, $done ) );
+
+	if ( $remaining ) {
+		update_option( 'boi_subsizes_done', $done, false );
+	} else {
+		update_option( 'boi_subsizes_quality', $want, true ); // Autoloaded: read on every request.
+		delete_option( 'boi_subsizes_done' );
+	}
+
+	boi_images_lock_release();
+
+	return $remaining > 0;
+}
+
+/**
+ * Runs a batch on the cron event and books the next one a minute later
+ * while work remains.
+ *
+ * @return void
+ */
+function boi_regenerate_subsizes_cron() {
+	if ( boi_regenerate_subsizes() && ! wp_next_scheduled( 'boi_regenerate_subsizes' ) ) {
+		wp_schedule_single_event( time() + MINUTE_IN_SECONDS, 'boi_regenerate_subsizes' );
+	}
+}
+add_action( 'boi_regenerate_subsizes', 'boi_regenerate_subsizes_cron' );
+
+/**
+ * Books the first batch once the featured images are all in the library and
+ * the renditions are out of date.
+ *
+ * @return void
+ */
+function boi_schedule_subsizes() {
+	if ( get_option( 'boi_images_pending' ) || get_option( 'boi_subsizes_quality' ) === (string) boi_avif_quality( 0, 'image/avif' ) ) {
+		return;
+	}
+
+	if ( ! wp_next_scheduled( 'boi_regenerate_subsizes' ) ) {
+		wp_schedule_single_event( time() + MINUTE_IN_SECONDS, 'boi_regenerate_subsizes' );
+	}
+}
+add_action( 'init', 'boi_schedule_subsizes', 40 );
+
+/**
+ * The card images in the query grids (front page, archives, search, 404)
+ * are shown at most about 600 pixels wide, yet WordPress gives them the
+ * sizes hint of a full-width 1400-pixel image, so phones fetched the 1024
+ * or 1400 file. The hint is set to the card's real width, and the first card
+ * loses the fetchpriority="high" WordPress gives it, which competed with the
+ * hero image, the front page's largest paint (1.166.0).
+ *
+ * @param string $html  Block output.
+ * @param array  $block Parsed block.
+ * @return string
+ */
+function boi_card_image_sizes( $html, $block ) {
+	if ( empty( $block['attrs']['isLink'] ) || false === strpos( $html, '<img' ) ) {
+		return $html;
+	}
+
+	$sizes = (string) apply_filters( 'boi_card_image_sizes', '(max-width: 781px) calc(100vw - 2rem), 600px' );
+	// A lazy image keeps the "auto" WordPress 6.7 puts first, so browsers that
+	// support it can use the laid-out width.
+	if ( false !== strpos( $html, 'loading="lazy"' ) ) {
+		$sizes = 'auto, ' . $sizes;
+	}
+	$html  = preg_replace( '/\ssizes="[^"]*"/', ' sizes="' . esc_attr( $sizes ) . '"', $html, 1 );
+
+	return preg_replace( '/\sfetchpriority="high"/', '', $html, 1 );
+}
+add_filter( 'render_block_core/post-featured-image', 'boi_card_image_sizes', 10, 2 );

@@ -198,6 +198,60 @@ function boi_sec_files_htaccess_lines( $home = '' ) {
 }
 
 /**
+ * The .htaccess marker for browser caching and compression.
+ */
+define( 'BOI_PERF_MARKER', 'Best of Islam: caching and compression' );
+
+/**
+ * Lines that compress text responses and give static files a long browser
+ * cache lifetime (1.166.0, from a PageSpeed report of 2026-12-01 that found
+ * neither). Pages, feeds and the REST API stay uncached by the browser and
+ * are only compressed. Stylesheets and scripts carry a ?ver= that changes
+ * with every release, so a year is safe for them; images and fonts keep
+ * their names for life. Each block applies only where its Apache module is
+ * loaded.
+ *
+ * @return string[]
+ */
+function boi_perf_htaccess_lines() {
+	return array(
+		'<IfModule mod_deflate.c>',
+		'AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml text/javascript application/javascript application/json application/ld+json application/xml application/rss+xml application/atom+xml image/svg+xml',
+		'</IfModule>',
+		'<IfModule mod_expires.c>',
+		'ExpiresActive On',
+		'ExpiresByType image/avif "access plus 1 year"',
+		'ExpiresByType image/webp "access plus 1 year"',
+		'ExpiresByType image/jpeg "access plus 1 year"',
+		'ExpiresByType image/png "access plus 1 year"',
+		'ExpiresByType image/gif "access plus 1 year"',
+		'ExpiresByType image/svg+xml "access plus 1 year"',
+		'ExpiresByType image/x-icon "access plus 1 year"',
+		'ExpiresByType font/woff2 "access plus 1 year"',
+		'ExpiresByType text/css "access plus 1 year"',
+		'ExpiresByType text/javascript "access plus 1 year"',
+		'ExpiresByType application/javascript "access plus 1 year"',
+		'</IfModule>',
+		'<IfModule mod_headers.c>',
+		'<FilesMatch "\.(avif|webp|jpe?g|png|gif|svg|ico|woff2|css|js)$">',
+		'Header set Cache-Control "public, max-age=31536000"',
+		'</FilesMatch>',
+		'</IfModule>',
+	);
+}
+
+/**
+ * Whether the caching and compression section is wanted. On by default;
+ * defining BOI_BROWSER_CACHING false in wp-config.php leaves it out, for a
+ * host whose own cache or CDN already sets these headers.
+ *
+ * @return bool
+ */
+function boi_perf_htaccess_on() {
+	return ! ( defined( 'BOI_BROWSER_CACHING' ) && ! BOI_BROWSER_CACHING );
+}
+
+/**
  * Whether the direct-access block is wanted. On by default; defining
  * BOI_BLOCK_DIRECT_FILES false in wp-config.php leaves it out.
  *
@@ -270,7 +324,15 @@ function boi_sec_sync_htaccess( $force = false ) {
 	}
 	update_option( 'boi_security_htaccess_files', $ok_files ? ( $want_files ? 'written' : 'off' ) : 'unavailable', false );
 
-	return $ok && $ok_files;
+	$want_perf    = boi_perf_htaccess_on() ? boi_perf_htaccess_lines() : array();
+	$current_perf = function_exists( 'extract_from_markers' ) ? extract_from_markers( $file, BOI_PERF_MARKER ) : array();
+	$ok_perf      = true;
+	if ( $current_perf !== $want_perf ) {
+		$ok_perf = true === insert_with_markers( $file, BOI_PERF_MARKER, $want_perf );
+	}
+	update_option( 'boi_htaccess_perf', $ok_perf ? ( $want_perf ? 'written' : 'off' ) : 'unavailable', false );
+
+	return $ok && $ok_files && $ok_perf;
 }
 add_action( 'admin_init', 'boi_sec_sync_htaccess' );
 
@@ -281,9 +343,9 @@ add_action( 'admin_init', 'boi_sec_sync_htaccess' );
  * first request after the new files arrive.
  */
 function boi_sec_sync_htaccess_once() {
-	// The key carries the BOI_BLOCK_DIRECT_FILES choice, so changing that
-	// constant takes effect on the next request too.
-	$key = BOI_VERSION . ( boi_sec_files_block_on() ? '' : '-files-off' );
+	// The key carries the BOI_BLOCK_DIRECT_FILES and BOI_BROWSER_CACHING
+	// choices, so changing either constant takes effect on the next request too.
+	$key = BOI_VERSION . ( boi_sec_files_block_on() ? '' : '-files-off' ) . ( boi_perf_htaccess_on() ? '' : '-cache-off' );
 	if ( get_option( 'boi_sec_htaccess_version' ) === $key || get_transient( 'boi_sec_htaccess_retry' ) ) {
 		return;
 	}
@@ -316,6 +378,7 @@ function boi_sec_remove_htaccess() {
 	if ( '' !== $file ) {
 		insert_with_markers( $file, 'Block xmlrpc.php', array() );
 		insert_with_markers( $file, BOI_SEC_FILES_MARKER, array() );
+		insert_with_markers( $file, BOI_PERF_MARKER, array() );
 	}
 	delete_transient( 'boi_sec_htaccess_checked' );
 }

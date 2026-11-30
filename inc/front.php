@@ -581,7 +581,7 @@ function boi_hero_image_for( $post ) {
 		return array(
 			'post_id' => (int) $post->ID,
 			'large'   => $large,
-			'small'   => wp_get_attachment_image_url( $id, 'large' ) ?: $large,
+			'small'   => wp_get_attachment_image_url( $id, 'medium_large' ) ?: $large,
 			'artist'  => is_array( $credit ) && ! empty( $credit['artist'] ) ? $credit['artist'] : '',
 			'licence' => is_array( $credit ) && ! empty( $credit['licence'] ) ? $credit['licence'] : '',
 			'source'  => is_array( $credit ) && ! empty( $credit['source'] ) ? $credit['source'] : '',

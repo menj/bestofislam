@@ -4,7 +4,7 @@ A child theme of Twenty Twenty-Five (1.5) for bestofislam.org, a publication of
 numbered arguments: each article states the objections to Islam in their own
 terms and answers them from the Quran, the hadith and the historical record.
 
-Version 1.165.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme, with no plugins required. See `docs/SSOT.md`
+Version 1.166.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme, with no plugins required. See `docs/SSOT.md`
 for the decisions behind the design, `CHANGELOG.md` for the history,
 `docs/UPGRADING.md` for updates and `docs/CREDITS.md` for credits.
 
@@ -108,6 +108,16 @@ The theme detects Unlist Posts & Pages, Pretty Search Permalinks, WPS Hide Login
 
 `boi_preload_fonts()` (`inc/front.php`, `wp_head` priority 1) preloads Ysabeau Office, EB Garamond Regular and Platypi, the three files every page paints first, so the header menu does not change height when its font arrives. The paths mirror `theme.json`. `assets/js/nav-state.js` (footer, deferred) mirrors the core menu overlay state into `aria-expanded` on the menu button. The mobile-first audit of 1.114.0, with its findings and open items, is in `docs/UPGRADING.md`.
 
+From a PageSpeed report on the front page (mobile, 2026-12-01, performance 62), 1.166.0 changed these:
+
+- **Caching and compression.** A third `.htaccess` section (below) compresses text responses and gives images, fonts and the versioned CSS and JavaScript a year in the browser cache. The report found neither.
+- **Images.** WordPress makes AVIF renditions at quality 50 (`boi_avif_quality()`, filter `boi_avif_quality`). A 768-wide card had weighed about 210 KB. The featured images already in the library are rendered again once, four at a time by WP-Cron (`boi_regenerate_subsizes()`), which also adds the `boi-lead` size to them. The mobile hero uses the 768 rendition. The card grids give their images a `sizes` hint of their real width (`boi_card_image_sizes()`), and the first card no longer takes `fetchpriority="high"` from the hero.
+- **Fonts.** The Latin text fonts are subset to Latin with its extensions, Greek and punctuation (`bin/subset-fonts.sh`), 1.60 MB to 1.19 MB in all. The Arabic fonts are unchanged.
+- **Reading progress bar.** Its stylesheet loads after first paint.
+- **`/llms.txt`.** It is served from the database (`inc/llms.php`), where it had timed out on a full 404 page.
+
+The rest of that report is outside the theme: Google Tag Manager and Google News `publisher.js` (Site Kit and the News plugin), core's navigation block stylesheet, and the server's 670 ms first byte.
+
 ## Authoring a listicle
 
 Insert the **Listicle starter** pattern, or add a `Listicle` block and fill its entries. Each entry takes a title, an optional image, an optional objection stated in the objector's terms, an optional outbound link, and free block content for the answer. Assign the article to a section.
@@ -135,7 +145,7 @@ bestofislam/
 │                        search-permalinks, reading-progress, login,
 │                        login-screen, favicon,
 │                        glossary, glossary-links, renamed-slugs, error-pages,
-│                        error-page-static, lock, dev-files,
+│                        error-page-static, lock, dev-files, llms,
 │                        security-headers, security. Loaded by those:
 │                        maintenance (first, the upload guard),
 │                        contextual-links, glossary-data, security-detector
@@ -164,7 +174,7 @@ bestofislam/
 ├── bin/                 build-error-pages.php, build-related.py, check-content.py,
 │                        commons-api.py, convert-images.py, fetch-commons-images.py,
 │                        fetch-stock-images.py, make-original-graphics.py,
-│                        install-hooks.sh, seed-manifest.php; the data files
+│                        install-hooks.sh, seed-manifest.php, subset-fonts.sh; the data files
 │                        stock-images.json, commons-swaps.json and
 │                        glossary-name-baseline.json (own .htaccess; export-ignored)
 ├── tests/               Command-line self-tests (own .htaccess; export-ignored)
@@ -190,10 +200,13 @@ The theme's own filters:
 | Filter | Effect |
 |---|---|
 | `boi_author_same_as` | Profile addresses in the author's `sameAs` |
+| `boi_avif_quality` | Quality of the AVIF renditions WordPress makes of an upload (default 50) |
+| `boi_card_image_sizes` | The `sizes` hint for card images in the query grids (default `(max-width: 781px) calc(100vw - 2rem), 600px`) |
 | `boi_cl_guards`, `boi_cl_post_types` | Longer names never linked, so a shorter phrase inside them is not taken ("Ismail al Faruqi"); the post types that get contextual links |
 | `boi_contextual_links_enabled`, `boi_contextual_links_map` | Switch contextual links off for one post; change the phrase map |
 | `boi_deferred_style_handles` | Styles loaded after first paint |
 | `boi_dev_paths` | The names, at the top of the theme folder, that the live-server clean-up removes (default: every dot entry but `.htaccess`, `.user.ini` and `.well-known`, and `tools`, `tests`, `bin` and `dist`) |
+| `boi_subsizes_batch` | Featured images rendered again per WP-Cron run after the AVIF quality changes (default 4) |
 | `boi_dev_files_renew_every` | Seconds between renewals of the clean-up lease while it works (default 60) |
 | `boi_front_title_focus` | The front page title's focus phrase (default "Objections to Islam, answered") |
 | `boi_gl_always`, `boi_gl_max`, `boi_gl_stoplist`, `boi_glossary_read_more_max` | Glossary: entries linked at first mention whatever the budget, the link budget, words never linked, and the Read more count on an entry (6) |
@@ -229,6 +242,7 @@ Set these in `wp-config.php`. Each is optional.
 | `BOI_HIDE_LOGIN` | `false` switches the private login address off |
 | `BOI_KEEP_DEV_FILES` | `true` keeps the development files on a live server, and the hourly clean-up event is not scheduled |
 | `BOI_BLOCK_DIRECT_FILES` | `false` leaves the "Best of Islam: block direct file access" section out of `.htaccess` |
+| `BOI_BROWSER_CACHING` | `false` leaves the "Best of Islam: caching and compression" section out of `.htaccess` |
 | `BOI_SPAM_THRESHOLD` | Spam score at which a post is held (default 3) |
 | `BOI_DISABLE_CONTENT_SYNC` | `true` stops the content sync: no updates, removals, redirects or hiding of seeded articles. The Content tab says so |
 | `WP_ENVIRONMENT_TYPE` | `local` or `development` keeps the development files |
@@ -249,7 +263,7 @@ Fixed in code: `BOI_VERSION`, `BOI_DIR`, `BOI_URI`, `BOI_OPTION_KEY` (`boi_setti
 
 ### Root .htaccess sections
 
-On Apache the theme keeps two sections in the site's `.htaccess`, through `insert_with_markers()`, and removes both on a theme switch. The Security tab says when the file cannot be written.
+On Apache the theme keeps three sections in the site's `.htaccess`, through `insert_with_markers()`, and removes them on a theme switch. The Security tab says when the file cannot be written.
 
 ```
 # BEGIN Block xmlrpc.php
@@ -285,9 +299,29 @@ RewriteRule ^wp-content/themes/bestofislam/(tools|tests|bin|docs|dist|\.vscode|\
 
 The rules carry the site's own folder prefixes, and add a `wp-config.php` rule for the folder above WordPress when WordPress sits in a subfolder. `BOI_BLOCK_DIRECT_FILES` false leaves the section out.
 
+The caching section (1.166.0) compresses HTML, CSS, JavaScript, JSON, XML and SVG with `mod_deflate`. Through `mod_expires` and `mod_headers` it gives images, `woff2` fonts, CSS and JavaScript a year in the browser cache. Pages get no lifetime. Each block applies only where its module is loaded. `BOI_BROWSER_CACHING` false leaves the section out, for a host whose cache or CDN sets these headers already.
+
+```
+# BEGIN Best of Islam: caching and compression
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml text/javascript application/javascript application/json application/ld+json application/xml application/rss+xml application/atom+xml image/svg+xml
+</IfModule>
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/avif "access plus 1 year"
+(and the same for webp, jpeg, png, gif, svg+xml, x-icon, font/woff2, text/css, text/javascript and application/javascript)
+</IfModule>
+<IfModule mod_headers.c>
+<FilesMatch "\.(avif|webp|jpe?g|png|gif|svg|ico|woff2|css|js)$">
+Header set Cache-Control "public, max-age=31536000"
+</FilesMatch>
+</IfModule>
+# END Best of Islam: caching and compression
+```
+
 ### Nginx
 
-Nginx ignores `.htaccess`, so neither section is written and the theme folder's own file does nothing. The PHP side still works: the locks, the upload guard, the clean-up and the security headers. Put the equivalent rules in the server block, ahead of the `location ~ \.php$` block, since Nginx uses the first regular expression that matches:
+Nginx ignores `.htaccess`, so none of the sections is written and the theme folder's own file does nothing. The PHP side still works: the locks, the upload guard, the clean-up and the security headers. Put the equivalent rules in the server block, ahead of the `location ~ \.php$` block, since Nginx uses the first regular expression that matches:
 
 ```
 location ~ /\.(?!well-known/) { deny all; }
@@ -300,6 +334,7 @@ location ~ ^/(wp-admin/install\.php|readme\.html|license\.txt) { deny all; }
 location ~ ^/wp-content/themes/.+\.php { deny all; }
 location ~ ^/wp-content/themes/bestofislam[^/]*/(tools|tests|bin|docs|dist)/ { deny all; }
 location ~* ^/wp-content/themes/bestofislam[^/]*/(?!changelog\.md$).+\.md$ { deny all; }
+location ~* \.(avif|webp|jpe?g|png|gif|svg|ico|woff2|css|js)$ { expires 1y; add_header Cache-Control "public, max-age=31536000"; }
 error_page 403 /wp-content/bestofislam-errors/403.html;
 error_page 500 /wp-content/bestofislam-errors/500.html;
 error_page 502 /wp-content/bestofislam-errors/502.html;
@@ -309,7 +344,7 @@ error_page 504 /wp-content/bestofislam-errors/504.html;
 
 The `bestofislam[^/]*` in the theme lines also covers the `bestofislam-new` and `bestofislam-old` folders of an FTP update, whose Markdown files and development folders Nginx would otherwise serve while they sit beside the live folder. Put these lines in place before the first FTP update.
 
-Nginx serves `error_page` for PHP's own 500 and 503 answers only with `fastcgi_intercept_errors on;` in the FastCGI location; without it those answers reach visitors as PHP sent them. Jetpack needs XML-RPC: leave out the `xmlrpc.php` line and also switch "Turn off XML-RPC" off on the Security tab, since the theme refuses XML-RPC in PHP too. Where the client logs in to XML-RPC, with a password or any other credential, switch the REST lock off as well, since `boi_sec_refuse_remote_password()` refuses every XML-RPC login while either switch is on. These rules do not follow the Security switches or `BOI_SECURITY_LOCK`: to let XML-RPC through, take the `xmlrpc.php` line out by hand as well. The `wp-config.php` rule matches at any depth, so it also covers a `wp-config.php` in the folder above a WordPress that lives in a subfolder. Prefix the other paths when WordPress lives in a subfolder.
+Nginx serves `error_page` for PHP's own 500 and 503 answers only with `fastcgi_intercept_errors on;` in the FastCGI location; without it those answers reach visitors as PHP sent them. Jetpack needs XML-RPC: leave out the `xmlrpc.php` line and also switch "Turn off XML-RPC" off on the Security tab, since the theme refuses XML-RPC in PHP too. Where the client logs in to XML-RPC, with a password or any other credential, switch the REST lock off as well, since `boi_sec_refuse_remote_password()` refuses every XML-RPC login while either switch is on. These rules do not follow the Security switches or `BOI_SECURITY_LOCK`: to let XML-RPC through, take the `xmlrpc.php` line out by hand as well. The `wp-config.php` rule matches at any depth, so it also covers a `wp-config.php` in the folder above a WordPress that lives in a subfolder. Prefix the other paths when WordPress lives in a subfolder. For compression, `gzip on;` with `gzip_types text/css application/javascript application/json image/svg+xml;` in the `http` block (HTML is compressed by default once gzip is on). The `expires` line has to sit where it does not shadow a `location` that already serves those files.
 
 ## Error pages
 
@@ -335,7 +370,7 @@ python3 bin/build-related.py                         # rebuild inc/related-artic
 python3 bin/convert-images.py                        # every image to AVIF
 python3 bin/commons-api.py info "File:Name.jpg"      # a Commons file's licence and author
 sh bin/install-hooks.sh                              # run the image scripts before each commit
-git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.165.0.zip HEAD   # the committed files: commit the release first
+git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.166.0.zip HEAD   # the committed files: commit the release first
 ```
 
 Every PHP script in `tests/` and `bin/` exits unless PHP runs it from the command line. CI runs `checks.yml` (content checks and PHP syntax), `images.yml` (Commons swaps and AVIF conversion, committed back) and `package.yml` on GitHub. The release zip is the one `package.yml` builds: it copies the checkout with `rsync`, leaving out `.git`, `.github`, `.githooks`, `/.claude`, `/.gitattributes`, `/.gitignore`, `/.editorconfig`, `bin`, `tests` and `dist`, then zips `dist/bestofislam`. The `git archive` line above gives the same files for a clean checkout, since `.gitattributes` export-ignores the same paths. `.gitattributes` keeps `.github`, `.githooks`, `.gitattributes`, `.gitignore`, `.editorconfig`, `bin`, `tests` and `.claude` out of the zip.
