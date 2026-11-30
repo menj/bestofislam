@@ -4,6 +4,18 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.164.0] - 2026-11-30
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- The Notes of the articles link their sources (SSOT D75):
+  - 843 hadith citations link to their page on sunnah.com, each number checked first against an independent edition of the six books, and 150 named narrators checked against the text;
+  - 2,050 Quran references link to the verse on corpus.quran.com;
+  - a Dorar grading and two Arabic roots link to their pages.
+- The site names are gone from the visible text: about 274 phrases such as "checked on sunnah.com", "numbering of sunnah.com" and "Verified on sunnah.com" are removed or reworded in 82 articles, and one passage in the body of an article now gives Darussalam's grading directly.
+- `.claude/VOICE.md` section 5 sets the rule for these links.
+
 ## [1.163.0] - 2026-11-30
 
 No feature removed and no public identifier renamed.

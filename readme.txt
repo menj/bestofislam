@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.163.0
+Stable tag: 1.164.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -164,6 +164,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.164.0 =
+* Article notes link every hadith to its page and every Quran reference to its verse.
 
 = 1.163.0 =
 * Forty-one more Glossary entries show a photograph of their own: topics, groups and modern scholars.
@@ -557,6 +560,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.164.0 =
+Replace the theme files. Unedited articles take the linked notes.
 
 = 1.163.0 =
 Replace the theme files. Nothing else changes.

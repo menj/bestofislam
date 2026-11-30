@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.163.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.164.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -857,6 +857,19 @@ lacks a field, names a missing file or carries a licence outside the free ones
 the theme credits, and every such photograph is credited on the Sources page
 under its entry's title. The record is read from the bundled data on each
 request, so a new photograph needs no Glossary version bump.
+
+### D75. Citations in the Notes link to their sources
+
+The owner asked on 2026-11-30 for the notes to link the standard reference
+sites, as the Shamela pass of 1.132.0 did for the Arabic texts. A hadith cited
+by collection and number links to its page on sunnah.com, a Quran reference to
+its verse on corpus.quran.com, a Dorar grading to its page on dorar.net and an
+Arabic root to its entry on arabiclexicon.hawramani.com. The citation is the
+anchor; no site is named in visible text (`.claude/VOICE.md` section 5). The
+first pass linked 843 hadith citations and 2,050 Quran references across the
+articles. Each hadith number was checked against an independent edition of the
+six books before it was linked, and 150 narrators named in the notes were
+checked against the text the number points to.
 
 ### D64. Articles speak in the editorial voice, and every citation is checked
 
