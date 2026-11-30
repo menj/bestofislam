@@ -4,6 +4,14 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.168.0] - 2026-12-01
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- The card images in the query grids have a `sizes` hint that follows the grid's columns: `(max-width: 600px) calc(100vw - 4.5rem), (max-width: 900px) calc(50vw - 3rem), (max-width: 1280px) calc(33vw - 2.5rem), 270px`. A desktop card takes the 300 rendition instead of the 768 one.
+- `assets/js/deferred-styles.js` puts `boi-styles-loading` on the root while the deferred stylesheets apply, and `listicle.css` holds every transition under it. The footer's colours no longer animate in as the page loads.
+
 ## [1.167.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.
