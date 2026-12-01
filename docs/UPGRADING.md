@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.176.0
+
+Replace the theme files. Nothing to do: the new file in `docs/evidence/` is refused by the theme `.htaccess` on Apache; on Nginx, keep the `docs/` rule from the README in place.
+
 ## Upgrading to 1.175.0
 
 Replace the theme files. `boi_create_listicles()` creates the new article on the next admin visit. The articles whose text changed (the verse links) update where the owner has not edited them; an edited article keeps its own text.

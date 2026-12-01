@@ -4,6 +4,20 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.176.0] - 2026-12-01
+
+No feature removed and no public identifier renamed.
+
+### Added
+- `docs/evidence/david-wood-islam-beheaded-evidence.zip`, the evidence file for the David Wood article, at the owner's request.
+  - It holds the sources unaltered: the Answering Islam essay, the two Bismika Allahuma captures, and the ChurchLeaders and GoFundMe pages as fetched on 1 December 2026.
+  - It holds the exhibits: the original and redacted fundraiser screenshots, the image left out of the article, and the video still.
+  - `EVIDENCE.md` records the provenance, the decisions and the owner's rulings; `SHA256SUMS` lists every file's hash.
+  - The theme `.htaccess` refuses `docs/` on a live server, so the file is not served from the site.
+
+### Changed
+- `.claude/VOICE.md` records the owner's rulings of 2026-12-01 on the Wood article, for that article alone.
+
 ## [1.175.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.
