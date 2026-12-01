@@ -693,10 +693,9 @@ function boi_seed_pages() {
 		return "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">" . esc_html( $text ) . "</h2>\n<!-- /wp:heading -->\n\n";
 	};
 
-	$pages = array();
-	foreach ( boi_seed_data( 'pages' ) as $key => $page ) {
+	$build = function ( $blocks ) use ( $p, $h ) {
 		$content = '';
-		foreach ( (array) ( $page['blocks'] ?? array() ) as $block ) {
+		foreach ( (array) $blocks as $block ) {
 			list( $type, $value ) = array_pad( (array) $block, 2, '' );
 			if ( 'p' === $type ) {
 				$content .= $p( (string) $value );
@@ -706,9 +705,17 @@ function boi_seed_pages() {
 				$content .= (string) $value;
 			}
 		}
+		return $content;
+	};
+
+	$pages = array();
+	foreach ( boi_seed_data( 'pages' ) as $key => $page ) {
+		$page['content'] = $build( $page['blocks'] ?? array() );
+		// Earlier versions of the theme's text (1.172.0), so a page still holding
+		// one counts as unedited and can be brought up to date.
+		$page['previous'] = array_map( $build, (array) ( $page['previous'] ?? array() ) );
 		unset( $page['blocks'] );
-		$page['content'] = $content;
-		$pages[ $key ]   = $page;
+		$pages[ $key ] = $page;
 	}
 
 	return $pages;
@@ -1122,7 +1129,9 @@ function boi_migrate_seed( $topics ) {
 function boi_migrate_pages( $pages ) {
 	$hashes = (array) get_option( 'boi_page_hashes', array() );
 
-	foreach ( array( 'about', 'faq', 'sources', 'sitemap' ) as $key ) {
+	$seed = boi_seed_pages();
+
+	foreach ( array( 'about', 'faq', 'contact', 'sources', 'sitemap', 'privacy' ) as $key ) {
 		if ( empty( $pages[ $key ] ) ) {
 			continue;
 		}
@@ -1137,15 +1146,22 @@ function boi_migrate_pages( $pages ) {
 		$fresh   = boi_seed_page_content( $key );
 
 		// Unedited means the stored content still matches what the theme last
-		// wrote. With no record, the page counts as unedited only if it already
-		// holds the theme's text (a page the theme has just created); otherwise
+		// wrote. With no record, the page counts as unedited only if it holds
+		// the theme's text, current or one of its earlier versions; otherwise
 		// an edit cannot be ruled out and the page is left as it is.
 		if ( isset( $hashes[ $key ] ) ) {
 			if ( $hashes[ $key ] !== $current ) {
 				continue;
 			}
-		} elseif ( '' === $fresh || boi_content_fingerprint( $fresh ) !== $current ) {
-			continue;
+		} else {
+			$known = array( $fresh );
+			foreach ( (array) ( $seed[ $key ]['previous'] ?? array() ) as $earlier ) {
+				$known[] = $earlier;
+			}
+			$known = array_map( 'boi_content_fingerprint', array_filter( $known ) );
+			if ( '' === $fresh || ! in_array( $current, $known, true ) ) {
+				continue;
+			}
 		}
 
 		if ( '' !== $fresh && boi_content_fingerprint( $fresh ) !== $current ) {

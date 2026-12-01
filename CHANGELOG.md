@@ -4,6 +4,18 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.172.0] - 2026-12-01
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- The site pages (About, FAQ, Contact, Sources and standards, Sitemap, Privacy) are rewritten to `.claude/VOICE.md`: the editorial *we*, named sources and the owner's rule of 2026-11-29.
+  - About no longer says that an article grants a critic's point, and sets out the method from al-Faruqi's *Al Tawhid*.
+  - Sources and standards lists the image sources and licences in use (it had said every Commons image was public domain or CC0) and says how each citation is checked.
+  - Privacy names the Google tag (through Site Kit) and the Google News script that the pages load; it had said there were no tracking scripts.
+  - The FAQ says how the Quran and the hadith are cited, and gains a question on the hadith.
+- `boi_migrate_pages()` also brings Contact and Privacy up to date. A page with no record counts as unedited when it holds the theme's current text or an earlier version of it, listed under `previous` in `inc/data/seed.json`.
+
 ## [1.171.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.
