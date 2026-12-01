@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.174.0
+
+Replace the theme files. The articles whose text changed update where the owner has not edited them; an edited article keeps its own text.
+
 ## Upgrading to 1.173.0
 
 Replace the theme files. The new photographs show at once, as in 1.162.0.

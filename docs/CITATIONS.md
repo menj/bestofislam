@@ -389,3 +389,9 @@ The glossary cited 210 hadith by collection alone, as "(Sahih al-Bukhari)" or "(
 Two entries changed in substance:
 - **trade-and-business.** The saying on the truthful, trustworthy merchant (al-Tirmidhi 1209) is graded weak by al-Albani, and the entry now says so.
 - **qurayza.** The entry had said that Saʿd ruled "by the law of the Torah". The report it cites (Sahih al-Bukhari 3043) says that the Prophet called Saʿd's ruling the judgement of God, and the entry now says that.
+
+## Phase 5: the articles' unnamed authorities and concessions (2026-12-01)
+
+A scan of the article bodies found 452 sentences that appeal to unnamed authorities ("many scholars", "most commentators", "scholars differ"), in 158 articles. Each is rewritten to name the source the article's own note cites, or a source read for this pass, or to state the fact directly. The first batch (1.174.0) covers the articles from *a-father-says-this-is-islam* to *camel-urine-hadith*. New names were checked as follows: Abu Muslim's denial of abrogation in al-Razi, vol. 3, p. 639; Ibn Kathir's refusal of the reports on 33:37 in the article's note; and al-Bukhari's chapter on *al-muḥāribūn* for the ʿUranī case (Sahih al-Bukhari 6802).
+
+The same pass applied the owner's rule of 2026-11-29 to thirteen sentences that granted a critic his point in his own terms. The facts in them stay, stated as facts in our frame, in *apostasy-in-islam*, *manuscript-transmission*, *revisionist-case-weighed*, *ridda-wars-abu-bakr-fadak*, *was-muhammad-a-narcissist*, *relationship-with-god* and six others.

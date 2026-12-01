@@ -4,6 +4,14 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.174.0] - 2026-12-01
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- The owner's rule of 2026-11-29, never to concede a point to a critic of Islam, is applied to thirteen sentences in twelve articles that granted one in the critic's terms ("The school is right that", "The critique is right that", "The second point has some force", "The fair response begins by granting it"). Each fact stays, stated in our own frame.
+- Phase 5, first batch: in 41 sentences across the articles, an appeal to unnamed authorities ("many scholars hold", "most commentators read") now names the source the note already cites, or states the fact directly. Among them: al-Suddi and Ibn Zayd, and Mujahid with al-Suddi, from al-Tabari; Abu Muslim al-Isfahani from al-Razi; Ibn Hajar on Buraq; al-Tirmidhi's grading of the Black Stone report; and Ibn Taymiyya's *al-Sarim al-maslul*. Ledger: `docs/CITATIONS.md`, Phase 5.
+
 ## [1.173.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.
