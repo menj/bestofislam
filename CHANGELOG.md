@@ -4,6 +4,15 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.170.0] - 2026-12-01
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- 78 more glossary entries name their sources in place of "scholars hold", most of them in the "sources" field. New sources read: Fath al-Bari on stoning, al-Tabari on six passages, al-Razi on 22:52, al-Suyuti on the seven ahruf, Rocher on the Bhavishya Purana, Hallaq and Arafat (through Crossref), and nine hadith. Ledger: `docs/CITATIONS.md`, Phase 4b.
+- The household entry no longer says that every view counts the Prophet's wives in it; it gives 33:33 and the hadith of the cloak (Muslim 2424).
+- `BOI_GLOSSARY_VERSION` is 29.
+
 ## [1.169.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.

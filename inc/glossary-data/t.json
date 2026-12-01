@@ -6,7 +6,7 @@
   "tr": "Tafsīr",
   "def": "Commentary on the Quran: explaining what its verses mean and how they were understood.",
   "what": [
-   "Classical commentators explained a verse first from the rest of the Quran, then from the explanations of the Prophet (peace be upon him), then from the Companions, then from the Arabic language itself. The great early works include al-Tabari (d. 923) and Ibn Kathir (d. 1373), and each gathers the earlier views.",
+   "Ibn Taymiyya, in his <em>Muqaddima fī uṣūl al-tafsīr</em>, sets the order: a verse is explained first from the rest of the Quran, then from the explanations of the Prophet (peace be upon him), then from the Companions, then from the Arabic language itself. The great early works include al-Tabari (d. 923) and Ibn Kathir (d. 1373), and each gathers the earlier views.",
    "A verse read alone, in English translation, may be read very differently from how its first audience and its scholars understood it."
   ],
   "misread": "That any reader can lift a verse out and say what “Islam teaches”.",
@@ -300,7 +300,7 @@
   ],
   "misread": "",
   "sources": [
-   "Abraha is a historical figure. Inscriptions of his reign in Arabia record his rule over Yemen and a campaign into central Arabia, and he is mentioned in Byzantine and Ethiopian sources. Where the Muslim date of 570 differs from the epigraphic evidence, which suggests a campaign in the 550s, scholars have discussed how the “Year of the Elephant” relates to Muhammad’s birth."
+   "Abraha is a historical figure. Inscriptions of his reign in Arabia record his rule over Yemen and a campaign into central Arabia, and he is mentioned in Byzantine and Ethiopian sources. Where the Muslim date of 570 differs from the epigraphic evidence, which suggests a campaign in the 550s, the relation of the “Year of the Elephant” to Muhammad’s birth is discussed."
   ],
   "terms": [
    "abdul-muttalib",
@@ -603,7 +603,7 @@
   ],
   "misread": "Tabattul is sometimes read as a call to celibacy and withdrawal, though the Prophet explicitly rejected giving up marriage and ordinary life.",
   "sources": [
-   "In reports from the early scholars, the word was glossed as devoting oneself to God and cutting the heart off from others in the act of worship. The Prophet forbade the Companion Uthman ibn Mazʿun from living in abstinence, and said that he was sent with a gentle and tolerant religion (Sahih al-Bukhari and Musnad Ahmad)."
+   "Al-Tabari glosses it as cutting oneself off to God in one’s needs and worship, away from all else, and notes that Mary was called <em>al-Batūl</em> for the same reason (<em>Jāmiʿ al-bayān</em>, vol. 23, p. 687). The Prophet forbade the Companion Uthman ibn Mazʿun from living in abstinence, and said that he was sent with a gentle and tolerant religion (Sahih al-Bukhari and Musnad Ahmad)."
   ],
   "terms": [
    "ihsan",
@@ -651,7 +651,7 @@
   ],
   "misread": "The word is sometimes rendered “successors”, which suggests rulers, when it names scholars and pious Muslims who learned directly from the Companions.",
   "sources": [
-   "Hadith scholars treat the followers as a key stage in the chain of narrators, since reports passed from the Prophet to a Companion and then to a follower. The next generation, who learned from the followers, are called <em>atbāʿ al-tābiʿīn</em>."
+   "The followers are a key stage in the chain of narrators, since reports passed from the Prophet to a Companion and then to a follower. The next generation, who learned from the followers, are called <em>atbāʿ al-tābiʿīn</em>."
   ],
   "terms": [
    "companions-of-the-prophet",
@@ -696,7 +696,7 @@
   ],
   "misread": "The transmitted type is sometimes assumed to be uncritical, although its scholars grade each report by its chain of narrators.",
   "sources": [
-   "Scholars generally hold that the strongest explanation of a verse is another verse, followed by the Prophet’s explanation, then the Companions’ reports, since they witnessed the revelation. Caution is applied because weak or invented reports, including borrowed tales called <em>isrāʾīliyyāt</em>, entered some works and are screened out by critics."
+   "Ibn Taymiyya, in his <em>Muqaddima fī uṣūl al-tafsīr</em>, holds that the strongest explanation of a verse is another verse, followed by the Prophet’s explanation, then the Companions’ reports, since they witnessed the revelation. Caution is applied because weak or invented reports, including borrowed tales called <em>isrāʾīliyyāt</em>, entered some works and are screened out by critics."
   ],
   "terms": [
    "tafsir",
@@ -1039,7 +1039,7 @@
   "tr": "Taskhīr",
   "def": "The act of subjecting or subduing; the verbal noun of sakhkhara, used of Allah making nature serviceable to human beings",
   "what": [
-   "<em>Taskhīr</em> is the verbal noun of <em>sakhkhara</em>, to subject or press into service. In the Quran Allah is the one who subjects things: He has made what is in the heavens and on the earth subject to humanity (45:13), and the sun, the moon, the night and the day (14:32-33). Muslim writers read these verses as saying that the natural world is open to human understanding and use, and so as a basis for the study of nature. The same verses present the subjection as a favour from Allah, and they call for gratitude and responsibility from those who benefit from it."
+   "<em>Taskhīr</em> is the verbal noun of <em>sakhkhara</em>, to subject or press into service. In the Quran Allah is the one who subjects things: He has made what is in the heavens and on the earth subject to humanity (45:13), and the sun, the moon, the night and the day (14:32-33). The verses present the natural world as open to human understanding and use, and so as a basis for the study of nature. The same verses present the subjection as a favour from Allah, and they call for gratitude and responsibility from those who benefit from it."
   ],
   "misread": "That the subjection of nature is a licence for unlimited exploitation, when the verses present it as a favour that carries responsibility.",
   "sources": [],
