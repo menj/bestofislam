@@ -4,6 +4,33 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.175.0] - 2026-12-01
+
+No feature removed and no public identifier renamed.
+
+### Added
+- New article: "David Wood's \"Islam Beheaded\": 7 \"facts\" checked against his own sources" (`david-wood-islam-beheaded`), in nine entries with 29 notes.
+  - Entries 1 to 7 quote each claim in Wood's essay from its Answering Islam page and check it against the source he cites.
+  - Entry 8 answers his 2013 video claim that the Prophet wore women's clothing, from al-Bukhari 2581 and 3775 and Muslim 2442, with Ibn Hajar's reading of the two wordings as one saying and Lane's definitions of *thawb*, *liḥāf* and *mirṭ*.
+  - Entry 9 applies his moral test to his record as he made it public, from the *ChurchLeaders* report of 20 November 2025.
+  - A closing note on the 2023 memorial fundraiser keeps what is documented apart from what is not known and what is not established.
+- Images:
+  - a motorway at night (Pixabay);
+  - Jabal al-Nur (Commons, CC BY 2.0);
+  - a Sahih al-Bukhari manuscript (Commons, CC0);
+  - a still from Wood's 2013 video, reproduced to document the claim;
+  - the 2024 screenshot of the fundraiser page, with the child and the donors' names blurred and every heading, figure and named party kept.
+- `.claude/VOICE.md` section 1 records the owner's decision of 2026-12-01 on material that is public knowledge about a named critic.
+
+### Changed
+- Body verse references are now links across 184 articles.
+  - Quran references go to the verse on the Quran corpus site.
+  - Bible references cited by chapter and verse alone, with the book named earlier in the passage, link to the verse on the site the Bible references use.
+  - Each reference in a paragraph that cites both scriptures was assigned by hand.
+  - Article titles named in running text in "Was the first revelation demonic?" are now links.
+- The Islamic dilemma article links David Wood's name to the new article.
+- The Sources and standards page says that a few documentary images are reproduced for criticism and reporting, with their source named.
+
 ## [1.174.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.

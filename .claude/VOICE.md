@@ -32,6 +32,13 @@ that he lost on every point. The family matters in
 the same case, and every private person in it, stay out. The article
 `sam-shamoun-under-oath` is the model.
 
+Second exception (owner's decision, 2026-12-01): material on a named critic's
+own life that is public knowledge, such as a crime, a diagnosis or a confession
+he has made public, may be cited, quoted exactly from a checkable source. As with
+every charge, what is documented is kept apart from what is not, and nothing
+is stated as established that the sources do not establish. The article
+`david-wood-islam-beheaded` applies it.
+
 ## 2. Voice and structure
 
 - **Editorial *we*.** The analytical voice is *we*, never *I*, and never the
