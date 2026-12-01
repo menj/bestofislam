@@ -36,7 +36,7 @@
         "content\/covenant-of-the-prophets.json": "369affec7d222187d340409759f1fc5b",
         "content\/crucifixion-quran.json": "d07f1bb93b33dd8d1f6ea9aea554453d",
         "content\/crusades-facts.json": "f2a9e862ed4e54bc4d87c59816c0a825",
-        "content\/david-wood-islam-beheaded.json": "f551270bdcd4fbb8d27f4fce961ba137",
+        "content\/david-wood-islam-beheaded.json": "3c47f4d3aafe3586b4a40df226d4246e",
         "content\/deuteronomy-prophecy-and-the-paraclete.json": "141846188d65aae0fd11fac992965868",
         "content\/did-abraham-build-the-kaaba.json": "51c80625987e89087fe8868c0ac5756f",
         "content\/did-jesus-fast.json": "645b61bea7789017c0e29952f0ab8d14",
@@ -99,7 +99,7 @@
         "content\/islam-in-china.json": "594d7e4bf18e01cdb74a79e8e44d0979",
         "content\/islam-religion-of-peace.json": "da959c2ab3791ab451ceb198bd1af2ca",
         "content\/islamic-art-and-the-one-god.json": "8ff4d313565f0f57f5fbed851bb31e70",
-        "content\/islamic-dilemma.json": "96c0572cd925b2ccc7cf00a2dc23343f",
+        "content\/islamic-dilemma.json": "0e6b5e632f2fddaf575a24dc443e2c2c",
         "content\/islamic-repentance-and-christian-atonement.json": "344daafe73b1c61bee8132f1b2444330",
         "content\/islamic-rites-before-islam.json": "a12486ced7952e2c4e59c14862595303",
         "content\/islamisation-of-the-west.json": "527e41b02142766b24cd7ff371b4f4cc",
@@ -252,5 +252,5 @@
         "inc\/data\/seed.json": "633ba86ab2e3b55803cd2743313a89e6",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "70f35f42851ef99145f62fb7bb08d1b3"
+    "checksum": "50049cb48b970974172ade8fe97c8d16"
 }

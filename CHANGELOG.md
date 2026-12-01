@@ -11,7 +11,7 @@ No feature removed and no public identifier renamed.
 ### Added
 - New article: "David Wood's \"Islam Beheaded\": 7 \"facts\" checked against his own sources" (`david-wood-islam-beheaded`), in nine entries with 29 notes.
   - Entries 1 to 7 quote each claim in Wood's essay from its Answering Islam page and check it against the source he cites.
-  - Entry 8 answers his 2013 video claim that the Prophet wore women's clothing, from al-Bukhari 2581 and 3775 and Muslim 2442.
+  - Entry 8 answers his 2013 video claim that the Prophet wore women's clothing, from al-Bukhari 2581 and 3775 and Muslim 2442, with Ibn Hajar's reading of the two wordings as one saying and Lane's definitions of *thawb*, *liḥāf* and *mirṭ*.
   - Entry 9 applies his moral test to his record as he made it public, from the *ChurchLeaders* report of 20 November 2025.
   - A closing note on the 2023 memorial fundraiser keeps what is documented apart from what is not known and what is not established.
 - Images:
@@ -28,6 +28,7 @@ No feature removed and no public identifier renamed.
   - Bible references cited by chapter and verse alone, with the book named earlier in the passage, link to the verse on the site the Bible references use.
   - Each reference in a paragraph that cites both scriptures was assigned by hand.
   - Article titles named in running text in "Was the first revelation demonic?" are now links.
+- The Islamic dilemma article links David Wood's name to the new article.
 - The Sources and standards page says that a few documentary images are reproduced for criticism and reporting, with their source named.
 
 ## [1.174.0] - 2026-12-01
