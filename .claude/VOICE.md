@@ -37,7 +37,11 @@ own life that is public knowledge, such as a crime, a diagnosis or a confession
 he has made public, may be cited, quoted exactly from a checkable source. As with
 every charge, what is documented is kept apart from what is not, and nothing
 is stated as established that the sources do not establish. The article
-`david-wood-islam-beheaded` applies it.
+`david-wood-islam-beheaded` applies it. For that article alone, the owner also
+decided on 2026-12-01 to keep the names of the fundraiser's organiser and
+beneficiary as the public campaign page gives them, and to keep the video still
+and the redacted fundraiser screenshot, reproduced for criticism and reporting.
+Leave them as they are. These decisions set no rule for other articles.
 
 ## 2. Voice and structure
 
