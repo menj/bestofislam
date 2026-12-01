@@ -381,3 +381,11 @@ A second pass rewrote the same kind of sentence in 78 more entries, most of them
 | Sources already checked for the articles: Ibn Kathīr and Ibn ʿAsākir on Asmāʾ's age; Asma Afsaruddin on apostasy; Abū Yūsuf on the exemptions from jizya | aisha-bint-abi-bakr, apostasy, jizyah |
 
 Three entries had stated as agreed something that is disputed or not so. The household entry said that every view includes the Prophet's wives; it now gives 33:33 and the hadith of the cloak. The entries on the sacrifice of Abraham's son now give the Quran's own order of events (37:112). The entry on Bābur's will no longer cites historians who were not named; its definition already says that the will's authenticity is doubtful.
+
+## Phase 4c: the glossary's hadith citations (2026-12-01)
+
+The glossary cited 210 hadith by collection alone, as "(Sahih al-Bukhari)" or "(Sahih al-Bukhari and Muslim)". Each one now gives the number, and the number links to the report, as in the article notes. For each citation, the wording in the entry was matched against the full text of the reports in an independent edition of the collection (fawazahmed0's hadith-api), and the chosen report was read before its number was written. Muslim is numbered by ʿAbd al-Bāqī. Twenty-six joint citations now give both numbers. One citation to Musnad Ahmad stays without a number.
+
+Two entries changed in substance:
+- **trade-and-business.** The saying on the truthful, trustworthy merchant (al-Tirmidhi 1209) is graded weak by al-Albani, and the entry now says so.
+- **qurayza.** The entry had said that Saʿd ruled "by the law of the Torah". The report it cites (Sahih al-Bukhari 3043) says that the Prophet called Saʿd's ruling the judgement of God, and the entry now says that.

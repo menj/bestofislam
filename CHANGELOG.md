@@ -4,6 +4,15 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.171.0] - 2026-12-01
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- The glossary's 210 hadith citations that named only the collection now give the number, linked to the report on sunnah.com, as the article notes do (SSOT D75). Each number was chosen by reading the report against the entry's wording. Joint citations give both numbers. Ledger: `docs/CITATIONS.md`, Phase 4c.
+- The Qurayza entry gives Saʿd's ruling in the words of Sahih al-Bukhari 3043, in place of "by the law of the Torah". The merchant saying in the trade entry is marked weak (al-Albani).
+- `BOI_GLOSSARY_VERSION` is 30.
+
 ## [1.170.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.

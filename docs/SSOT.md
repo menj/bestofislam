@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.170.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.171.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -886,7 +886,8 @@ six books before it was linked, and 150 narrators named in the notes were
 checked against the text the number points to. The second Shamela pass
 (1.167.0) linked 55 more classical citations to the page of the printed
 edition, giving that edition's volume and page; where a note's page came from
-another printing, the note now gives the linked edition's page.
+another printing, the note now gives the linked edition's page. In 1.171.0 the glossary's 210 hadith citations, which had named only the collection,
+gained their numbers and the same links.
 
 ### D64. Articles speak in the editorial voice, and every citation is checked
 
