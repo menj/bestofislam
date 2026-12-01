@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.171.0
+
+Replace the theme files. `BOI_GLOSSARY_VERSION` is 30, so the Glossary sync rewrites the entries whose hadith citations gained numbers, a batch at a time over the next page loads; an entry you have edited keeps your text.
+
 ## Upgrading to 1.170.0
 
 Replace the theme files. `BOI_GLOSSARY_VERSION` is 29, so the Glossary sync rewrites the 78 changed entries a batch at a time over the next page loads; an entry you have edited keeps your text.
