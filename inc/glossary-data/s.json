@@ -22,7 +22,16 @@
    "Safa",
    "Marwah",
    "Geographic Locations And History"
-  ]
+  ],
+  "portrait": {
+   "file": "safa-and-marwa.avif",
+   "alt": "The rock of al-Safa inside the gallery of the Sacred Mosque, with pilgrims resting beside it",
+   "artist": "Kelantan Jottings",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Safa-Marwa_in_my_Mind_4_(6599924413).jpg",
+   "width": 800,
+   "height": 600
+  }
  },
  {
   "slug": "sahih",

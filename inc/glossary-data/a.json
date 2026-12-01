@@ -166,7 +166,16 @@
   ],
   "aliases": [
    "Abbassid"
-  ]
+  ],
+  "portrait": {
+   "file": "abbasid-caliphate.avif",
+   "alt": "A gold dinar of the Abbasid caliph al-Qahir, struck between AH 320 and 322",
+   "artist": "Classical Numismatic Group",
+   "licence": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Gold_dinar_of_al-Qahir,_AH_320-322.jpg",
+   "width": 800,
+   "height": 393
+  }
  },
  {
   "slug": "abd",

@@ -229,7 +229,16 @@
    "Bakka",
    "Makka",
    "Bakkah"
-  ]
+  ],
+  "portrait": {
+   "file": "mecca.avif",
+   "alt": "The Masjid al-Haram in Mecca at night, seen from above, with the Kaaba at its centre",
+   "artist": "Wurzelgnohm",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Masjidul-HaramAerialView_(cropped).jpg",
+   "width": 800,
+   "height": 600
+  }
  },
  {
   "slug": "modesty-and-dress",
