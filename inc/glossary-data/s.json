@@ -34,9 +34,9 @@
   "what": [
    "A hadith is sahih if its chain is connected through upright and exact narrators, with no hidden defect. The collections of al-Bukhari (d. 870) and Muslim (d. 875), called the Sahihayn, are regarded as the most reliable books after the Quran. Other grades are hasan (good) and da‘if (weak)."
   ],
-  "misread": "The six books are sometimes treated as equal in rank, although scholars place al-Bukhari and Muslim above the rest and grade individual reports in all of them.",
+  "misread": "The six books are sometimes treated as equal in rank, although al-Bukhari and Muslim rank above the rest and grade individual reports in all of them.",
   "sources": [
-   "Scholars generally rank Sahih al-Bukhari first and Sahih Muslim second, and reports found in both carry the highest standing. Later scholars such as Ibn al-Salah set out the conditions of a sound report: a connected chain, trustworthy and accurate narrators, and no hidden defect or irregularity."
+   "Ibn al-Salah ranks Sahih al-Bukhari first and Sahih Muslim second, and reports found in both carry the highest standing. Ibn al-Salah set out the conditions of a sound report: a connected chain, trustworthy and accurate narrators, and no hidden defect or irregularity."
   ],
   "terms": [
    "hadith",
@@ -412,7 +412,7 @@
   ],
   "misread": "",
   "sources": [
-   "Moses’ marriage in Midian, to the daughter of an old man, is told in 28:22–28, and Muslim tradition has often named him Shuayb. Many scholars say the Bible’s Jethro is the same man, though the Quran does not say so."
+   "Moses’ marriage in Midian, to the daughter of an old man, is told in 28:22–28, and Muslim tradition has often named him Shuayb. The Quran does not say whether the Bible’s Jethro is the same man."
   ],
   "terms": [
    "moses",
@@ -435,7 +435,7 @@
   "tr": "Shūrā",
   "def": "Mutual consultation in decisions of the community, praised in the Quran (42:38).",
   "what": [
-   "The Quran praises believers “whose affair is a matter of consultation among themselves” (42:38) and tells the Prophet (peace be upon him): “consult them in the matter” (3:159), though he is the one chosen. Abu Bakr, Umar and Uthman were each chosen by a form of consultation. Modern scholars differ on how consultation relates to elected assemblies."
+   "The Quran praises believers “whose affair is a matter of consultation among themselves” (42:38) and tells the Prophet (peace be upon him): “consult them in the matter” (3:159), though he is the one chosen. Abu Bakr, Umar and Uthman were each chosen by a form of consultation."
   ],
   "misread": "",
   "sources": [],
@@ -512,7 +512,7 @@
   "type": "law",
   "ar": "رق",
   "tr": "Riqq",
-  "def": "The Quran regulated an existing institution and urged freeing slaves; Muslim scholars today hold that slavery is forbidden.",
+  "def": "The Quran regulated an existing institution and urged freeing slaves; The Open Letter to al-Baghdadi (2014), signed by 126 scholars, states that its abolition rests on consensus.",
   "what": [
    "The Quran speaks of “those whom your right hands possess” (4:3, 23:6) and allowed relations with slave-women within limits. At the same time it made freeing slaves an act of atonement for killing by mistake (4:92), for broken oaths (5:89) and for a type of divorce oath (58:3); it counts it among the righteous deeds (2:177, 90:13), and sets aside a share of zakat for it (9:60). It tells owners to grant a contract of manumission to slaves who ask for it (24:33). The Prophet (peace be upon him) freed his own slaves and told Muslims that the one who frees a believing slave will be freed from Hell (Sahih al-Bukhari)."
   ],
@@ -1054,7 +1054,7 @@
   "tr": "Ṣalāh al-Sunna",
   "def": "A ritual prayer that follows the example of the Prophet and is strongly encouraged; Muslims who omit it are not punished but forgo its reward.",
   "what": [
-   "<em>Ṣalāh al-sunna</em> is the prayer that the Prophet Muhammad (peace be upon him) offered regularly alongside the obligatory prayers, and that he encouraged others to offer. Typical examples are two <em>rakʿas</em> before the dawn prayer, and sets of <em>rakʿas</em> before and after the midday prayer and after the sunset and night prayers. Jurists call the most regular of these <em>sunna muʾakkada</em>, the confirmed sunna. Faruqi describes the class as obligatory in the sense of a strong duty of conscience, while he notes that no punishment follows from neglecting it. Most jurists place it below the <em>farḍ</em> and so call it recommended and not required. Muslims who keep these prayers gain reward and make up any shortfall in the obligatory prayers."
+   "<em>Ṣalāh al-sunna</em> is the prayer that the Prophet Muhammad (peace be upon him) offered regularly alongside the obligatory prayers, and that he encouraged others to offer. Typical examples are two <em>rakʿas</em> before the dawn prayer, and sets of <em>rakʿas</em> before and after the midday prayer and after the sunset and night prayers. Jurists call the most regular of these <em>sunna muʾakkada</em>, the confirmed sunna. Faruqi describes the class as obligatory in the sense of a strong duty of conscience, while he notes that no punishment follows from neglecting it. The schools place it below the <em>farḍ</em> and so call it recommended and not required. Muslims who keep these prayers gain reward and make up any shortfall in the obligatory prayers."
   ],
   "misread": "The book’s wording calls the sunna prayer obligatory, which can mislead; the schools treat it as strongly recommended and distinct from the farḍ.",
   "sources": [
@@ -1662,7 +1662,7 @@
   ],
   "misread": "In popular English “sharia” is reduced to harsh punishments, although criminal penalties form a small part of a system that is mainly about worship, ethics and daily dealings.",
   "sources": [
-   "Scholars of the four Sunni schools and others agree on the general aims of the law, which later jurists such as al-Ghazali and al-Shatibi summed up as protecting religion, life, intellect, lineage and property. The details of rulings vary by school and by period."
+   "Al-Ghazali and al-Shatibi summed up the general aims of the law as protecting religion, life, intellect, lineage and property. The details of rulings vary by school and by period."
   ],
   "terms": [
    "sharia",
@@ -1914,7 +1914,7 @@
   ],
   "misread": "English writers often replace it with a bare abbreviation, which hides the fact that it is a short prayer of exaltation.",
   "sources": [
-   "The Quran uses the form both in God’s own voice and in the speech of prophets and angels, as in the angels’ reply, “Glory be to You, we have no knowledge except what You taught us” (2:32). Scholars regard it as an act of remembrance that gains reward."
+   "The Quran uses the form both in God’s own voice and in the speech of prophets and angels, as in the angels’ reply, “Glory be to You, we have no knowledge except what You taught us” (2:32). It is an act of remembrance that gains reward."
   ],
   "terms": [
    "subhanahu-wa-taala",
@@ -2116,7 +2116,7 @@
   ],
   "misread": "Silence is sometimes assumed to mean indifference, but in this category the Prophet’s silence is read as approval of the act because of his duty to correct what is wrong.",
   "sources": [
-   "Scholars note that this sunna applies only when the act was done with the Prophet’s knowledge and he was able to object. They also hold that it shows what is permitted and does not make an act obligatory, unless other evidence says so."
+   "This sunna applies only when the act was done with the Prophet’s knowledge and he was able to object. They also hold that it shows what is permitted and does not make an act obligatory, unless other evidence says so."
   ],
   "terms": [
    "sunnah",
