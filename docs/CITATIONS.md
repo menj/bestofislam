@@ -364,4 +364,20 @@ The owner's drafts 21 to 25 were rewritten to `.claude/VOICE.md`, and every note
 
 One correction of substance: the chess entry had said that a hadith compares chess to dyeing one's hand in swine's blood. The hadith (Muslim 2260) is about *nardashīr*, backgammon, and the entry now says so, with al-Nawawi's account of the schools.
 
-Still to do: about 115 entries keep a sentence of this kind, mostly in the "sources" field. Also still to do: Bābur's will and the dating of the *Bhaviṣya Purāṇa*, where no source has yet been read.
+
+## Phase 4b: the rest of the glossary's unnamed authorities (2026-12-01)
+
+A second pass rewrote the same kind of sentence in 78 more entries, most of them in the "sources" field. What is left is description, such as "Muslim writers of the time called the invaders Franks", or sentences that already name the person.
+
+| Source read | Entries now citing it |
+|---|---|
+| Ibn Ḥajar, *Fatḥ al-Bārī*, vol. 12, p. 118 (Ibn Baṭṭāl on the agreement over stoning; the Kharijites and some Muʿtazilites against) | adultery |
+| al-Ṭabarī, *Jāmiʿ al-bayān*: vol. 1, p. 449 (*khalīfa*); vol. 6, p. 181 (the stop in 3:7; the opening letters); vol. 19, pp. 155–157 (Ibn Masʿūd and ʿAṭāʾ on 24:31); vol. 23, p. 687 (*tabattul*) | khalifah, awwala, fawatih-al-suwar, modesty-and-dress, tabattala |
+| al-Rāzī, *Mafātīḥ al-ghayb*, vol. 23, p. 238 (against the story of the cranes) | pre-islamic-arab-deities |
+| al-Suyūṭī, *al-Itqān*, vol. 1, p. 164 (about forty views on the seven *aḥruf*) | sabatu-ahrufin |
+| Ludo Rocher, *The Purāṇas* (1986), pp. 152–153 (the Pratisargaparvan, with Hazra's "practically a new work") | bhavishya-purana |
+| Wael Hallaq, "Was the Gate of Ijtihad Closed?", *IJMES* 16 (1984), pp. 3–41; W. N. Arafat, *JRAS* 108 (1976), pp. 100–107, both confirmed through Crossref | ijtihad, qurayza |
+| Hadith, numbers checked: Bukhari 3331, 4712, 5136, 5896; Muslim 2424; Abū Dāwūd 2178 (graded weak by al-Albānī); Tirmidhi 2954 (graded sound by Aḥmad Shākir) | eve, shafa, aisha-bint-abi-bakr, hair, al-bayt-al, divorce, dall, fatiha |
+| Sources already checked for the articles: Ibn Kathīr and Ibn ʿAsākir on Asmāʾ's age; Asma Afsaruddin on apostasy; Abū Yūsuf on the exemptions from jizya | aisha-bint-abi-bakr, apostasy, jizyah |
+
+Three entries had stated as agreed something that is disputed or not so. The household entry said that every view includes the Prophet's wives; it now gives 33:33 and the hadith of the cloak. The entries on the sacrifice of Abraham's son now give the Quran's own order of events (37:112). The entry on Bābur's will no longer cites historians who were not named; its definition already says that the will's authenticity is doubtful.
