@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.171.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.172.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -892,6 +892,8 @@ gained their numbers and the same links.
 ### D64. Articles speak in the editorial voice, and every citation is checked
 
 The owner asked on 2026-11-23 for every article, glossary entry and site page to follow three of his writing skills: his voice profile, his anti-AI writing style and his academic-research method. `.claude/VOICE.md` is the working summary. Articles speak as an editorial *we*; they open with the claim being answered and state their purpose once, in paragraph 2 or 3 ("This article aims to provide context to [...], insha'Allah"); contested terms from the opponent's vocabulary are put in quotation marks; paragraphs run to one to three sentences; the verdict comes last, under "The bottom line". The sentence rules ban contractions, em dashes, contrastive negation and a list of overused words and phrases. Every citation is checked against its source for existence and faithfulness, and the results are kept in `docs/CITATIONS.md`. The site's own conventions stay: "(peace be upon him)" at first mention and the rest of D20. The work is done in phases across the 191 articles, the glossary and the pages.
+
+The site pages followed in 1.172.0 (Phase 4d). Seeded standing pages are kept up to date only while unedited: `boi_migrate_pages()` covers About, FAQ, Contact, Sources and standards, Sitemap and Privacy, and a page with no stored record counts as unedited when it holds the theme's current text or a version listed under `previous` in `inc/data/seed.json`.
 
 ### D20. Articles follow Islamic English conventions
 

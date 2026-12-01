@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.172.0
+
+Replace the theme files. The six site pages take the new text where you have not edited them; an edited page keeps your text. If you remove Site Kit or the Google News integration, edit the Privacy page to match.
+
 ## Upgrading to 1.171.0
 
 Replace the theme files. `BOI_GLOSSARY_VERSION` is 30, so the Glossary sync rewrites the entries whose hadith citations gained numbers, a batch at a time over the next page loads; an entry you have edited keeps your text.

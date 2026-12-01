@@ -3684,11 +3684,19 @@
 			"blocks": [
 				[
 					"p",
-					"Best of Islam publishes ranked arguments on the questions that decide the matter: whether God exists, what Islam teaches, what its history was, and what its critics get wrong."
+					"Best of Islam answers the objections raised against Islam, one argument at a time: whether God exists, what Islam teaches, what its history was, and what its critics get wrong."
 				],
 				[
 					"p",
-					"Each piece takes the same form. An objection is stated in its own terms, then answered from the Quran, the hadith, the historical record and the scholarly tradition, with the sources named. Where a critic has a point, the piece says so. Where the answer is contested among Muslim scholars, the piece says that too."
+					"Each article takes the same form. We state the objection in the words of those who make it, then answer it from the Quran, the hadith, the historical record and the scholarly tradition, with every source named and every citation checked. Where Muslim scholars hold more than one view, we name who holds each."
+				],
+				[
+					"h",
+					"Our method"
+				],
+				[
+					"p",
+					"We follow Ismail al Faruqi’s account of al-tawhid: truth is one, it can be known, and every claim is tested against the evidence (Al Tawhid: Its Implications for Thought and Life, chapter 4). So we label each claim for what it is, cite each source by work and page, and correct our errors in the open."
 				],
 				[
 					"h",
@@ -3696,7 +3704,7 @@
 				],
 				[
 					"p",
-					"The site is written and edited by Mohd Elfie Nieshaem Juferi, who has written on Islam and Christianity since the early 2000s. Longer treatments of many of the arguments here appear on Bismika Allahuma, the companion site."
+					"Mohd Elfie Nieshaem Juferi writes and edits Best of Islam. He has written on Islam and Christianity since the early 2000s, and longer treatments of many of these arguments appear on Bismika Allahuma, our companion site."
 				],
 				[
 					"h",
@@ -3704,7 +3712,35 @@
 				],
 				[
 					"p",
-					"The site exists to argue well. Readers who leave unconvinced, yet better informed about what Muslims think and why, have got what it is for."
+					"We argue, in the Quran’s words, “with wisdom and good instruction” (16:125). A reader who leaves better informed about what Muslims hold, and why, has had what we set out to give."
+				]
+			],
+			"previous": [
+				[
+					[
+						"p",
+						"Best of Islam publishes ranked arguments on the questions that decide the matter: whether God exists, what Islam teaches, what its history was, and what its critics get wrong."
+					],
+					[
+						"p",
+						"Each piece takes the same form. An objection is stated in its own terms, then answered from the Quran, the hadith, the historical record and the scholarly tradition, with the sources named. Where a critic has a point, the piece says so. Where the answer is contested among Muslim scholars, the piece says that too."
+					],
+					[
+						"h",
+						"Who writes it"
+					],
+					[
+						"p",
+						"The site is written and edited by Mohd Elfie Nieshaem Juferi, who has written on Islam and Christianity since the early 2000s. Longer treatments of many of the arguments here appear on Bismika Allahuma, the companion site."
+					],
+					[
+						"h",
+						"What it is for"
+					],
+					[
+						"p",
+						"The site exists to argue well. Readers who leave unconvinced, yet better informed about what Muslims think and why, have got what it is for."
+					]
 				]
 			]
 		},
@@ -3717,7 +3753,7 @@
 				],
 				[
 					"p",
-					"Because an argument has parts, and a list makes the parts visible. A reader can see what is being claimed, jump to the entry that concerns them, and judge each answer on its own."
+					"An argument has parts, and a list makes them visible. A reader can see each claim, go straight to the entry that concerns them, and judge each answer on its own."
 				],
 				[
 					"h",
@@ -3725,7 +3761,7 @@
 				],
 				[
 					"p",
-					"That is the rule the site is built on. Every objection is stated in the terms its defenders use before it is answered. If you find one misrepresented, write in and it will be corrected."
+					"Yes. We state every objection in the words of those who make it, with a source you can check, before we answer it. If you find one misquoted, write to us and we will correct it."
 				],
 				[
 					"h",
@@ -3733,7 +3769,15 @@
 				],
 				[
 					"p",
-					"Verses are given in the author's own rendering, checked against the standard translations, and cited by chapter and verse so you can compare."
+					"Each quotation is checked against Saheeh International, and an article that quotes another translation names it in its notes. Every verse is cited by chapter and verse and linked to its text, so you can compare it with the Arabic."
+				],
+				[
+					"h",
+					"Where do the hadith come from?"
+				],
+				[
+					"p",
+					"From the standard collections, cited by number, with the grade a named scholar gives where the collection is not one of the two Sahihs. Each number is checked against an independent edition and linked to the report."
 				],
 				[
 					"h",
@@ -3741,7 +3785,7 @@
 				],
 				[
 					"p",
-					"Quotation with attribution and a link is welcome. Republishing a whole piece is not, unless agreed in advance. Use the contact page."
+					"Quotation with credit and a link is welcome. Republishing a whole article needs our agreement first; use the contact page."
 				],
 				[
 					"h",
@@ -3749,7 +3793,7 @@
 				],
 				[
 					"p",
-					"Through the contact page. Objections you have met and not seen answered are the most useful suggestions."
+					"Through the contact page. The most useful suggestions are objections you have met and not seen answered."
 				],
 				[
 					"h",
@@ -3757,7 +3801,59 @@
 				],
 				[
 					"p",
-					"Yes, and moderated. Argument is welcome. Abuse is deleted."
+					"Yes, and moderated. Argument is welcome, and abuse is deleted."
+				]
+			],
+			"previous": [
+				[
+					[
+						"h",
+						"Why are the articles numbered lists?"
+					],
+					[
+						"p",
+						"Because an argument has parts, and a list makes the parts visible. A reader can see what is being claimed, jump to the entry that concerns them, and judge each answer on its own."
+					],
+					[
+						"h",
+						"Do you quote critics accurately?"
+					],
+					[
+						"p",
+						"That is the rule the site is built on. Every objection is stated in the terms its defenders use before it is answered. If you find one misrepresented, write in and it will be corrected."
+					],
+					[
+						"h",
+						"Which translation of the Quran do you use?"
+					],
+					[
+						"p",
+						"Verses are given in the author's own rendering, checked against the standard translations, and cited by chapter and verse so you can compare."
+					],
+					[
+						"h",
+						"Can I republish an article?"
+					],
+					[
+						"p",
+						"Quotation with attribution and a link is welcome. Republishing a whole piece is not, unless agreed in advance. Use the contact page."
+					],
+					[
+						"h",
+						"How do I suggest a topic?"
+					],
+					[
+						"p",
+						"Through the contact page. Objections you have met and not seen answered are the most useful suggestions."
+					],
+					[
+						"h",
+						"Are comments open?"
+					],
+					[
+						"p",
+						"Yes, and moderated. Argument is welcome. Abuse is deleted."
+					]
 				]
 			]
 		},
@@ -3766,11 +3862,23 @@
 			"blocks": [
 				[
 					"p",
-					"Corrections, objections and topic suggestions are all welcome. Messages go to the editor and are read, though not every one gets a reply."
+					"Corrections, objections and suggestions for topics are all welcome. Messages go to the editor, who reads every one, though not every one gets a reply."
 				],
 				[
 					"html",
 					"<!-- wp:bestofislam/contact-form /-->\n"
+				]
+			],
+			"previous": [
+				[
+					[
+						"p",
+						"Corrections, objections and topic suggestions are all welcome. Messages go to the editor and are read, though not every one gets a reply."
+					],
+					[
+						"html",
+						"<!-- wp:bestofislam/contact-form /-->\n"
+					]
 				]
 			]
 		},
@@ -3779,11 +3887,19 @@
 			"blocks": [
 				[
 					"h",
-					"What gets cited"
+					"What we cite"
 				],
 				[
 					"p",
-					"The Quran by chapter and verse. Hadith by collection and, where it matters, by narrator and grading. Historical claims by the primary source where one exists and by a named modern historian where it does not. Statistics by the body that published them, with the year."
+					"The Quran by chapter and verse. Hadith by collection and number, with the narrator and the grade where it matters. Classical works by edition, volume and page, with a link to the page of the Arabic text. Historical claims by the primary source where one exists and by a named historian where it does not. Statistics by the body that published them, with the year."
+				],
+				[
+					"h",
+					"How each citation is checked"
+				],
+				[
+					"p",
+					"Every citation is read in its source before it is used: a hadith number against an independent edition, a page against the printed edition, a quotation against the work it comes from. A claim we cannot trace to a source we have read is cut."
 				],
 				[
 					"h",
@@ -3791,7 +3907,7 @@
 				],
 				[
 					"p",
-					"Every objection is stated in its own terms and answered with the strongest case the sources support. Where Muslim scholars disagree, the article names the disagreement."
+					"We state every objection in its own terms and answer it with the strongest case the sources support. Where Muslim scholars hold more than one view, we name who holds each."
 				],
 				[
 					"h",
@@ -3799,7 +3915,7 @@
 				],
 				[
 					"p",
-					"Every image on the site comes from Wikimedia Commons, Pexels or Pixabay. The Commons images are in the public domain or dedicated under CC0; the Pexels and Pixabay images are used under the free licences of those sites. No image depicts a prophet. Each is credited beneath it, and in full here."
+					"Images come from Wikimedia Commons, Flickr, Pexels and Pixabay, with original artwork and theme graphics made for the site. They are in the public domain, dedicated under CC0, under Creative Commons licences that allow reuse with credit, or under the Pexels and Pixabay licences. No image depicts a prophet. Each image is credited beneath it, and all are listed here."
 				],
 				[
 					"html",
@@ -3811,7 +3927,47 @@
 				],
 				[
 					"p",
-					"Errors of fact are corrected in the article and noted at the foot of it. Errors of argument are answered, if at all, in a new piece."
+					"We correct errors of fact in the article and note the correction at its foot. A new argument against an article is answered in a new article."
+				]
+			],
+			"previous": [
+				[
+					[
+						"h",
+						"What gets cited"
+					],
+					[
+						"p",
+						"The Quran by chapter and verse. Hadith by collection and, where it matters, by narrator and grading. Historical claims by the primary source where one exists and by a named modern historian where it does not. Statistics by the body that published them, with the year."
+					],
+					[
+						"h",
+						"How objections are answered"
+					],
+					[
+						"p",
+						"Every objection is stated in its own terms and answered with the strongest case the sources support. Where Muslim scholars disagree, the article names the disagreement."
+					],
+					[
+						"h",
+						"Images"
+					],
+					[
+						"p",
+						"Every image on the site comes from Wikimedia Commons, Pexels or Pixabay. The Commons images are in the public domain or dedicated under CC0; the Pexels and Pixabay images are used under the free licences of those sites. No image depicts a prophet. Each is credited beneath it, and in full here."
+					],
+					[
+						"html",
+						"<!-- wp:bestofislam/image-credits /-->\n\n"
+					],
+					[
+						"h",
+						"Corrections"
+					],
+					[
+						"p",
+						"Errors of fact are corrected in the article and noted at the foot of it. Errors of argument are answered, if at all, in a new piece."
+					]
 				]
 			]
 		},
@@ -3825,11 +3981,23 @@
 			"blocks": [
 				[
 					"p",
-					"Every section and every piece on the site, in one place."
+					"Every section and every article on the site, in one place."
 				],
 				[
 					"html",
 					"<!-- wp:bestofislam/html-sitemap /-->\n"
+				]
+			],
+			"previous": [
+				[
+					[
+						"p",
+						"Every section and every piece on the site, in one place."
+					],
+					[
+						"html",
+						"<!-- wp:bestofislam/html-sitemap /-->\n"
+					]
 				]
 			]
 		},
@@ -3838,7 +4006,7 @@
 			"blocks": [
 				[
 					"p",
-					"This site keeps as little as it can."
+					"We keep as little about you as we can."
 				],
 				[
 					"h",
@@ -3846,15 +4014,15 @@
 				],
 				[
 					"p",
-					"The contact form sends your name, email address and message to the editor by email and stores nothing on the site. Comments store the name, email and content you submit, as WordPress does. Voting, where enabled, stores a one-way hash of your address so a vote cannot be cast twice; it cannot be reversed into an address."
+					"The contact form sends your name, email address and message to the editor by email, and nothing is stored on the site. Comments store the name, email address and text you submit, as WordPress does. Voting, where it is switched on, stores a one-way hash of your address so that no one can vote twice; the hash cannot be turned back into an address."
 				],
 				[
 					"h",
-					"What is not collected"
+					"Analytics and outside scripts"
 				],
 				[
 					"p",
-					"No advertising, no tracking scripts, no third-party analytics. The share links are plain links; nothing loads from those services until you click."
+					"We count visits with Google’s tag, loaded by Google’s Site Kit plugin, and Google News loads a script on our pages. Google runs both under its own privacy policy and may set cookies for them. There is no advertising on the site. The share links are plain links, and nothing loads from those services until you click."
 				],
 				[
 					"h",
@@ -3862,7 +4030,39 @@
 				],
 				[
 					"p",
-					"One setting, your choice of light or dark appearance, is kept in your browser and never sent anywhere. WordPress sets its own cookies if you log in or comment."
+					"One setting, your choice of light or dark appearance, is kept in your browser and never sent anywhere. WordPress sets its own cookies if you log in or comment, and Google may set its own as described above."
+				]
+			],
+			"previous": [
+				[
+					[
+						"p",
+						"This site keeps as little as it can."
+					],
+					[
+						"h",
+						"What is collected"
+					],
+					[
+						"p",
+						"The contact form sends your name, email address and message to the editor by email and stores nothing on the site. Comments store the name, email and content you submit, as WordPress does. Voting, where enabled, stores a one-way hash of your address so a vote cannot be cast twice; it cannot be reversed into an address."
+					],
+					[
+						"h",
+						"What is not collected"
+					],
+					[
+						"p",
+						"No advertising, no tracking scripts, no third-party analytics. The share links are plain links; nothing loads from those services until you click."
+					],
+					[
+						"h",
+						"Cookies"
+					],
+					[
+						"p",
+						"One setting, your choice of light or dark appearance, is kept in your browser and never sent anywhere. WordPress sets its own cookies if you log in or comment."
+					]
 				]
 			]
 		}
