@@ -4,6 +4,15 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.175.0] - 2026-12-01
+
+No feature removed and no public identifier renamed.
+
+### Added
+- New article: "David Wood's \"Islam Beheaded\": 7 \"facts\" checked against his own sources" (`david-wood-islam-beheaded`), in eight entries with 25 notes. Each of the seven claims in Wood's essay is quoted from the Answering Islam page and checked against the source he cites. The eighth entry applies his own moral test to his record as he made it public, from the *ChurchLeaders* report of 20 November 2025.
+- Images: a motorway at night (Pixabay) and a manuscript of Sahih al-Bukhari from Taroudant (Commons, CC0), each credited.
+- `.claude/VOICE.md` section 1 records the owner's decision of 2026-12-01 on a critic's self-disclosed record.
+
 ## [1.174.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.
