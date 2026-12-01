@@ -4,6 +4,15 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.169.0] - 2026-12-01
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- 113 glossary entries no longer appeal to unnamed authorities ("most scholars hold", "commentators differ"). Each now names the source, checked in the text: al-Nawawi, Ibn Hajar, al-Tabari, al-Razi, al-Suyuti, Arthur Jeffery, the hadith collections and the sources already checked for the articles. Where no authority was needed, the entry states the fact or the verse. The ledger is in `docs/CITATIONS.md`, Phase 4a.
+- The chess entry had a hadith about backgammon as one about chess. It now says so, with al-Nawawi's account of the schools.
+- `BOI_GLOSSARY_VERSION` is 28, so the Glossary sync carries the changed entries to the site.
+
 ## [1.168.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.

@@ -345,3 +345,23 @@ The owner's drafts 21 to 25 were rewritten to `.claude/VOICE.md`, and every note
 
 - **Al-Fārūqī's other works.** His quotations from *Al Tawhid* match the transcription in `.claude/FARUQI.md`. About 80 quotations from his other books and articles cannot be checked in this environment: *Christian Mission and Islamic Da'wah*, *Islam and Other Faiths*, *Essential Writings*, *Islam and Christianity: Diatribe or Dialogue* and others. No legitimate copy is available, and they wait on the owner's copies.
 - **Page-level faithfulness of modern books.** Each book's existence and date are checked (see below). Whether the page cited says what the article says needs the book itself, and will be done book by book as copies become available.
+
+## Phase 4a: glossary entries that cited unnamed authorities (2026-12-01)
+
+`.claude/VOICE.md` section 3 asks for the person who said a thing to be named. In 113 glossary entries, a sentence such as "most scholars hold", "commentators differ" or "Muslim scholars reject" was rewritten. Where a source was read, the entry now names it; where the sentence needed no authority, it now states the fact or the Quranic text directly.
+
+| Source read | Entries now citing it |
+|---|---|
+| al-Nawawi, *Sharḥ Ṣaḥīḥ Muslim*: vol. 10, pp. 9–10 (withdrawal), pp. 30–31 (nursing an adult), vol. 15, p. 15 (chess, under Muslim 2260) | azl, birth-rate, adult-breastfeeding, chess |
+| al-Nawawi, *al-Majmūʿ*, vol. 1, p. 300 (circumcision) | circumcision |
+| Ibn Ḥajar, *Fatḥ al-Bārī*: vol. 9, p. 190 (al-Muhallab; Ibn Shubruma); vol. 12, p. 267 (apostasy) | child-marriage, apostasy |
+| al-Ṭabarī, *Jāmiʿ al-bayān* (Shākir): vol. 2, p. 173 (Mujāhid on 2:65); vol. 5, p. 267 (Wahb on 2:243); vol. 13, p. 253 (Ibn Masʿūd on 7:175); vol. 14, p. 202 (Ibn ʿAbbās on 9:30); vol. 14, p. 215 (Abū Hurayra and Ibn ʿAbbās on 9:33); vol. 18, p. 432 (ʿIkrima on 21:30); vol. 23, p. 571 (Mujāhid and Ibn Zayd on 69:5) | apes, ezekiel, balaam, ezra, domination-of-islam, creation, taghiyah |
+| al-Rāzī, *Mafātīḥ al-ghayb*: vol. 3, p. 639 (Abū Muslim on abrogation); vol. 21, p. 493 (Dhū al-Qarnayn) | mansukh-al, alexander-the-great |
+| al-Suyūṭī, *al-Itqān*, vol. 1, p. 37 (Meccan and Medinan) | makki-al |
+| Arthur Jeffery, *The Foreign Vocabulary of the Qurʾān* (1938), pp. 112–115, 225–229 | hanif, furqan |
+| Hadith, numbers checked against an independent edition: Bukhari 1, 1243, 4474; Muslim 719, 1066, 2135, 2260; Abū Dāwūd 4739; Tirmidhi 3331, 3620 (graded *munkar* by Aḥmad Shākir and al-Albānī); Ibn Mājah 4082, 4084 (graded weak by al-Albānī) | ikhlas, yaqin, mathani-al, fatihah-al, duha-al, extremism, imran, intercession, abasa, bahira, black-flag |
+| Sources already checked for the articles: the Open Letter to al-Baghdadi (2014); Ali Gomaa (2007); Ibn al-Qayyim and Dar al-Iftaʾ on the Christmas greeting; Ata and al-Shafiʿi on 4:34; Ibn Ḥazm, *al-Fiṣal*, part 2, p. 78; Hibat Allāh ibn Salāma, p. 46 | beheading, extremism, slavery-and-concubinage, martyrdom-and-the-dead, apostasy, christmas, domestic-discipline, earth, naskh |
+
+One correction of substance: the chess entry had said that a hadith compares chess to dyeing one's hand in swine's blood. The hadith (Muslim 2260) is about *nardashīr*, backgammon, and the entry now says so, with al-Nawawi's account of the schools.
+
+Still to do: about 115 entries keep a sentence of this kind, mostly in the "sources" field. Also still to do: Bābur's will and the dating of the *Bhaviṣya Purāṇa*, where no source has yet been read.

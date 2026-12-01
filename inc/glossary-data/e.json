@@ -5,13 +5,13 @@
   "type": "topic",
   "ar": "أرض",
   "tr": "Arḍ",
-  "def": "The Quran describes the earth as spread out as a resting place for people; classical Muslim scholars knew it to be round.",
+  "def": "The Quran describes the earth as spread out as a resting place for people; Ibn Hazm argued that it is round (<em>al-Fiṣal</em>, part 2, p. 78).",
   "what": [
    "The Quran says God “spread out” the earth (<em>dahāhā</em>, 79:30; <em>madda</em>, 13:3), made it a resting place (2:22) and set mountains on it as stabilisers (16:15). It also speaks of the night wrapping or coiling around the day (39:5). These are descriptions as seen from the ground."
   ],
   "misread": "That the Quran teaches a flat earth, or that it states the earth is egg-shaped.",
   "sources": [
-   "The word in 79:30 has been rendered “spread out”, and some translate it “egg-shaped” on the basis of a rarer meaning, which scholars do not generally accept. Medieval Muslim scholars knew the earth was a sphere: al-Biruni and the astronomers under the caliph al-Ma’mun measured its circumference in the ninth century, and Ibn Hazm argued from it. The Quran’s point in the verses is God’s provision."
+   "The word in 79:30 has been rendered “spread out”, and some translate it “egg-shaped” on the basis of a rarer meaning, which scholars do not generally accept. The earth was known to be a sphere: al-Biruni and the astronomers under the caliph al-Ma’mun measured its circumference in the ninth century, and Ibn Hazm argued from it. The Quran’s point in the verses is God’s provision."
   ],
   "terms": [
    "astronomy",
@@ -274,11 +274,11 @@
   "tr": "",
   "def": "An American scholar of the New Testament (b. 1955), whose books on its manuscripts are often cited in Muslim-Christian argument.",
   "what": [
-   "Bart Ehrman was an evangelical Christian, and is now an agnostic. His <em>Misquoting Jesus</em> (2005) sets out how scribes changed the New Testament text in copying. Other scholars, including conservative Christians, say that he overstates the effect of the variants."
+   "Bart Ehrman was an evangelical Christian, and is now an agnostic. His <em>Misquoting Jesus</em> (2005) sets out how scribes changed the New Testament text in copying. Daniel B. Wallace, a conservative Christian scholar of the text, says that he overstates the effect of the variants."
   ],
   "misread": "",
   "sources": [
-   "Some Muslims quote him to support the view that the Gospels were altered. Careful Muslim writers note that he himself says most variants are trivial and that the reconstruction of the early text is secure in the main. His work shows that the history of the text is more complicated than either side sometimes assumes."
+   "Some Muslims quote him to support the view that the Gospels were altered. Ehrman himself says most variants are trivial and that the reconstruction of the early text is secure in the main. His work shows that the history of the text is more complicated than either side sometimes assumes."
   ],
   "terms": [
    "tahrif",
@@ -550,7 +550,7 @@
   "tr": "",
   "def": "An American scholar of Islam at Georgetown University, a leading writer and commentator, whom some criticise and others admire.",
   "what": [
-   "John Esposito (b. 1940) is a Catholic scholar who founded the Center for Muslim-Christian Understanding at Georgetown. He has written widely on Islam and politics. His critics say he is too sympathetic to Islamist movements, and his supporters say he has sought to explain Muslims fairly."
+   "John Esposito (b. 1940) is a Catholic scholar who founded the Center for Muslim-Christian Understanding at Georgetown. He has written widely on Islam and politics. Martin Kramer, in <em>Ivory Towers on Sand</em> (2001), says he is too sympathetic to Islamist movements, and his supporters say he has sought to explain Muslims fairly."
   ],
   "misread": "",
   "sources": [],
@@ -685,7 +685,7 @@
   ],
   "misread": "",
   "sources": [
-   "Muslim scholars warn against amulets, and the Prophet said that whoever hangs an amulet has committed shirk (Ahmad). The remedy is to remember God."
+   "The Prophet warned against amulets: he said that whoever hangs an amulet has committed shirk (Ahmad). The remedy is to remember God."
   ],
   "terms": [
    "envy",
@@ -739,9 +739,9 @@
   "type": "ethics",
   "ar": "غلو",
   "tr": "Ghuluww",
-  "def": "The Quran calls Muslims a “middle community” and forbids excess in religion; Muslim scholars have condemned terrorism.",
+  "def": "The Quran calls Muslims a “middle community” and forbids excess in religion; the Open Letter to al-Baghdadi (2014), signed by 126 scholars, condemns the killing of the innocent.",
   "what": [
-   "“Thus We made you a middle community” (2:143). “People of the Book, do not go to excess in your religion” (4:171, 5:77). The Prophet (peace be upon him) said: “Beware of excess in religion; those before you were destroyed by excess” (Ahmad, al-Nasa’i) and “those who go to extremes are destroyed” (Sahih Muslim). He described a group who would recite the Quran but whom it would not benefit, a description the scholars later applied to the Kharijites."
+   "“Thus We made you a middle community” (2:143). “People of the Book, do not go to excess in your religion” (4:171, 5:77). The Prophet (peace be upon him) said: “Beware of excess in religion; those before you were destroyed by excess” (Ahmad, al-Nasa’i) and “those who go to extremes are destroyed” (Sahih Muslim). He described a group who would recite the Quran but whom it would not benefit, a description Ali ibn Abi Talib applied to the Kharijites he fought (Sahih Muslim 1066)."
   ],
   "misread": "",
   "sources": [
@@ -778,7 +778,7 @@
   "type": "prophet",
   "ar": "حزقيل",
   "tr": "Ḥizqīl",
-  "def": "A prophet of Israel; some commentators link the Quran’s story of the thousands who left their homes and were revived (2:243) with his vision.",
+  "def": "A prophet of Israel; Wahb ibn Munabbih, in al-Tabari’s commentary, links the Quran’s story of the thousands who left their homes and were revived (2:243) with his vision.",
   "what": [
    "“Have you not considered those who left their homes, thousands, fearing death? God said to them ‘die’, then He gave them life” (2:243). Commentators such as al-Tabari relate it to the vision of the dry bones of Ezekiel, and say that Ezekiel prayed over them. The Quran does not name him here."
   ],
@@ -802,7 +802,7 @@
   "type": "person",
   "ar": "عزير",
   "tr": "ʿUzayr",
-  "def": "The Quran says “the Jews say Uzayr is the son of God” (9:30); Muslim commentators relate this to a particular group.",
+  "def": "The Quran says “the Jews say Uzayr is the son of God” (9:30); Al-Tabari reports from Ibn Abbas that it was said by Sallam ibn Mishkam and other Jews of Medina (<em>Jāmiʿ al-bayān</em>, vol. 14, p. 202).",
   "what": [
    "“The Jews say: ‘Uzayr is the son of God’, and the Christians say: ‘the Messiah is the son of God’” (9:30). Commentators such as Ibn Abbas relate it to a few Jews of Medina and elsewhere in Arabia. Ezra the scribe is held in great honour in Judaism for restoring the Torah after the exile, and later Jewish writings exalt him."
   ],
