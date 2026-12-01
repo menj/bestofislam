@@ -4,6 +4,14 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.173.0] - 2026-12-01
+
+No feature removed and no public identifier renamed.
+
+### Added
+- Five more Glossary entries show a photograph of their own (SSOT D74), bringing the total to 79: the Masjid al-Haram from the air for Mecca, the rock of al-Safa for Safa and Marwa, a page of the Codex Sinaiticus (Tischendorf's facsimile) for the Bible, a gold dinar of al-Qahir for the Abbasid caliphate, and a drawing of Abraha's Murayghan inscription for the Year of the Elephant.
+- Each is from Wikimedia Commons under a free licence (CC0, CC BY 2.0, CC BY-SA 2.5 or public domain) and is credited under the image and on the Sources page.
+
 ## [1.172.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.
