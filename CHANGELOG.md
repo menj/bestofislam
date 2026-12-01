@@ -23,6 +23,11 @@ No feature removed and no public identifier renamed.
 - `.claude/VOICE.md` section 1 records the owner's decision of 2026-12-01 on material that is public knowledge about a named critic.
 
 ### Changed
+- Body verse references are now links across 184 articles.
+  - Quran references go to the verse on the Quran corpus site.
+  - Bible references cited by chapter and verse alone, with the book named earlier in the passage, link to the verse on the site the Bible references use.
+  - Each reference in a paragraph that cites both scriptures was assigned by hand.
+  - Article titles named in running text in "Was the first revelation demonic?" are now links.
 - The Sources and standards page says that a few documentary images are reproduced for criticism and reporting, with their source named.
 
 ## [1.174.0] - 2026-12-01

@@ -167,6 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 
 = 1.175.0 =
 * New article: David Wood's "Islam Beheaded", seven "facts" checked against his own sources.
+* Quran and Bible verse references in the article text are now links.
 
 = 1.174.0 =
 * Articles no longer grant critics a point, and more of them name their sources.
@@ -595,7 +596,7 @@ Earlier releases are in CHANGELOG.md.
 == Upgrade Notice ==
 
 = 1.175.0 =
-Replace the theme files. The new article is created on the next admin visit.
+Replace the theme files. The new article is created on the next admin visit, and unedited articles take the linked verse references.
 
 = 1.174.0 =
 Replace the theme files. Unedited articles take the new text.

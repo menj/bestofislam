@@ -64,7 +64,7 @@ twice.
 
 ## Upgrading to 1.175.0
 
-Replace the theme files. `boi_create_listicles()` creates the new article on the next admin visit.
+Replace the theme files. `boi_create_listicles()` creates the new article on the next admin visit. The articles whose text changed (the verse links) update where the owner has not edited them; an edited article keeps its own text.
 
 ## Upgrading to 1.174.0
 
