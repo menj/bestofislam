@@ -36,7 +36,7 @@
         "content\/covenant-of-the-prophets.json": "f103f3fc12fc43c60aecf54d34d6bd61",
         "content\/crucifixion-quran.json": "41ef17094abb9e81c9978c7a4632159a",
         "content\/crusades-facts.json": "f2a9e862ed4e54bc4d87c59816c0a825",
-        "content\/david-wood-islam-beheaded.json": "76610c5ce802c46a96b5d3a45a101e86",
+        "content\/david-wood-islam-beheaded.json": "da0a127e4ea5559a71b876f7995bc7c9",
         "content\/deuteronomy-prophecy-and-the-paraclete.json": "a3707d95e0a8362376e78fabe14d0bdd",
         "content\/did-abraham-build-the-kaaba.json": "4a8be626199a0dc1e6f246c054e3e2c7",
         "content\/did-jesus-fast.json": "7f81834b3a4ec7b673640bf7e05dc4fe",
@@ -249,8 +249,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "1ebb9d03d43042236a230833a2993aa3",
         "content\/women-in-the-prophets-life.json": "3b4550b8d9705f08943fb2df85bc8fb1",
         "content\/women-leading-prayer.json": "754645c0381743a72d41e86d7469cffb",
-        "inc\/data\/seed.json": "aaab88d112ad2709e8e3573345cb1016",
+        "inc\/data\/seed.json": "633ba86ab2e3b55803cd2743313a89e6",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "4ab4c5c5192eb5185cef55e66222feb6"
+    "checksum": "20344b205c3fd5a9a473b1c5580ae4c5"
 }

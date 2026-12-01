@@ -3928,7 +3928,7 @@
 				],
 				[
 					"p",
-					"Images come from Wikimedia Commons, Flickr, Pexels and Pixabay, with original artwork and theme graphics made for the site. They are in the public domain, dedicated under CC0, under Creative Commons licences that allow reuse with credit, or under the Pexels and Pixabay licences. No image depicts a prophet. Each image is credited beneath it, and all are listed here."
+					"Images come from Wikimedia Commons, Flickr, Pexels and Pixabay, with original artwork and theme graphics made for the site. They are in the public domain, dedicated under CC0, under Creative Commons licences that allow reuse with credit, or under the Pexels and Pixabay licences. A few documentary images, such as a still from a critic’s own video or a screenshot of a public page, are reproduced for criticism and reporting, with their source named. No image depicts a prophet. Each image is credited beneath it, and all are listed here."
 				],
 				[
 					"html",
@@ -3980,6 +3980,52 @@
 					[
 						"p",
 						"Errors of fact are corrected in the article and noted at the foot of it. Errors of argument are answered, if at all, in a new piece."
+					]
+				],
+				[
+					[
+						"h",
+						"What we cite"
+					],
+					[
+						"p",
+						"The Quran by chapter and verse. Hadith by collection and number, with the narrator and the grade where it matters. Classical works by edition, volume and page, with a link to the page of the Arabic text. Historical claims by the primary source where one exists and by a named historian where it does not. Statistics by the body that published them, with the year."
+					],
+					[
+						"h",
+						"How each citation is checked"
+					],
+					[
+						"p",
+						"Every citation is read in its source before it is used: a hadith number against an independent edition, a page against the printed edition, a quotation against the work it comes from. A claim we cannot trace to a source we have read is cut."
+					],
+					[
+						"h",
+						"How objections are answered"
+					],
+					[
+						"p",
+						"We state every objection in its own terms and answer it with the strongest case the sources support. Where Muslim scholars hold more than one view, we name who holds each."
+					],
+					[
+						"h",
+						"Images"
+					],
+					[
+						"p",
+						"Images come from Wikimedia Commons, Flickr, Pexels and Pixabay, with original artwork and theme graphics made for the site. They are in the public domain, dedicated under CC0, under Creative Commons licences that allow reuse with credit, or under the Pexels and Pixabay licences. No image depicts a prophet. Each image is credited beneath it, and all are listed here."
+					],
+					[
+						"html",
+						"<!-- wp:bestofislam/image-credits /-->\n\n"
+					],
+					[
+						"h",
+						"Corrections"
+					],
+					[
+						"p",
+						"We correct errors of fact in the article and note the correction at its foot. A new argument against an article is answered in a new article."
 					]
 				]
 			]

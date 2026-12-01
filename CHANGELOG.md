@@ -9,9 +9,21 @@ versioning.
 No feature removed and no public identifier renamed.
 
 ### Added
-- New article: "David Wood's \"Islam Beheaded\": 7 \"facts\" checked against his own sources" (`david-wood-islam-beheaded`), in eight entries with 25 notes. Each of the seven claims in Wood's essay is quoted from the Answering Islam page and checked against the source he cites. The eighth entry applies his own moral test to his record as he made it public, from the *ChurchLeaders* report of 20 November 2025.
-- Images: a motorway at night (Pixabay) and a manuscript of Sahih al-Bukhari from Taroudant (Commons, CC0), each credited.
-- `.claude/VOICE.md` section 1 records the owner's decision of 2026-12-01 on a critic's self-disclosed record.
+- New article: "David Wood's \"Islam Beheaded\": 7 \"facts\" checked against his own sources" (`david-wood-islam-beheaded`), in nine entries with 29 notes.
+  - Entries 1 to 7 quote each claim in Wood's essay from its Answering Islam page and check it against the source he cites.
+  - Entry 8 answers his 2013 video claim that the Prophet wore women's clothing, from al-Bukhari 2581 and 3775 and Muslim 2442.
+  - Entry 9 applies his moral test to his record as he made it public, from the *ChurchLeaders* report of 20 November 2025.
+  - A closing note on the 2023 memorial fundraiser keeps what is documented apart from what is not known and what is not established.
+- Images:
+  - a motorway at night (Pixabay);
+  - Jabal al-Nur (Commons, CC BY 2.0);
+  - a Sahih al-Bukhari manuscript (Commons, CC0);
+  - a still from Wood's 2013 video, reproduced to document the claim;
+  - the 2024 screenshot of the fundraiser page, with the child and the donors' names blurred and every heading, figure and named party kept.
+- `.claude/VOICE.md` section 1 records the owner's decision of 2026-12-01 on material that is public knowledge about a named critic.
+
+### Changed
+- The Sources and standards page says that a few documentary images are reproduced for criticism and reporting, with their source named.
 
 ## [1.174.0] - 2026-12-01
 

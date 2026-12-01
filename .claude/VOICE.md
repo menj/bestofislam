@@ -32,14 +32,12 @@ that he lost on every point. The family matters in
 the same case, and every private person in it, stay out. The article
 `sam-shamoun-under-oath` is the model.
 
-Second exception (owner's decision, 2026-12-01): what a named critic has made
-public about his own past, such as a crime, a diagnosis he speaks of or a
-confession, may be cited when it bears on his argument, quoted exactly from a
-checkable report of his own words. His family, his children and every other
-private person stay out, and nothing may imply misconduct the sources do not
-establish. A fundraiser or a family matter is not evidence against him unless a
-court or the platform has made a finding. The article
-`david-wood-islam-beheaded` is the model.
+Second exception (owner's decision, 2026-12-01): material on a named critic's
+own life that is public knowledge, such as a crime, a diagnosis or a confession
+he has made public, may be cited, quoted exactly from a checkable source. As with
+every charge, what is documented is kept apart from what is not, and nothing
+is stated as established that the sources do not establish. The article
+`david-wood-islam-beheaded` applies it.
 
 ## 2. Voice and structure
 
