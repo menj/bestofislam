@@ -166,7 +166,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.176.0 =
-* Every Gregorian year now carries CE or BCE, and every Hijri year AH, in articles, abstracts, excerpts, the Glossary and the questions.
+* Years before 1500 now carry CE, years before the common era BCE, and every Hijri year AH, in articles, abstracts, excerpts, the Glossary and the questions. Modern years take no marker.
 
 = 1.175.0 =
 * New article: David Wood's "Islam Beheaded", seven "facts" checked against his own sources.

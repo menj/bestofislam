@@ -64,7 +64,7 @@ twice.
 
 ## Upgrading to 1.176.0
 
-Replace the theme files. The Glossary sync runs once (`BOI_GLOSSARY_VERSION` 31), and articles the owner has not edited take the new year forms.
+Replace the theme files. The Glossary sync runs once (`BOI_GLOSSARY_VERSION` 31), and articles the owner has not edited take the new year forms (CE before 1500, BCE, AH).
 
 ## Upgrading to 1.175.0
 
