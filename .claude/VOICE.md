@@ -89,6 +89,7 @@ is stated as established that the sources do not establish. The article
 - "(peace be upon him)" at the first mention of Muhammad, and the other
   conventions of SSOT D20 (Islamic English).
 - British spelling. His/Him capitalised for God, never for Jesus.
+- Years (owner's rule, 2026-11-30): every Gregorian year carries BCE or CE after the number (632 CE, 586 BCE, the 1920s CE, 1519 to 1523 CE), never BC or AD. Every Hijri year carries AH (2 AH, 310 AH), and a dual date reads 310 AH/923 CE. Quotations, titles of works and legal citations keep their own wording.
 - The other sites are never called "sister sites" or a "network".
 
 ## 5. Citations

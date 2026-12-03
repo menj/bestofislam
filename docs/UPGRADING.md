@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.176.0
+
+Replace the theme files. The Glossary sync runs once (`BOI_GLOSSARY_VERSION` 31), and articles the owner has not edited take the new year forms.
+
 ## Upgrading to 1.175.0
 
 Replace the theme files. `boi_create_listicles()` creates the new article on the next admin visit. The articles whose text changed (the verse links) update where the owner has not edited them; an edited article keeps its own text.

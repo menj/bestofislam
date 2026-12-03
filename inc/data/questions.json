@@ -22,7 +22,7 @@
 			},
 			{
 				"q": "Do the Bible's manuscripts match today's text exactly?",
-				"a": "Textual critics, Christian ones included, estimate around 400,000 variants among New Testament manuscripts. Most are trivial. Some are whole passages that modern Bibles bracket, such as the longer ending of Mark.",
+				"a": "Textual critics, Christian ones included, estimate around 400 CE,000 variants among New Testament manuscripts. Most are trivial. Some are whole passages that modern Bibles bracket, such as the longer ending of Mark.",
 				"slug": "manuscript-transmission",
 				"feat": false
 			}
@@ -144,7 +144,7 @@
 			},
 			{
 				"q": "Is Islam really the fastest-growing religion?",
-				"a": "Yes. Pew measured 347 million more Muslims between 2010 and 2020, more than every other religion combined. The drivers are births, youth and retention: 99 percent of people raised Muslim stay Muslim. Growth describes the world. It proves nothing about truth.",
+				"a": "Yes. Pew measured 347 million more Muslims between 2010 and 2020 CE, more than every other religion combined. The drivers are births, youth and retention: 99 percent of people raised Muslim stay Muslim. Growth describes the world. It proves nothing about truth.",
 				"slug": "fastest-growing-religion",
 				"feat": true
 			},

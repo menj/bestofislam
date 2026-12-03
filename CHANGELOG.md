@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.176.0] - 2026-12-03
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Years (owner's rule, `.claude/VOICE.md` section 4): about 2,150 Gregorian years in articles, abstracts, excerpts, seed pages, the Glossary and the questions now carry CE, ranges once at the end (1519 to 1523 CE), and BC and AD become BCE and CE. Hijri years carry AH: "the second year of the Hijra" becomes 2 AH, and dual dates read 310 AH/923 CE. Hadith, page, verse and volume numbers, quotations, titles of works and legal citations are unchanged. `BOI_GLOSSARY_VERSION` 31.
+
 ## [1.175.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.
