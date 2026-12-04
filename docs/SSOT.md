@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.175.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.177.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -888,6 +888,27 @@ checked against the text the number points to. The second Shamela pass
 edition, giving that edition's volume and page; where a note's page came from
 another printing, the note now gives the linked edition's page. In 1.171.0 the glossary's 210 hadith citations, which had named only the collection,
 gained their numbers and the same links.
+
+### D77. Never concede a point to a critic of Islam (hard rule)
+
+The owner set this on 2026-11-29 as a hard rule that must never be broken: no
+article, abstract, excerpt or glossary entry concedes any point to an
+Islamophobe or critic of Islam. No "a fair objection", "that is correct", "he
+is right", "an honest admission", and no soft verdict ("moderate", "mixed",
+"thin") on Islam's own case. A fact the sources establish is stated in our own
+frame and turned against the critic's argument. The purge of 1.161.0 rewrote
+about 45 passages in 40 articles and 9 abstracts. `.claude/VOICE.md` section 1
+and `.claude/CLAUDE.md` carry the rule.
+
+### D78. Years carry their era where it is needed
+
+The owner set this on 2026-11-30 and refined it the same day: a year before
+1500 carries CE (632 CE, 1258 CE), a year before the common era carries BCE
+(586 BCE), and BC and AD are never used. Modern years, from 1500 on, take no
+marker, since no AH year reaches them. Every Hijri year carries AH (2 AH,
+310 AH), and a dual date reads 310 AH/923 CE. Quotations, titles of works and
+legal citations keep their own wording. `.claude/VOICE.md` section 4 carries
+the rule.
 
 ### D64. Articles speak in the editorial voice, and every citation is checked
 

@@ -4,6 +4,17 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.177.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Years (owner's rule, `.claude/VOICE.md` section 4): about 440 years before 1500 in articles, abstracts, excerpts, seed pages, the Glossary and the questions now carry CE, a range once at the end (1258 to 1260 CE), and BC and AD become BCE and CE. Modern years, from 1500 on, take no marker, since no AH year reaches them; a dual date keeps both (1355 AH/1936 CE). Hijri years carry AH: "the second year of the Hijra" becomes 2 AH, and dual dates read 310 AH/923 CE. Hadith, page, verse and volume numbers, quotations, titles of works and legal citations are unchanged. `BOI_GLOSSARY_VERSION` 31.
+- Hadith sweep: all 835 hadith citations in the articles were checked against the text of the six books and the Muwatta in an independent English edition, comparing each hadith with the sentence its note supports. Every number points to the report the article describes. Four (Sahih Muslim 2922 and 2972a) have no English text in that edition and were confirmed earlier one by one.
+
+### Documentation
+- `README.md` describes the rotating hero and its background, the facts strip, the rotating questions, the FAQ page, the honorific guard and the D73 image check. `docs/SSOT.md` gains D77 (never concede a point to a critic, hard rule) and D78 (years and their era markers). The roadmap in `docs/UPGRADING.md` is checked against GitHub and gains an answer on Aisha's marriage and the Fatima report.
+
 ## [1.175.0] - 2026-12-01
 
 No feature removed and no public identifier renamed.
