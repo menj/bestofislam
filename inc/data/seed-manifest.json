@@ -79,11 +79,11 @@
         "content\/hajj-rites-explained.json": "5aebdd95dadb92a8f9b4ffe780cee8df",
         "content\/haman-anachronism.json": "146fc64c764f50dab6d59139ab965c99",
         "content\/hanif-poets-and-musaylima.json": "4aa2849f04afe236be4bf1ba0f07221b",
-        "content\/hijab-and-modesty.json": "6f9e77b72257e453bb3da62f886bcf47",
+        "content\/hijab-and-modesty.json": "76615ef300b30eba959d644919b0ffd8",
         "content\/holy-war-in-the-bible.json": "3222c093b8337b2f737575676959c81a",
         "content\/homosexuality-in-islam.json": "dd0cd74783d7d62ef55ceba69a518ff9",
         "content\/honour-killing-and-islamic-law.json": "5b9918b0718344c631d2266d6790dcd4",
-        "content\/houris-and-paradise.json": "c2c21a30dbcad7e56bad909e7478a7ff",
+        "content\/houris-and-paradise.json": "7dc79b122fd1ee7640cf48c12d1a704d",
         "content\/i-read-the-entire-quran-reply.json": "8bc210d8e6145a15a949bff82a87f908",
         "content\/iblis-and-the-command-to-prostrate.json": "2d6f134bd68317751b85365ade7394d5",
         "content\/indonesia.json": "f8a408e0295fb736c644844fc12b988d",
@@ -125,14 +125,14 @@
         "content\/manuscript-transmission.json": "4bb55a9cbf84edb5a7cf3ee753adcbb3",
         "content\/maria-hertogh-natrah-case.json": "ea93cf492ded0fb390f3b81b1492875b",
         "content\/matthew-fulfilment-quotations-checked.json": "09dfffc589bff344ea828b9d5ee42bd1",
-        "content\/medina-jewish-tribes-and-qurayza.json": "8850cb1536d8d0dbc4bc240bb30e409c",
+        "content\/medina-jewish-tribes-and-qurayza.json": "ed275c8516dfe103dfdab7883535bb62",
         "content\/messenger-to-every-nation.json": "3baddb59b733cf234754277e82c766c8",
         "content\/monogenes-only-begotten.json": "df720ac1cc9012030d268e885b54ba75",
         "content\/moon-craters.json": "c39121c976bf53632b03e72ee2ac9a2a",
         "content\/morality-without-god.json": "72420480c75a9a292568702833f30e60",
         "content\/mosques-adapt-to-place.json": "a9f4d21d61fe69e686448929a0308180",
         "content\/muhammad-and-the-hebrew-prophets.json": "8b2c2b827b8e0dc2cccf2b545dec3fde",
-        "content\/muhammad-false-prophet-claim.json": "438e0f024410167e2f179abf92451813",
+        "content\/muhammad-false-prophet-claim.json": "b4cfbcd1a12c3feef87c05bf116972dd",
         "content\/muhammad-never-wrote-it-down.json": "537eaa3b435de641ba1e9832a2c72fcb",
         "content\/muslim-societies-backwardness-claim.json": "723aa63c3fb76de60a8d5a6f3b03b00d",
         "content\/muslims-by-the-numbers.json": "f9589a1305a717fea887835726a2a50f",
@@ -253,5 +253,5 @@
         "inc\/data\/seed.json": "2c8fadab32a5b630c03a1d5c318cdc8e",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "c2fd5b47b57345d5d56a3abf0d7b79f7"
+    "checksum": "6b9192cf5c9873e4587bec526a86d330"
 }
