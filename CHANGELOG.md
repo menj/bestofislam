@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.178.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Added
+- aisha-fatima-and-the-moral-model: "Aisha, Fatima and the moral model: 6 answers to the \"norms of his time\" charge", in Women and marriage. It answers the claim that the Prophet only followed the customs of his age, and the claim drawn from his refusal of Fatima to two suitors because "she is young". Twelve notes, each linked: al-Nawawi on Sahih Muslim 1422 (vol. 9, p. 206, the Arabic read in full), Quran 4:6, 4:19, 33:21, 33:28 to 29 and 81:8 to 9 (A. Yusuf Ali), Sunan al-Nasa'i 3221, Sahih al-Bukhari 4785, 5136, 5137 and 6130, and Jami' al-Tirmidhi 3883, each checked against the hadith text. Images: a Quran folio from Commons and two Pixabay photographs.
+
 ## [1.177.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.
