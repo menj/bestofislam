@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.195.0
+Stable tag: 1.196.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,7 +165,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 
 == Changelog ==
 
-= 1.195.0 =
+= 1.196.0 =
 * Socratic review, batch 7: twelve more articles drop every concession; the site-wide scan is complete.
 
 = 1.188.0 =
@@ -634,7 +634,7 @@ Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
 
-= 1.195.0 =
+= 1.196.0 =
 Replace the theme files. The twelve articles update where the owner has not edited them.
 
 = 1.188.0 =
@@ -968,22 +968,25 @@ Documentation only. Replace the theme files; nothing else to do.
 Two new switches on the Display tab, both on: Contents and Next step. Nothing else to do.
 
 = 1.98.0 =
-A new Theme Options screen with the same settings and the same saved values. If you set Settings, Reading to "Your latest posts", the front page now shows your posts.= 1.195.0 =
+A new Theme Options screen with the same settings and the same saved values. If you set Settings, Reading to "Your latest posts", the front page now shows your posts.= 1.196.0 =
 * Socratic pass, batch 8 (Jesus not God, crucifixion, same God, who is Allah, where is the Injil): concessions removed, entry titles chained (D79).
 
-= 1.195.0 =
+= 1.196.0 =
 * Socratic pass, batch 9 (miracles, al-Zutt, the corruption question, the Christian twin, Quran verses on the Torah and Gospel): concessions removed, entry titles chained.
 
-= 1.195.0 =
+= 1.196.0 =
 * Socratic pass, batch 10 (early charges of corruption, the word kitab, the Trinity in the Hebrew Bible, the Holy Spirit, Matthew's fulfilment quotations): hedges and concessions removed, titles chained.
 
-= 1.195.0 =
+= 1.196.0 =
 * Socratic pass, batch 11 (five pillars, before you convert, makr, the universe and a creator, suffering): titles chained.
 
-= 1.195.0 =
+= 1.196.0 =
 * Socratic pass, batch 12 (morality without God, instruments, seven libraries, Deuteronomy and the Paraclete): both-sides framing removed from the Paraclete article, titles chained.
 
-= 1.195.0 =
+= 1.196.0 =
 * Socratic pass, batch 13 (six articles on Jesus, manuscripts, shared prophets, the disputed verses and Haman): hedges removed, titles chained.
+
+= 1.196.0 =
+* All English Quran quotations in the articles now use A. Yusuf Ali (SSOT D70): about 480 quotations converted from Saheeh International and the authors' own wording, notes updated.
 
 

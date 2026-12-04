@@ -4,7 +4,7 @@ This file records the checks made on the notes of the site's articles, as `.clau
 
 ## How a note is checked
 
-- **Quran.** Verse and translation (Saheeh International) read on Quran.com.
+- **Quran.** Verse read on Quran.com; English translated by A. Yusuf Ali (Quran.com translation 22), read on Quran.com.
 - **Hadith.** The report is read in full, and its number is given in the standard numbering: Muḥammad Fuʾād ʿAbd al-Bāqī for Muslim, Ibn Mājah and the main Bukhari numbering. Where the English edition skips a report, the Arabic is read in the OpenITI text of the collection. Gradings for the Sunan are given with the grader's name.
 - **Tafsir, fiqh and biography.** The passage is read in the Arabic. Pages are taken from a text that keeps the printed pagination: al-Maktaba al-Shāmila books marked "paginated as the print", or OpenITI page markers. Each note names the edition.
 - **Bible.** English from the World English Bible. Hebrew from the Miqra according to the Masorah on Sefaria. Greek Old Testament from Rahlfs' *Septuaginta* (CCAT text). Greek New Testament from the SBL Greek New Testament. Manuscript evidence is cited from Metzger's *Textual Commentary* (2nd edition, 1994) by verse entry.
@@ -54,7 +54,7 @@ The 194 articles hold 3,133 notes: 785 cite the Quran, 732 hadith, 325 the Bible
 |---|---|---|
 | Hadith (674 citations) | Each number looked up in the standard numbering (Bukhari, Muslim by ʿAbd al-Bāqī, Abū Dāwūd, Tirmidhi, Nasāʾī, Ibn Mājah), and the narrator named in the note matched against the report | All found. Muslim 2922 and 2972, which are missing from the English edition, were read in the Arabic (OpenITI). Thirty-two narrator flags were false alarms from short names, and each was checked by eye. |
 | Quran references (3,549) | Every *surah:ayah* reference in body and notes checked against the verse count of its surah | No invalid references. |
-| Quran quotations (372) | Each quotation compared with Saheeh International, allowing for ellipses and the translator's brackets | Low scores were reviewed one by one. Most are faithful renderings of the Arabic in articles whose notes do not name a translation. Two quotations were corrected: 35:24 in same-god, which had added "a prophet", and 3:52 in will-every-non-muslim-go-to-hell. |
+| Quran quotations (372) | Each quotation compared with A. Yusuf Ali (Quran.com translation 22), allowing for ellipses | Low scores were reviewed one by one. Most are faithful renderings of the Arabic in articles whose notes do not name a translation. Two quotations were corrected: 35:24 in same-god, which had added "a prophet", and 3:52 in will-every-non-muslim-go-to-hell. |
 | Bible quotations (123 with a book reference) | Compared with the World English Bible (eBible.org text) | Articles whose notes name the ESV or the KJV match that version. Six articles quoted the ESV without saying so: holy-war-in-the-bible, ishmael-in-the-quran-and-genesis, genealogies-of-jesus, messenger-to-every-nation, gods-attributes-and-anthropomorphism and i-read-the-entire-quran-reply. Their notes now name it. |
 | Ibn Isḥāq, trans. Guillaume (32 notes) | Each page checked in the text of the 1955 translation | Two page references corrected: Mukhayriq is at pp. 240 and 384 (apes-and-pigs-and-the-jews); the emigrant lists are at pp. 146–147 and 528–529 (first-muslims-kept-the-faith). |
 | al-Ṭabarī report numbers | Checked against the Shākir numbering in the tafsir text for each verse | Found: 2:23 (491–495), 3:54 (7131–7132), 2:62 (1114). Corrected in 1.132.0: the 5:6 reports on "your feet" are 11447 onward in the Shākir numbering, vol. 10, pp. 52–64; the numbers 8959–8970 given before were not found there. |
@@ -89,7 +89,7 @@ The pages are print pages. Each verse was located by its heading in the tafsir, 
 ### New articles of 1.125.0
 
 The three articles answering the list of "rules" for converts were written to this standard: before-you-convert-to-islam, before-you-convert-women-and-marriage and before-you-convert-apostates-and-lgbt-friends.
-- **Hadith and Quran:** every hadith was read in the hadith-api edition in the standard numbering, and every Quran quotation was copied from Saheeh International.
+- **Hadith and Quran:** every hadith was read in the hadith-api edition in the standard numbering, and every Quran quotation was copied from Saheeh International (converted to A. Yusuf Ali in 1.196.0).
 - **Arabic sources, read in the text:**
   - al-Nawawī on tattoos: *al-Minhāj*, vol. 14, p. 106;
   - al-Nawawī on circumcision: *al-Majmūʿ*, vol. 1, pp. 300–304;
@@ -106,7 +106,7 @@ Checked by web search against the primary texts and catalogue pages:
 - Hurtado on the staurogram in P66 and P75, given as his argument; the Santa Sabina doors, dated about 430 to 435; the Coptic crux ansata from about 400, with the borrowing debate stated; the Rinnegan plaque, seventh or eighth century.
 - Augustine, *Retractations* 1.13.3: the reference and its sense are confirmed; the English wording is a common rendering, not checked against a printed translation.
 - Graves (1875) and Doane (1882) exist and carry the lists; the specific pagan cross claims (Agni, Siva, Horus, a Mithraic crucifix in Ireland) were searched for and no primary object or inscription was found, so the article reports them as untraceable and does not repeat them as fact.
-- The Bible verses (ESV) and Quran 4:157 (Saheeh International) are quoted from the standard texts.
+- The Bible verses (ESV) and Quran 4:157 (A. Yusuf Ali) are quoted from the standard texts.
 
 
 ### New article of 1.127.0

@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.195.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.196.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -796,7 +796,7 @@ WordPress publishes scheduled posts from its cron, which runs on page loads. A h
 
 ### D70. English Quran quotations use A. Yusuf Ali
 
-The owner asked on 2026-11-26 that "all Quranic translations in English" use A. Yusuf Ali. A new English quotation of the Quran is taken from his translation (Quran.com translation 22), word for word, and its note says "translated by A. Yusuf Ali"; a paraphrase is not a quotation and carries the verse number alone. From 1.136.0 every new article and every enrichment follows this. The quotations already in the articles, the Glossary and the pages, most of them from Saheeh International, are converted in a release of their own, which also rewrites the translation line in `docs/CITATIONS.md`. Bible quotations in new work are taken from the World English Bible, which is in the public domain and can be checked word for word.
+The owner asked on 2026-11-26 that "all Quranic translations in English" use A. Yusuf Ali. A new English quotation of the Quran is taken from his translation (Quran.com translation 22), word for word, and its note says "translated by A. Yusuf Ali"; a paraphrase is not a quotation and carries the verse number alone. From 1.136.0 every new article and every enrichment follows this. The quotations already in the articles, the Glossary and the pages, most of them from Saheeh International, were converted in 1.196.0, which also rewrote the translation lines in `docs/CITATIONS.md`: about 480 quotations across the articles, each matched to Quran.com translation 22. Bible quotations in new work are taken from the World English Bible, which is in the public domain and can be checked word for word.
 
 ### D69. The newest article leads the front page
 
