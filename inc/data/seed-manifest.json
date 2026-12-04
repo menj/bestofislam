@@ -53,7 +53,7 @@
         "content\/does-the-virgin-birth-make-jesus-divine.json": "58690779f2a2230080b55cc841136e40",
         "content\/dome-inscriptions.json": "7f0f1e9c238d09d35cb3bd959997c5ef",
         "content\/earliest-new-testament-lists.json": "e7501998c7f33cfab35e4f576fb2570a",
-        "content\/early-christians-charged-others-with-corrupting-scripture.json": "0c8a436742b9211b7ff1240e6d1a18a6",
+        "content\/early-christians-charged-others-with-corrupting-scripture.json": "e158a971e1d6756fc27ec9c20b20e960",
         "content\/early-christians-yahweh-evil-gnosticism-marcion.json": "c766ad199d761864719542a60c1743c2",
         "content\/end-of-the-world-prediction.json": "d3d21f301574a55d3b69879b2b493764",
         "content\/end-of-time.json": "ef9926169448e632a07632fc9c0dcb79",
@@ -124,7 +124,7 @@
         "content\/magic-jinn-and-satan-hadiths.json": "2ef589314f18af55c2d3646386d72f9c",
         "content\/manuscript-transmission.json": "4bb55a9cbf84edb5a7cf3ee753adcbb3",
         "content\/maria-hertogh-natrah-case.json": "ea93cf492ded0fb390f3b81b1492875b",
-        "content\/matthew-fulfilment-quotations-checked.json": "09dfffc589bff344ea828b9d5ee42bd1",
+        "content\/matthew-fulfilment-quotations-checked.json": "f919267adb0e623db92e597334ef15af",
         "content\/medina-jewish-tribes-and-qurayza.json": "ed275c8516dfe103dfdab7883535bb62",
         "content\/messenger-to-every-nation.json": "3baddb59b733cf234754277e82c766c8",
         "content\/monogenes-only-begotten.json": "df720ac1cc9012030d268e885b54ba75",
@@ -173,7 +173,7 @@
         "content\/quran-pronoun-shifts-iltifat.json": "0a6e37326b8c5824f95e49848c03a864",
         "content\/quran-science-claims-graded.json": "2a31943edd32a74e3998ab2a54ec2c48",
         "content\/quran-verses-on-torah-and-gospel.json": "89a2c2dc0f2ee5cb3e4d38c5de1230f6",
-        "content\/quran-word-kitab-meanings.json": "8cb93d6ce94a191146fc146f1bad39e4",
+        "content\/quran-word-kitab-meanings.json": "53406b7afc32dfc3cdebb912eb6af6c1",
         "content\/quranic-ethics.json": "b6e2402b5d8838c37749765ccf69d575",
         "content\/quranic-stories-and-history.json": "73e037e4b0e453038a43c33f22dc5d23",
         "content\/race-in-quran-and-hadith.json": "04eab37cbbdeaee3848b85342a5f46f1",
@@ -218,7 +218,7 @@
         "content\/terrorism-and-muslims-the-data.json": "496db8b48860733011af8a46f24168fb",
         "content\/three-divorces-and-the-one-night-marriage.json": "01950dfcafacefd3f56ca0afb657f7fb",
         "content\/torah-on-the-cushion-hadith.json": "fa9929505cf695ab8bca5105dec2970c",
-        "content\/trinity-in-the-hebrew-bible-tested.json": "ddf3ec60cb2759ba76a7857eb66ccda4",
+        "content\/trinity-in-the-hebrew-bible-tested.json": "13effddd4a1aeee64f1d3ea6d3d70592",
         "content\/uncreated-quran-and-the-logos.json": "ba9087b9e913f2ae4da99a527c2f85bc",
         "content\/universe-demands-creator.json": "402f11c0d189dbee8c1bdea89e9600d7",
         "content\/uthman-copies.json": "163c2f712d425686c4bf3d62589e1fbc",
@@ -253,5 +253,5 @@
         "inc\/data\/seed.json": "2c8fadab32a5b630c03a1d5c318cdc8e",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "96f39bd1148ab27e282443794eff052e"
+    "checksum": "785bbc53c8871369c4abdbb24071ead4"
 }
