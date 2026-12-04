@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.178.0
+
+Replace the theme files. `boi_create_listicles()` creates the new article on the next admin visit.
+
 ## Upgrading to 1.177.0
 
 Replace the theme files. The Glossary sync runs once (`BOI_GLOSSARY_VERSION` 31), and articles the owner has not edited take the new year forms (CE before 1500, BCE, AH).
@@ -620,7 +624,6 @@ These are plans, not promises. Each item rests on something on record: the code,
 
 ### Next
 
-- An answer to the charge that Aisha's marriage only followed the norms of its time, which a critic turns into "then Muhammad is no moral model", together with the report that the Prophet declined Abu Bakr and Umar for Fatima because "she is young" (Sunan al-Nasa'i 3221). No article covers either; the objection was raised on X on 2026-12-04.
 - Convert the desktop-first `max-width` blocks (`listicle.css` lines 155 to 1636, `footer.css`, `front.css`) to `min-width`, one block at a time, with 1024 and 1280 screenshots. Found in the 1.113.2 audit.
 - Lift desktop menu items, tags and card text to the sizes in the audit table. Found in the 1.113.2 audit.
 - Export, import and reset for Theme Options. The abrahamic theme has all three on its Tools tab; here a move to a new site means setting every tab again by hand.

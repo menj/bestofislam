@@ -2646,5 +2646,27 @@
     "caption": "The memorial fundraiser for Wood’s son Reid, as captured on 9 May 2024: $214,702 raised of a $20,000 goal. The child’s image and the donors’ names are blurred; the heading, figures, organiser and beneficiary are as published."
    }
   ]
+ },
+ "aisha-fatima-and-the-moral-model": {
+  "featured": {
+   "src": "commons",
+   "id": "File:Folio from a Koran (8th-9th century).jpg",
+   "alt": "A folio of an early Quran in brown Kufic script.",
+   "caption": "A folio of a Quran of the eighth or ninth century CE. The Quran sets the test of maturity in 4:6."
+  },
+  "inline": [
+   {
+    "src": "pixabay",
+    "id": "586569",
+    "alt": "An open Quran with gold-lettered Arabic script.",
+    "caption": "An open Quran. Verse 33:21 calls the Prophet \"a beautiful pattern (of conduct)\" for every believer."
+   },
+   {
+    "src": "pixabay",
+    "id": "2477164",
+    "alt": "A closed book with an Arabic title on a decorated cover.",
+    "caption": "A book in Arabic lettering. Aisha's own reports record the choice she made under 33:28 to 29."
+   }
+  ]
  }
 }

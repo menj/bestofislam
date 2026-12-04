@@ -8095,5 +8095,33 @@
     "source": "https://www.gofundme.com/f/enmkf-reid-wood"
    }
   ]
+ },
+ "aisha-fatima-and-the-moral-model": {
+  "featured": {
+   "file": "aisha-fatima-and-the-moral-model.avif",
+   "alt": "A folio of an early Quran in brown Kufic script.",
+   "caption": "A folio of a Quran of the eighth or ninth century CE. The Quran sets the test of maturity in 4:6.",
+   "artist": "Unknown in Abbasid dynasty",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Folio_from_a_Koran_(8th-9th_century).jpg"
+  },
+  "inline": [
+   {
+    "file": "aisha-fatima-and-the-moral-model-1.avif",
+    "alt": "An open Quran with gold-lettered Arabic script.",
+    "caption": "An open Quran. Verse 33:21 calls the Prophet \"a beautiful pattern (of conduct)\" for every believer.",
+    "artist": "fendt1",
+    "licence": "Pixabay licence",
+    "source": "https://pixabay.com/photos/quran-islam-alanya-a-book-holy-586569/"
+   },
+   {
+    "file": "aisha-fatima-and-the-moral-model-2.avif",
+    "alt": "A closed book with an Arabic title on a decorated cover.",
+    "caption": "A book in Arabic lettering. Aisha's own reports record the choice she made under 33:28 to 29.",
+    "artist": "kevinamrulloh",
+    "licence": "Pixabay licence",
+    "source": "https://pixabay.com/photos/book-islamic-arabic-religion-2477164/"
+   }
+  ]
  }
 }
