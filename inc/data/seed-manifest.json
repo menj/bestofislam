@@ -2,7 +2,7 @@
     "files": {
         "content\/a-father-says-this-is-islam.json": "8ebea1ccc98761938d4fa3bf80aa058a",
         "content\/a-god-who-hates.json": "e35958c232e764be6b1fd8b229f3a4f3",
-        "content\/abrogation-and-the-sword-verse.json": "c5f85f9576a2a32507e4db613332ad56",
+        "content\/abrogation-and-the-sword-verse.json": "c3f510b275d5a73da10f0b7e944e799e",
         "content\/adam-and-eve-in-genesis-and-the-quran.json": "23cc6790e168118bc170b946e19ae3ee",
         "content\/aisha-fatima-and-the-moral-model.json": "52b54c3942096f5fc2feaa3130a793f8",
         "content\/aisha-sheep-report-stoning-and-suckling-verses.json": "40cccb6a6f9c4e82f3a3538381f6e080",
@@ -98,7 +98,7 @@
         "content\/islam-and-evolution.json": "5d2354f91f5f4875a07ea1401e22d1d9",
         "content\/islam-arian-heresy-claim.json": "774ec80437793d3b3caa804388315b5c",
         "content\/islam-in-china.json": "8a2e0d2c63b979eccf30214a50a08765",
-        "content\/islam-religion-of-peace.json": "49f467dc6cd821cbb6000d2d327a6a72",
+        "content\/islam-religion-of-peace.json": "8ffdf4b15dc909bf88dba66d28c9f221",
         "content\/islamic-art-and-the-one-god.json": "ff6153fd74a8149155ef2da6e5cb77d3",
         "content\/islamic-dilemma.json": "7021d54dd0f71e14e1a91c7b6fac6f38",
         "content\/islamic-repentance-and-christian-atonement.json": "254e8b8e7b83c86bb623e2fd6f319a34",
@@ -157,7 +157,7 @@
         "content\/preservation-and-truth.json": "4896c4aa29bcf6475d51c18006054cac",
         "content\/principles-of-dawah-in-the-quran.json": "08a16ec09845ad398bc4eff6e96988f4",
         "content\/prophet-died-poisoning.json": "0701a0b3757a57b84f1bc58f5b696293",
-        "content\/prophets-marriages-zaynab-and-others.json": "0abae319bf43c84e56aa97ace611329f",
+        "content\/prophets-marriages-zaynab-and-others.json": "706b4fd04acf3ffe3accfbde208ed409",
         "content\/prophets-you-may-not-know.json": "79bc6b6b77f799a420217b19734ba2a3",
         "content\/qibla-change.json": "a638459be8553ae65945e435d5d0c654",
         "content\/questions-about-aisha.json": "0169ba7d0abdc5f5f229de5668f30480",
@@ -193,7 +193,7 @@
         "content\/sam-shamoun-on-two-podcasts.json": "32be758afe3eea66fffe85435f81259a",
         "content\/sam-shamoun-under-oath.json": "b566fef8b96100fbe7a513db0e4604b7",
         "content\/same-god.json": "e2e2d558f92c9f4e2eaf3010659fe925",
-        "content\/satanic-verses-report.json": "73dd2b3b4fca5de843e858c8d4af776a",
+        "content\/satanic-verses-report.json": "05c266d01b213cd21cc7c83205117dce",
         "content\/saul-of-tarsus-before-conversion.json": "23320f512199514cf9ed13052ed2b122",
         "content\/schacht-isnads-dating-hadith.json": "80ff439d1ca56eda1c762d093cbfb6b2",
         "content\/scholars-who-shaped-islamic-study.json": "5275c741ec87a1d2e1f23dc199b3bc5b",
@@ -253,5 +253,5 @@
         "inc\/data\/seed.json": "2c8fadab32a5b630c03a1d5c318cdc8e",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "d40b3824f8a9fd91ff1589eb465eddf1"
+    "checksum": "c2fd5b47b57345d5d56a3abf0d7b79f7"
 }
