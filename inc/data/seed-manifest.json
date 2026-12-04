@@ -38,7 +38,7 @@
         "content\/crucifixion-quran.json": "edd0c2fd4eaf91ee219e962600061217",
         "content\/crusades-facts.json": "95d0f9aed0278593cd60b75bf7521f05",
         "content\/david-wood-islam-beheaded.json": "9aab207d664ea9d9acf6f7443f0cc85c",
-        "content\/deuteronomy-prophecy-and-the-paraclete.json": "ebd870483fe5384bb20ad821b42cca7e",
+        "content\/deuteronomy-prophecy-and-the-paraclete.json": "91b27ed8d71b3d95ed86c5b966df1bf7",
         "content\/did-abraham-build-the-kaaba.json": "09dbc4647d5b148846de40ec74739b84",
         "content\/did-jesus-fast.json": "c6d1a707e0ec559893dfbf6656ad0294",
         "content\/did-jesus-pray-to-whom.json": "4eb219c108d97190290b1e668231fe7c",
@@ -253,5 +253,5 @@
         "inc\/data\/seed.json": "2c8fadab32a5b630c03a1d5c318cdc8e",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "c324ee52222500e8df20513538754d6d"
+    "checksum": "0944b60996a755fafbac132d7eee3400"
 }
