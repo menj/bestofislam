@@ -35,7 +35,7 @@
         "content\/comma-johanneum.json": "9bc098d531642bab8f40b20cfb1a9d7e",
         "content\/companions-who-started-with-nothing.json": "217cd60fee8d456b0ffbe425c735766d",
         "content\/covenant-of-the-prophets.json": "795a0d3c72c84f97e3112b529cac26f8",
-        "content\/crucifixion-quran.json": "c94a12604b1fa4337e5fbce1c25de304",
+        "content\/crucifixion-quran.json": "edd0c2fd4eaf91ee219e962600061217",
         "content\/crusades-facts.json": "95d0f9aed0278593cd60b75bf7521f05",
         "content\/david-wood-islam-beheaded.json": "9aab207d664ea9d9acf6f7443f0cc85c",
         "content\/deuteronomy-prophecy-and-the-paraclete.json": "ebd870483fe5384bb20ad821b42cca7e",
@@ -108,7 +108,7 @@
         "content\/jamnia-and-the-hebrew-canon.json": "6f7233cf765852f6b1106b087b19cb27",
         "content\/jeremiah-new-covenant-hebrews-and-the-quran.json": "1f76be1ebb1e223b745aa1f4923155cf",
         "content\/jesus-and-the-sabbath.json": "660e21d8531055827e84fb02b8c3c0c9",
-        "content\/jesus-not-god.json": "bdab91b101d0fc27e43170cca7a1a765",
+        "content\/jesus-not-god.json": "5e341963cdd68df95ba3752654b73333",
         "content\/jesus-prayed-at-night-and-before-dawn.json": "f539d6f79de1ade4a1048bb66a1aa3eb",
         "content\/jesus-prostrated-in-prayer.json": "66da78c424ccbb876a50eca5e924c1a9",
         "content\/jesus-sign-of-the-hour.json": "adb38823ec64802da713fd5bede65dec",
@@ -234,9 +234,9 @@
         "content\/what-the-talmud-says-about-jesus.json": "170812b46c577c056d2c1d1afac35f38",
         "content\/when-a-stranger-online-calls-islam-a-cult.json": "059b5545207c0d5342f99ddb43440d5e",
         "content\/where-did-jesus-say-he-is-god.json": "311360489af5d65c22932ddebe05fdea",
-        "content\/where-is-the-injil.json": "cef2cde99e4114c53dad6c06130a4ed7",
+        "content\/where-is-the-injil.json": "c737fd7f00d9fcb9a2317345bec02b20",
         "content\/who-changed-the-bible.json": "65b1f19c5c421bf09692e15a10542043",
-        "content\/who-is-allah.json": "f551a2716b76576308496ec802a7e3a3",
+        "content\/who-is-allah.json": "3b46887a380c1cc6e562a49189586c99",
         "content\/who-is-the-holy-spirit.json": "e1f7750d18819036e6d184ae475b9b75",
         "content\/who-saw-gabriel.json": "5862c34fd88a75d21e9ed0413df0b704",
         "content\/who-was-yahweh-archaeological-origins.json": "c65a9bbdade3ea943d76c5c44c6f3da2",
@@ -253,5 +253,5 @@
         "inc\/data\/seed.json": "2c8fadab32a5b630c03a1d5c318cdc8e",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "d7b9a992c963125ee261e63698069a28"
+    "checksum": "dbc7bd121b91cf7b15ea0a8a1c99c862"
 }
