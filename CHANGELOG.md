@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.188.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- No-concession review (SSOT D77), batch 6: dome-inscriptions, fighting-verses-in-context, i-read-the-entire-quran-reply, morality-without-god, apes-and-pigs-and-the-jews, muhammad-never-wrote-it-down, end-of-time, islamic-rites-before-islam, jews-behind-the-stone-hadith, kaaba-witnesses, ask-those-who-read-the-scripture, hanif-poets-and-musaylima and former-christian-ministers-who-embraced-islam. Wording such as "That is fair", "a critic can fairly cite", "All of that is fair... He is also right", "That is true as a description", "a critic may fairly call these texts severe", "a fair writer does not claim", "Part of that is true" and "an honest account starts by admitting" is rewritten in our frame. apes-and-pigs-and-the-jews also loses "realm" and "marks a", two words on the banned list. Neutral uses (a hadith graded "fair", a Christian or atheist argument weighed on our terms, a critic's claim cut down) are unchanged. This completes the articles the site-wide scan flagged with more than one possible concession, and the single flags that read as concessions.
+
 ## [1.187.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.
