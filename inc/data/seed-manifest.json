@@ -8,7 +8,7 @@
         "content\/aisha-sheep-report-stoning-and-suckling-verses.json": "40cccb6a6f9c4e82f3a3538381f6e080",
         "content\/al-zutt-allegation.json": "5c18e68760d9772652efa42eb730f6d7",
         "content\/apes-and-pigs-and-the-jews.json": "8f4b1a9ce7a7a535d5c3d81295b6fb06",
-        "content\/apostasy-in-islam.json": "b9eff15ee26379cf9635082d2de16eaa",
+        "content\/apostasy-in-islam.json": "6073cb569de4a77086a2a4648278c83f",
         "content\/arabic-words-science.json": "2af6ebcf3fb5104ccb33fd3373de31cc",
         "content\/are-children-born-sinful.json": "a046a77ad79708359fd5174ad165d8bd",
         "content\/ask-those-who-read-the-scripture.json": "62aae73684df45db4952fd7780d85458",
@@ -49,7 +49,7 @@
         "content\/do-muslims-worship-muhammad.json": "8f450dc388d7e5c828163aeed5d54f2f",
         "content\/does-god-require-blood-to-forgive.json": "4fc9d3b127efa460f934614085a2613d",
         "content\/does-islam-teach-the-bible-was-corrupted.json": "4eb8dcadf2f14a182f63740d6c066dfa",
-        "content\/does-the-quran-allow-wife-beating.json": "9ab0b4264f801099914f6d08c9bd2e66",
+        "content\/does-the-quran-allow-wife-beating.json": "ade314cfd2f7a3961155589517aa16de",
         "content\/does-the-virgin-birth-make-jesus-divine.json": "58690779f2a2230080b55cc841136e40",
         "content\/dome-inscriptions.json": "59e3ae6f036cec128f674021c0f8bc7f",
         "content\/earliest-new-testament-lists.json": "e7501998c7f33cfab35e4f576fb2570a",
@@ -82,7 +82,7 @@
         "content\/hijab-and-modesty.json": "6f9e77b72257e453bb3da62f886bcf47",
         "content\/holy-war-in-the-bible.json": "3222c093b8337b2f737575676959c81a",
         "content\/homosexuality-in-islam.json": "dd0cd74783d7d62ef55ceba69a518ff9",
-        "content\/honour-killing-and-islamic-law.json": "c6bd9220a4d992d8a442939673805ae7",
+        "content\/honour-killing-and-islamic-law.json": "5b9918b0718344c631d2266d6790dcd4",
         "content\/houris-and-paradise.json": "c2c21a30dbcad7e56bad909e7478a7ff",
         "content\/i-read-the-entire-quran-reply.json": "8bc210d8e6145a15a949bff82a87f908",
         "content\/iblis-and-the-command-to-prostrate.json": "2d6f134bd68317751b85365ade7394d5",
@@ -208,7 +208,7 @@
         "content\/sira-ibn-ishaq-hisham-tabari.json": "449e3ec5db6e874db2606c8c19bef76e",
         "content\/six-articles-of-faith.json": "4aa0485cdb7447d438fb8c2a3407e7c1",
         "content\/slander-against-mary.json": "63a1ca6fcaf39c682b0016d02f695605",
-        "content\/slavery-in-islam.json": "4abbe6eec6770d85dabd3c9b628ed457",
+        "content\/slavery-in-islam.json": "59b0a5743f5206488fcaaac53621476b",
         "content\/sons-of-god-in-the-bible.json": "93b3e07b32add34e414825010a8d6dff",
         "content\/sun-muddy-spring-and-fixed-earth.json": "4f1054851c885122da6f9a10a4a9d55e",
         "content\/synagogues-in-the-quran-and-islamic-history.json": "2c8ceabcb4a82ab1ab1feed384e61b08",
@@ -253,5 +253,5 @@
         "inc\/data\/seed.json": "2c8fadab32a5b630c03a1d5c318cdc8e",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "ec3e83d8d37be5cbedce876e13ab8d17"
+    "checksum": "3739f05efb15c901c75971f865c71e1b"
 }

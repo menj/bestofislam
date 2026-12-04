@@ -4,6 +4,18 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.181.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Socratic review (SSOT D79), batch 1 redone entry by entry. For each entry the question its answer leaves open was written down and answered from a checked source:
+  - honour-killing-and-islamic-law: the report that a father is not killed for his child spares him the sword and nothing else; Umar fined a father who killed his son a hundred camels, and "the killer does not inherit" (Sunan Ibn Majah 2645 and 2646, sahih per al-Albani).
+  - apostasy-in-islam: Abu Bakr's own reason for the wars after the Prophet's death, the withholding of zakat by force (Sahih al-Bukhari 1399 and 1400).
+  - slavery-in-islam: the double reward for the owner who educates, frees and marries his slave woman (Sahih al-Bukhari 97).
+  - does-the-quran-allow-wife-beating: the permission placed as the last step before the arbitration of 4:35.
+  - taqiyya-myths needed no addition: its entries already answer each other in turn.
+
 ## [1.180.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.
