@@ -4,6 +4,9 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.195.0]
+- Socratic pass batch 13: six articles.
+
 ## [1.194.0]
 - Socratic pass batch 12: four articles.
 
