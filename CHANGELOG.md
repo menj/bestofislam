@@ -4,6 +4,9 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.191.0]
+- Socratic pass batch 9: five articles, concessions removed, titles chained; Musnad page reference in al-zutt-allegation repaired.
+
 ## [1.190.0]
 - Socratic pass batch 8; D79 now also requires entry titles to chain.
 
