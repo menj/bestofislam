@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.188.0
+
+Replace the theme files. The thirteen reworked articles update where the owner has not edited them.
+
 ## Upgrading to 1.187.0
 
 Replace the theme files. The ten reworked articles update where the owner has not edited them.
