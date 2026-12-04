@@ -77,7 +77,7 @@
         "content\/gods-attributes-and-anthropomorphism.json": "3deac39d52b20ed1dbb76f2f960bcbd4",
         "content\/hafs-warsh-one-quran.json": "781f674540f3ca26af7fadb59a780bf6",
         "content\/hajj-rites-explained.json": "5aebdd95dadb92a8f9b4ffe780cee8df",
-        "content\/haman-anachronism.json": "f02499cddfaef6b088e3000c1c7c7938",
+        "content\/haman-anachronism.json": "5a56e454ccc13e96ded73e198941a9bb",
         "content\/hanif-poets-and-musaylima.json": "d54ae0c22ddf16612e6725b9ee0d4933",
         "content\/hijab-and-modesty.json": "76615ef300b30eba959d644919b0ffd8",
         "content\/holy-war-in-the-bible.json": "3222c093b8337b2f737575676959c81a",
@@ -122,7 +122,7 @@
         "content\/kings-and-chronicles-numbers.json": "9f9085860694af418912af31c78be59c",
         "content\/library-of-alexandria.json": "43b238911e2f129bb0419ad24e665c40",
         "content\/magic-jinn-and-satan-hadiths.json": "2ef589314f18af55c2d3646386d72f9c",
-        "content\/manuscript-transmission.json": "4bb55a9cbf84edb5a7cf3ee753adcbb3",
+        "content\/manuscript-transmission.json": "ceb4979751fd368e905a47378f08a57a",
         "content\/maria-hertogh-natrah-case.json": "ea93cf492ded0fb390f3b81b1492875b",
         "content\/matthew-fulfilment-quotations-checked.json": "f919267adb0e623db92e597334ef15af",
         "content\/medina-jewish-tribes-and-qurayza.json": "ed275c8516dfe103dfdab7883535bb62",
@@ -203,7 +203,7 @@
         "content\/septuagint.json": "980480ec0a9c51f4f94c1713aa91c758",
         "content\/seven-ahruf-cairo-edition-stoning-verse.json": "a92a498465cf15a32969c14f20698ac0",
         "content\/seven-libraries.json": "20cf2ea3c41ba17e826ddd48c168b958",
-        "content\/shared-prophets.json": "fd9b4a470f190a0bd71c9ce922dd5a7f",
+        "content\/shared-prophets.json": "6150e7c2cef1e4f464e50914301eb2b7",
         "content\/sharia-and-hudud.json": "e19b5deaa430a900f523a4d08130392c",
         "content\/sira-ibn-ishaq-hisham-tabari.json": "1f64a421b834c183b5d54a4630b5da19",
         "content\/six-articles-of-faith.json": "4aa0485cdb7447d438fb8c2a3407e7c1",
@@ -222,7 +222,7 @@
         "content\/uncreated-quran-and-the-logos.json": "ba9087b9e913f2ae4da99a527c2f85bc",
         "content\/universe-demands-creator.json": "402f11c0d189dbee8c1bdea89e9600d7",
         "content\/uthman-copies.json": "163c2f712d425686c4bf3d62589e1fbc",
-        "content\/verses-read-differently.json": "fec0b216706eee7aec3c3dbdfa29c323",
+        "content\/verses-read-differently.json": "acf8874ee9a86d4ef923f633b52f3078",
         "content\/war-and-killing-in-islam.json": "3c16cad5644bc51deb904bf206ef1dce",
         "content\/was-jesus-born-on-christmas-day.json": "85fba1c14f1ad22456703d82b577152a",
         "content\/was-muhammad-a-narcissist.json": "a22b300cf79c64692c6fb3f4b134d309",
@@ -253,5 +253,5 @@
         "inc\/data\/seed.json": "2c8fadab32a5b630c03a1d5c318cdc8e",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "0944b60996a755fafbac132d7eee3400"
+    "checksum": "e4716c43f0a76a98eb742e7910e423e0"
 }
