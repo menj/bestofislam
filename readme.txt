@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.176.0
+Stable tag: 1.177.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,7 +165,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 
 == Changelog ==
 
-= 1.176.0 =
+= 1.177.0 =
 * Years before 1500 now carry CE, years before the common era BCE, and every Hijri year AH, in articles, abstracts, excerpts, the Glossary and the questions. Modern years take no marker.
 
 = 1.175.0 =
@@ -598,7 +598,7 @@ Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
 
-= 1.176.0 =
+= 1.177.0 =
 Replace the theme files. Articles and the Glossary update where the owner has not edited them.
 
 = 1.175.0 =
