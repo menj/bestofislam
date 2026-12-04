@@ -4,6 +4,18 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.182.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Socratic review (SSOT D79), batch 1 completed:
+  - war-and-killing-in-islam: the verse most quoted against it, 9:5, answered by 9:6 (asylum and safe conduct, A. Yusuf Ali), with a link to the article on the fighting verses.
+  - questions-about-aisha: the Prophet named Aisha as the most beloved of people to him (Sahih al-Bukhari 3662).
+  - who-wrote-the-quran: the standard copies fixed one consonantal text, and the recognised readings recite it, with a link to the article on Hafs and Warsh.
+  - jizya and child-marriage-in-islam needed nothing further after 1.180.0: their entries now answer each other in turn.
+- Batch 1 (ten articles) is complete; about 240 articles remain, in batches of five.
+
 ## [1.181.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.

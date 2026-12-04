@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.182.0
+
+Replace the theme files. The three reviewed articles update where the owner has not edited them.
+
 ## Upgrading to 1.181.0
 
 Replace the theme files. The four reviewed articles update where the owner has not edited them.
@@ -636,7 +640,7 @@ These are plans, not promises. Each item rests on something on record: the code,
 
 ### Next
 
-- Bring the existing listicles into line with D79, the implicit Socratic method, and D77, no concession: each entry answers the question its answer raises before the reader asks it. Owner's rule of 2026-12-04. Batch 1 (ten articles on the most-attacked topics) shipped in 1.180.0; about 240 remain, in batches of ten.
+- Bring the existing listicles into line with D79, the implicit Socratic method, and D77, no concession: each entry answers the question its answer raises before the reader asks it. Owner's rule of 2026-12-04. Batch 1 (ten articles on the most-attacked topics) shipped in 1.180.0 and was redone entry by entry in 1.181.0 and 1.182.0; about 240 remain, in batches of five.
 - Convert the desktop-first `max-width` blocks (`listicle.css` lines 155 to 1636, `footer.css`, `front.css`) to `min-width`, one block at a time, with 1024 and 1280 screenshots. Found in the 1.113.2 audit.
 - Lift desktop menu items, tags and card text to the sizes in the audit table. Found in the 1.113.2 audit.
 - Export, import and reset for Theme Options. The abrahamic theme has all three on its Tools tab; here a move to a new site means setting every tab again by hand.

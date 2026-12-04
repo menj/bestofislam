@@ -160,7 +160,7 @@
         "content\/prophets-marriages-zaynab-and-others.json": "0abae319bf43c84e56aa97ace611329f",
         "content\/prophets-you-may-not-know.json": "79bc6b6b77f799a420217b19734ba2a3",
         "content\/qibla-change.json": "a638459be8553ae65945e435d5d0c654",
-        "content\/questions-about-aisha.json": "16a03c076064bf1975439254961f59ec",
+        "content\/questions-about-aisha.json": "0169ba7d0abdc5f5f229de5668f30480",
         "content\/quran-anachronism-claims.json": "2d231b9fba8f3ba88fd8952d6be7487b",
         "content\/quran-challenge-met-claim.json": "6b6f7a104fa3f00ab536c4a7b5bcd3d6",
         "content\/quran-contradictions-claims.json": "52fe6d661b59422e0b39916502771c27",
@@ -223,7 +223,7 @@
         "content\/universe-demands-creator.json": "824375a99310167e63827c38085f58b2",
         "content\/uthman-copies.json": "8d1c39c87f1634adbb3cb46d390e5204",
         "content\/verses-read-differently.json": "fec0b216706eee7aec3c3dbdfa29c323",
-        "content\/war-and-killing-in-islam.json": "cfbce23be99b3aaf2a67d15224ca1abe",
+        "content\/war-and-killing-in-islam.json": "3c16cad5644bc51deb904bf206ef1dce",
         "content\/was-jesus-born-on-christmas-day.json": "85fba1c14f1ad22456703d82b577152a",
         "content\/was-muhammad-a-narcissist.json": "a22b300cf79c64692c6fb3f4b134d309",
         "content\/was-muhammad-illiterate-ummi.json": "e4d8caa688ca6b720617c5ace11c0c75",
@@ -240,7 +240,7 @@
         "content\/who-is-the-holy-spirit.json": "e1f7750d18819036e6d184ae475b9b75",
         "content\/who-saw-gabriel.json": "0bb05ea0c7103ae9ac71735aa5011951",
         "content\/who-was-yahweh-archaeological-origins.json": "c65a9bbdade3ea943d76c5c44c6f3da2",
-        "content\/who-wrote-the-quran.json": "059c03c9db9614460bb3b0a133ce6a99",
+        "content\/who-wrote-the-quran.json": "7ac149dc6bac7427b2ecc65da7f8e19b",
         "content\/why-does-god-allow-suffering.json": "a1f3ebf6e24d1feb5eca655f35db8f18",
         "content\/why-five-prayers.json": "45667f218f0f558f7d38c67481d05d3e",
         "content\/why-no-interest.json": "72764ffc568c74cfcad2adc95dd3a8f2",
@@ -253,5 +253,5 @@
         "inc\/data\/seed.json": "2c8fadab32a5b630c03a1d5c318cdc8e",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "3739f05efb15c901c75971f865c71e1b"
+    "checksum": "572a8ba1c2e37daf8667671601a0ce94"
 }
