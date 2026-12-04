@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.198.0
+
+Content only. Re-run `php bin/seed-manifest.php`.
+
 ## Upgrading to 1.197.0
 
 Content only. Re-run `php bin/seed-manifest.php`. One new article (251 in all) and three updated articles.
