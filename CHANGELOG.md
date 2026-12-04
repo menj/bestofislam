@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.180.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Socratic review pass, batch 1 of about 25 (SSOT D79 and D77): does-the-quran-allow-wife-beating, honour-killing-and-islamic-law, taqiyya-myths, apostasy-in-islam, slavery-in-islam, jizya, war-and-killing-in-islam, child-marriage-in-islam, questions-about-aisha and who-wrote-the-quran. Each conceding line is rewritten as an answer in our frame, and each entry now answers the question it leaves before the reader asks it. Among the changes: the apostasy article states the classical law without "the honest place to begin" or "Muslims should face that plainly"; the slavery article answers the Zanj revolt from the Prophet's own command instead of conceding that slavery "was not mild"; the child-marriage and Aisha articles drop the "society with different norms" defence and link to the new article on the moral model; the authorship article lets the challenge of 2:23 stand; the jizya article retitles two entries that were framed on the critic's side. No new claim was added without a source already cited in the article.
+
 ## [1.179.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.
