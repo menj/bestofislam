@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.189.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- No-concession review (SSOT D77), batch 7, the last of the site-wide scan: quran-iblis-fallen-angels-borrowing, revisionist-case-weighed, ridda-wars-abu-bakr-fadak, what-the-pagans-of-mecca-said-about-allah, quran-preservation-reddit, raids-badr-and-the-conquest-of-mecca, why-does-god-allow-suffering, women-in-the-prophets-life, talmud-midrash-apocrypha-borrowing, safiyya-and-the-women-captured-in-war, sira-ibn-ishaq-hisham-tabari and prophets-you-may-not-know. Wording such as "Much of this is fair", "That is true", "That is a fair description", "that point is fair", "a critic can fairly call contested", "It is also fair to say what the objection has shown", "That is true as far as it goes", "The critics have a fair starting point", "Both can be argued from the sources" and "a fair position to hold" is rewritten in our frame. All 248 flags of the scan over the 129 unreviewed articles have now been judged: the concessions rewritten, the neutral uses (hadith grades, quotations, Christian or atheist arguments weighed on our terms, a critic's claim cut down) kept.
+
 ## [1.188.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.
