@@ -4,6 +4,18 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.184.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Socratic and no-concession review (SSOT D79 and D77), batch 2:
+  - prophets-marriages-zaynab-and-others: "a critic can fairly say", "no honest reply denies it" and "the sources agree that it was" are replaced; the captive's case now states the owner's obligations (the waiting period, the freed mother, the command to marry and free).
+  - satanic-verses-report: the sura's own argument now convicts the story outright, and the entry "The scholarly disagreement is real" becomes "Watt and Shahab Ahmed do not rescue the story".
+  - abrogation-and-the-sword-verse: "Part of this is real" and "That is true, and Muslims should know it" are rewritten in our frame.
+  - islam-religion-of-peace: the concession "They are right about that, philologically" is gone, and a new paragraph answers the conquests: conversion followed slowly, long after them (Richard W. Bulliet, Conversion to Islam in the Medieval Period, Harvard University Press, 1979).
+  - islamic-dilemma already argues on its own ground and needed no change.
+
 ## [1.183.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.
