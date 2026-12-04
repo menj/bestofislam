@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.186.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- No-concession review (SSOT D77), batch 4: black-stone-and-kissing, covenant-of-the-prophets, crucifixion-quran, end-of-the-world-prediction, fate-and-free-will, haman-anachronism, homosexuality-in-islam, kaab-ibn-al-ashraf-and-the-poets and relationship-with-god. Wording such as "They are right", "and that is fair", "on this point it is right", "a critic can fairly point to", "the difficulty is real, and honest Muslim writers say so", "the question remains open", "a Christian may fairly say" and "it also cannot prove the opposite" is rewritten as an answer in our frame. Quotations, and passages where a critic concedes our point, are unchanged. is-allah-a-deceiver-makr was checked and needed no change: its "fair" turns the critic's own standard back on him.
+
 ## [1.185.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.
