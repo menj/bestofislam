@@ -4,6 +4,9 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.200.0]
+- D70 completed: about 325 Quran quotations in inc/glossary-data, the seeded pages (inc/data/seed.json) and inc/images-data.json converted from Saheeh International and authors' own wording to A. Yusuf Ali. SSOT D70 text corrected: the Glossary had not been converted in 1.196.0.
+
 ## [1.199.0]
 - D70: 65 leftover Saheeh International fragments in 37 articles replaced with Yusuf Ali wording (4:164 and 9:43 citations corrected).
 - D79: conceding or bare entry titles rewritten (fighting-verses-in-context, adam-and-eve, black-stone, quran-preservation-reddit, no-compulsion-in-religion, seal-of-the-prophets and others); body concessions in no-compulsion and quran-preservation-reddit removed.
