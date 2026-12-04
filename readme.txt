@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.188.0
+Stable tag: 1.189.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -164,6 +164,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.189.0 =
+* Socratic review, batch 7: twelve more articles drop every concession; the site-wide scan is complete.
 
 = 1.188.0 =
 * Socratic review, batch 6: thirteen more articles drop every concession.
@@ -630,6 +633,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.189.0 =
+Replace the theme files. The twelve articles update where the owner has not edited them.
 
 = 1.188.0 =
 Replace the theme files. The thirteen articles update where the owner has not edited them.
