@@ -4,6 +4,17 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.185.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Socratic and no-concession review (SSOT D79 and D77), batch 3:
+  - medina-jewish-tribes-and-qurayza: "Many readers will agree" that the sentence was severe, "the honest position is a narrow one", "a Muslim reader gains little" and "something harder to defend" are replaced. The verdict is set out as the law of treason in war pronounced by the tribe's own allies' arbitrator; the figures rest on the single line Arafat argued cannot be sustained; the captives fall under 47:4.
+  - muhammad-false-prophet-claim: "the honest difficulty for the believer", "that is a fair judgment" and "none of this proves the Quran is revelation" are gone; the missing astronomical record is answered directly.
+  - hijab-and-modesty and houris-and-paradise: two smaller concessions removed.
+  - prophet-died-poisoning already argues on its own ground and needed no change.
+
 ## [1.184.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.
