@@ -56,6 +56,7 @@ is stated as established that the sources do not establish. The article
   the marks stay. Neutral terms and quotations are left alone.
 - **Islamic framing.** A verse, hadith or classical principle frames the opening,
   the points of judgement and the close.
+- **Implicit Socratic method (owner's rule, 2026-12-04).** Every listicle follows an implicit form of Socratic questioning without asking the questions aloud. Each entry anticipates the question its own answer raises in the reader's mind and answers it before it is asked, in the next sentence or the next entry, so that no lingering question is left at the end. No rhetorical questions are put to the reader to do this.
 - **Evidence stack, then verdict.** Sources accumulate through the body; the
   verdict comes at the end, under "The bottom line", and is no stronger than the
   stack beneath it.

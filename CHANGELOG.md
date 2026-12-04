@@ -4,6 +4,14 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.179.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- aisha-fatima-and-the-moral-model grows from six answers to nine, with 22 notes. It now answers the "presentism" defence, which concedes the critic's premise; separates the marriage contract from its consummation (al-Nawawi on Muslim 1422); explains why Aisha's case fits the Fatima report (Bukhari 5133); gives the ages of Rebekah (Rashi on Genesis 25:20, following Seder Olam) and Mary (the Protevangelium of James) as sources outside the Bible; records child marriage in Christian Europe (856, 1170 and 1396 CE) and the 4,241 married women under 15 in the United States census of 1930 (Time); notes the silence of the Prophet's contemporaries (21:5, 52:29 to 30, 16:103) and Sir William Muir's 19th-century chapter on the marriage; and cites Pew's 2015 projection of near parity in 2050.
+- New owner rule (SSOT D79, `.claude/VOICE.md` section 2): every listicle follows an implicit Socratic method, answering the reader's next question before it is asked, without rhetorical questions.
+
 ## [1.178.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.
