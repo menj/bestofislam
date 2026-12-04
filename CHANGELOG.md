@@ -4,6 +4,10 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.199.0]
+- D70: 65 leftover Saheeh International fragments in 37 articles replaced with Yusuf Ali wording (4:164 and 9:43 citations corrected).
+- D79: conceding or bare entry titles rewritten (fighting-verses-in-context, adam-and-eve, black-stone, quran-preservation-reddit, no-compulsion-in-religion, seal-of-the-prophets and others); body concessions in no-compulsion and quran-preservation-reddit removed.
+
 ## [1.198.0]
 - Socratic and no-concession review, final sweep: the remaining 204 articles scanned; concessions removed in 39 of them (among them relationship-with-god, jizya, fate-and-free-will, preservation-and-truth, can-god-die, quran-on-christians, torah-on-the-cushion-hadith); titles rewritten where they conceded.
 
