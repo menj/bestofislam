@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.190.0
+
+Content only. Re-run `php bin/seed-manifest.php`. D79 now covers entry titles.
+
 ## Upgrading to 1.189.0
 
 Replace the theme files. The twelve reworked articles update where the owner has not edited them.

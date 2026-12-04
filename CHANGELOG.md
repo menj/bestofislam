@@ -4,6 +4,9 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.190.0]
+- Socratic pass batch 8; D79 now also requires entry titles to chain.
+
 ## [1.189.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.
