@@ -4,7 +4,7 @@
         "content\/a-god-who-hates.json": "e35958c232e764be6b1fd8b229f3a4f3",
         "content\/abrogation-and-the-sword-verse.json": "c5f85f9576a2a32507e4db613332ad56",
         "content\/adam-and-eve-in-genesis-and-the-quran.json": "23cc6790e168118bc170b946e19ae3ee",
-        "content\/aisha-fatima-and-the-moral-model.json": "c35a64977c7895409fe10a845692d89b",
+        "content\/aisha-fatima-and-the-moral-model.json": "52b54c3942096f5fc2feaa3130a793f8",
         "content\/aisha-sheep-report-stoning-and-suckling-verses.json": "40cccb6a6f9c4e82f3a3538381f6e080",
         "content\/al-zutt-allegation.json": "5c18e68760d9772652efa42eb730f6d7",
         "content\/apes-and-pigs-and-the-jews.json": "8f4b1a9ce7a7a535d5c3d81295b6fb06",
@@ -253,5 +253,5 @@
         "inc\/data\/seed.json": "2c8fadab32a5b630c03a1d5c318cdc8e",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "6d72c35a0d17fdab4cec44e4601ab65e"
+    "checksum": "039e9d3faca5a4aaa4741ebbf6ee8c06"
 }
