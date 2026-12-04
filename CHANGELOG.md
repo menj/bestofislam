@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.183.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- apostasy-in-islam: the case of Abd Allah ibn Abi Sarh is given whole, on the owner's instruction to cite it with care. He had written the revelation and gone over to Quraysh (Sunan Abi Dawud 4358, hasan in its chain per al-Albani), was named for death at the conquest of Mecca, and was pardoned when Uthman brought him; the Prophet's hesitation and his words "It is not proper for a Prophet to have a treacherous eye" are quoted from Sunan Abi Dawud 2683 (sahih per al-Albani). The note now links both reports with their grades.
+
 ## [1.182.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.
