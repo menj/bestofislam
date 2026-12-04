@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.178.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.179.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -909,6 +909,16 @@ marker, since no AH year reaches them. Every Hijri year carries AH (2 AH,
 310 AH), and a dual date reads 310 AH/923 CE. Quotations, titles of works and
 legal citations keep their own wording. `.claude/VOICE.md` section 4 carries
 the rule.
+
+### D79. Listicles answer the next question before it is asked
+
+The owner set this on 2026-12-04: every listicle on the site follows an
+implicit form of Socratic questioning without raising the questions
+explicitly. Each entry anticipates the question its answer leaves in the
+reader's mind, and the next sentence or the next entry answers it, so no
+lingering question is left at the close. `.claude/VOICE.md` section 2 carries
+the rule. It applies to new articles at once; the existing articles are
+brought into line in a review pass.
 
 ### D64. Articles speak in the editorial voice, and every citation is checked
 
