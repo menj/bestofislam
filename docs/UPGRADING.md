@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.192.0
+
+Content only. Re-run `php bin/seed-manifest.php`.
+
 ## Upgrading to 1.191.0
 
 Content only. Re-run `php bin/seed-manifest.php`.
@@ -676,7 +680,7 @@ These are plans, not promises. Each item rests on something on record: the code,
 
 ### Next
 
-- Bring the existing listicles into line with D79, the implicit Socratic method, and D77, no concession: each entry answers the question its answer raises before the reader asks it. Owner's rule of 2026-12-04. Batch 1 (ten articles on the most-attacked topics) shipped in 1.180.0 and was redone entry by entry in 1.181.0 and 1.182.0; batch 2 (marriages, the Satanic verses, abrogation, the religion of peace, the Islamic dilemma) shipped in 1.184.0; batch 3 (Qurayza, the false-prophet claim, hijab, the houris, the poisoning) shipped in 1.185.0; batch 4 (nine articles from the site-wide concession scan) shipped in 1.186.0; the scan found 248 possible concessions in 129 unreviewed articles, worked through in order of count. Batch 8 (Jesus not God, the crucifixion, same God, who is Allah, the Injil) shipped in 1.190.0 and batch 9 (miracles, al-Zutt, the corruption question, the Christian twin, the Torah and Gospel verses) in 1.191.0.
+- Bring the existing listicles into line with D79, the implicit Socratic method, and D77, no concession: each entry answers the question its answer raises before the reader asks it. Owner's rule of 2026-12-04. Batch 1 (ten articles on the most-attacked topics) shipped in 1.180.0 and was redone entry by entry in 1.181.0 and 1.182.0; batch 2 (marriages, the Satanic verses, abrogation, the religion of peace, the Islamic dilemma) shipped in 1.184.0; batch 3 (Qurayza, the false-prophet claim, hijab, the houris, the poisoning) shipped in 1.185.0; batch 4 (nine articles from the site-wide concession scan) shipped in 1.186.0; the scan found 248 possible concessions in 129 unreviewed articles, worked through in order of count. Batch 8 (Jesus not God, the crucifixion, same God, who is Allah, the Injil) shipped in 1.190.0 and batch 9 (miracles, al-Zutt, the corruption question, the Christian twin, the Torah and Gospel verses) in 1.191.0; batch 10 (early charges of corruption, kitab, the Trinity in the Hebrew Bible, the Holy Spirit, Matthew's quotations) in 1.192.0.
 - Convert the desktop-first `max-width` blocks (`listicle.css` lines 155 to 1636, `footer.css`, `front.css`) to `min-width`, one block at a time, with 1024 and 1280 screenshots. Found in the 1.113.2 audit.
 - Lift desktop menu items, tags and card text to the sizes in the audit table. Found in the 1.113.2 audit.
 - Export, import and reset for Theme Options. The abrahamic theme has all three on its Tools tab; here a move to a new site means setting every tab again by hand.
