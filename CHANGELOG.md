@@ -4,6 +4,9 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.198.0]
+- Socratic and no-concession review, final sweep: the remaining 204 articles scanned; concessions removed in 39 of them (among them relationship-with-god, jizya, fate-and-free-will, preservation-and-truth, can-god-die, quran-on-christians, torah-on-the-cushion-hadith); titles rewritten where they conceded.
+
 ## [1.197.0]
 - New listicle: charlie-kirk-six-charges-against-islam (six chained entries, 13 notes).
 - blasphemy-and-insults-to-the-prophet: Quran 33:57 quoted in Yusuf Ali's wording.

@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.197.0
+Stable tag: 1.198.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -164,6 +164,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.198.0 =
+* Socratic review completed across the remaining 204 articles: concessions to critics removed, three entry titles rewritten.
 
 = 1.197.0 =
 * New listicle answering Charlie Kirk's six charges against Islam; Quran 33:57 quoted in the blasphemy article; Sahih Muslim 597 added to the five prayers and relationship with God articles.
@@ -657,6 +660,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.198.0 =
+Replace the theme files. The revised articles update where the owner has not edited them.
 
 = 1.197.0 =
 Replace the theme files. The new article and three updated articles arrive on the next seed.
