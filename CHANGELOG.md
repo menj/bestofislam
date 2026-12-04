@@ -4,6 +4,11 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.197.0]
+- New listicle: charlie-kirk-six-charges-against-islam (six chained entries, 13 notes).
+- blasphemy-and-insults-to-the-prophet: Quran 33:57 quoted in Yusuf Ali's wording.
+- why-five-prayers and relationship-with-god: Sahih Muslim 597a on the tasbih after prayer.
+
 ## [1.196.0]
 - D70 conversion: every English Quran quotation in the articles now follows A. Yusuf Ali (Quran.com translation 22); citation notes and docs/CITATIONS.md updated.
 

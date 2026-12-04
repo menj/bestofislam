@@ -2668,5 +2668,27 @@
     "caption": "A book in Arabic lettering. Aisha's own reports record the choice she made under 33:28 to 29."
    }
   ]
+ },
+ "charlie-kirk-six-charges-against-islam": {
+  "featured": {
+   "src": "pixabay",
+   "id": "2375119",
+   "alt": "A row of houses on a suburban street.",
+   "caption": "A residential street. Neighbourhoods built around one faith are an old American pattern."
+  },
+  "inline": [
+   {
+    "src": "pixabay",
+    "id": "1283468",
+    "alt": "An open Quran in black and white.",
+    "caption": "An open Quran. Verse 6:108 forbids believers to revile what others worship."
+   },
+   {
+    "src": "pixabay",
+    "id": "615415",
+    "alt": "A white mosque in Abu Dhabi under a clear sky.",
+    "caption": "A mosque in Abu Dhabi. Most of the world's Muslims live in lands Islam reached without armies."
+   }
+  ]
  }
 }

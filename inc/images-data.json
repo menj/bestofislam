@@ -8123,5 +8123,33 @@
     "source": "https://pixabay.com/photos/book-islamic-arabic-religion-2477164/"
    }
   ]
+ },
+ "charlie-kirk-six-charges-against-islam": {
+  "featured": {
+   "file": "charlie-kirk-six-charges-against-islam.avif",
+   "alt": "A row of houses on a suburban street.",
+   "caption": "A residential street. Neighbourhoods built around one faith are an old American pattern.",
+   "artist": "padrinan",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/house-home-urban-street-city-2375119/"
+  },
+  "inline": [
+   {
+    "file": "charlie-kirk-six-charges-against-islam-1.avif",
+    "alt": "An open Quran in black and white.",
+    "caption": "An open Quran. Verse 6:108 forbids believers to revile what others worship.",
+    "artist": "Pexels",
+    "licence": "Pixabay licence",
+    "source": "https://pixabay.com/photos/book-quran-open-pages-open-book-1283468/"
+   },
+   {
+    "file": "charlie-kirk-six-charges-against-islam-2.avif",
+    "alt": "A white mosque in Abu Dhabi under a clear sky.",
+    "caption": "A mosque in Abu Dhabi. Most of the world's Muslims live in lands Islam reached without armies.",
+    "artist": "jpeter2",
+    "licence": "Pixabay licence",
+    "source": "https://pixabay.com/photos/mosque-abu-dhabi-to-travel-white-615415/"
+   }
+  ]
  }
 }
