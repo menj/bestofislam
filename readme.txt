@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.198.0
+Stable tag: 1.199.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -164,6 +164,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.199.0 =
+* About 65 remaining Quran quotations moved to A. Yusuf Ali; entry titles rewritten where they conceded or answered nothing (45 articles revised in all).
 
 = 1.198.0 =
 * Socratic review completed across the remaining 204 articles: concessions to critics removed, three entry titles rewritten.
@@ -660,6 +663,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.199.0 =
+Replace the theme files. The revised articles update where the owner has not edited them.
 
 = 1.198.0 =
 Replace the theme files. The revised articles update where the owner has not edited them.
