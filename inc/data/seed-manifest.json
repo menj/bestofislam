@@ -14,7 +14,7 @@
         "content\/ask-those-who-read-the-scripture.json": "cda07f2cba71402d4a0990f73af5bfd6",
         "content\/authority-of-the-sunnah-quran-alone.json": "eee7cf3620d9000b172c80d79222cccb",
         "content\/before-you-convert-apostates-and-lgbt-friends.json": "b34d94b7f78b041f7dad361dd2ffd20b",
-        "content\/before-you-convert-to-islam.json": "3ceb826b04af5d5215cc86b1cbe2a731",
+        "content\/before-you-convert-to-islam.json": "c1dc0fbb231d62be66092da226e79b0c",
         "content\/before-you-convert-women-and-marriage.json": "5a4e2708db5de33606085732d684670c",
         "content\/before-your-first-friday-prayer.json": "58e62ed2816343074f2da02c019287c5",
         "content\/bible-alteration-claim-before-islam.json": "a55a5b15de3db330f34789abe9e0e064",
@@ -89,7 +89,7 @@
         "content\/indonesia.json": "f8a408e0295fb736c644844fc12b988d",
         "content\/indonesian-conversion-stories.json": "1f82a382b5aa590986c9c782ef15e970",
         "content\/instruments-islamic-world.json": "7040e17ddb91d6cda7fa95ad15d2dade",
-        "content\/is-allah-a-deceiver-makr.json": "39677da17615bcd57a4319d9c6eee797",
+        "content\/is-allah-a-deceiver-makr.json": "069aba902211654035a03716ca9cf95b",
         "content\/is-allah-baal-or-hubal.json": "ff9d1cbfa6c70917a52ec6d5a5234728",
         "content\/is-the-cross-a-pagan-symbol.json": "0e9c2d5ffbf8495933f9b99191e96895",
         "content\/is-yahweh-satan.json": "27be738586d95fc9708893615014abc5",
@@ -253,5 +253,5 @@
         "inc\/data\/seed.json": "2c8fadab32a5b630c03a1d5c318cdc8e",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "785bbc53c8871369c4abdbb24071ead4"
+    "checksum": "c324ee52222500e8df20513538754d6d"
 }
