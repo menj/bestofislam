@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.187.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- No-concession review (SSOT D77), batch 5: magic-jinn-and-satan-hadiths, nine-questions-from-the-floor-islamic-dilemma-debate, uthman-copies, who-saw-gabriel, ezra-and-mary, muslim-societies-backwardness-claim, three-divorces-and-the-one-night-marriage, islamophobia-facts, universe-demands-creator and what-former-muslims-testimonies-show. Among the changes: ezra-and-mary no longer calls the Ezra verse "a real difficulty" or says a Muslim "hands the critic an easy win"; it rests the verse on the Quran's witness to the Jews of Medina in their own lifetime. uthman-copies drops "That is right"; who-saw-gabriel drops "That is true" and "does not prove the claim"; universe-demands-creator drops "Both points are right"; three-divorces-and-the-one-night-marriage drops "fair complaints... admitting them". Neutral uses of "fair" and "honest" (grades, quotations, a critic's claim cut down) are unchanged.
+
 ## [1.186.0] - 2026-12-04
 
 No feature removed and no public identifier renamed.
