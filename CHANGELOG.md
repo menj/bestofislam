@@ -4,6 +4,9 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.201.0]
+- ezra-and-mary: the sentence citing 4 Ezra 14:9 and its note removed (no thebible.exposed page exists for it); notes renumbered.
+
 ## [1.200.0]
 - D70 completed: about 325 Quran quotations in inc/glossary-data, the seeded pages (inc/data/seed.json) and inc/images-data.json converted from Saheeh International and authors' own wording to A. Yusuf Ali. SSOT D70 text corrected: the Glossary had not been converted in 1.196.0.
 
