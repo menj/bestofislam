@@ -160,6 +160,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * EB Garamond, Platypi, Ysabeau Office, Vollkorn and Noto Naskh Arabic: SIL Open Font License 1.1, with the licence text beside each font.
 * KFGQPC HAFS Uthmanic Script: King Fahd Glorious Quran Printing Complex, under its own licence (assets/fonts/scripts/kfgqpc-hafs-uthmanic-script-LICENSE.txt).
 * Minimalist Social & Platform Icons Pack 2.8: GNU General Public License (assets/icons/LICENSE.txt).
+* LinkedIn and Scribd icons: Font Awesome Free 6.7.2, CC BY 4.0, credited on the site beside the icons.
 * Photographs: public domain or CC0 from Wikimedia Commons and Flickr, the Pexels licence and the Pixabay Content Licence, credited under each image and on the Sources and standards page.
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
@@ -167,6 +168,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 
 = 1.176.0 =
 * The evidence file for the David Wood article ships in `docs/evidence/`.
+* LinkedIn and Scribd can be added as follow links, with the icon credit shown beside them.
 
 = 1.175.0 =
 * New article: David Wood's "Islam Beheaded", seven "facts" checked against his own sources.

@@ -502,7 +502,7 @@ function boi_render_follow() {
 		esc_html__( 'Follow', 'bestofislam' ),
 		esc_html__( 'New pieces are published as they are finished. Follow wherever suits you.', 'bestofislam' ),
 		$items,
-		boi_render_preferred_source( 'boi-psource--follow' )
+		boi_icon_credit() . boi_render_preferred_source( 'boi-psource--follow' )
 	) );
 }
 

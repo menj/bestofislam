@@ -512,8 +512,11 @@ on the Display tab. The same image carries the login page.
 Share and follow icons come from the Minimalist Social & Platform Icons Pack
 (GPL), bundled as SVG files and inlined filled with currentColor, so each
 takes the colour of the text around it in either appearance and costs no
-extra request. Icons whose licence would require a visible credit are left
-out; icons the pack lacks are drawn to its grid.
+extra request. Icons the pack lacks are drawn to its grid. Icons whose licence
+requires a visible credit were left out until the owner added LinkedIn and
+Scribd (Font Awesome Free, CC BY 4.0) on 2026-12-05; wherever either is shown,
+`boi_icon_credit()` prints the credit beside the icons, in the footer and in
+the front-page Follow section.
 
 ### D44. Seeded images never depend on the media library
 

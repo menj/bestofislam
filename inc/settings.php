@@ -39,6 +39,8 @@ function boi_get_options() {
 		'follow_bluesky'      => '',
 		'follow_mastodon'     => '',
 		'follow_whatsapp'     => '',
+		'follow_linkedin'     => '',
+		'follow_scribd'       => '',
 		'contact_email'       => '',
 		'picks'               => '',
 		'hero_image'          => '',

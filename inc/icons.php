@@ -5,8 +5,8 @@
  * Social and platform icons from the Minimalist Social & Platform Icons Pack
  * (GPL), bundled in assets/icons/ as single-colour 24x24 SVGs. RSS and email
  * are drawn to the same grid for this theme. The LinkedIn and Scribd icons
- * are deliberately omitted: they derive from Font Awesome under CC BY 4.0,
- * which would oblige a visible credit.
+ * are Font Awesome Free under CC BY 4.0 (owner, 2026-12-05): wherever either
+ * is shown, boi_icon_credit() prints the visible credit the licence requires.
  *
  * Icons are inlined, filled with currentColor, so each takes the colour of
  * the text around it in either appearance.
@@ -69,6 +69,8 @@ function boi_follow_networks() {
 		'mastodon'  => 'Mastodon',
 		'telegram'  => 'Telegram',
 		'whatsapp'  => 'WhatsApp',
+		'linkedin'  => 'LinkedIn',
+		'scribd'    => 'Scribd',
 	);
 }
 
@@ -119,7 +121,26 @@ function boi_render_social_icons() {
 		);
 	}
 
-	return '<ul class="boi-social">' . $items . '</ul>';
+	return '<ul class="boi-social">' . $items . '</ul>' . boi_icon_credit();
+}
+
+/**
+ * The credit the CC BY 4.0 licence of the LinkedIn and Scribd icons requires,
+ * printed beside the icons whenever either of them is shown.
+ *
+ * @return string Empty when neither icon is in use.
+ */
+function boi_icon_credit() {
+	$shown = array_intersect( array( 'linkedin', 'scribd' ), wp_list_pluck( boi_follow_links(), 0 ) );
+
+	if ( ! $shown ) {
+		return '';
+	}
+
+	return sprintf(
+		'<p class="boi-icon-credit">%1$s <a href="https://fontawesome.com" rel="noopener">Font Awesome</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>.</p>',
+		esc_html( 2 === count( $shown ) ? __( 'LinkedIn and Scribd icons by', 'bestofislam' ) : sprintf( /* translators: %s: network name */ __( '%s icon by', 'bestofislam' ), 'linkedin' === reset( $shown ) ? 'LinkedIn' : 'Scribd' ) )
+	);
 }
 
 /**

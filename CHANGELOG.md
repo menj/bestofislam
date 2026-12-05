@@ -15,6 +15,10 @@ No feature removed and no public identifier renamed.
   - `EVIDENCE.md` records the provenance, the decisions and the owner's rulings; `SHA256SUMS` lists every file's hash.
   - The theme `.htaccess` refuses `docs/` on a live server, so the file is not served from the site.
 
+- LinkedIn and Scribd follow links in Theme Options, Display, Follow links (`follow_linkedin`, `follow_scribd`), with their icons from Font Awesome Free 6.7.2 (CC BY 4.0).
+  - `boi_icon_credit()` prints the credit the licence requires beside the icons, in the footer and the front-page Follow section, whenever either icon is shown.
+  - Like the other follow links, they also join the site's `sameAs` profiles in the structured data.
+
 ### Changed
 - `.claude/VOICE.md` records the owner's rulings of 2026-12-01 on the Wood article, for that article alone.
 

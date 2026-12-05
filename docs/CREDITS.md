@@ -96,6 +96,11 @@ Samuel Davidson, *The Canon of the Bible: Its Formation, History, and Fluctuatio
 Minimalist Social & Platform Icons Pack 2.8, under the GNU General Public
 License. See `assets/icons/LICENSE.txt`.
 
+The LinkedIn and Scribd icons are Font Awesome Free 6.7.2 by Fonticons, Inc.,
+under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), unmodified.
+The licence requires a visible credit, which the theme prints beside the icons
+wherever either is shown.
+
 ## Theme graphics
 
 The logo, the marks, the favicons and the arrow in `assets/images/`, and the
