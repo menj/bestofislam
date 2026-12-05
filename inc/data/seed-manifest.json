@@ -62,7 +62,7 @@
         "content\/ex-muslim-blog-study.json": "788376be4268581220a84a25f46b7352",
         "content\/ezekiel-twenty-three-allegory.json": "d211080d9beb0cc2e2339801e73b740e",
         "content\/ezekiel-twenty-three-in-malay-and-indonesian-bibles.json": "09fbbb820c198533298f8f08c51326f2",
-        "content\/ezra-and-mary.json": "a265b6b386caaed4d72829f253480bb8",
+        "content\/ezra-and-mary.json": "7b26325ac5dfad590b7f8a4d891aa794",
         "content\/fastest-growing-religion.json": "e2ad50083b940076cd940cd84b1a3934",
         "content\/fate-and-free-will.json": "e621ba8cdd9fdeb1406c2155db7ddca1",
         "content\/fighting-verses-in-context.json": "bc27bcb1be9ea46e66d39ee517916b73",
@@ -254,5 +254,5 @@
         "inc\/data\/seed.json": "f483871849faa6bc354462506f78ceb4",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "d6b35f769c459efd75b40c41403eb12a"
+    "checksum": "a6cc6a1d2281f96bfd847e2210adbef3"
 }
