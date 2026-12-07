@@ -180,6 +180,11 @@ main.boi-front + footer .boi-footer,
 	margin-block-start: 0 !important;
 }
 
+.boi-footer .boi-icon-credit {
+	color: var(--boi-footer-mute);
+	font-family: var(--wp--preset--font-family--ysabeau-office, system-ui, sans-serif);
+}
+
 /* The closing rows. */
 .boi-footer .boi-footer__bottom {
 	margin-block-start: clamp(2.5rem, 5vw, 3.5rem) !important;

@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.201.1, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.202.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -27,7 +27,7 @@ runs a separate theme.
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
 | Drop-in marker | `Best of Islam error drop-in` (`BOI_ERR_MARKER`); static copies in `wp-content/bestofislam-errors/` |
 | wp-config switches | `BOI_SECURITY_LOCK`, `BOI_HIDE_LOGIN`, `BOI_KEEP_DEV_FILES`, `BOI_BLOCK_DIRECT_FILES`, `BOI_BROWSER_CACHING` (README, Constants) |
-| Served documents | `readme.txt` and `CHANGELOG.md`, which the Theme Options footer links. On Apache every other Markdown file is refused by the theme `.htaccess`; on Nginx only if the host adds the rules in the README. `docs/` stays on a live server since 1.128.0, refused there by the theme `.htaccess` (D52) |
+| Served documents | `readme.txt` and `CHANGELOG.md`, which the Theme Options footer links. On Apache every other Markdown file is refused by the theme `.htaccess`; on Nginx only if the host adds the rules in the README. `docs/` stays on a live server since 1.128.0, refused there by the theme `.htaccess` (D52). `docs/evidence/` holds the evidence file for an article, added at the owner's request (1.202.0); it is in the public repository and the theme archive, and refused on the live site |
 | Release zip | Built by `.github/workflows/package.yml` (`rsync` with exclusions, then `zip`); a local `git archive` of a clean checkout gives the same files, since `.gitattributes` export-ignores `.github`, `.githooks`, `.gitattributes`, `.gitignore`, `.editorconfig`, `bin`, `tests` and `/.claude` |
 
 These names are public identifiers. Renaming one is a breaking change and needs an upgrade note.
@@ -512,8 +512,11 @@ on the Display tab. The same image carries the login page.
 Share and follow icons come from the Minimalist Social & Platform Icons Pack
 (GPL), bundled as SVG files and inlined filled with currentColor, so each
 takes the colour of the text around it in either appearance and costs no
-extra request. Icons whose licence would require a visible credit are left
-out; icons the pack lacks are drawn to its grid.
+extra request. Icons the pack lacks are drawn to its grid. Icons whose licence
+requires a visible credit were left out until the owner added LinkedIn and
+Scribd (Font Awesome Free, CC BY 4.0) on 2026-12-05; wherever either is shown,
+`boi_icon_credit()` prints the credit beside the icons, in the footer and in
+the front-page Follow section.
 
 ### D44. Seeded images never depend on the media library
 

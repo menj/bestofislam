@@ -1693,6 +1693,17 @@ ul.boi-social > li::marker {
 	content: none;
 }
 
+/* The CC BY 4.0 credit for the LinkedIn and Scribd icons, shown with them. */
+.boi-icon-credit {
+	margin: 0.6rem 0 0;
+	font-size: 0.75rem;
+	line-height: 1.4;
+}
+
+.boi-icon-credit a {
+	color: inherit;
+}
+
 /* Colours are variables, so the row follows the colour scheme: the footer
    values below, and the text colour where [boi_social_icons] places the
    row in content. Each link is 36px square, above the 24px target minimum. */
