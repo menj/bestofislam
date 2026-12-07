@@ -68,6 +68,8 @@ def strip_quotes(t):
     t = re.sub(r'"[^"\n]{0,1500}"', ' ', t)
     t = re.sub(r'‘[^’]{0,400}’(?!\w)', ' ', t)
     t = re.sub(r'https?://\S+', ' ', t)
+    # Proper names that contain a banned word.
+    t = re.sub(r'\b(?:New|Old|Alten|Neuen) Testament(?:s)?\b|\bTestament(?:s)? of\b|\bTestaments\b|\bthe genre of the testament\b|\bthe Testament\b|\bNight Journey\b|\bKinda\b|\bZheng He\b', ' ', t)
     return t
 
 

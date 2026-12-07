@@ -26,6 +26,9 @@ jobs:
       - name: Check Glossary data and article content
         run: python bin/check-content.py
 
+      - name: Check the writing style
+        run: python bin/check-voice.py
+
       # The theme requires PHP 8.4 (style.css, readme.txt), so the code is
       # linted and tested on 8.4.
       - uses: shivammathur/setup-php@v2

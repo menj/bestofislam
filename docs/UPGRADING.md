@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.203.0
+
+Replace the theme files. Content only: unedited articles, titles, excerpts and abstracts take the new text on the next page load; an edited article keeps its own text. The manifest is rebuilt.
+
 ## Upgrading to 1.202.0
 
 Replace the theme files. Nothing to do: the new file in `docs/evidence/` is refused by the theme `.htaccess` on Apache; on Nginx, keep the `docs/` rule from the README in place.
