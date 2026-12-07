@@ -4,6 +4,19 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.203.0] - 2026-12-07
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Grading removed at the owner's ruling. About 150 "Strength:" labels in 28 articles and 85 "Verdict:" labels in 13 articles are folded into plain sentences; tallies by strength are rewritten; five titles lose ", graded", and excerpts and nine abstracts lose their grading words. Hadith grading is unchanged.
+- 125 image alt texts and captions in `inc/images-data.json` are rewritten without stock-photo wording.
+- Filler words and phrases from the anti-AI list are replaced in articles, notes, Glossary entries, excerpts and abstracts: "nobody" outside quotations, "marks a" used for "is", puffery senses of "rich" and "practical", and "commendable" for the fiqh category, now "recommended". Literal uses stay.
+
+### Added
+- `.claude/skills/anti-ai-writing-style/SKILL.md`, the owner's writing skill, referenced from `.claude/CLAUDE.md` and `.claude/VOICE.md`.
+- `bin/voice-allow.json`, the reviewed literal uses, and a CI step that runs `bin/check-voice.py`. Proper names (New Testament, Night Journey) are exempt in the script.
+
 ## [1.202.0] - 2026-12-07
 
 No feature removed and no public identifier renamed.

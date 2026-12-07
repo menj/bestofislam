@@ -88,6 +88,17 @@ Leave them as they are. These decisions set no rule for other articles.
   distinct citation, name or category; quotations and the names of God are never
   trimmed.
 - Name who said it. No "scholars say", "many sources", "it is widely held".
+- No grading labels (owner's ruling, 2026-12-07: "the grading is stupid"). No
+  "Strength: firm", no "Verdict: no", no tally of points by strength, and no
+  "graded" in a title, excerpt or abstract. Each point states what the sources
+  show in a plain sentence. Hadith grading (sahih, hasan, daif) is a science of
+  its own and stays.
+- The full rules are in `.claude/skills/anti-ai-writing-style/SKILL.md`.
+  `python3 bin/check-voice.py` audits every article, note, glossary entry,
+  excerpt, abstract, caption, alt text and base document against them and runs
+  in CI. A literal use (the Night Journey, the rich and the poor, fostering, CSS
+  alignment) goes in `bin/voice-allow.json` under its location after the use is
+  read.
 
 ## 4. Conventions kept from the site
 
