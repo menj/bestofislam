@@ -60,6 +60,7 @@ Leave them as they are. These decisions set no rule for other articles.
   the marks stay. Neutral terms and quotations are left alone.
 - **Islamic framing.** A verse, hadith or classical principle frames the opening,
   the points of judgement and the close.
+- **Implicit Socratic method (owner's rule, 2026-12-04).** Every listicle follows an implicit form of Socratic questioning without asking the questions aloud. Each entry anticipates the question its own answer raises in the reader's mind and answers it before it is asked, in the next sentence or the next entry, so that no lingering question is left at the end. No rhetorical questions are put to the reader to do this. The titles follow the same chain (owner's rule, 2026-12-04): read in order, each entry title answers the question the title before it leaves open, so the jump list alone reads as one connected argument.
 - **Evidence stack, then verdict.** Sources accumulate through the body; the
   verdict comes at the end, under "The bottom line", and is no stronger than the
   stack beneath it.
@@ -93,6 +94,7 @@ Leave them as they are. These decisions set no rule for other articles.
 - "(peace be upon him)" at the first mention of Muhammad, and the other
   conventions of SSOT D20 (Islamic English).
 - British spelling. His/Him capitalised for God, never for Jesus.
+- Years (owner's rule, 2026-11-30): a year before 1500 carries CE after the number (632 CE, 1258 CE), every year before the common era carries BCE (586 BCE), never BC or AD; modern years from 1500 on take no marker (1924, 2018), since no AH year reaches them, except in a dual date. Every Hijri year carries AH (2 AH, 310 AH), and a dual date reads 310 AH/923 CE. Quotations, titles of works and legal citations keep their own wording.
 - The other sites are never called "sister sites" or a "network".
 
 ## 5. Citations

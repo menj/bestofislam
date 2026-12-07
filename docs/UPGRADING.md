@@ -62,9 +62,113 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
-## Upgrading to 1.176.0
+## Upgrading to 1.202.0
 
 Replace the theme files. Nothing to do: the new file in `docs/evidence/` is refused by the theme `.htaccess` on Apache; on Nginx, keep the `docs/` rule from the README in place.
+
+## Upgrading to 1.201.1
+
+Content only. Re-run `php bin/seed-manifest.php`.
+
+## Upgrading to 1.201.0
+
+Content only. Re-run `php bin/seed-manifest.php`.
+
+## Upgrading to 1.200.0
+
+Content only. Re-run `php bin/seed-manifest.php`.
+
+## Upgrading to 1.199.0
+
+Content only. Re-run `php bin/seed-manifest.php`.
+
+## Upgrading to 1.198.0
+
+Content only. Re-run `php bin/seed-manifest.php`.
+
+## Upgrading to 1.197.0
+
+Content only. Re-run `php bin/seed-manifest.php`. One new article (251 in all) and three updated articles.
+
+## Upgrading to 1.196.0
+
+Content only. Re-run `php bin/seed-manifest.php`. Quran quotations now read in Yusuf Ali's wording.
+
+## Upgrading to 1.195.0
+
+Content only. Re-run `php bin/seed-manifest.php`.
+
+## Upgrading to 1.194.0
+
+Content only. Re-run `php bin/seed-manifest.php`.
+
+## Upgrading to 1.193.0
+
+Content only. Re-run `php bin/seed-manifest.php`.
+
+## Upgrading to 1.192.0
+
+Content only. Re-run `php bin/seed-manifest.php`.
+
+## Upgrading to 1.191.0
+
+Content only. Re-run `php bin/seed-manifest.php`.
+
+## Upgrading to 1.190.0
+
+Content only. Re-run `php bin/seed-manifest.php`. D79 now covers entry titles.
+
+## Upgrading to 1.189.0
+
+Replace the theme files. The twelve reworked articles update where the owner has not edited them.
+
+## Upgrading to 1.188.0
+
+Replace the theme files. The thirteen reworked articles update where the owner has not edited them.
+
+## Upgrading to 1.187.0
+
+Replace the theme files. The ten reworked articles update where the owner has not edited them.
+
+## Upgrading to 1.186.0
+
+Replace the theme files. The nine reworked articles update where the owner has not edited them.
+
+## Upgrading to 1.185.0
+
+Replace the theme files. The four reworked articles update where the owner has not edited them.
+
+## Upgrading to 1.184.0
+
+Replace the theme files. The four reworked articles update where the owner has not edited them.
+
+## Upgrading to 1.183.0
+
+Replace the theme files. The apostasy article updates where the owner has not edited it.
+
+## Upgrading to 1.182.0
+
+Replace the theme files. The three reviewed articles update where the owner has not edited them.
+
+## Upgrading to 1.181.0
+
+Replace the theme files. The four reviewed articles update where the owner has not edited them.
+
+## Upgrading to 1.180.0
+
+Replace the theme files. The ten reviewed articles update where the owner has not edited them.
+
+## Upgrading to 1.179.0
+
+Replace the theme files. The reworked article updates where the owner has not edited it.
+
+## Upgrading to 1.178.0
+
+Replace the theme files. `boi_create_listicles()` creates the new article on the next admin visit.
+
+## Upgrading to 1.177.0
+
+Replace the theme files. The Glossary sync runs once (`BOI_GLOSSARY_VERSION` 31), and articles the owner has not edited take the new year forms (CE before 1500, BCE, AH).
 
 ## Upgrading to 1.175.0
 
@@ -616,10 +720,11 @@ What remains is 1 to 2 px of rounding in the article body and the 10 px lead-and
 
 ## Roadmap
 
-These are plans, not promises. Each item rests on something on record: the code, the server logs of November 2026, a documented limit, or a feature another of the owner's themes already has. Items leave this list when they ship and go into `CHANGELOG.md`. When the list was last checked (2026-11-26), GitHub had no open issues and one open release pull request, and the code carried no TODO markers.
+These are plans, not promises. Each item rests on something on record: the code, the server logs of November 2026, a documented limit, or a feature another of the owner's themes already has. Items leave this list when they ship and go into `CHANGELOG.md`. When the list was last checked (2026-12-04), GitHub had no open issues and two open pull requests (this release and the David Wood evidence file), and the code carried no TODO markers.
 
 ### Next
 
+- Bring the existing listicles into line with D79, the implicit Socratic method, and D77, no concession: each entry answers the question its answer raises before the reader asks it. Owner's rule of 2026-12-04. Batch 1 (ten articles on the most-attacked topics) shipped in 1.180.0 and was redone entry by entry in 1.181.0 and 1.182.0; batch 2 (marriages, the Satanic verses, abrogation, the religion of peace, the Islamic dilemma) shipped in 1.184.0; batch 3 (Qurayza, the false-prophet claim, hijab, the houris, the poisoning) shipped in 1.185.0; batch 4 (nine articles from the site-wide concession scan) shipped in 1.186.0; the scan found 248 possible concessions in 129 unreviewed articles, worked through in order of count. Batch 8 (Jesus not God, the crucifixion, same God, who is Allah, the Injil) shipped in 1.190.0 and batch 9 (miracles, al-Zutt, the corruption question, the Christian twin, the Torah and Gospel verses) in 1.191.0; batch 10 (early charges of corruption, kitab, the Trinity in the Hebrew Bible, the Holy Spirit, Matthew's quotations) in 1.192.0; batch 11 (five pillars, before you convert, makr, the universe and a creator, suffering) in 1.193.0; batch 12 (morality without God, instruments, libraries, Deuteronomy and the Paraclete) in 1.194.0; batch 13 (Jesus and God, his prayer, manuscripts, shared prophets, disputed verses, Haman) in 1.195.0.
 - Convert the desktop-first `max-width` blocks (`listicle.css` lines 155 to 1636, `footer.css`, `front.css`) to `min-width`, one block at a time, with 1024 and 1280 screenshots. Found in the 1.113.2 audit.
 - Lift desktop menu items, tags and card text to the sizes in the audit table. Found in the 1.113.2 audit.
 - Export, import and reset for Theme Options. The abrahamic theme has all three on its Tools tab; here a move to a new site means setting every tab again by hand.

@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.176.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.202.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -27,7 +27,7 @@ runs a separate theme.
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
 | Drop-in marker | `Best of Islam error drop-in` (`BOI_ERR_MARKER`); static copies in `wp-content/bestofislam-errors/` |
 | wp-config switches | `BOI_SECURITY_LOCK`, `BOI_HIDE_LOGIN`, `BOI_KEEP_DEV_FILES`, `BOI_BLOCK_DIRECT_FILES`, `BOI_BROWSER_CACHING` (README, Constants) |
-| Served documents | `readme.txt` and `CHANGELOG.md`, which the Theme Options footer links. On Apache every other Markdown file is refused by the theme `.htaccess`; on Nginx only if the host adds the rules in the README. `docs/` stays on a live server since 1.128.0, refused there by the theme `.htaccess` (D52). `docs/evidence/` holds the evidence file for an article, added at the owner's request (1.176.0); it is in the public repository and the theme archive, and refused on the live site |
+| Served documents | `readme.txt` and `CHANGELOG.md`, which the Theme Options footer links. On Apache every other Markdown file is refused by the theme `.htaccess`; on Nginx only if the host adds the rules in the README. `docs/` stays on a live server since 1.128.0, refused there by the theme `.htaccess` (D52). `docs/evidence/` holds the evidence file for an article, added at the owner's request (1.202.0); it is in the public repository and the theme archive, and refused on the live site |
 | Release zip | Built by `.github/workflows/package.yml` (`rsync` with exclusions, then `zip`); a local `git archive` of a clean checkout gives the same files, since `.gitattributes` export-ignores `.github`, `.githooks`, `.gitattributes`, `.gitignore`, `.editorconfig`, `bin`, `tests` and `/.claude` |
 
 These names are public identifiers. Renaming one is a breaking change and needs an upgrade note.
@@ -799,7 +799,7 @@ WordPress publishes scheduled posts from its cron, which runs on page loads. A h
 
 ### D70. English Quran quotations use A. Yusuf Ali
 
-The owner asked on 2026-11-26 that "all Quranic translations in English" use A. Yusuf Ali. A new English quotation of the Quran is taken from his translation (Quran.com translation 22), word for word, and its note says "translated by A. Yusuf Ali"; a paraphrase is not a quotation and carries the verse number alone. From 1.136.0 every new article and every enrichment follows this. The quotations already in the articles, the Glossary and the pages, most of them from Saheeh International, are converted in a release of their own, which also rewrites the translation line in `docs/CITATIONS.md`. Bible quotations in new work are taken from the World English Bible, which is in the public domain and can be checked word for word.
+The owner asked on 2026-11-26 that "all Quranic translations in English" use A. Yusuf Ali. A new English quotation of the Quran is taken from his translation (Quran.com translation 22), word for word, and its note says "translated by A. Yusuf Ali"; a paraphrase is not a quotation and carries the verse number alone. From 1.136.0 every new article and every enrichment follows this. The quotations already in the articles, the Glossary and the pages, most of them from Saheeh International, were converted in two passes: 1.196.0 converted about 480 quotations across the articles and rewrote the translation lines in `docs/CITATIONS.md`, and 1.199.0 and 1.200.0 converted the rest, about 65 more in the articles and about 325 in the Glossary, the pages and the image captions, each matched to Quran.com translation 22. Bible quotations in new work are taken from the World English Bible, which is in the public domain and can be checked word for word.
 
 ### D69. The newest article leads the front page
 
@@ -891,6 +891,40 @@ checked against the text the number points to. The second Shamela pass
 edition, giving that edition's volume and page; where a note's page came from
 another printing, the note now gives the linked edition's page. In 1.171.0 the glossary's 210 hadith citations, which had named only the collection,
 gained their numbers and the same links.
+
+### D77. Never concede a point to a critic of Islam (hard rule)
+
+The owner set this on 2026-11-29 as a hard rule that must never be broken: no
+article, abstract, excerpt or glossary entry concedes any point to an
+Islamophobe or critic of Islam. No "a fair objection", "that is correct", "he
+is right", "an honest admission", and no soft verdict ("moderate", "mixed",
+"thin") on Islam's own case. A fact the sources establish is stated in our own
+frame and turned against the critic's argument. The purge of 1.161.0 rewrote
+about 45 passages in 40 articles and 9 abstracts. `.claude/VOICE.md` section 1
+and `.claude/CLAUDE.md` carry the rule.
+
+### D78. Years carry their era where it is needed
+
+The owner set this on 2026-11-30 and refined it the same day: a year before
+1500 carries CE (632 CE, 1258 CE), a year before the common era carries BCE
+(586 BCE), and BC and AD are never used. Modern years, from 1500 on, take no
+marker, since no AH year reaches them. Every Hijri year carries AH (2 AH,
+310 AH), and a dual date reads 310 AH/923 CE. Quotations, titles of works and
+legal citations keep their own wording. `.claude/VOICE.md` section 4 carries
+the rule.
+
+### D79. Listicles answer the next question before it is asked
+
+The owner set this on 2026-12-04: every listicle on the site follows an
+implicit form of Socratic questioning without raising the questions
+explicitly. Each entry anticipates the question its answer leaves in the
+reader's mind, and the next sentence or the next entry answers it, so no
+lingering question is left at the close. `.claude/VOICE.md` section 2 carries
+the rule. It applies to new articles at once; the existing articles are
+brought into line in a review pass.
+
+
+The titles follow the same chain (owner's rule, 2026-12-04): read in order, each entry title answers the question the title before it leaves open, so the jump list alone reads as one connected argument.
 
 ### D64. Articles speak in the editorial voice, and every citation is checked
 

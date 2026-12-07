@@ -6537,7 +6537,7 @@
   "featured": {
    "file": "before-you-convert-apostates-and-lgbt-friends.avif",
    "alt": "A small courtyard with an ornate wooden door and flowering vines.",
-   "caption": "A courtyard door. \"There shall be no compulsion in [acceptance of] the religion\" (2:256).",
+   "caption": "A courtyard door. \"Let there be no compulsion in religion\" (2:256).",
    "artist": "Beyza Kaplan",
    "licence": "Pexels licence",
    "source": "https://www.pexels.com/photo/10141543/"
@@ -8093,6 +8093,62 @@
     "artist": "GoFundMe page by Jonathon McCray; screenshot via Bismika Allahuma (Wayback Machine capture of 9 May 2024)",
     "licence": "Screenshot reproduced for news reporting, redacted",
     "source": "https://www.gofundme.com/f/enmkf-reid-wood"
+   }
+  ]
+ },
+ "aisha-fatima-and-the-moral-model": {
+  "featured": {
+   "file": "aisha-fatima-and-the-moral-model.avif",
+   "alt": "A folio of an early Quran in brown Kufic script.",
+   "caption": "A folio of a Quran of the eighth or ninth century CE. The Quran sets the test of maturity in 4:6.",
+   "artist": "Unknown in Abbasid dynasty",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Folio_from_a_Koran_(8th-9th_century).jpg"
+  },
+  "inline": [
+   {
+    "file": "aisha-fatima-and-the-moral-model-1.avif",
+    "alt": "An open Quran with gold-lettered Arabic script.",
+    "caption": "An open Quran. Verse 33:21 calls the Prophet \"a beautiful pattern (of conduct)\" for every believer.",
+    "artist": "fendt1",
+    "licence": "Pixabay licence",
+    "source": "https://pixabay.com/photos/quran-islam-alanya-a-book-holy-586569/"
+   },
+   {
+    "file": "aisha-fatima-and-the-moral-model-2.avif",
+    "alt": "A closed book with an Arabic title on a decorated cover.",
+    "caption": "A book in Arabic lettering. Aisha's own reports record the choice she made under 33:28 to 29.",
+    "artist": "kevinamrulloh",
+    "licence": "Pixabay licence",
+    "source": "https://pixabay.com/photos/book-islamic-arabic-religion-2477164/"
+   }
+  ]
+ },
+ "charlie-kirk-six-charges-against-islam": {
+  "featured": {
+   "file": "charlie-kirk-six-charges-against-islam.avif",
+   "alt": "A row of houses on a suburban street.",
+   "caption": "A residential street. Neighbourhoods built around one faith are an old American pattern.",
+   "artist": "padrinan",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/house-home-urban-street-city-2375119/"
+  },
+  "inline": [
+   {
+    "file": "charlie-kirk-six-charges-against-islam-1.avif",
+    "alt": "An open Quran in black and white.",
+    "caption": "An open Quran. Verse 6:108 forbids believers to revile what others worship.",
+    "artist": "Pexels",
+    "licence": "Pixabay licence",
+    "source": "https://pixabay.com/photos/book-quran-open-pages-open-book-1283468/"
+   },
+   {
+    "file": "charlie-kirk-six-charges-against-islam-2.avif",
+    "alt": "A white mosque in Abu Dhabi under a clear sky.",
+    "caption": "A mosque in Abu Dhabi. Most of the world's Muslims live in lands Islam reached without armies.",
+    "artist": "jpeter2",
+    "licence": "Pixabay licence",
+    "source": "https://pixabay.com/photos/mosque-abu-dhabi-to-travel-white-615415/"
    }
   ]
  }

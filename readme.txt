@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.176.0
+Stable tag: 1.202.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -166,9 +166,87 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 
 == Changelog ==
 
-= 1.176.0 =
+= 1.202.0 =
 * The evidence file for the David Wood article ships in `docs/evidence/`.
 * LinkedIn and Scribd can be added as follow links, with the icon credit shown beside them.
+
+= 1.201.1 =
+* Ezra and Mary: the 4 Ezra 14:9 citation restored and linked.
+
+= 1.201.0 =
+* Ezra and Mary: the unlinked 4 Ezra citation removed.
+
+= 1.200.0 =
+* Glossary, page and caption Quran quotations now use A. Yusuf Ali (about 325 quotations), completing SSOT D70.
+
+= 1.199.0 =
+* About 65 remaining Quran quotations moved to A. Yusuf Ali; entry titles rewritten where they conceded or answered nothing (45 articles revised in all).
+
+= 1.198.0 =
+* Socratic review completed across the remaining 204 articles: concessions to critics removed, three entry titles rewritten.
+
+= 1.197.0 =
+* New listicle answering Charlie Kirk's six charges against Islam; Quran 33:57 quoted in the blasphemy article; Sahih Muslim 597 added to the five prayers and relationship with God articles.
+
+= 1.196.0 =
+* All English Quran quotations in the articles now use A. Yusuf Ali (SSOT D70): about 480 quotations converted, notes updated.
+
+= 1.195.0 =
+* Socratic pass, batch 13 (six articles on Jesus, manuscripts, shared prophets, the disputed verses and Haman): hedges removed, titles chained.
+
+= 1.194.0 =
+* Socratic pass, batch 12 (morality without God, instruments, seven libraries, Deuteronomy and the Paraclete): both-sides framing removed from the Paraclete article, titles chained.
+
+= 1.193.0 =
+* Socratic pass, batch 11 (five pillars, before you convert, makr, the universe and a creator, suffering): titles chained.
+
+= 1.192.0 =
+* Socratic pass, batch 10 (early charges of corruption, the word kitab, the Trinity in the Hebrew Bible, the Holy Spirit, Matthew's fulfilment quotations): hedges and concessions removed, titles chained.
+
+= 1.191.0 =
+* Socratic pass, batch 9 (miracles, al-Zutt, the corruption question, the Christian twin, Quran verses on the Torah and Gospel): concessions removed, entry titles chained.
+
+= 1.190.0 =
+* Socratic pass, batch 8 (Jesus not God, crucifixion, same God, who is Allah, where is the Injil): concessions removed, entry titles chained (D79).
+
+= 1.189.0 =
+* Socratic review, batch 7: twelve more articles drop every concession; the site-wide scan is complete.
+
+= 1.188.0 =
+* Socratic review, batch 6: thirteen more articles drop every concession.
+
+= 1.187.0 =
+* Socratic review, batch 5: ten more articles drop every concession.
+
+= 1.186.0 =
+* Socratic review, batch 4: nine more articles drop every concession.
+
+= 1.185.0 =
+* Socratic review, batch 3: four more articles drop every concession.
+
+= 1.184.0 =
+* Socratic review, batch 2: five more articles drop every concession and answer the reader's next question.
+
+= 1.183.0 =
+* The apostasy article gives the full report on Ibn Abi Sarh, the former scribe pardoned at the conquest of Mecca.
+
+= 1.182.0 =
+* Socratic review, batch 1 completed: three more articles answer the questions their entries used to leave open.
+
+= 1.181.0 =
+* Socratic review, batch 1 redone: four articles gain answers to the questions their entries used to leave open.
+
+= 1.180.0 =
+* First batch of the review pass: ten articles on the most-attacked topics now answer the reader's next question before it is asked, and concede nothing to the critic.
+
+= 1.179.0 =
+* The article on Aisha, Fatima and the moral model grows to nine answers, and every article now follows a new rule: it answers the reader's next question before it is asked.
+
+= 1.178.0 =
+* New article: Aisha, Fatima and the moral model: 6 answers to the "norms of his time" charge.
+
+= 1.177.0 =
+* Years before 1500 now carry CE, years before the common era BCE, and every Hijri year AH, in articles, abstracts, excerpts, the Glossary and the questions. Modern years take no marker.
 
 = 1.175.0 =
 * New article: David Wood's "Islam Beheaded", seven "facts" checked against his own sources.
@@ -600,8 +678,65 @@ Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
 
-= 1.176.0 =
+= 1.202.0 =
 Replace the theme files.
+
+= 1.201.1 =
+Replace the theme files.
+
+= 1.201.0 =
+Replace the theme files.
+
+= 1.200.0 =
+Replace the theme files. Glossary entries and seeded pages update where the owner has not edited them.
+
+= 1.199.0 =
+Replace the theme files. The revised articles update where the owner has not edited them.
+
+= 1.198.0 =
+Replace the theme files. The revised articles update where the owner has not edited them.
+
+= 1.197.0 =
+Replace the theme files. The new article and three updated articles arrive on the next seed.
+
+= 1.189.0 =
+Replace the theme files. The twelve articles update where the owner has not edited them.
+
+= 1.188.0 =
+Replace the theme files. The thirteen articles update where the owner has not edited them.
+
+= 1.187.0 =
+Replace the theme files. The ten articles update where the owner has not edited them.
+
+= 1.186.0 =
+Replace the theme files. The nine articles update where the owner has not edited them.
+
+= 1.185.0 =
+Replace the theme files. The four articles update where the owner has not edited them.
+
+= 1.184.0 =
+Replace the theme files. The five articles update where the owner has not edited them.
+
+= 1.183.0 =
+Replace the theme files. The article updates where the owner has not edited it.
+
+= 1.182.0 =
+Replace the theme files. The three articles update where the owner has not edited them.
+
+= 1.181.0 =
+Replace the theme files. The four articles update where the owner has not edited them.
+
+= 1.180.0 =
+Replace the theme files. The ten articles update where the owner has not edited them.
+
+= 1.179.0 =
+Replace the theme files. The article updates where the owner has not edited it.
+
+= 1.178.0 =
+Replace the theme files. One new article is created on the next admin visit.
+
+= 1.177.0 =
+Replace the theme files. Articles and the Glossary update where the owner has not edited them.
 
 = 1.175.0 =
 Replace the theme files. The new article is created on the next admin visit, and unedited articles take the linked verse references.

@@ -4,7 +4,7 @@ A child theme of Twenty Twenty-Five (1.5) for bestofislam.org, a publication of
 numbered arguments: each article states the objections to Islam in their own
 terms and answers them from the Quran, the hadith and the historical record.
 
-Version 1.176.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme, with no plugins required. See `docs/SSOT.md`
+Version 1.202.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme, with no plugins required. See `docs/SSOT.md`
 for the decisions behind the design, `CHANGELOG.md` for the history,
 `docs/UPGRADING.md` for updates and `docs/CREDITS.md` for credits.
 
@@ -17,13 +17,14 @@ for the decisions behind the design, `CHANGELOG.md` for the history,
 - **Sections.** A hierarchical `listicle-topic` taxonomy at `/topic/<section>/`, with its own template.
 - **Categories and tags.** Each seeded article also carries one WordPress category and 3 to 6 tags, listed in `inc/data/seed.json` (`categories`, `tags`, and `category` and `tags` on each article). Every category mirrors a section; the section archive is canonical, so category archives are noindexed, point their canonical link at the section and stay out of the sitemap. A tag archive with fewer than 2 articles is noindexed too. `bin/check-content.py --summary` prints the counts.
 - **Reading order.** Seven parts that take a new reader from what Islam teaches to the Muslim world today, with a "Read next" card at the foot of every article and a numbered list of the parts in the footer.
-- **Questions answered.** 45 questions with short answers, each linked to its article: all of them on the FAQ page (`/faq/`) with FAQ markup, 14 of them as a teaser on the front page, and a panel on every article.
+- **Questions answered.** 45 questions with short answers, each linked to its article: all of them on the FAQ page (`/faq/`) with FAQ markup, 14 of them as a teaser on the front page, and a panel on every article. The front-page band shows a fresh selection on every visit and swaps one closed question every eight seconds (`assets/js/questions-rotate.js`, pool in `data-pool`). The FAQ page lists every question after the page's own text (`boi_questions_page_content()`), and carries the FAQPage markup (`boi_is_questions_page()`).
 - **Voting.** Optional, rate-limited visitor voting stored in a dedicated table, with a moderation log. Off by default.
 - **Contact form.** A native form with a nonce, a honeypot and a rate limit, sent through `wp_mail`.
 
 ### Reading
 
-- **Front page.** Nine full-width bands that tell one story (`docs/SSOT.md`, D51): the hero, with the Birmingham Quran leaves as its background and the opening entries of the first article; live counts; then six numbered steps, the questions, the editor's picks, the newest article, the latest articles, a three-step start and the sections; and the mission. The hero background is preloaded. The featured card farther down lazy-loads its photo and uses the hero rendition when both show the same article.
+- **Honorific guard.** `inc/honorific-guard.php` runs last on `the_content` and `the_excerpt` and removes an Arabic honorific that a plugin adds after a surname in a case name, such as "In re Marriage of Gabriel".
+- **Front page.** Nine full-width bands that tell one story (`docs/SSOT.md`, D51): the hero, whose numbered cards and background cycle every seven seconds through up to eight articles, each with its own featured image and credit (`boi_hero_stack_sets()` in `inc/front.php`, cached an hour as `boi_hero_sets`; `assets/js/hero-stack.js`, paused on hover and focus, still under reduced motion); a strip of four facts of the faith, each linked to the page that explains it (`boi_render_stats()`); then six numbered steps, the questions, the editor's picks, the newest article, the latest articles, a three-step start and the sections; and the mission. The hero background is preloaded. The featured card farther down lazy-loads its photo and uses the hero rendition when both show the same article.
 - **Articles.** Reading time, the updated and reviewed dates, an "In short" box of key points with the questions the piece answers, a contents list for articles and pages of three or more sections, with the subsections nested and a `[boi_contents]` shortcode to place it in the text (a jump list on lists), a next step before the third section, a FAQ style for Details blocks, ruled tables, share buttons, an author card, related pieces, and "Read next".
 - **Footnotes.** The main article renderer links numbered superscripts to the corresponding items in Notes. It uses HTML fragments, typically with the `#note-N` ids in the citation data.
 - **Search.** Relevance-ordered results with links straight to matching entries, filters for kind and section, and readable addresses such as `/search/Paul/`. The base word is set on the Search engines tab or in Settings, Permalinks.
@@ -178,7 +179,7 @@ bestofislam/
 ├── assets/icons/        45 SVG icons and their licence
 ├── assets/images/       mark.svg, mark-solid.svg, logo-512.png; featured/ and inline/ (AVIF)
 ├── errors/              Static 403, 500, 502, 503, 504 pages for a site at the domain root
-├── bin/                 build-error-pages.php, build-related.py, check-content.py,
+├── bin/                 build-error-pages.php, build-related.py, check-content.py, check-voice.py,
 │                        commons-api.py, convert-images.py, fetch-commons-images.py,
 │                        fetch-stock-images.py, make-original-graphics.py,
 │                        install-hooks.sh, seed-manifest.php, subset-fonts.sh; the data files
@@ -371,13 +372,13 @@ Settings, seeded content, votes and the Security records are per site. On a netw
 ```
 set -e                                               # stop at the first failure
 for t in tests/*.php; do php "$t" || exit 1; done   # every self-test; WordPress is stubbed
-python3 bin/check-content.py                         # Glossary, links, footnotes, JSON
+python3 bin/check-content.py                         # Glossary, links, footnotes, JSON, images (D73)
 php bin/build-error-pages.php                        # rebuild errors/*.html
 python3 bin/build-related.py                         # rebuild inc/related-articles.json
 python3 bin/convert-images.py                        # every image to AVIF
 python3 bin/commons-api.py info "File:Name.jpg"      # a Commons file's licence and author
 sh bin/install-hooks.sh                              # run the image scripts before each commit
-git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.176.0.zip HEAD   # the committed files: commit the release first
+git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.202.0.zip HEAD   # the committed files: commit the release first
 ```
 
 Every PHP script in `tests/` and `bin/` exits unless PHP runs it from the command line. CI runs `checks.yml` (content checks and PHP syntax), `images.yml` (Commons swaps and AVIF conversion, committed back) and `package.yml` on GitHub. The release zip is the one `package.yml` builds: it copies the checkout with `rsync`, leaving out `.git`, `.github`, `.githooks`, `/.claude`, `/.gitattributes`, `/.gitignore`, `/.editorconfig`, `bin`, `tests` and `dist`, then zips `dist/bestofislam`. The `git archive` line above gives the same files for a clean checkout, since `.gitattributes` export-ignores the same paths. `.gitattributes` keeps `.github`, `.githooks`, `.gitattributes`, `.gitignore`, `.editorconfig`, `bin`, `tests` and `.claude` out of the zip.

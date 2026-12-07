@@ -713,7 +713,7 @@
 			"title": "The seven ahruf, the 1924 Cairo edition and the stoning verse: 10 points",
 			"excerpt": "Seven modes and ten readings, the codices of the Companions, the 1924 Cairo printing and the stoning verse: 10 points. Read them.",
 			"topic": "faith-and-reason",
-			"seo_title": "Seven ahruf, Cairo 1924, the stoning verse",
+			"seo_title": "Seven ahruf, Cairo 1924, stoning verse",
 			"category": "quran-text-revelation",
 			"tags": [
 				"Qiraat",
@@ -1404,7 +1404,7 @@
 		{
 			"slug": "crusades-facts",
 			"title": "6 facts about the Crusades that get lost",
-			"excerpt": "Who started the Crusades, what happened in Jerusalem in 1099 and 1187, and why Eastern Christians suffered too: 6 facts. Read on.",
+			"excerpt": "Who started the Crusades, what happened in Jerusalem in 1099 and 1187 CE, and why Eastern Christians suffered too: 6 facts. Read on.",
 			"topic": "history",
 			"category": "islam-other-peoples",
 			"tags": [
@@ -1973,10 +1973,10 @@
 		},
 		{
 			"slug": "end-of-the-world-prediction",
-			"title": "Did Muhammad predict the end in 1110? 5 facts on the reports",
+			"title": "Did Muhammad predict the end in 1110 CE? 5 facts on the reports",
 			"excerpt": "The reports about the end of the world and the 1110 claim, traced to their sources: 5 facts. Weigh the answers.",
 			"topic": "faith-and-reason",
-			"seo_title": "Did Muhammad predict the end in 1110?",
+			"seo_title": "Did Muhammad predict the end in 1110 CE?",
 			"category": "hadith-sira",
 			"category_v1": "belief-and-practices",
 			"tags": [
@@ -2383,7 +2383,7 @@
 		{
 			"slug": "jamnia-and-the-hebrew-canon",
 			"title": "Jamnia: 6 facts about the meeting that did not close the Hebrew canon",
-			"excerpt": "Did rabbis close the Hebrew Bible at Jamnia in AD 90? 6 facts on what the sources record. Read on.",
+			"excerpt": "Did rabbis close the Hebrew Bible at Jamnia in 90 CE? 6 facts on what the sources record. Read on.",
 			"topic": "comparative-religion",
 			"seo_title": "Jamnia and the canon: 6 facts",
 			"category": "bible-text",
@@ -3435,7 +3435,7 @@
 		{
 			"slug": "maria-hertogh-natrah-case",
 			"title": "The Maria Hertogh controversy: 7 facts about the Natrah case",
-			"excerpt": "A custody case over a girl raised as Natrah ended in riots in Singapore in 1950. Seven facts from the court record and the official history. Read on.",
+			"excerpt": "A custody case over a girl raised as Natrah ended in riots in Singapore in 1950. Seven facts from the court record. Read on.",
 			"topic": "history",
 			"seo_title": "The Natrah case: 7 facts",
 			"category": "islam-other-peoples",
@@ -3681,6 +3681,35 @@
 				"Marriages of the Prophet",
 				"Blasphemy"
 			]
+		},
+		{
+			"slug": "aisha-fatima-and-the-moral-model",
+			"title": "Aisha, Fatima and the moral model: 9 answers to the \"norms of his time\" charge",
+			"excerpt": "If Aisha's marriage fit its time, is Muhammad a model? And why did he say Fatima was \"young\"? Nine answers from the sources. Read on.",
+			"topic": "belief-and-practices",
+			"seo_title": "Aisha, Fatima and the moral model",
+			"category": "women-marriage",
+			"tags": [
+				"Aisha",
+				"Fatima",
+				"Marriage",
+				"Child marriage",
+				"Prophet Muhammad"
+			]
+		},
+		{
+			"slug": "charlie-kirk-six-charges-against-islam",
+			"title": "Charlie Kirk's six charges against Islam, answered from the sources",
+			"excerpt": "EPIC City, no-go zones, free speech, submission, conquest and a \"conquered\" Europe: six charges checked. Read the answers.",
+			"topic": "islamophobia",
+			"seo_title": "Charlie Kirk's 6 charges against Islam",
+			"category": "islamophobia",
+			"tags": [
+				"Islamophobia",
+				"Polemics",
+				"Blasphemy",
+				"Muslims in Europe"
+			]
 		}
 	],
 	"pages": {
@@ -3725,7 +3754,7 @@
 				],
 				[
 					"p",
-					"We argue, in the Quran’s words, “with wisdom and good instruction” (16:125). A reader who leaves better informed about what Muslims hold, and why, has had what we set out to give."
+					"We argue, in the Quran’s words, “with wisdom and beautiful preaching” (16:125). A reader who leaves better informed about what Muslims hold, and why, has had what we set out to give."
 				]
 			],
 			"previous": [
@@ -3782,7 +3811,7 @@
 				],
 				[
 					"p",
-					"Each quotation is checked against Saheeh International, and an article that quotes another translation names it in its notes. Every verse is cited by chapter and verse and linked to its text, so you can compare it with the Arabic."
+					"Each quotation is checked against the translation of A. Yusuf Ali, and an article that quotes another translation names it in its notes. Every verse is cited by chapter and verse and linked to its text, so you can compare it with the Arabic."
 				],
 				[
 					"h",

@@ -4,7 +4,7 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
-## [1.176.0] - 2026-12-01
+## [1.202.0] - 2026-12-07
 
 No feature removed and no public identifier renamed.
 
@@ -21,6 +21,163 @@ No feature removed and no public identifier renamed.
 
 ### Changed
 - `.claude/VOICE.md` records the owner's rulings of 2026-12-01 on the Wood article, for that article alone.
+
+## [1.201.1]
+- ezra-and-mary: the 4 Ezra 14:9 sentence and note restored, now linked to the Bible site's new chapter 14; the hedge on its translation removed.
+
+## [1.201.0]
+- ezra-and-mary: the sentence citing 4 Ezra 14:9 and its note removed while the linked Bible site lacked chapter 14; notes renumbered.
+
+## [1.200.0]
+- D70 completed: about 325 Quran quotations in inc/glossary-data, the seeded pages (inc/data/seed.json) and inc/images-data.json converted from Saheeh International and authors' own wording to A. Yusuf Ali. SSOT D70 text corrected: the Glossary had not been converted in 1.196.0.
+
+## [1.199.0]
+- D70: 65 leftover Saheeh International fragments in 37 articles replaced with Yusuf Ali wording (4:164 and 9:43 citations corrected).
+- D79: conceding or bare entry titles rewritten (fighting-verses-in-context, adam-and-eve, black-stone, quran-preservation-reddit, no-compulsion-in-religion, seal-of-the-prophets and others); body concessions in no-compulsion and quran-preservation-reddit removed.
+
+## [1.198.0]
+- Socratic and no-concession review, final sweep: the remaining 204 articles scanned; concessions removed in 39 of them (among them relationship-with-god, jizya, fate-and-free-will, preservation-and-truth, can-god-die, quran-on-christians, torah-on-the-cushion-hadith); titles rewritten where they conceded.
+
+## [1.197.0]
+- New listicle: charlie-kirk-six-charges-against-islam (six chained entries, 13 notes).
+- blasphemy-and-insults-to-the-prophet: Quran 33:57 quoted in Yusuf Ali's wording.
+- why-five-prayers and relationship-with-god: Sahih Muslim 597a on the tasbih after prayer.
+
+## [1.196.0]
+- D70 conversion: every English Quran quotation in the articles now follows A. Yusuf Ali (Quran.com translation 22); citation notes and docs/CITATIONS.md updated.
+
+## [1.195.0]
+- Socratic pass batch 13: six articles.
+
+## [1.194.0]
+- Socratic pass batch 12: four articles.
+
+## [1.193.0]
+- Socratic pass batch 11: five articles.
+
+## [1.192.0]
+- Socratic pass batch 10: five articles.
+
+## [1.191.0]
+- Socratic pass batch 9: five articles, concessions removed, titles chained; Musnad page reference in al-zutt-allegation repaired.
+
+## [1.190.0]
+- Socratic pass batch 8; D79 now also requires entry titles to chain.
+
+## [1.189.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- No-concession review (SSOT D77), batch 7, the last of the site-wide scan: quran-iblis-fallen-angels-borrowing, revisionist-case-weighed, ridda-wars-abu-bakr-fadak, what-the-pagans-of-mecca-said-about-allah, quran-preservation-reddit, raids-badr-and-the-conquest-of-mecca, why-does-god-allow-suffering, women-in-the-prophets-life, talmud-midrash-apocrypha-borrowing, safiyya-and-the-women-captured-in-war, sira-ibn-ishaq-hisham-tabari and prophets-you-may-not-know. Wording such as "Much of this is fair", "That is true", "That is a fair description", "that point is fair", "a critic can fairly call contested", "It is also fair to say what the objection has shown", "That is true as far as it goes", "The critics have a fair starting point", "Both can be argued from the sources" and "a fair position to hold" is rewritten in our frame. All 248 flags of the scan over the 129 unreviewed articles have now been judged: the concessions rewritten, the neutral uses (hadith grades, quotations, Christian or atheist arguments weighed on our terms, a critic's claim cut down) kept.
+
+## [1.188.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- No-concession review (SSOT D77), batch 6: dome-inscriptions, fighting-verses-in-context, i-read-the-entire-quran-reply, morality-without-god, apes-and-pigs-and-the-jews, muhammad-never-wrote-it-down, end-of-time, islamic-rites-before-islam, jews-behind-the-stone-hadith, kaaba-witnesses, ask-those-who-read-the-scripture, hanif-poets-and-musaylima and former-christian-ministers-who-embraced-islam. Wording such as "That is fair", "a critic can fairly cite", "All of that is fair... He is also right", "That is true as a description", "a critic may fairly call these texts severe", "a fair writer does not claim", "Part of that is true" and "an honest account starts by admitting" is rewritten in our frame. apes-and-pigs-and-the-jews also loses "realm" and "marks a", two words on the banned list. Neutral uses (a hadith graded "fair", a Christian or atheist argument weighed on our terms, a critic's claim cut down) are unchanged. This completes the articles the site-wide scan flagged with more than one possible concession, and the single flags that read as concessions.
+
+## [1.187.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- No-concession review (SSOT D77), batch 5: magic-jinn-and-satan-hadiths, nine-questions-from-the-floor-islamic-dilemma-debate, uthman-copies, who-saw-gabriel, ezra-and-mary, muslim-societies-backwardness-claim, three-divorces-and-the-one-night-marriage, islamophobia-facts, universe-demands-creator and what-former-muslims-testimonies-show. Among the changes: ezra-and-mary no longer calls the Ezra verse "a real difficulty" or says a Muslim "hands the critic an easy win"; it rests the verse on the Quran's witness to the Jews of Medina in their own lifetime. uthman-copies drops "That is right"; who-saw-gabriel drops "That is true" and "does not prove the claim"; universe-demands-creator drops "Both points are right"; three-divorces-and-the-one-night-marriage drops "fair complaints... admitting them". Neutral uses of "fair" and "honest" (grades, quotations, a critic's claim cut down) are unchanged.
+
+## [1.186.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- No-concession review (SSOT D77), batch 4: black-stone-and-kissing, covenant-of-the-prophets, crucifixion-quran, end-of-the-world-prediction, fate-and-free-will, haman-anachronism, homosexuality-in-islam, kaab-ibn-al-ashraf-and-the-poets and relationship-with-god. Wording such as "They are right", "and that is fair", "on this point it is right", "a critic can fairly point to", "the difficulty is real, and honest Muslim writers say so", "the question remains open", "a Christian may fairly say" and "it also cannot prove the opposite" is rewritten as an answer in our frame. Quotations, and passages where a critic concedes our point, are unchanged. is-allah-a-deceiver-makr was checked and needed no change: its "fair" turns the critic's own standard back on him.
+
+## [1.185.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Socratic and no-concession review (SSOT D79 and D77), batch 3:
+  - medina-jewish-tribes-and-qurayza: "Many readers will agree" that the sentence was severe, "the honest position is a narrow one", "a Muslim reader gains little" and "something harder to defend" are replaced. The verdict is set out as the law of treason in war pronounced by the tribe's own allies' arbitrator; the figures rest on the single line Arafat argued cannot be sustained; the captives fall under 47:4.
+  - muhammad-false-prophet-claim: "the honest difficulty for the believer", "that is a fair judgment" and "none of this proves the Quran is revelation" are gone; the missing astronomical record is answered directly.
+  - hijab-and-modesty and houris-and-paradise: two smaller concessions removed.
+  - prophet-died-poisoning already argues on its own ground and needed no change.
+
+## [1.184.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Socratic and no-concession review (SSOT D79 and D77), batch 2:
+  - prophets-marriages-zaynab-and-others: "a critic can fairly say", "no honest reply denies it" and "the sources agree that it was" are replaced; the captive's case now states the owner's obligations (the waiting period, the freed mother, the command to marry and free).
+  - satanic-verses-report: the sura's own argument now convicts the story outright, and the entry "The scholarly disagreement is real" becomes "Watt and Shahab Ahmed do not rescue the story".
+  - abrogation-and-the-sword-verse: "Part of this is real" and "That is true, and Muslims should know it" are rewritten in our frame.
+  - islam-religion-of-peace: the concession "They are right about that, philologically" is gone, and a new paragraph answers the conquests: conversion followed slowly, long after them (Richard W. Bulliet, Conversion to Islam in the Medieval Period, Harvard University Press, 1979).
+  - islamic-dilemma already argues on its own ground and needed no change.
+
+## [1.183.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- apostasy-in-islam: the case of Abd Allah ibn Abi Sarh is given whole, on the owner's instruction to cite it with care. He had written the revelation and gone over to Quraysh (Sunan Abi Dawud 4358, hasan in its chain per al-Albani), was named for death at the conquest of Mecca, and was pardoned when Uthman brought him; the Prophet's hesitation and his words "It is not proper for a Prophet to have a treacherous eye" are quoted from Sunan Abi Dawud 2683 (sahih per al-Albani). The note now links both reports with their grades.
+
+## [1.182.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Socratic review (SSOT D79), batch 1 completed:
+  - war-and-killing-in-islam: the verse most quoted against it, 9:5, answered by 9:6 (asylum and safe conduct, A. Yusuf Ali), with a link to the article on the fighting verses.
+  - questions-about-aisha: the Prophet named Aisha as the most beloved of people to him (Sahih al-Bukhari 3662).
+  - who-wrote-the-quran: the standard copies fixed one consonantal text, and the recognised readings recite it, with a link to the article on Hafs and Warsh.
+  - jizya and child-marriage-in-islam needed nothing further after 1.180.0: their entries now answer each other in turn.
+- Batch 1 (ten articles) is complete; about 240 articles remain, in batches of five.
+
+## [1.181.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Socratic review (SSOT D79), batch 1 redone entry by entry. For each entry the question its answer leaves open was written down and answered from a checked source:
+  - honour-killing-and-islamic-law: the report that a father is not killed for his child spares him the sword and nothing else; Umar fined a father who killed his son a hundred camels, and "the killer does not inherit" (Sunan Ibn Majah 2645 and 2646, sahih per al-Albani).
+  - apostasy-in-islam: Abu Bakr's own reason for the wars after the Prophet's death, the withholding of zakat by force (Sahih al-Bukhari 1399 and 1400).
+  - slavery-in-islam: the double reward for the owner who educates, frees and marries his slave woman (Sahih al-Bukhari 97).
+  - does-the-quran-allow-wife-beating: the permission placed as the last step before the arbitration of 4:35.
+  - taqiyya-myths needed no addition: its entries already answer each other in turn.
+
+## [1.180.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Socratic review pass, batch 1 of about 25 (SSOT D79 and D77): does-the-quran-allow-wife-beating, honour-killing-and-islamic-law, taqiyya-myths, apostasy-in-islam, slavery-in-islam, jizya, war-and-killing-in-islam, child-marriage-in-islam, questions-about-aisha and who-wrote-the-quran. Each conceding line is rewritten as an answer in our frame, and each entry now answers the question it leaves before the reader asks it. Among the changes: the apostasy article states the classical law without "the honest place to begin" or "Muslims should face that plainly"; the slavery article answers the Zanj revolt from the Prophet's own command instead of conceding that slavery "was not mild"; the child-marriage and Aisha articles drop the "society with different norms" defence and link to the new article on the moral model; the authorship article lets the challenge of 2:23 stand; the jizya article retitles two entries that were framed on the critic's side. No new claim was added without a source already cited in the article.
+
+## [1.179.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- aisha-fatima-and-the-moral-model grows from six answers to nine, with 22 notes. It now answers the "presentism" defence, which concedes the critic's premise; separates the marriage contract from its consummation (al-Nawawi on Muslim 1422); explains why Aisha's case fits the Fatima report (Bukhari 5133); gives the ages of Rebekah (Rashi on Genesis 25:20, following Seder Olam) and Mary (the Protevangelium of James) as sources outside the Bible; records child marriage in Christian Europe (856, 1170 and 1396 CE) and the 4,241 married women under 15 in the United States census of 1930 (Time); notes the silence of the Prophet's contemporaries (21:5, 52:29 to 30, 16:103) and Sir William Muir's 19th-century chapter on the marriage; and cites Pew's 2015 projection of near parity in 2050.
+- New owner rule (SSOT D79, `.claude/VOICE.md` section 2): every listicle follows an implicit Socratic method, answering the reader's next question before it is asked, without rhetorical questions.
+
+## [1.178.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Added
+- aisha-fatima-and-the-moral-model: "Aisha, Fatima and the moral model: 6 answers to the \"norms of his time\" charge", in Women and marriage. It answers the claim that the Prophet only followed the customs of his age, and the claim drawn from his refusal of Fatima to two suitors because "she is young". Twelve notes, each linked: al-Nawawi on Sahih Muslim 1422 (vol. 9, p. 206, the Arabic read in full), Quran 4:6, 4:19, 33:21, 33:28 to 29 and 81:8 to 9 (A. Yusuf Ali), Sunan al-Nasa'i 3221, Sahih al-Bukhari 4785, 5136, 5137 and 6130, and Jami' al-Tirmidhi 3883, each checked against the hadith text. Images: a Quran folio from Commons and two Pixabay photographs.
+
+## [1.177.0] - 2026-12-04
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Years (owner's rule, `.claude/VOICE.md` section 4): about 440 years before 1500 in articles, abstracts, excerpts, seed pages, the Glossary and the questions now carry CE, a range once at the end (1258 to 1260 CE), and BC and AD become BCE and CE. Modern years, from 1500 on, take no marker, since no AH year reaches them; a dual date keeps both (1355 AH/1936 CE). Hijri years carry AH: "the second year of the Hijra" becomes 2 AH, and dual dates read 310 AH/923 CE. Hadith, page, verse and volume numbers, quotations, titles of works and legal citations are unchanged. `BOI_GLOSSARY_VERSION` 31.
+- Hadith sweep: all 835 hadith citations in the articles were checked against the text of the six books and the Muwatta in an independent English edition, comparing each hadith with the sentence its note supports. Every number points to the report the article describes. Four (Sahih Muslim 2922 and 2972a) have no English text in that edition and were confirmed earlier one by one.
+
+### Documentation
+- `README.md` describes the rotating hero and its background, the facts strip, the rotating questions, the FAQ page, the honorific guard and the D73 image check. `docs/SSOT.md` gains D77 (never concede a point to a critic, hard rule) and D78 (years and their era markers). The roadmap in `docs/UPGRADING.md` is checked against GitHub and gains an answer on Aisha's marriage and the Fatima report.
 
 ## [1.175.0] - 2026-12-01
 
