@@ -398,6 +398,43 @@ The second pass (1.204.0, 2026-12-08) covers the remaining articles. A rescan fo
 
 The check of those attributions (1.205.0, 2026-12-08) confirmed most of them against the published works or their standard descriptions: Rick Brown in IJFM 23:2 (2006); Kandhlawi on Aisha's age; Justin Martyr, *Dialogue with Trypho* 125–126; Conybeare in ZNW 2 (1901); Sundberg, Hahneman and Verheyden; the European Council for Fatwa and Research on greetings; al-Suyuti's count of about twenty in *al-Itqan*; Daniel King in JLARC 3 (2009); Abd al-Aziz Al al-Shaykh's interview of April 2001 in al-Sharq al-Awsat. Seven sentences were corrected. The harmonisation of the poisoning reports credited to al-Bayhaqi is Ibn Hajar's (*Fath al-Bari* 7/622). Ibn Masʿud's view is his oath that the Prophet was killed and died a martyr (Musnad Ahmad 4139, chain graded sound by Shuʿayb al-Arnaʾut). Tafsir al-Manar stops in Surat Yusuf and cannot be cited on 47:4, so the sentence now reads the verse directly. The farewell sermon's grading is al-Arnaʾut's on Musnad Ahmad 23489. Abu Yusuf names the old and the blind; the poor who cannot work come from the Hanafi manuals. Al-Tabari's own view on 2:62 stands: the note in the abrogation article cites his commentary (Dar al-Tarbiya wa-l-Turath edition, vol. 2, p. 155), where he prefers the reading that does not treat the verse as abrogated. Bowersock's position on Macoraba was not found; the sentence now names Samuel Bochart (1646), who first made the identification, and Crone and Ian Morris (2018), who question it. Michael Green's conclusion on Jude was not found; the sentence now names Charles Bigg (ICC, 1901), who held that Jude used 2 Peter.
 
-The rest of the list was checked in 1.205.1 (2026-12-08). Confirmed from the primary text or a source quoting it: al-Khattabi on paying to obtain one's due (*Maʿalim al-Sunan* 5/207, quoted by Ibn Taymiyya); al-Hasan al-Basri on 5:54 and the report of the people of al-Ashʿari, both in Ibn Kathir on that verse; Malik's dislike of tracing lineages to Adam, as Ibn al-Mulaqqin reports it; Mujahid on Dhu al-Kifl as a righteous man, through Ibn Abi Najih in al-Tabari; Ibn Kathir on 300 solar and 309 lunar years; Charles Lee Irons in *Retrieving Eternal Generation* (2017); Ze'ev Herzog on the end of the Arad shrine. The other names are standard in the reference literature and stand: al-Bayhaqi and Abu Nuʿaym, Abu Muslim (through al-Razi, as the note cites), Fahmi Huwaydi, al-Qarafi and Shah Wali Allah, al-Juwayni, Julius Africanus, al-Shaybani, Jack Lewis, Abu Ubayda at Homs, Margoliouth, Nissim of Kairouan, Geiger, Shaltut, al-Alwani and Abu Zahra, Ubayy and Ibn Abbas on 4:24, al-Nawawi, Altıkulaç, al-Azami, Ibn Taymiyya and Ibn Hajar on the list of names, Giveon, Sinai, al-Ghazali, Fazlur Rahman and Tantawi, the Fiqh Academy ruling of 1985, Ahmad Baba, Farmer, Weisse, Noth, Wright and Allison, Watt, Wansbrough and al-Mundhiri. One was replaced: Walid Saleh's review of Luxenberg could not be found, and the sentence in "Houris and paradise" now names Federico Corriente (*Collectanea Christiana Orientalia* 1, 2003) with Daniel King.
+The rest of the list was checked in 1.205.1 (2026-12-08). Confirmed from the primary text or a source quoting it: al-Khattabi on paying to obtain one's due (*Maʿalim al-Sunan* 5/207, quoted by Ibn Taymiyya); al-Hasan al-Basri on 5:54 and the report of the people of al-Ashʿari, both in Ibn Kathir on that verse; Malik's dislike of tracing lineages to Adam, as Ibn al-Mulaqqin reports it; Mujahid on Dhu al-Kifl as a righteous man, through Ibn Abi Najih in al-Tabari; Ibn Kathir on 300 solar and 309 lunar years; Charles Lee Irons in *Retrieving Eternal Generation* (2017); Ze'ev Herzog on the end of the Arad shrine. The other names were then checked one by one against the work named or a study of it, and all stand:
+
+- al-Bayhaqi and Abu Nuʿaym: each wrote a *Dalāʾil al-Nubuwwa*.
+- Abu Muslim al-Isfahani: al-Razi, *Mafatih al-ghayb* on 2:106, as the note cites.
+- Fahmi Huwaydi: *Muwatinun la dhimmiyyun* (Citizens, not dhimmis), which replaces the dhimma with equal citizenship.
+- Yusuf al-Qaradawi on the jizya: *Ghayr al-muslimin fi al-mujtamaʿ al-islami*.
+- al-Qarafi: *Kitab al-Ihkam* separates the Prophet's acts as messenger, judge and head of state (studied in "From Prophetic Actions to Constitutional Theory", IJMES).
+- Shah Wali Allah: *Hujjat Allah al-Baligha*, on what the Prophet conveyed as his mission and what he did not, with the pollination report.
+- al-Juwayni: *al-Irshad* applies taʾwil to the attributes, and *al-ʿAqida al-Nizamiyya* later prefers tafwid.
+- Julius Africanus: *Letter to Aristides*, in Eusebius, *Church History* 1.7.
+- al-Shaybani: *al-Siyar*, on non-combatants (Khadduri's translation).
+- Jack P. Lewis: "What Do We Mean by Jabneh?", *Journal of Bible and Religion* 32 (1964): 125–132.
+- Abu Ubayda: the return of the jizya at Homs, in al-Baladhuri, *Futuh al-Buldan*.
+- D. S. Margoliouth: "The Origins of Arabic Poetry", JRAS (1925): 417–449.
+- Nissim of Kairouan: the Elijah and Joshua ben Levi tale in his collection, whose Hebrew form is *Hibbur Yafeh me-ha-Yeshuʿah*. Brannon Wheeler, JAOS 1998, finds it closer to the Quran commentaries than to the Quran.
+- Abraham Geiger: *Was hat Mohammed aus dem Judenthume aufgenommen?* (1833).
+- Mahmud Shaltut and Taha Jabir al-Alwani on apostasy: Shaltut, *al-Islam ʿaqida wa-shariʿa*; al-Alwani, *Apostasy in Islam* (IIIT, 2011).
+- Shaltut and Muhammad Abu Zahra on defensive war: Abu Zahra, *al-ʿAlaqat al-dawliyya fi al-Islam*; Shaltut, *al-Qurʾan wa-l-qital*.
+- Ubayy and Ibn Abbas on the variant of 4:24: al-Tabari on that verse, who rejects the variant as against the copies.
+- al-Nawawi on Sahih Muslim 1853: he rules out two caliphs at once.
+- Tayyar Altıkulaç: the IRCICA editions of the Topkapı and Cairo codices.
+- Muhammad Mustafa al-Azami: *On Schacht's Origins of Muhammadan Jurisprudence* (1985).
+- Ibn Taymiyya and Ibn Hajar: they treat the list of names as added by a narrator (*Majmuʿ al-Fatawa* vol. 6; *Fath al-Bari*, Kitab al-Daʿawat).
+- Raphael Giveon: *Les bédouins Shosou des documents égyptiens* (1971), with Seir in the ʿAmara West list.
+- Nicolai Sinai: "When did the consonantal skeleton of the Quran reach closure?", BSOAS 77 (2014).
+- al-Ghazali: "there is nothing in possibility more wonderful than what is", in the *Ihya*. Eric Ormsby, *Theodicy in Islamic Thought* (1984), studies the dispute over it.
+- Fazlur Rahman: "Riba and Interest", *Islamic Studies* 3 (1964): 1–43.
+- Muhammad Sayyid Tantawi: his fatwa of 1989 as Mufti of Egypt.
+- The International Islamic Fiqh Academy: second session, Jeddah, 22–28 December 1985.
+- Ahmad Baba: *Miʿraj al-suʿud* (1615), edited by John Hunwick and Fatima Harrak (2000).
+- William Farmer: *The Synoptic Problem* (1964).
+- Christian Hermann Weisse: the two-source proposal of 1838.
+- Martin Noth: *Überlieferungsgeschichtliche Studien* (1943).
+- N. T. Wright: *Jesus and the Victory of God*, chapter 12.
+- Dale Allison: *Constructing Jesus* (2010), chapter 5.
+- W. Montgomery Watt: *Muhammad at Mecca* (1953).
+- John Wansbrough: *Quranic Studies* (1977).
+- al-Mundhiri: *Mukhtasar Sunan Abi Dawud*, which grades the reports Abu Dawud left unremarked. One was replaced: Walid Saleh's review of Luxenberg could not be found, and the sentence in "Houris and paradise" now names Federico Corriente (*Collectanea Christiana Orientalia* 1, 2003) with Daniel King.
 
 The same pass applied the owner's rule of 2026-11-29 to thirteen sentences that granted a critic his point in his own terms. The facts in them stay, stated as facts in our frame, in *apostasy-in-islam*, *manuscript-transmission*, *revisionist-case-weighed*, *ridda-wars-abu-bakr-fadak*, *was-muhammad-a-narcissist*, *relationship-with-god* and six others.
