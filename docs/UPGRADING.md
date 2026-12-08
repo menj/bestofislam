@@ -64,31 +64,31 @@ twice.
 
 ## Upgrading to 1.206.3
 
-Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on.
+Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on or the `boi_sync_replace_edited` filter returns true.
 
 ## Upgrading to 1.206.2
 
-Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on.
+Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on or the `boi_sync_replace_edited` filter returns true.
 
 ## Upgrading to 1.206.1
 
-Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on.
+Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on or the `boi_sync_replace_edited` filter returns true.
 
 ## Upgrading to 1.206.0
 
-Content only. Re-run `php bin/seed-manifest.php`. One new article (252 in all), and two articles show inline images that were missing; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on.
+Content only. Re-run `php bin/seed-manifest.php`. One new article (252 in all), and two articles show inline images that were missing; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on or the `boi_sync_replace_edited` filter returns true.
 
 ## Upgrading to 1.205.2
 
-Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on.
+Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on or the `boi_sync_replace_edited` filter returns true.
 
 ## Upgrading to 1.205.1
 
-Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on.
+Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on or the `boi_sync_replace_edited` filter returns true.
 
 ## Upgrading to 1.205.0
 
-Replace the theme files. Content and one stylesheet rule: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on.
+Replace the theme files. Content and one stylesheet rule: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on or the `boi_sync_replace_edited` filter returns true.
 
 ## Upgrading to 1.204.0
 
