@@ -184,6 +184,25 @@
 	color: var(--boi-blue);
 }
 
+/* A poem set as a verse block: the quotation's serif and gold rule, centred. */
+.boi-article .wp-block-post-content .wp-block-verse.boi-poem {
+	box-sizing: border-box;
+	margin: 2.25rem auto;
+	padding: 0.5rem 0 0.5rem 1.5rem;
+	border-inline-start: 3px solid var(--boi-gold);
+	background: none;
+	font-family: var(--wp--preset--font-family--platypi, serif);
+	font-size: 1.15em;
+	font-style: italic;
+	line-height: 1.7;
+	color: var(--boi-blue);
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	text-align: start;
+	width: fit-content;
+	max-width: 100%;
+}
+
 .boi-article .wp-block-post-content blockquote p {
 	margin-block: 0;
 	text-align: start;
