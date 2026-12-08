@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.206.1
+Stable tag: 1.206.2
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.206.2 =
+* Three articles cite further scholarship, each work checked at the publisher's record: Patricia Crone on the religion of the Meccan pagans, John Burton on the theories of abrogation, and Andrew Rippin and Marijn van Putten on Syriac and the Quran's Hijazi spelling.
 
 = 1.206.1 =
 * "Paradise in Islam and in Christianity: 7 facts" answers the theologians' picture of heaven with sharper irony, aimed at their argument.
@@ -702,6 +705,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.206.2 =
+Replace the theme files. Unedited articles take the new text.
 
 = 1.206.1 =
 Replace the theme files. Unedited articles take the new text.

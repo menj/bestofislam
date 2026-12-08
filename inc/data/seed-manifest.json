@@ -2,7 +2,7 @@
     "files": {
         "content\/a-father-says-this-is-islam.json": "895f07a65e81737341f107bac68eca61",
         "content\/a-god-who-hates.json": "8915d72583826cf3b5d79511390457cb",
-        "content\/abrogation-and-the-sword-verse.json": "d1866c7ce4341d43a563fb8aaf000752",
+        "content\/abrogation-and-the-sword-verse.json": "3c54e19868085f9b058aaa32a83c8149",
         "content\/adam-and-eve-in-genesis-and-the-quran.json": "069b14dfa34ceb27ed88c1647a896b6a",
         "content\/aisha-fatima-and-the-moral-model.json": "0d1ce96fd6da025d928a948efbefdb8f",
         "content\/aisha-sheep-report-stoning-and-suckling-verses.json": "95cc5fcf9a0a0169e43227f04aec5728",
@@ -20,7 +20,7 @@
         "content\/bible-alteration-claim-before-islam.json": "c91c7fe528afe89165561d8cc57602c6",
         "content\/biblical-anthropomorphism.json": "6011b8f3803d9481048cfebd0ffc1e72",
         "content\/birth-of-jesus-in-surah-maryam.json": "4d6836f568e6dd3723e826118c400d12",
-        "content\/black-stone-and-kissing.json": "2b9087fbb4ca021e6e0c6e9d83d32db2",
+        "content\/black-stone-and-kissing.json": "24cfd8d2769ea92d857b0e0fb4e98b2b",
         "content\/blasphemy-and-insults-to-the-prophet.json": "32860481d5704eaaf25567c15aebde99",
         "content\/buraq-and-miracle-stories.json": "ec64a694cfd62ae905ef6431d3ad04f6",
         "content\/camel-method.json": "4b03def3c91610f0c142d5b2e10d6c80",
@@ -84,7 +84,7 @@
         "content\/holy-war-in-the-bible.json": "3222c093b8337b2f737575676959c81a",
         "content\/homosexuality-in-islam.json": "8b1ad655f6f009cadd91ef0b4af44384",
         "content\/honour-killing-and-islamic-law.json": "5b9918b0718344c631d2266d6790dcd4",
-        "content\/houris-and-paradise.json": "6cec516b030ad47e8b9c146932a924f2",
+        "content\/houris-and-paradise.json": "397c04f5fb3691b7b4ff331eaa5721fc",
         "content\/i-read-the-entire-quran-reply.json": "80d3d0e5ad3a4cd3d400b5af35ac05ba",
         "content\/iblis-and-the-command-to-prostrate.json": "06b5f209ece22a327ce410691ae3fe57",
         "content\/indonesia.json": "f8a408e0295fb736c644844fc12b988d",
@@ -255,5 +255,5 @@
         "inc\/data\/seed.json": "70a008f2e2264239c225e8c23d3f46c1",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "73dc004531559ca38a63f74770ea558f"
+    "checksum": "f142a26ecc7473a039c68830c0e8968c"
 }
