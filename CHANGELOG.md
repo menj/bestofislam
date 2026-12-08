@@ -4,6 +4,16 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.205.0] - 2026-12-08
+
+No feature removed and no public identifier renamed.
+
+### Added
+- "Can God die?" closes with a four-line poem, set as a verse block with the class `boi-poem`. `assets/css/article.css` styles it with the quotation serif and the gold rule.
+
+### Changed
+- The attributions that 1.204.0 took from the reference literature were checked against the sources. Ten sentences in nine articles were corrected: the poisoning harmonisation is Ibn Hajar's in *Fath al-Bari*, and Ibn Masʿud's view is given as his oath in the Musnad of Ahmad; the Tafsir al-Manar attribution on 47:4 is removed, since that commentary stops in Surat Yusuf; the farewell sermon's grading is Shuʿayb al-Arnaʾut's; Abu Yusuf's exemptions are the old and the blind, with the poor who cannot work from the Hanafi manuals; the reading of 2:62 as standing is Ibn Kathir's; the Macoraba identification goes back to Samuel Bochart; and the case for Jude using 2 Peter is Charles Bigg's. Details are in `docs/CITATIONS.md`, Phase 5.
+
 ## [1.204.0] - 2026-12-08
 
 No feature removed and no public identifier renamed.
