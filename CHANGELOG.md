@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.206.1] - 2026-12-08
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- "Paradise in Islam and in Christianity: 7 facts" gains five sentences of irony at the owner's request, aimed at the theologians' argument within FARUQI.md: Aquinas's one resurrection meal as a demonstration, Augustine's bodies kept and their doings taken away, his endless round of rest and praise with no table and no family, the cloud-and-conversation heaven the critic defends, and the critic's eternity of song on an empty stomach.
+
 ## [1.206.0] - 2026-12-08
 
 No feature removed and no public identifier renamed.
