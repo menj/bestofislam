@@ -4,6 +4,16 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.206.2] - 2026-12-08
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- `black-stone-and-kissing` cites Patricia Crone (*Arabica*, 2010): the Meccan pagans believed in the same God and set lesser beings beside Him, as the Quran's charge of partners says.
+- `abrogation-and-the-sword-verse` cites John Burton, *Islamic Theories of Abrogation* (1990), which treats the alleged Quranic basis of the jurists' theory apart from the Quran's own doctrine.
+- `houris-and-paradise` cites Andrew Rippin on classical Muslim theories of Syriac in the Quran and Marijn van Putten (*Millennium*, 2023) on the Hijazi scribal tradition behind the Quran's spelling, against Luxenberg's readings.
+- The checks, and the works left out, are recorded in `docs/CITATIONS.md`.
+
 ## [1.206.1] - 2026-12-08
 
 No feature removed and no public identifier renamed.

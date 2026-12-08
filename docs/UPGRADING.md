@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.206.2
+
+Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on.
+
 ## Upgrading to 1.206.1
 
 Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on.
