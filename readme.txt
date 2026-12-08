@@ -167,7 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.205.0 =
-* The attributions added in 1.204.0 were checked against the sources, and ten sentences in nine articles were corrected.
+* The attributions added in 1.204.0 were checked against the sources, and seven sentences in six articles were corrected.
 * "Can God die?" closes with a short poem, set in a new verse style.
 
 = 1.204.0 =

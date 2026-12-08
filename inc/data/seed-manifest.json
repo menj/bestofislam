@@ -2,7 +2,7 @@
     "files": {
         "content\/a-father-says-this-is-islam.json": "895f07a65e81737341f107bac68eca61",
         "content\/a-god-who-hates.json": "8915d72583826cf3b5d79511390457cb",
-        "content\/abrogation-and-the-sword-verse.json": "1373c6bb10682e773184d4860a8b6f4c",
+        "content\/abrogation-and-the-sword-verse.json": "d1866c7ce4341d43a563fb8aaf000752",
         "content\/adam-and-eve-in-genesis-and-the-quran.json": "069b14dfa34ceb27ed88c1647a896b6a",
         "content\/aisha-fatima-and-the-moral-model.json": "0d1ce96fd6da025d928a948efbefdb8f",
         "content\/aisha-sheep-report-stoning-and-suckling-verses.json": "95cc5fcf9a0a0169e43227f04aec5728",
@@ -168,7 +168,7 @@
         "content\/quran-grammar-errors-claim.json": "f1de1b9e3472d64a5bfe7ba4f6a387b6",
         "content\/quran-iblis-fallen-angels-borrowing.json": "e71a1bf94be26c1070dca7d66bcd3fe8",
         "content\/quran-mysteries-in-the-stories.json": "30b8d57e593d012ce90b8f50b8efc861",
-        "content\/quran-on-christians.json": "ebf922494f6b17778635632c698981cd",
+        "content\/quran-on-christians.json": "9225cef5825973d1e3010430c67f1897",
         "content\/quran-passages-in-christian-missions.json": "78d871f90ecfe33fb283133ca8698c78",
         "content\/quran-preservation-reddit.json": "b199991cf319031ea00e6fd9cef89435",
         "content\/quran-pronoun-shifts-iltifat.json": "08b21a75b2bcfd317551adc44c9b2b81",
@@ -223,7 +223,7 @@
         "content\/uncreated-quran-and-the-logos.json": "ba9087b9e913f2ae4da99a527c2f85bc",
         "content\/universe-demands-creator.json": "2b3097831bed952c89ab0703679792c2",
         "content\/uthman-copies.json": "527e8918871010f389eecea09ceb388c",
-        "content\/verses-read-differently.json": "968b4b4274ef398c2031da5afeae07bd",
+        "content\/verses-read-differently.json": "48a2c927fc79f245d4f372e15b0f1bc8",
         "content\/war-and-killing-in-islam.json": "90d97af740be2c045220f663be13f006",
         "content\/was-jesus-born-on-christmas-day.json": "85fba1c14f1ad22456703d82b577152a",
         "content\/was-muhammad-a-narcissist.json": "32062fe8bc9f196f5018d447ad83e705",
@@ -254,5 +254,5 @@
         "inc\/data\/seed.json": "abd88b86a99bf4ed791feffbaeb61ec8",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "83998069c56e45611c55cfd6932b6bb2"
+    "checksum": "6893dc691a455257ebf457564abc825f"
 }

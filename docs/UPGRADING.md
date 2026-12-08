@@ -64,7 +64,7 @@ twice.
 
 ## Upgrading to 1.205.0
 
-Replace the theme files. Content and one stylesheet rule: unedited articles take the new text on the next page load; an edited article keeps its own text.
+Replace the theme files. Content and one stylesheet rule: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on.
 
 ## Upgrading to 1.204.0
 
