@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.205.1] - 2026-12-08
+
+No feature removed and no public identifier renamed.
+
+### Fixed
+- The last of the attributions that 1.204.0 took from the reference literature were checked against the sources. In "Houris and paradise", Walid Saleh's review of Luxenberg could not be found, so the sentence now names Federico Corriente (2003) with Daniel King (2009), and the note cites both. Details are in `docs/CITATIONS.md`, Phase 5.
+
 ## [1.205.0] - 2026-12-08
 
 No feature removed and no public identifier renamed.
