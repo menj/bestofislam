@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.204.0] - 2026-12-08
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- Phase 5 of the citation work completed: about 210 sentences in 107 articles that appealed to unnamed authorities ("many scholars", "most commentators", "some early authorities", "scholars differ") now name the person or work, most often the source the article's own note already cites, or state the fact in our own frame. Sentences that already name their source, method lines and critics' claims set out before an answer are left as they are. Details are in `docs/CITATIONS.md`, Phase 5.
+
 ## [1.203.0] - 2026-12-07
 
 No feature removed and no public identifier renamed.
