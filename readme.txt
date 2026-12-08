@@ -167,7 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.205.2 =
-* "6 answers to the claim that the Prophet died from poisoning" now announces six points in its introduction, matching its title and its six entries.
+* "6 answers to the claim that the Prophet died from poisoning" now announces six points in its introduction and abstract, matching its title and its six entries.
 
 = 1.205.1 =
 * The remaining attributions from 1.204.0 were checked; one name that the sources did not bear out was replaced.
