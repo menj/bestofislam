@@ -4,6 +4,14 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.206.3] - 2026-12-08
+
+No feature removed and no public identifier renamed.
+
+### Fixed
+- `seal-of-the-prophets` still graded its own answer ("Firm", "Moderate", "Internal to faith") and promised to say "how strong each entry is", against the owner's ruling of 2026-12-07. The last entry is rewritten without grades as "Inside the question the answer is complete, and the Quran stands open to test", and the sentences "It does not show that the verse is from God" and "A reader who doubts that will not be moved by 33:40 alone" are replaced by the Quran's own challenge (2:23; 4:82), which puts the burden on the critic. "Read together, the three verses are firm" now reads "close the question".
+- `islamic-rites-before-islam` no longer says the critic's first two points "have a real basis", that Qusayy's role "cannot be tested", or that the reader "may weigh" the matter "as they see fit"; the burden of proof is placed on the critic, as VOICE.md section 1 requires.
+
 ## [1.206.2] - 2026-12-08
 
 No feature removed and no public identifier renamed.
