@@ -4,6 +4,17 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.206.0] - 2026-12-08
+
+No feature removed and no public identifier renamed.
+
+### Added
+- "Paradise in Islam and in Christianity: 7 facts" (`paradise-in-islam-and-christianity`), in Comparative religion and the reading list "The Bible and the Quran". It answers the mockery of the Quran's Paradise from the Quran, the hadith, the Gospels, Paul, Aquinas (Summa Theologiae, Supplement, question 81, article 4), Augustine (City of God 22.17 and 22.30) and N. T. Wright's 2008 TIME interview. Featured image: Gustave Doré's Empyrean for the Paradiso (public domain); inline images: the Fin Garden at Kashan (CC BY 2.0) and folios of an early Quran from the Metropolitan Museum of Art (CC0), all from Wikimedia Commons.
+
+### Fixed
+- Three inline images were credited but never shown: both images of "Charlie Kirk's six charges against Islam" and the second image of the science article had no figure block. They are now placed.
+- `bin/check-content.py` now fails an article whose figure blocks do not place each of its listed inline images exactly once (SSOT D73).
+
 ## [1.205.2] - 2026-12-08
 
 No feature removed and no public identifier renamed.

@@ -267,6 +267,13 @@ try:
         _inline = [i for i in (_entry.get('inline') or []) if i]
         if len(_inline) < 2:
             errors.append('images: %s has %d inline image(s); two are needed (D73)' % (_slug, len(_inline)))
+        try:
+            _body = json.load(open(os.path.join(ROOT, 'content', _slug + '.json'), encoding='utf-8')).get('content', '')
+        except (OSError, json.JSONDecodeError):
+            _body = ''
+        _placed = sorted(int(n) for n in re.findall(r'wp:bestofislam/figure \{"n":(\d+)\}', _body))
+        if _placed != list(range(1, len(_inline) + 1)):
+            errors.append('images: %s places figures %s but lists %d inline image(s); place each once (D73)' % (_slug, _placed, len(_inline)))
 except (OSError, json.JSONDecodeError) as e:
     errors.append('images: cannot check D73 (%s)' % e)
 

@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.206.0
+
+Content only. Re-run `php bin/seed-manifest.php`. One new article (252 in all), and two articles show inline images that were missing; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on.
+
 ## Upgrading to 1.205.2
 
 Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on.

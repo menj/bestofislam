@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.205.2, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.206.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -828,7 +828,9 @@ The owner asked on 2026-11-23 for his Endmark plugin (GPL-3.0) to be folded into
 The owner set this on 2026-11-27 as a fixed rule: every article carries one
 featured image and two images in its text, placed with the figure block, and
 no article is published without them. `bin/check-content.py` fails a seeded
-article that lacks a featured image or has fewer than two inline images. The
+article that lacks a featured image or has fewer than two inline images, and
+(from 1.206.0) one whose figure blocks do not place each listed inline image
+exactly once. The
 licence, credit and no-prophet rules of D30 apply, and the source order of D48
 holds: Wikimedia Commons first (no key), then Flickr (licence codes 10, 7 and
 9, read from its pages, no key), then Pexels, then Pixabay.
