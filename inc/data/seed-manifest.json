@@ -26,7 +26,7 @@
         "content\/camel-method.json": "4b03def3c91610f0c142d5b2e10d6c80",
         "content\/camel-urine-hadith.json": "0a29dfd825e20d6c0cda7763629265a7",
         "content\/can-a-muslim-befriend-a-non-muslim.json": "72336677e822c02b4072e6e49e3f54b7",
-        "content\/can-god-die.json": "6d30c87357407c936cdbd91a2dd4668f",
+        "content\/can-god-die.json": "207724aef873013a432c95dca758898f",
         "content\/can-muslims-say-merry-christmas.json": "e2010e20eff9e162b7a017f4643ba770",
         "content\/charlie-kirk-six-charges-against-islam.json": "7c1f34edf721c40f9f36bad9cfbcf784",
         "content\/child-marriage-in-islam.json": "e57e07d23d05978e1c8401097dde80e0",
@@ -254,5 +254,5 @@
         "inc\/data\/seed.json": "abd88b86a99bf4ed791feffbaeb61ec8",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "993865151572666fec073cab03de14f6"
+    "checksum": "813cf23df31afd152bf4088a972a2acd"
 }
