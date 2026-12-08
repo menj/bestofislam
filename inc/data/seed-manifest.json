@@ -28,7 +28,7 @@
         "content\/can-a-muslim-befriend-a-non-muslim.json": "72336677e822c02b4072e6e49e3f54b7",
         "content\/can-god-die.json": "207724aef873013a432c95dca758898f",
         "content\/can-muslims-say-merry-christmas.json": "e2010e20eff9e162b7a017f4643ba770",
-        "content\/charlie-kirk-six-charges-against-islam.json": "7c1f34edf721c40f9f36bad9cfbcf784",
+        "content\/charlie-kirk-six-charges-against-islam.json": "f74df5608b47a125813c50936f54d249",
         "content\/child-marriage-in-islam.json": "e57e07d23d05978e1c8401097dde80e0",
         "content\/christian-twin-of-the-islamic-dilemma.json": "40de5e45c706eaed04b8a90781e1bd04",
         "content\/christmas-quran-jesus-birth.json": "47bbe2e92db4ceaed1fab5d9ef1aaf08",
@@ -146,6 +146,7 @@
         "content\/oldest-bible-codices.json": "6ed73f0bd6640b26ce690259b00b7af9",
         "content\/opposition-to-islam-to-conversion.json": "dd4f25ba180dcd1ce7118c654c7f97c7",
         "content\/original-sin.json": "0270979079b58c37d4cb452a9b2899e2",
+        "content\/paradise-in-islam-and-christianity.json": "11a205befccbf6d24e6c0fd197c23bd8",
         "content\/paul-and-circumcision.json": "5d45b4edae9cdfc506bc378e1c7a463a",
         "content\/paul-and-food-offered-to-idols.json": "c26db13d8762a11193f7e5c5cd7207fa",
         "content\/paul-and-the-law.json": "bf7be8c0f08b979d16014a794cbc781f",
@@ -157,7 +158,7 @@
         "content\/pauline-teachings-that-shaped-christian-theology.json": "aa2063176492502948d52bf75c2876c2",
         "content\/preservation-and-truth.json": "43ab52d8d30a61678a2d065c7f7396ab",
         "content\/principles-of-dawah-in-the-quran.json": "08a16ec09845ad398bc4eff6e96988f4",
-        "content\/prophet-died-poisoning.json": "f9971901036032edaea291c4fa642ec3",
+        "content\/prophet-died-poisoning.json": "273775f08bee1c29ecc2c3c850343566",
         "content\/prophets-marriages-zaynab-and-others.json": "42a23861a8e6bb3fd8a2aca5bf3df280",
         "content\/prophets-you-may-not-know.json": "fa39b0ca720364d3fad0173212f145b4",
         "content\/qibla-change.json": "69c6aa34bc631e370811fe7eec2decbc",
@@ -172,7 +173,7 @@
         "content\/quran-passages-in-christian-missions.json": "78d871f90ecfe33fb283133ca8698c78",
         "content\/quran-preservation-reddit.json": "b199991cf319031ea00e6fd9cef89435",
         "content\/quran-pronoun-shifts-iltifat.json": "08b21a75b2bcfd317551adc44c9b2b81",
-        "content\/quran-science-claims-graded.json": "40ff143b614fa556ce2889a8aecb2589",
+        "content\/quran-science-claims-graded.json": "0b522c81aa9682598178f45787ec4e92",
         "content\/quran-verses-on-torah-and-gospel.json": "e3ccf700b2d9018713ef41095dd646fd",
         "content\/quran-word-kitab-meanings.json": "9a8dfee8663f9f5923a07bbd30ed3bf6",
         "content\/quranic-ethics.json": "09b372ddc4ae306f5b8f6a7e96a10eb3",
@@ -251,8 +252,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "4bc5de0c0d8984276cd10e0d73cc8e12",
         "content\/women-in-the-prophets-life.json": "0ee5143f36bed82ae295dce4850a3c3f",
         "content\/women-leading-prayer.json": "40037841644b601d2d4d09ca32e71533",
-        "inc\/data\/seed.json": "abd88b86a99bf4ed791feffbaeb61ec8",
+        "inc\/data\/seed.json": "70a008f2e2264239c225e8c23d3f46c1",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "6da8a8a75b22a0c726f8f481e59a23bd"
+    "checksum": "b8791904f8b20bd9b2fc65074bc3d8ba"
 }

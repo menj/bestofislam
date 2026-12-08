@@ -8151,5 +8151,33 @@
     "source": "https://pixabay.com/photos/mosque-abu-dhabi-to-travel-white-615415/"
    }
   ]
+ },
+ "paradise-in-islam-and-christianity": {
+  "featured": {
+   "file": "paradise-in-islam-and-christianity.avif",
+   "alt": "Gustave Doré's engraving of Dante and Beatrice before a vast rose of light filled with tiers of figures.",
+   "caption": "Gustave Doré's engraving of the Empyrean for Dante's Paradiso (1868). The blessed are set in a rose of light around God, the picture of heaven that Christian theology left.",
+   "artist": "Gustave Doré",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Paradiso_Canto_31.jpg"
+  },
+  "inline": [
+   {
+    "file": "paradise-in-islam-and-christianity-1.avif",
+    "alt": "A long pool lined with trees in the Fin Garden at Kashan, Iran.",
+    "caption": "The central pool of the Fin Garden at Kashan, Iran. Persian gardens were laid out with the Quran's gardens and rivers in mind.",
+    "artist": "Julia Maudlin from Lake Oswego, Oregon, and St Petersburg, Florida, USA",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_Pool,_Bagh-e_Fin,_Kashan,_Iran_(51178227787).jpg"
+   },
+   {
+    "file": "paradise-in-islam-and-christianity-2.avif",
+    "alt": "Folios of an early Quran in kufic script with red vowel marks and a gilded chapter heading.",
+    "caption": "Folios from an early Quran in kufic script, Metropolitan Museum of Art. The Quran ranks God's good pleasure above the gardens (9:72).",
+    "artist": "Unknown",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Folios_from_a_Qur'an_Manuscript_MET_sf26-161-1r.jpg"
+   }
+  ]
  }
 }

@@ -2690,5 +2690,27 @@
     "caption": "A mosque in Abu Dhabi. Most of the world's Muslims live in lands Islam reached without armies."
    }
   ]
+ },
+ "paradise-in-islam-and-christianity": {
+  "featured": {
+   "src": "commons",
+   "id": "File:Paradiso Canto 31.jpg",
+   "alt": "Gustave Doré's engraving of Dante and Beatrice before a vast rose of light filled with tiers of figures.",
+   "caption": "Gustave Doré's engraving of the Empyrean for Dante's Paradiso (1868). The blessed are set in a rose of light around God, the picture of heaven that Christian theology left."
+  },
+  "inline": [
+   {
+    "src": "commons",
+    "id": "File:Central Pool, Bagh-e Fin, Kashan, Iran (51178227787).jpg",
+    "alt": "A long pool lined with trees in the Fin Garden at Kashan, Iran.",
+    "caption": "The central pool of the Fin Garden at Kashan, Iran. Persian gardens were laid out with the Quran's gardens and rivers in mind."
+   },
+   {
+    "src": "commons",
+    "id": "File:Folios from a Qur'an Manuscript MET sf26-161-1r.jpg",
+    "alt": "Folios of an early Quran in kufic script with red vowel marks and a gilded chapter heading.",
+    "caption": "Folios from an early Quran in kufic script, Metropolitan Museum of Art. The Quran ranks God's good pleasure above the gardens (9:72)."
+   }
+  ]
  }
 }
