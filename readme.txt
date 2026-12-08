@@ -167,7 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.206.3 =
-* "Seal of the prophets" drops its last grading labels, and it and the article on Islam's rites before Islam drop four sentences that granted the critic ground.
+* "Seal of the prophets" drops its last grading labels, and it and the article on Islam's rites before Islam drop five sentences that granted the critic ground, one of them in "Who wrote the Quran?".
 
 = 1.206.2 =
 * Three articles cite further scholarship, each work checked at the publisher's record: Patricia Crone on the religion of the Meccan pagans, John Burton on the theories of abrogation, and Andrew Rippin and Marijn van Putten on Syriac and the Quran's Hijazi spelling.
