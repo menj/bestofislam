@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.205.1
+Stable tag: 1.205.2
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.205.2 =
+* "6 answers to the claim that the Prophet died from poisoning" now announces six points in its introduction, matching its title and its six entries.
 
 = 1.205.1 =
 * The remaining attributions from 1.204.0 were checked; one name that the sources did not bear out was replaced.
@@ -692,6 +695,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.205.2 =
+Replace the theme files. Unedited articles take the new text.
 
 = 1.205.1 =
 Replace the theme files. Unedited articles take the new text.

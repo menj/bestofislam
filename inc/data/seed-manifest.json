@@ -157,7 +157,7 @@
         "content\/pauline-teachings-that-shaped-christian-theology.json": "aa2063176492502948d52bf75c2876c2",
         "content\/preservation-and-truth.json": "43ab52d8d30a61678a2d065c7f7396ab",
         "content\/principles-of-dawah-in-the-quran.json": "08a16ec09845ad398bc4eff6e96988f4",
-        "content\/prophet-died-poisoning.json": "f9971901036032edaea291c4fa642ec3",
+        "content\/prophet-died-poisoning.json": "273775f08bee1c29ecc2c3c850343566",
         "content\/prophets-marriages-zaynab-and-others.json": "42a23861a8e6bb3fd8a2aca5bf3df280",
         "content\/prophets-you-may-not-know.json": "fa39b0ca720364d3fad0173212f145b4",
         "content\/qibla-change.json": "69c6aa34bc631e370811fe7eec2decbc",
@@ -254,5 +254,5 @@
         "inc\/data\/seed.json": "abd88b86a99bf4ed791feffbaeb61ec8",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "6da8a8a75b22a0c726f8f481e59a23bd"
+    "checksum": "0dd74ef73fd256fc0504df792a84f663"
 }

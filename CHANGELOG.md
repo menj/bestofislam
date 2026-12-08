@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.205.2] - 2026-12-08
+
+No feature removed and no public identifier renamed.
+
+### Fixed
+- The introduction of "6 answers to the claim that the Prophet died from poisoning" promised five points, against six in the title and the list. It now announces six: five from the early biographies and the hadith collections, and a sixth on where the critic's test of immunity to poison comes from.
+
 ## [1.205.1] - 2026-12-08
 
 No feature removed and no public identifier renamed.
