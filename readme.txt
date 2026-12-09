@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.206.3
+Stable tag: 1.206.4
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.206.4 =
+* "Paradise in Islam and in Christianity" answers two more charges, that the Quran's Paradise offers nothing to women and that it is an orgy, and sets the New Testament's mansions, treasure, thrones and city of gold beside the critic's own measure.
 
 = 1.206.3 =
 * "Seal of the prophets" drops its last grading labels, and it and the article on Islam's rites before Islam drop five sentences that granted the critic ground, one of them in "Who wrote the Quran?".
@@ -708,6 +711,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.206.4 =
+Replace the theme files. Unedited articles take the new text.
 
 = 1.206.3 =
 Replace the theme files. Unedited articles take the new text.
