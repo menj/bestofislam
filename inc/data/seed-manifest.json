@@ -103,7 +103,7 @@
         "content\/islamic-art-and-the-one-god.json": "ff6153fd74a8149155ef2da6e5cb77d3",
         "content\/islamic-dilemma.json": "ec2ccef41528e0ff3dc250136f82c276",
         "content\/islamic-repentance-and-christian-atonement.json": "254e8b8e7b83c86bb623e2fd6f319a34",
-        "content\/islamic-rites-before-islam.json": "acb3456a0ba13427a0783f73fbaf5433",
+        "content\/islamic-rites-before-islam.json": "4ea59b24cbedb5177170de6c078ff5ec",
         "content\/islamisation-of-the-west.json": "b4756ddc5ac6c7e3a88419ff6f4a9bf5",
         "content\/islamophobia-facts.json": "b7114fa21f9e4f9f34699fea4aabe5b3",
         "content\/jamnia-and-the-hebrew-canon.json": "cb6093bfbb5f233b156f38c547d0916c",
@@ -146,7 +146,7 @@
         "content\/oldest-bible-codices.json": "6ed73f0bd6640b26ce690259b00b7af9",
         "content\/opposition-to-islam-to-conversion.json": "dd4f25ba180dcd1ce7118c654c7f97c7",
         "content\/original-sin.json": "0270979079b58c37d4cb452a9b2899e2",
-        "content\/paradise-in-islam-and-christianity.json": "aeeff604f3b0e41cf7f7170ba46c87c7",
+        "content\/paradise-in-islam-and-christianity.json": "7cda5c3b344c12665ed7a7db928e9ecf",
         "content\/paul-and-circumcision.json": "5d45b4edae9cdfc506bc378e1c7a463a",
         "content\/paul-and-food-offered-to-idols.json": "c26db13d8762a11193f7e5c5cd7207fa",
         "content\/paul-and-the-law.json": "bf7be8c0f08b979d16014a794cbc781f",
@@ -200,7 +200,7 @@
         "content\/schacht-isnads-dating-hadith.json": "d92e9d559bef3ab01bf7e54a29f341b6",
         "content\/scholars-who-shaped-islamic-study.json": "f864ddedec8aa038fa196fd9792c94ee",
         "content\/scrolls-of-abraham.json": "f6af8ac1561b37be2e4203c5729c05f8",
-        "content\/seal-of-the-prophets.json": "13782d488a276d3fb8bf2ba817c29a53",
+        "content\/seal-of-the-prophets.json": "7ee264424d37462c4f20aed4e3687c30",
         "content\/second-peter.json": "0aff718cc979c69e04f34f85fd659b73",
         "content\/septuagint.json": "4e7b69dbc6be560ef7a6b74df87d90ee",
         "content\/seven-ahruf-cairo-edition-stoning-verse.json": "fbbe5cbc81162c35ed07268583f0bb20",
@@ -242,7 +242,7 @@
         "content\/who-is-the-holy-spirit.json": "0dfd199b6a848e191d69180df0ca948d",
         "content\/who-saw-gabriel.json": "f9716900a9958c9ed676a9fe477b9ec1",
         "content\/who-was-yahweh-archaeological-origins.json": "140d6a198ae214f0e48aa4b2e3a04602",
-        "content\/who-wrote-the-quran.json": "964957090e971abd3df36fc3bc63776c",
+        "content\/who-wrote-the-quran.json": "22c8538a377715078273bd70029b96cf",
         "content\/why-does-god-allow-suffering.json": "6ba12db2804d35552847159ca3bdfcf5",
         "content\/why-five-prayers.json": "83e43d0ebae14a0e2cd45a4ebba6ef98",
         "content\/why-no-interest.json": "30ba453deff13b11654ba2ae0d12a16d",
@@ -255,5 +255,5 @@
         "inc\/data\/seed.json": "70a008f2e2264239c225e8c23d3f46c1",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "f142a26ecc7473a039c68830c0e8968c"
+    "checksum": "2ce303baeeb1648a013c3e57d892cc62"
 }

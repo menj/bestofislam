@@ -4,6 +4,23 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.206.4] - 2026-12-09
+
+No feature removed and no public identifier renamed.
+
+### Changed
+- `paradise-in-islam-and-christianity` gains three paragraphs. Entry 3 adds what the Gospels report Jesus promising beyond the table: "many rooms", "many mansions" in the King James Version (John 14:2), "treasures in heaven" (Matthew 6:20; 19:21), the "moneybags" and "treasure in the heavens" of Luke 12:33, "twelve thrones" and "a hundredfold" (19:28–29), and turns the critic's measure on that treasure. The point rests on the Gospels alone, without Revelation. Entry 7 answers the claim that the Quran's Paradise gives women nothing (4:124; 33:35) and the claim of an orgy (2:25; 55:56; 52:23). The notes run to 35.
+- `bin/voice-allow.json` allows "rich" in that article, for the young man of Matthew 19:21 who had great possessions.
+
+## [1.206.3] - 2026-12-08
+
+No feature removed and no public identifier renamed.
+
+### Fixed
+- `seal-of-the-prophets` still graded its own answer ("Firm", "Moderate", "Internal to faith") and promised to say "how strong each entry is", against the owner's ruling of 2026-12-07. The last entry is rewritten without grades as "Inside the question the answer is complete, and the Quran stands open to test", and the sentences "It does not show that the verse is from God" and "A reader who doubts that will not be moved by 33:40 alone" are replaced by the Quran's own challenge (2:23; 4:82), which puts the burden on the critic. "Read together, the three verses are firm" now reads "close the question".
+- `islamic-rites-before-islam` no longer says the critic's first two points "have a real basis", that Qusayy's role "cannot be tested", or that the reader "may weigh" the matter "as they see fit"; the burden of proof is placed on the critic, as VOICE.md section 1 requires.
+- `who-wrote-the-quran`, which the seal article links, no longer says the evidence "cannot decide between revelation and human composition". Its bottom line now gives Abu Sufyan's testimony to Heraclius (Sahih al-Bukhari 7) and the unmet challenge of 2:23, and puts the burden on the one who calls the Quran a human work.
+
 ## [1.206.2] - 2026-12-08
 
 No feature removed and no public identifier renamed.
