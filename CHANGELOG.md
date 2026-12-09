@@ -9,7 +9,7 @@ versioning.
 No feature removed and no public identifier renamed.
 
 ### Changed
-- `paradise-in-islam-and-christianity` gains four paragraphs. Entry 3 adds what the Gospels report Jesus promising beyond the table: "many rooms", "many mansions" in the King James Version (John 14:2), "treasures in heaven" (Matthew 6:20; 19:21), "twelve thrones" and "a hundredfold" (19:28–29). Entry 6 adds Revelation's city of gold, jewels and pearls (21:18–21) and turns the critic's measure on it. Entry 7 answers the claim that the Quran's Paradise gives women nothing (4:124; 33:35) and the claim of an orgy (2:25; 55:56; 52:23). The notes run to 36.
+- `paradise-in-islam-and-christianity` gains three paragraphs. Entry 3 adds what the Gospels report Jesus promising beyond the table: "many rooms", "many mansions" in the King James Version (John 14:2), "treasures in heaven" (Matthew 6:20; 19:21), the "moneybags" and "treasure in the heavens" of Luke 12:33, "twelve thrones" and "a hundredfold" (19:28–29), and turns the critic's measure on that treasure. The point rests on the Gospels alone, without Revelation. Entry 7 answers the claim that the Quran's Paradise gives women nothing (4:124; 33:35) and the claim of an orgy (2:25; 55:56; 52:23). The notes run to 35.
 - `bin/voice-allow.json` allows "rich" in that article, for the young man of Matthew 19:21 who had great possessions.
 
 ## [1.206.3] - 2026-12-08

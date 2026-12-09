@@ -167,7 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.206.4 =
-* "Paradise in Islam and in Christianity" answers two more charges, that the Quran's Paradise offers nothing to women and that it is an orgy, and sets the New Testament's mansions, treasure, thrones and city of gold beside the critic's own measure.
+* "Paradise in Islam and in Christianity" answers two more charges, that the Quran's Paradise offers nothing to women and that it is an orgy, and sets the mansions, treasure and thrones the Gospels report beside the critic's own measure.
 
 = 1.206.3 =
 * "Seal of the prophets" drops its last grading labels, and it and the article on Islam's rites before Islam drop five sentences that granted the critic ground, one of them in "Who wrote the Quran?".
