@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.206.4
+Stable tag: 1.207.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,11 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.207.0 =
+* Every address slug, for articles, Glossary entries, pages, sections, categories and tags, now runs to at most 60 characters, with the subject words first. A longer slug typed in the editor or made from a long title is shortened at a word break, small words first.
+* Redirects are now Rank Math's alone. The theme sends none: it hands its moved addresses (renamed articles and Glossary entries, the old dated addresses, replaced articles) to Rank Math's Redirections module as 301 rules.
+* The search form goes straight to the readable /search/term/ address without a redirect.
 
 = 1.206.4 =
 * "Paradise in Islam and in Christianity" answers two more charges, that the Quran's Paradise offers nothing to women and that it is an orgy, and sets the mansions, treasure and thrones the Gospels report beside the critic's own measure.
@@ -711,6 +716,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.207.0 =
+Replace the theme files, then switch on Rank Math's Redirections module (Rank Math, Dashboard, Modules) and open the dashboard once as an administrator, so the theme can hand over its moved addresses. Without it those addresses answer 404.
 
 = 1.206.4 =
 Replace the theme files. Unedited articles take the new text.

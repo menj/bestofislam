@@ -4,7 +4,7 @@ A child theme of Twenty Twenty-Five (1.5) for bestofislam.org, a publication of
 numbered arguments: each article states the objections to Islam in their own
 terms and answers them from the Quran, the hadith and the historical record.
 
-Version 1.206.4. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme, with no plugins required. See `docs/SSOT.md`
+Version 1.207.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme, with no plugins required. See `docs/SSOT.md`
 for the decisions behind the design, `CHANGELOG.md` for the history,
 `docs/UPGRADING.md` for updates and `docs/CREDITS.md` for credits.
 
@@ -152,7 +152,8 @@ bestofislam/
 │                        schema-graph, social-meta, rank-math, unlist,
 │                        search-permalinks, reading-progress, login,
 │                        login-screen, favicon,
-│                        glossary, glossary-links, renamed-slugs, error-pages,
+│                        glossary, glossary-links, renamed-slugs, slugs,
+│                        rank-math-redirects, error-pages,
 │                        error-page-static, lock, dev-files, llms,
 │                        security-headers, security. Loaded by those:
 │                        maintenance (first, the upload guard),
@@ -220,9 +221,11 @@ The theme's own filters:
 | `boi_gl_always`, `boi_gl_max`, `boi_gl_stoplist`, `boi_glossary_read_more_max` | Glossary: entries linked at first mention whatever the budget, the link budget, words never linked, and the Read more count on an entry (6) |
 | `boi_gl_no_epithet` | Glossary: names that link without the honorific epithet, because in an article they usually carry the Christian sense (the Holy Spirit, the Paraclete) |
 | `boi_image_sitemap` | False turns `/sitemap-images.xml` off. Rank Math, or a site hidden from search engines, turns it off anyway |
-| `boi_renamed_paths` | Old addresses and the articles they redirect to |
+| `boi_renamed_paths` | Old addresses and the articles they now live at; handed to Rank Math as 301 rules |
+| `boi_theme_redirect_rules` | The 301 rules the theme hands to Rank Math's Redirections module (renamed, dated and superseded addresses). The theme itself sends no redirect |
+| `boi_slug_stop_words` | Small words dropped first when a slug over 60 characters is shortened |
 | `boi_seed_renames` | Seeded article slugs that changed, old to current |
-| `boi_supersedes` | Pairs of an old seeded article and the new one that replaces it, added to `inc/data/supersedes.json`. While the new article is published, the old one is untouched and the sync's guards pass, the content sync redirects, hides and trashes the old one |
+| `boi_supersedes` | Pairs of an old seeded article and the new one that replaces it, added to `inc/data/supersedes.json`. While the new article is published, the old one is untouched and the sync's guards pass, the content sync hides and trashes the old one, and Rank Math answers its address with a 301 |
 | `boi_sync_replace_edited` | Whether the content sync replaces edited seeded articles with the bundled text. Defaults to the Content tab's Replace edited articles switch |
 | `boi_glossary_retired_slugs` | Glossary entry slugs that changed or merged, old to current |
 | `boi_schema_nodes` | The nodes of the page graph. `inc/anatomy.php` uses it to add an `FAQPage` node for an article with FAQ-style Details blocks and to add `.boi-answer` to `speakable` |
@@ -252,7 +255,7 @@ Set these in `wp-config.php`. Each is optional.
 | `BOI_BLOCK_DIRECT_FILES` | `false` leaves the "Best of Islam: block direct file access" section out of `.htaccess` |
 | `BOI_BROWSER_CACHING` | `false` leaves the "Best of Islam: caching and compression" section out of `.htaccess` |
 | `BOI_SPAM_THRESHOLD` | Spam score at which a post is held (default 3) |
-| `BOI_DISABLE_CONTENT_SYNC` | `true` stops the content sync: no updates, removals, redirects or hiding of seeded articles. The Content tab says so |
+| `BOI_DISABLE_CONTENT_SYNC` | `true` stops the content sync: no updates, removals or hiding of seeded articles, and no superseded-article rules for Rank Math. The Content tab says so |
 | `WP_ENVIRONMENT_TYPE` | `local` or `development` keeps the development files |
 
 Fixed in code: `BOI_VERSION`, `BOI_DIR`, `BOI_URI`, `BOI_OPTION_KEY` (`boi_settings`), `BOI_GLOSSARY_VERSION` (27), `BOI_TERMS_VERSION` (3), `BOI_UNLISTED_OPTION` (`boi_unlisted`), `BOI_CL_OPTION` (`boi_cl`), `BOI_ERR_MARKER`, `BOI_STATIC_ERRORS` (`bestofislam-errors`), `BOI_SEC_FILES_MARKER`, and the `BOI_SEC_*` option names.
@@ -378,7 +381,7 @@ python3 bin/build-related.py                         # rebuild inc/related-artic
 python3 bin/convert-images.py                        # every image to AVIF
 python3 bin/commons-api.py info "File:Name.jpg"      # a Commons file's licence and author
 sh bin/install-hooks.sh                              # run the image scripts before each commit
-git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.206.4.zip HEAD   # the committed files: commit the release first
+git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.207.0.zip HEAD   # the committed files: commit the release first
 ```
 
 Every PHP script in `tests/` and `bin/` exits unless PHP runs it from the command line. CI runs `checks.yml` (content checks and PHP syntax), `images.yml` (Commons swaps and AVIF conversion, committed back) and `package.yml` on GitHub. The release zip is the one `package.yml` builds: it copies the checkout with `rsync`, leaving out `.git`, `.github`, `.githooks`, `/.claude`, `/.gitattributes`, `/.gitignore`, `/.editorconfig`, `bin`, `tests` and `dist`, then zips `dist/bestofislam`. The `git archive` line above gives the same files for a clean checkout, since `.gitattributes` export-ignores the same paths. `.gitattributes` keeps `.github`, `.githooks`, `.gitattributes`, `.gitignore`, `.editorconfig`, `bin`, `tests` and `.claude` out of the zip.

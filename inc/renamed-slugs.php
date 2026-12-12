@@ -4,10 +4,11 @@
  *
  * Addresses carry the subject, never a verse number, a count, a year or a
  * collision suffix. When a seeded article or Glossary entry is renamed, its
- * old address answers with a 301 to the new one. The map lives here, apart
- * from the rename routines in inc/setup.php and inc/glossary.php: those
- * remove WordPress's old-slug note on every run, and this file does not read
- * that note, so the redirect holds through every later update.
+ * old address is listed here. The theme sends no redirect of its own (the
+ * owner's rule of 2026-12-09): inc/rank-math-redirects.php hands this map to
+ * Rank Math's Redirections module, which answers the old address with a 301.
+ * The map lives apart from the rename routines in inc/setup.php and
+ * inc/glossary.php, which remove WordPress's old-slug note on every run.
  *
  * @package BestOfIslam
  */
@@ -84,53 +85,3 @@ function boi_dated_slug_for( $path ) {
 
 	return isset( $renamed[ $m[4] ] ) ? $renamed[ $m[4] ] : $m[4];
 }
-
-/**
- * Sends the 301 for a renamed address, and for the old dated address of a
- * published post. Runs only on a 404, so a page that now sits at an old
- * address keeps it.
- *
- * @return void
- */
-function boi_redirect_renamed_slugs() {
-	if ( ! is_404() || empty( $_SERVER['REQUEST_URI'] ) ) {
-		return;
-	}
-
-	$uri  = esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) );
-	$path = (string) wp_parse_url( $uri, PHP_URL_PATH );
-	$home = (string) wp_parse_url( home_url( '/' ), PHP_URL_PATH );
-
-	if ( '' !== trim( $home, '/' ) && 0 === strpos( $path, $home ) ) {
-		$path = substr( $path, strlen( $home ) );
-	}
-
-	// Decode %-escapes and fold case so an encoded or capitalised old address still matches.
-	$path = strtolower( rawurldecode( $path ) );
-
-	$new = boi_renamed_path_for( $path );
-	$url = '' === $new ? '' : home_url( user_trailingslashit( $new ) );
-
-	// The old dated address of a post, /YYYY/MM/DD/<slug>/, goes to the
-	// post's own address when that post is published.
-	if ( '' === $url ) {
-		$slug = boi_dated_slug_for( $path );
-		$post = '' === $slug ? null : get_page_by_path( $slug, OBJECT, 'post' );
-		$url  = ( $post && 'publish' === $post->post_status ) ? (string) get_permalink( $post ) : '';
-	}
-
-	if ( '' === $url ) {
-		return;
-	}
-
-	$query = (string) wp_parse_url( $uri, PHP_URL_QUERY );
-
-	if ( '' !== $query ) {
-		// get_permalink() can already carry a query (?p=123 under plain permalinks).
-		$url .= ( false === strpos( $url, '?' ) ? '?' : '&' ) . $query;
-	}
-
-	wp_safe_redirect( $url, 301 );
-	exit;
-}
-add_action( 'template_redirect', 'boi_redirect_renamed_slugs', 2 );

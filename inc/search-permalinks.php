@@ -2,12 +2,14 @@
 /**
  * Readable search addresses.
  *
- * Turns /?s=Paul into /search/Paul/, and lets the base word be changed from
- * the Search engines tab. WordPress already routes /search/term/; the theme
- * adds the redirect and the configurable base.
+ * Sends searches to /search/Paul/ in place of /?s=Paul, and lets the base
+ * word be changed from the Search engines tab. WordPress already routes
+ * /search/term/; the theme adds the configurable base and a small script that
+ * sends the search form to the readable address. The theme makes no redirect:
+ * redirects are Rank Math's alone (the owner's rule of 2026-12-09).
  *
- * The redirect carries the search page's own query arguments (kind and
- * section filters) and the page number across.
+ * The script carries the form's other fields (kind and section filters)
+ * across as query arguments.
  *
  * @package BestOfIslam
  */
@@ -63,52 +65,61 @@ function boi_apply_search_base() {
 add_action( 'init', 'boi_apply_search_base', 1 );
 
 /**
- * Redirects /?s=term to /base/term/, keeping every other query argument and
- * the page number, so filtered searches survive the move.
+ * The readable address for a search: /base/term/, /base/term/page/N/, and
+ * any other query arguments (the kind and section filters) carried across.
  *
- * @return void
+ * @param string $term  Search words.
+ * @param int    $paged Page number.
+ * @param array  $args  Other query arguments.
+ * @return string
  */
-function boi_redirect_search() {
-	global $wp_rewrite;
+function boi_search_pretty_url( $term, $paged = 1, $args = array() ) {
+	$path = boi_search_base() . '/' . rawurlencode( (string) $term );
 
-	if ( ! boi_search_permalinks_enabled() || ! is_search() || is_admin() || ! $wp_rewrite->using_permalinks() ) {
-		return;
+	if ( (int) $paged > 1 ) {
+		$path .= '/page/' . (int) $paged;
 	}
 
-	// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only redirect of a public search.
-	if ( ! isset( $_GET['s'] ) ) {
-		return;
-	}
-
-	$term = get_query_var( 's' );
-
-	if ( '' === trim( (string) $term ) ) {
-		return;
-	}
-
-	$url = home_url( user_trailingslashit( boi_search_base() . '/' . rawurlencode( $term ) ) );
-
-	$paged = (int) get_query_var( 'paged' );
-
-	if ( $paged > 1 ) {
-		$url = home_url( user_trailingslashit( boi_search_base() . '/' . rawurlencode( $term ) . '/page/' . $paged ) );
-	}
-
-	// phpcs:ignore WordPress.Security.NonceVerification.Recommended
-	$args = wp_unslash( $_GET );
-	unset( $args['s'], $args['paged'] );
-
+	$url  = home_url( user_trailingslashit( $path ) );
 	$args = boi_search_clean_args( $args );
+	unset( $args['s'], $args['paged'] );
 
 	if ( ! empty( $args ) ) {
 		// Arrays such as post_type[] stay arrays.
 		$url .= ( false === strpos( $url, '?' ) ? '?' : '&' ) . http_build_query( $args, '', '&', PHP_QUERY_RFC3986 );
 	}
 
-	wp_safe_redirect( $url, 301 );
-	exit;
+	return $url;
 }
-add_action( 'template_redirect', 'boi_redirect_search', 1 );
+
+/**
+ * Sends a search form straight to the readable address. The theme makes no
+ * redirect (the owner's rule of 2026-12-09: redirects are Rank Math's
+ * alone), so the browser goes to /base/term/ itself when the form is sent.
+ * Without the script the form still works at /?s=term, which WordPress
+ * answers in place and Rank Math keeps out of the index.
+ *
+ * @return void
+ */
+function boi_search_permalinks_assets() {
+	global $wp_rewrite;
+
+	if ( ! boi_search_permalinks_enabled() || ! ( $wp_rewrite instanceof WP_Rewrite ) || ! $wp_rewrite->using_permalinks() ) {
+		return;
+	}
+
+	wp_enqueue_script( 'boi-search-permalinks', BOI_URI . '/assets/js/search-permalinks.js', array(), boi_asset_version( '/assets/js/search-permalinks.js' ), array( 'in_footer' => true, 'strategy' => 'defer' ) );
+	wp_localize_script(
+		'boi-search-permalinks',
+		'boiSearchPermalinks',
+		array(
+			'home'  => trailingslashit( home_url( '/' ) ),
+			'base'  => boi_search_base(),
+			'slash' => '/' === substr( (string) $wp_rewrite->permalink_structure, -1 ),
+		)
+	);
+}
+add_action( 'wp_enqueue_scripts', 'boi_search_permalinks_assets', 20 );
 
 /**
  * Keeps the robots rules in step with a changed base.
@@ -190,7 +201,7 @@ function boi_search_base_permalink_field() {
 }
 
 /**
- * Query arguments safe to carry across the redirect: strings, and arrays of
+ * Query arguments safe to carry into a readable address: strings, and arrays of
  * strings (post_type[] and the like), nested as they came.
  *
  * @param array $args Raw arguments.

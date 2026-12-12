@@ -4,6 +4,20 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.207.0] - 2026-12-12
+
+### Added
+
+- `inc/slugs.php`: every slug WordPress makes or an editor types, for posts, pages, Glossary entries and terms, is held to 60 characters through `wp_unique_post_slug` and `wp_unique_term_slug`. A longer slug loses its small words first (`boi_slug_stop_words`), then its last words, and is cut only at a hyphen, with room for a collision suffix. A stored slug that is not being changed is left alone.
+- `inc/rank-math-redirects.php`: the theme's moved addresses go to Rank Math's Redirections module as 301 rules (`boi_theme_redirect_rules`), once and again whenever the list changes. Without the module a dashboard notice says how many addresses are waiting.
+- `assets/js/search-permalinks.js`: the search form goes to `/search/term/` itself, filters kept as query arguments.
+- `bin/check-content.py` fails any bundled slug over 60 characters or not lowercase words joined by single hyphens (SSOT D80).
+- `tests/slugs-test.php`.
+
+### Removed
+
+- The theme's own 301s: renamed and dated addresses (`boi_redirect_renamed_slugs`), `/?s=term` to `/search/term/` (`boi_redirect_search`) and superseded articles (`boi_superseded_redirect`). Redirects are Rank Math's alone, on the owner's rule of 2026-12-09.
+
 ## [1.206.4] - 2026-12-09
 
 No feature removed and no public identifier renamed.

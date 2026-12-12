@@ -415,7 +415,7 @@ function boi_glossary_retired_slugs() {
  * and takes the new slug and title; a merged duplicate is deleted outright
  * once the entry it duplicated has its own page, whatever its status, along
  * with any copy already in the trash. No page is left under a suffixed
- * address. The old addresses answer with a 301 to the entry that replaced
+ * address. The old addresses answer with a 301 from Rank Math to the entry that replaced
  * them (inc/renamed-slugs.php).
  *
  * @param array $hashes Fingerprints by slug, updated in place.

@@ -1,8 +1,9 @@
 <?php
 /**
- * Readable search addresses: /?s=term redirects with a 301 to /base/term/,
- * keeping the page number and filters; an empty search is not redirected;
- * the base comes from the settings or, on first use, the plugin's option.
+ * Readable search addresses: the address for a search is /base/term/, with
+ * the page number and filters kept; the theme makes no redirect (redirects
+ * are Rank Math's alone); the base comes from the settings or, on first use,
+ * the plugin's option.
  *
  * Run: php tests/search-permalinks-test.php
  *
@@ -44,7 +45,6 @@ function home_url( $p = '' ) { return 'https://example.org/' . ltrim( $p, '/' );
 function user_trailingslashit( $p ) { return rtrim( $p, '/' ) . '/'; }
 function wp_unslash( $v ) { return $v; }
 function add_query_arg( $args, $url ) { return $url . '?' . http_build_query( $args ); }
-function wp_safe_redirect( $url, $status = 302 ) { throw new Redirected( $url, $status ); }
 
 require BOI_DIR . '/inc/search-permalinks.php';
 
@@ -55,17 +55,6 @@ function check( $ok, $msg ) {
 		echo "FAIL: $msg\n";
 		++$fail;
 	}
-}
-
-function run_redirect( $get, $vars ) {
-	$_GET              = $get;
-	$GLOBALS['t_vars'] = $vars;
-	try {
-		boi_redirect_search();
-	} catch ( Redirected $r ) {
-		return array( $r->url, $r->status );
-	}
-	return null;
 }
 
 // Base: the plugin's option is imported when the theme has none.
@@ -79,31 +68,22 @@ check( 'search' === boi_search_base(), 'default base' );
 boi_apply_search_base();
 check( 'search' === $GLOBALS['wp_rewrite']->search_base, 'base applied to rewrite rules' );
 
-$r = run_redirect( array( 's' => 'Paul' ), array( 's' => 'Paul' ) );
-check( $r && 'https://example.org/search/Paul/' === $r[0] && 301 === $r[1], '/?s=Paul gives a 301 to /search/Paul/' );
+check( 'https://example.org/search/Paul/' === boi_search_pretty_url( 'Paul' ), '/search/Paul/' );
+check( 'https://example.org/search/Paul/page/2/' === boi_search_pretty_url( 'Paul', 2 ), 'page 2 keeps its page' );
+check( 'https://example.org/search/two%20words/?kind=glossary' === boi_search_pretty_url( 'two words', 1, array( 's' => 'two words', 'kind' => 'glossary' ) ), 'filters and encoding kept' );
+check( 'https://example.org/search/Paul/?post_type%5B0%5D=post&post_type%5B1%5D=page' === boi_search_pretty_url( 'Paul', 1, array( 'post_type' => array( 'post', 'page' ), 'bad' => array( array() ) ) ), 'array arguments kept intact' );
 
-$r = run_redirect( array( 's' => 'Paul', 'paged' => '2' ), array( 's' => 'Paul', 'paged' => 2 ) );
-check( $r && 'https://example.org/search/Paul/page/2/' === $r[0], 'page 2 keeps its page' );
-
-$r = run_redirect( array( 's' => 'two words', 'kind' => 'glossary' ), array( 's' => 'two words' ) );
-check( $r && 'https://example.org/search/two%20words/?kind=glossary' === $r[0], 'filters and encoding kept' );
-
-$r = run_redirect( array( 's' => 'Paul', 'post_type' => array( 'post', 'page' ), 'bad' => array( array() ) ), array( 's' => 'Paul' ) );
-check( $r && 'https://example.org/search/Paul/?post_type%5B0%5D=post&post_type%5B1%5D=page' === $r[0], 'array arguments kept intact' );
+// No redirect of any kind: redirects are Rank Math's alone.
+$mod = (string) file_get_contents( BOI_DIR . '/inc/search-permalinks.php' );
+check( ! function_exists( 'boi_redirect_search' ), 'no search redirect function' );
+check( false === strpos( $mod, 'wp_safe_redirect' ) && false === strpos( $mod, 'wp_redirect(' ), 'module sends no redirect' );
+check( is_readable( BOI_DIR . '/assets/js/search-permalinks.js' ), 'form script shipped' );
 
 // Bases the site already routes are refused; the cleaner is sanitize_key.
 check( '' !== boi_search_base_problem( 'topic' ) && '' !== boi_search_base_problem( 'glossary' ), 'reserved bases refused' );
 check( '' === boi_search_base_problem( 'zoek' ), 'free base accepted' );
 $GLOBALS['t_options'][ BOI_OPTION_KEY ] = array( 'search_base' => 'Zoek Hier!' );
 check( 'zoekhier' === boi_search_base(), 'base cleaned with sanitize_key' );
-$GLOBALS['t_options'] = array();
-
-check( null === run_redirect( array( 's' => '' ), array( 's' => '' ) ), 'empty search not redirected' );
-check( null === run_redirect( array( 's' => '   ' ), array( 's' => '   ' ) ), 'blank search not redirected' );
-check( null === run_redirect( array(), array( 's' => 'Paul' ) ), 'already readable address not redirected' );
-
-$GLOBALS['t_options'][ BOI_OPTION_KEY ] = array( 'search_pretty' => 0 );
-check( null === run_redirect( array( 's' => 'Paul' ), array( 's' => 'Paul' ) ), 'switched off: no redirect' );
 $GLOBALS['t_options'] = array();
 
 // The flush marker clears only once the rules hold the search rule.

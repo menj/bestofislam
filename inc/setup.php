@@ -239,7 +239,7 @@ function boi_seed_renames() {
 /**
  * Renames a published article's slug in place when the seed list has moved
  * on, so the post keeps its identity, comments and attachments. The old
- * address answers with a 301 from the map in inc/renamed-slugs.php, so the
+ * address answers with a 301 from Rank Math, which takes the map in inc/renamed-slugs.php, so the
  * note WordPress keeps of the old slug is removed; the fingerprint that
  * tells an untouched article from an edited one moves with the post.
  *

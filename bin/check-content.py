@@ -10,7 +10,9 @@ article's entry or paragraph blocks are unbalanced; a seeded article
 lacks a category, sits in a category that has subcategories, or in a
 category outside its section, or has fewer than 3 or more than 6 tags; a tag slug holds
 digits; two tags are near-duplicates; a shared tag has no description; a
-Glossary entry has no valid kind; the seed manifest (inc/data/seed-manifest.json) is stale. --kinds prints the count for each kind.
+Glossary entry has no valid kind; any address slug (article, Glossary
+entry, page, section, category or tag) runs past 60 characters or is not
+lowercase words joined by single hyphens; the seed manifest (inc/data/seed-manifest.json) is stale. --kinds prints the count for each kind.
 
 Run it by hand:  python3 bin/check-content.py
 The workflow in .github/workflows/checks.yml runs it on every pull request.
@@ -294,6 +296,22 @@ except (OSError, json.JSONDecodeError):
 categories = seed_all.get('categories', {}) or {}
 vocabulary = seed_all.get('tags', {}) or {}
 topics = seed_all.get('topics', {}) or {}
+# Every address slug: at most 60 characters, lowercase letters and digits
+# joined by single hyphens, so it reads cleanly in a search result (the
+# owner's rule of 2026-12-09, SSOT D80). Articles, Glossary entries, pages,
+# sections, categories and tags alike.
+SLUG_MAX = 60
+_slug_ok = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
+_all_slugs = [('article', s) for s in seeds] + [('glossary', s) for s in terms]
+_all_slugs += [('page', s) for s in (seed_all.get('pages', {}) or {})]
+_all_slugs += [('section', s) for s in topics] + [('category', s) for s in categories]
+_all_slugs += [('tag', tag_slug(n)) for n in vocabulary]
+for _kind, _s in _all_slugs:
+    if len(_s) > SLUG_MAX:
+        errors.append('%s: slug "%s" runs %d characters (limit %d); name the subject in fewer words (D80)' % (_kind, _s, len(_s), SLUG_MAX))
+    if not _slug_ok.match(_s):
+        errors.append('%s: slug "%s" is not lowercase words joined by single hyphens (D80)' % (_kind, _s))
+
 # A top-level category mirrors a section ("topic"); a subcategory names a
 # top-level "parent" instead. Articles are filed in a leaf (a category with
 # no subcategories), except the few in DIRECT, which fit none of their

@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.206.4, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.207.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -472,8 +472,9 @@ and nowhere else (owner, 2026-11-20):
 
 - Unlisting filters at pre_get_posts, which every query passes through,
   get_posts() included, since get_posts() builds most of the theme's modules.
-- Search redirects keep every query argument, since the theme's search
-  filters travel as arguments.
+- The search form script keeps every query argument when it sends a search
+  to its readable address, since the theme's search filters travel as
+  arguments. The theme makes no redirect for it (D80).
 - The progress bar is plain JavaScript and aria-hidden. It repeats the
   scrollbar, and a progressbar role would be announced on every scroll.
 - The login address intercepts at wp_loaded, which runs before the login
@@ -595,18 +596,17 @@ The rule applies to new images only: images already bundled, whether from
 Commons, Pexels or Pixabay, stay as they are and are not swapped. Every image
 still follows D30, which means it is credited and never depicts a prophet.
 
-### D49. Addresses carry no digits, and a renamed one redirects
+### D49. Addresses carry no digits, and a renamed one redirects through Rank Math
 
 The owner's rule of 3 November 2026: an address names its subject, never a
 verse number, a count, a year or a `-2` suffix. The number stays in the title,
 the heading and the description. A renamed article or Glossary entry keeps
-its post. A request for its old address that would otherwise end in a 404
-gets a 301 to the new one; if a live post or page holds that address, it is
-served and nothing redirects. The dated addresses of the old permalinks,
-`/YYYY/MM/DD/<slug>/`, get a 301 to the post's address when that post is
-published (`boi_dated_slug_for()`). The map is
-`inc/renamed-slugs.php`; the renames run from `boi_seed_renames()` and
-`boi_glossary_retired_slugs()`. Old addresses stay in the map for good.
+its post. From 1.207.0 the theme sends no redirect itself (D80): the map in
+`inc/renamed-slugs.php`, a regular-expression rule for the dated addresses
+of the old permalinks (`/YYYY/MM/DD/<slug>/` to `/<slug>/`), and the
+supersedes pairs are handed to Rank Math's Redirections module as 301 rules
+by `inc/rank-math-redirects.php`. The renames run from `boi_seed_renames()`
+and `boi_glossary_retired_slugs()`. Old addresses stay in the map for good.
 
 The owner's rule of 19 November 2026, on merged Glossary entries: "must delete dupes auto". When an entry is merged into another, the sync deletes the duplicate's page automatically, edited or not and whatever the surviving entry's status, and its address redirects to the surviving entry.
 
@@ -758,10 +758,10 @@ The owner supplied a list of classical Arabic dictionaries and word-books on 202
 |---|---|---|
 | The bundle text changes | Takes the new text, logged | Stays. Listed on the Content tab with a diff: Take the bundled text, or Keep mine. With Replace edited articles on (`sync_replace_edited`, off by default, filter `boi_sync_replace_edited`), takes the new text once a revision (or, with revisions off, the `_boi_sync_previous` copy) holds the owner's text; an article kept with Keep mine stays kept |
 | The bundle drops it | Moved to the Trash | Stays, listed |
-| Renamed in `renamed-slugs.php` or the seed list | The post keeps its identity and the record moves with it; the old address answers 301 as before | Same |
-| `supersedes` names it as old and the new one is published | 301 at any address, hidden through the unlist module, noindex, then the Trash | Stays, listed |
+| Renamed in `renamed-slugs.php` or the seed list | The post keeps its identity and the record moves with it; the old address answers 301 from Rank Math (D80) | Same |
+| `supersedes` names it as old and the new one is published | 301 from Rank Math (D80), hidden through the unlist module, noindex, then the Trash | Stays, listed |
 
-Only posts that carry `_boi_seeded` are updated and only posts that carry `_boi_sync_key` are ever trashed. Nothing is deleted. `inc/data/supersedes.json` is `{ "post": { old slug: new slug } }` and ships empty; the `boi_supersedes` filter can add pairs. The sync runs when the theme version, the manifest checksum (`inc/data/seed-manifest.json`, written by `php bin/seed-manifest.php`), the supersedes map or the guard state changes, so a corrected article needs no version bump. Removals, the redirect and the hiding stop when a bundled file fails its checksum, when the bundle lists more than 10 percent fewer articles than at the last good sync (a button accepts the new count), or when `BOI_DISABLE_CONTENT_SYNC` is true; the constant also stops updates. The Content tab card has a dry run, the owner's choices and a log of the last 100 changes. `bin/check-content.py` fails when the manifest is stale.
+Only posts that carry `_boi_seeded` are updated and only posts that carry `_boi_sync_key` are ever trashed. Nothing is deleted. `inc/data/supersedes.json` is `{ "post": { old slug: new slug } }` and ships empty; the `boi_supersedes` filter can add pairs. The sync runs when the theme version, the manifest checksum (`inc/data/seed-manifest.json`, written by `php bin/seed-manifest.php`), the supersedes map or the guard state changes, so a corrected article needs no version bump. Removals and the hiding stop when a bundled file fails its checksum, when the bundle lists more than 10 percent fewer articles than at the last good sync (a button accepts the new count), or when `BOI_DISABLE_CONTENT_SYNC` is true; the constant also stops updates. The Content tab card has a dry run, the owner's choices and a log of the last 100 changes. `bin/check-content.py` fails when the manifest is stale.
 
 ### D59. Accessibility rests on shared rules and is measured
 
@@ -927,6 +927,32 @@ brought into line in a review pass.
 
 
 The titles follow the same chain (owner's rule, 2026-12-04): read in order, each entry title answers the question the title before it leaves open, so the jump list alone reads as one connected argument.
+
+### D80. Slugs run to 60 characters, and redirects are Rank Math's alone
+
+The owner set two rules on 2026-12-09. First, every address slug (article,
+Glossary entry, page, section, category and tag) runs to at most 60
+characters and is lowercase words joined by single hyphens, with the subject
+words first. `bin/check-content.py` fails a bundled slug that breaks it;
+`inc/slugs.php` holds every slug WordPress makes or an editor types to it,
+through `wp_unique_post_slug` and `wp_unique_term_slug`: the small words go
+first (a, the, of, and ...; the `boi_slug_stop_words` filter), then the last
+words, and the cut falls only at a hyphen, with room left for a collision
+suffix. A stored slug that is not being changed is left alone.
+
+Second, "redirects must be handled by RM plugin ONLY": the theme sends no
+redirect of any kind to a visitor. `inc/rank-math-redirects.php` hands the
+moved addresses to Rank Math's Redirections module as 301 rules (the
+`boi_theme_redirect_rules` filter), on `admin_init` for an administrator and
+again only when the list changes (option `boi_rank_math_redirects`); Rank
+Math's own save updates a rule with the same source in place. Without the
+module those addresses answer 404, and a notice on the dashboard, Themes,
+Plugins and Theme Options screens says how many are waiting. Readable search
+addresses no longer use a redirect: `assets/js/search-permalinks.js` sends
+the search form to `/search/term/` itself, and `/?s=term` still works
+without the script. Redirects after a form or an admin action, which return
+the user to the screen they came from, are not address redirects and stay.
+`tests/slugs-test.php` covers both rules.
 
 ### D64. Articles speak in the editorial voice, and every citation is checked
 
