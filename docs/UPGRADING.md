@@ -88,7 +88,7 @@ Replace the theme files. Content only: unedited articles take the new text on th
 
 ## Upgrading to 1.206.0
 
-Content only. Re-run `php bin/seed-manifest.php`. One new article (252 in all), and two articles show inline images that were missing; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on or the `boi_sync_replace_edited` filter returns true.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running. One new article (252 in all), and two articles show inline images that were missing; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on or the `boi_sync_replace_edited` filter returns true.
 
 ## Upgrading to 1.205.2
 
@@ -116,55 +116,55 @@ Replace the theme files. Nothing to do: the new file in `docs/evidence/` is refu
 
 ## Upgrading to 1.201.1
 
-Content only. Re-run `php bin/seed-manifest.php`.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running.
 
 ## Upgrading to 1.201.0
 
-Content only. Re-run `php bin/seed-manifest.php`.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running.
 
 ## Upgrading to 1.200.0
 
-Content only. Re-run `php bin/seed-manifest.php`.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running.
 
 ## Upgrading to 1.199.0
 
-Content only. Re-run `php bin/seed-manifest.php`.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running.
 
 ## Upgrading to 1.198.0
 
-Content only. Re-run `php bin/seed-manifest.php`.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running.
 
 ## Upgrading to 1.197.0
 
-Content only. Re-run `php bin/seed-manifest.php`. One new article (251 in all) and three updated articles.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running. One new article (251 in all) and three updated articles.
 
 ## Upgrading to 1.196.0
 
-Content only. Re-run `php bin/seed-manifest.php`. Quran quotations now read in Yusuf Ali's wording.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running. Quran quotations now read in Yusuf Ali's wording.
 
 ## Upgrading to 1.195.0
 
-Content only. Re-run `php bin/seed-manifest.php`.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running.
 
 ## Upgrading to 1.194.0
 
-Content only. Re-run `php bin/seed-manifest.php`.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running.
 
 ## Upgrading to 1.193.0
 
-Content only. Re-run `php bin/seed-manifest.php`.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running.
 
 ## Upgrading to 1.192.0
 
-Content only. Re-run `php bin/seed-manifest.php`.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running.
 
 ## Upgrading to 1.191.0
 
-Content only. Re-run `php bin/seed-manifest.php`.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running.
 
 ## Upgrading to 1.190.0
 
-Content only. Re-run `php bin/seed-manifest.php`. D79 now covers entry titles.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running. D79 now covers entry titles.
 
 ## Upgrading to 1.189.0
 
