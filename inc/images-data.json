@@ -8207,5 +8207,59 @@
     "source": "bin/make-original-graphics.py"
    }
   ]
+ },
+ "prophet-like-moses-from-israel": {
+  "featured": {
+   "file": "prophet-like-moses-from-israel.avif",
+   "alt": "Star outlines in gold, blue and white on a navy ground.",
+   "artist": "Best of Islam",
+   "licence": "Original artwork",
+   "source": "bin/make-original-graphics.py"
+  },
+  "inline": [
+   {
+    "file": "prophet-like-moses-from-israel-1.avif",
+    "alt": "Layered star outlines in gold and blue on navy.",
+    "artist": "Best of Islam",
+    "licence": "Original artwork",
+    "source": "bin/make-original-graphics.py",
+    "caption": "An original star pattern, drawn for this site. The Greek Torah reads Deuteronomy 18:15 as \"a prophet from your brothers like me\"."
+   },
+   {
+    "file": "prophet-like-moses-from-israel-2.avif",
+    "alt": "Gold and blue star rings around a gold centre on navy.",
+    "artist": "Best of Islam",
+    "licence": "Original artwork",
+    "source": "bin/make-original-graphics.py",
+    "caption": "An original star pattern, drawn for this site. The Quran says of the Prophet: \"It is no less than inspiration sent down to him\" (53:4)."
+   }
+  ]
+ },
+ "name-on-the-forehead-borrowing-claim": {
+  "featured": {
+   "file": "name-on-the-forehead-borrowing-claim.avif",
+   "alt": "Star outlines in gold, blue and white on a navy ground.",
+   "artist": "Best of Islam",
+   "licence": "Original artwork",
+   "source": "bin/make-original-graphics.py"
+  },
+  "inline": [
+   {
+    "file": "name-on-the-forehead-borrowing-claim-1.avif",
+    "alt": "Layered star outlines in gold and blue on navy.",
+    "artist": "Best of Islam",
+    "licence": "Original artwork",
+    "source": "bin/make-original-graphics.py",
+    "caption": "An original star pattern, drawn for this site. Pirkei de-Rabbi Eliezer places the Ineffable Name on the forehead of God enthroned."
+   },
+   {
+    "file": "name-on-the-forehead-borrowing-claim-2.avif",
+    "alt": "Gold and blue star rings around a gold centre on navy.",
+    "artist": "Best of Islam",
+    "licence": "Original artwork",
+    "source": "bin/make-original-graphics.py",
+    "caption": "An original star pattern, drawn for this site. The Prophet said that every prophet before him warned his people of the Dajjal."
+   }
+  ]
  }
 }

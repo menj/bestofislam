@@ -139,6 +139,7 @@
         "content\/muslim-societies-backwardness-claim.json": "f64fd1e9cc06d8d9c2381b5c687eedea",
         "content\/muslims-by-the-numbers.json": "0974c13f4451c91e279c09f1c31be0bd",
         "content\/nabi-and-rasul.json": "17480f7db19b792634a9137aadb6676c",
+        "content\/name-on-the-forehead-borrowing-claim.json": "ae3b0fe1829703c77eeb6ee6828fd319",
         "content\/natural-world-verses.json": "8f350fb7bde5c29e5e640ae019cee692",
         "content\/nine-questions-from-the-floor-islamic-dilemma-debate.json": "92b15a123447bf02a2c0097783d1a518",
         "content\/no-compulsion-in-religion.json": "539b1037550f52c77167db039aee3d3b",
@@ -160,6 +161,7 @@
         "content\/preservation-and-truth.json": "9166a6651f1922b73c080185873e5e58",
         "content\/principles-of-dawah-in-the-quran.json": "89254bde87dfaeb182895c68543173f4",
         "content\/prophet-died-poisoning.json": "b68b2dfc9b7d1cf7967bdf5456abbce7",
+        "content\/prophet-like-moses-from-israel.json": "b69edc18e44453e251ad037bc67eef05",
         "content\/prophets-marriages-zaynab-and-others.json": "ca622a5cfd6693fd3e9f01d6f744f5ca",
         "content\/prophets-you-may-not-know.json": "3e5cbd9443fc510797094574935ed867",
         "content\/qibla-change.json": "730cf07f312dedbc2158f7eb2453aecd",
@@ -253,8 +255,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "739683fbdc97bbd48f32c84118499b68",
         "content\/women-in-the-prophets-life.json": "4496796742e79221d4e054e87f11bd01",
         "content\/women-leading-prayer.json": "7e555aa14f87eb4d5da1da051a4e2e1b",
-        "inc\/data\/seed.json": "1a2c55ae734f2e2653f7f19e1f7c1f17",
+        "inc\/data\/seed.json": "2feca1dabd6b20faf833e4ef7566f612",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "c9e36e80e530705f11148417f45f7ac2"
+    "checksum": "4cbaa3a1291b084cb0f6f18af46a7640"
 }
