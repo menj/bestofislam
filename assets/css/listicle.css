@@ -1575,6 +1575,15 @@ video {
 	color: #9DB3C9;
 }
 
+/* Where a new part of the reading order begins: the sentence that ties it to the part before. */
+.boi-next__lead {
+	margin: 0.5rem 0 0;
+	max-inline-size: 60ch;
+	font-size: 0.9rem;
+	line-height: 1.5;
+	color: #C9D6E3;
+}
+
 /* Footer notice: the bottom line of every page. */
 .boi-notice {
 	display: flex;

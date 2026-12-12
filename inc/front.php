@@ -395,15 +395,16 @@ function boi_render_picks() {
 /**
  * A three-step path for a first visit: the opening articles of the first
  * three parts of the reading order, where the rest of each part follows by
- * way of the Read next card.
+ * way of the Read next card. The steps tell the start of the site's story:
+ * that God is, who He is, and the man who brought His word.
  *
  * @return string
  */
 function boi_render_start_here() {
 	$steps = array(
-		array( __( 'Start with what Islam teaches', 'bestofislam' ), __( 'The name of God, the pillars and the prayer, explained without jargon.', 'bestofislam' ) ),
-		array( __( 'Then test it against reason', 'bestofislam' ), __( 'The arguments for belief, and the atheist objections answered in their own terms.', 'bestofislam' ) ),
-		array( __( 'Then set it beside the Bible', 'bestofislam' ), __( 'Where the Quran and the Bible agree, where they part, and why.', 'bestofislam' ) ),
+		array( __( 'Start with whether there is a God', 'bestofislam' ), __( 'Every answer here rests on one claim, that God is one. First, the case that the claim stands on reason.', 'bestofislam' ) ),
+		array( __( 'Then meet the God Islam describes', 'bestofislam' ), __( 'Who He is, what He asks, and the worship and the life that follow from His oneness.', 'bestofislam' ) ),
+		array( __( 'Then test the man who brought the message', 'bestofislam' ), __( 'The charges against the Prophet, set against the sources one by one.', 'bestofislam' ) ),
 	);
 
 	$order = function_exists( 'boi_reading_order' ) ? boi_reading_order() : array();
@@ -457,6 +458,8 @@ function boi_render_html_sitemap() {
 	$html = '';
 
 	if ( ! is_wp_error( $terms ) ) {
+		$terms = function_exists( 'boi_sort_sections' ) ? boi_sort_sections( $terms ) : $terms;
+
 		foreach ( $terms as $term ) {
 			$posts = get_posts(
 				array(

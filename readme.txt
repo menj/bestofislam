@@ -170,6 +170,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Every address slug, for articles, Glossary entries, pages, sections, categories and tags, now runs to at most 60 characters, with the subject words first. A longer slug typed in the editor or made from a long title is shortened at a word break, small words first.
 * Redirects are now Rank Math's alone. The theme sends none: it hands its moved addresses (renamed articles and Glossary entries, the old dated addresses, replaced articles) to Rank Math's Redirections module as 301 rules.
 * The search form goes straight to the readable /search/term/ address without a redirect.
+* The reading order now tells one story, from whether there is a God to the call to worship one God. Each part opens with a sentence that ties it to the part before, and the sections are listed in the same order.
 
 = 1.206.4 =
 * "Paradise in Islam and in Christianity" answers two more charges, that the Quran's Paradise offers nothing to women and that it is an orgy, and sets the mansions, treasure and thrones the Gospels report beside the critic's own measure.

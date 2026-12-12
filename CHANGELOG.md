@@ -12,7 +12,12 @@ versioning.
 - `inc/rank-math-redirects.php`: the theme's moved addresses go to Rank Math's Redirections module as 301 rules (`boi_theme_redirect_rules`), once and again whenever the list changes. Without the module a dashboard notice says how many addresses are waiting.
 - `assets/js/search-permalinks.js`: the search form goes to `/search/term/` itself, filters kept as query arguments.
 - `bin/check-content.py` fails any bundled slug over 60 characters or not lowercase words joined by single hyphens (SSOT D80).
-- `tests/slugs-test.php`.
+- `tests/slugs-test.php` and `tests/reading-story-test.php`.
+
+### Changed
+
+- The reading order is one story from the site's premise back to it: whether belief is reasonable, what Islam teaches, the Prophet and the hard questions, how scripture was transmitted (the Quran first), the Bible and the Quran, history, and the Muslim world today, which ends with the call to worship one God. Each part has a lead sentence that ties it to the part before; the Read next card shows it where a part begins. The Start here steps follow the new opening.
+- Sections are listed in the same arc everywhere (`boi_section_order()`): the sections block, the HTML sitemap and the search filters.
 
 ### Removed
 

@@ -414,6 +414,24 @@ things follow it: the Read next card, the Start here path, the hero, and the
 seeded publish dates. Sections remain the way to browse; the order is the way
 to read. A new article is placed in the order when it is added.
 
+From 1.207.0 (the owner's request of 2026-12-09, "a story with an overarching
+narrative which goes back to the main premise and interconnected") the order
+is one argument that starts from the site's premise, that God is one, and
+returns to it: whether belief is reasonable; what Islam teaches; the Prophet
+and the hard questions; how scripture was transmitted (the Quran first, then
+the Bible); the Bible and the Quran; history and civilisation; the Muslim
+world today, which ends with the call to worship one God
+(`principles-of-dawah-in-the-quran`). Each part carries a `lead`, one sentence
+that ties it to the part before and to the premise; the Read next card shows
+it where a new part begins. Within each part the articles run from the first
+question a reader asks to the last. The Start here path tells the start of the
+same story. The top-level sections sort into the same arc everywhere they are
+listed (`boi_section_order()`, filter `boi_section_order`): the sections
+block, the HTML sitemap and the search filters. `tests/reading-story-test.php`
+holds it. Within each article the entries follow the same rule (D79): each
+answers the question the last one leaves, and the bottom line returns to the
+question in the title.
+
 ### D34. No contractions in any English
 
 The owner's rule excludes contractions from all English the theme contains,
