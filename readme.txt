@@ -167,7 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.208.0 =
-* New article: the Milwaukee mosque shooting of 11 December 2026, in six facts, from the guard who died at the door to the Quran's rule that every house where God is remembered must be defended.
+* New article: the Milwaukee mosque shooting of 11 December 2026, in eight facts, from the guard who died at the door and the rhetoric behind the attack to the Quran's rule that every house where God is remembered must be defended.
 
 = 1.207.0 =
 * Every address slug, for articles, Glossary entries, pages, sections, categories and tags, now runs to at most 60 characters, with the subject words first. A longer slug typed in the editor or made from a long title is shortened at a word break, small words first.
