@@ -1,10 +1,10 @@
 {
     "files": {
         "content\/a-father-says-this-is-islam.json": "20305b09eab925ab6efcf5f9aae148d6",
-        "content\/a-god-who-hates.json": "8915d72583826cf3b5d79511390457cb",
+        "content\/a-god-who-hates.json": "61b1608a5db268284c1209cefb04ed00",
         "content\/abrogation-and-the-sword-verse.json": "3b85a0e50eaccc294124effe93f757e8",
         "content\/adam-and-eve-in-genesis-and-the-quran.json": "efc2e6e3bf40048e92d6c081d0e20ae9",
-        "content\/aisha-fatima-and-the-moral-model.json": "0d1ce96fd6da025d928a948efbefdb8f",
+        "content\/aisha-fatima-and-the-moral-model.json": "a9c199ea7e96c404119db92c38e54aed",
         "content\/aisha-sheep-report-stoning-and-suckling-verses.json": "c1a51539aa54a0e6d18602a10e5025dd",
         "content\/al-zutt-allegation.json": "5b628677a12737b19ba05d95b01cef53",
         "content\/apes-and-pigs-and-the-jews.json": "30cc0eb5f7928b6db1538f1c4df6265c",
@@ -38,7 +38,7 @@
         "content\/covenant-of-the-prophets.json": "289a1bdbc271fe6495316e874e192868",
         "content\/crucifixion-quran.json": "b72f2160daa133144809ed3a3a0fdd91",
         "content\/crusades-facts.json": "17cab903bf10eae4b37e095dae5675f8",
-        "content\/david-wood-islam-beheaded.json": "c02cbb41b63a17855c3f35e53bdaf5d3",
+        "content\/david-wood-islam-beheaded.json": "c3e5f200679014bd0248d63ef86d6b81",
         "content\/deuteronomy-prophecy-and-the-paraclete.json": "c9ce56f772369524bbc610dde02aa068",
         "content\/did-abraham-build-the-kaaba.json": "b881650ba2b5e213bca6d323b5538dc0",
         "content\/did-jesus-fast.json": "98dbd1653c29d49e039efcf8fef47853",
@@ -91,7 +91,7 @@
         "content\/indonesian-conversion-stories.json": "46c5a3717ee0a84d64bcb758dc023cf9",
         "content\/instruments-islamic-world.json": "cf93816e6a7fc43a07bcbf7297efba3b",
         "content\/is-allah-a-deceiver-makr.json": "22fb58fe19e426d6a5a4516b1ae4d93a",
-        "content\/is-allah-baal-or-hubal.json": "8829527877c6b316c70719a46bd0922d",
+        "content\/is-allah-baal-or-hubal.json": "f9eddb0c9f1225d76697a4ea4b617085",
         "content\/is-the-cross-a-pagan-symbol.json": "91931a227deca2bccf5838c6a5f17d9f",
         "content\/is-yahweh-satan.json": "952a92f2009db0fe338b8b05536be903",
         "content\/is-yahweh-the-same-as-allah.json": "516ff1e23762bb4dfe30e7fac8b229f3",
@@ -128,7 +128,7 @@
         "content\/matthew-fulfilment-quotations-checked.json": "8cbeb70d9106e04c523364c6e5bb5e42",
         "content\/medina-jewish-tribes-and-qurayza.json": "d626154188c0441ab56dc0bd4b0f6ef2",
         "content\/messenger-to-every-nation.json": "89d2134490327cf579b2b84705dd70d5",
-        "content\/monogenes-only-begotten.json": "15898fcf5f1455f77049dfe08bff3584",
+        "content\/monogenes-only-begotten.json": "37c50b6a96c7780067fcfc02fef1a039",
         "content\/moon-craters.json": "d671bbd9bfa74fe61a85d7bbd91af75a",
         "content\/morality-without-god.json": "58fdc42d68eef4a41a3e017eee344d7f",
         "content\/mosques-adapt-to-place.json": "5c4f98e98e993f1b35952c6568c4d925",
@@ -233,7 +233,7 @@
         "content\/western-scholars-of-islam.json": "e8e2e4f828d17aa14a464b904b0dcbab",
         "content\/what-former-muslims-testimonies-show.json": "ce15ba481910d0124b029fc9bb091dd8",
         "content\/what-the-pagans-of-mecca-said-about-allah.json": "7d0d0e3f7f3c2b2f096d9da3c057516b",
-        "content\/what-the-talmud-says-about-jesus.json": "7b6e407309b58106ce5484fe0a32bc16",
+        "content\/what-the-talmud-says-about-jesus.json": "607f5dea9d47f33881a4d3417155a3f9",
         "content\/when-a-stranger-online-calls-islam-a-cult.json": "b59f7bff892fe8fb4d4ff8f70a577ad9",
         "content\/where-did-jesus-say-he-is-god.json": "c9b9402ffdde1b4431d78417a2377c82",
         "content\/where-is-the-injil.json": "f5dbed85e479f3c2fbd7a3466afc841b",
@@ -255,5 +255,5 @@
         "inc\/data\/seed.json": "9b3a3a03d4310681b3165fafe5eef06f",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "f4e247d32a5d470b3fab57adf333b4fb"
+    "checksum": "6eedaebf56aa160bbfe8950c47a2d56c"
 }
