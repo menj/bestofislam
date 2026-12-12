@@ -43,6 +43,7 @@ function boi_render_sections() {
 		return '';
 	}
 
+	$terms = function_exists( 'boi_sort_sections' ) ? boi_sort_sections( $terms ) : $terms;
 	$items = '';
 
 	foreach ( $terms as $term ) {

@@ -27,7 +27,7 @@
  *   removed     dropped from the bundle and edited: listed
  *
  * Supersedes. inc/data/supersedes.json (and the boi_supersedes filter) is { "post": { old slug: new slug } }.
- * While the new article is published and the old one is untouched, the old one answers with a 301 (at any
+ * While the new article is published and the old one is untouched, the old one answers with a 301 from Rank Math (at any
  * address), is hidden through the unlist module, carries noindex, and is moved to the Trash. An old article the
  * owner edited is listed instead. The map ships empty.
  *
@@ -802,42 +802,9 @@ function boi_render_content_sync_card() {
 }
 
 /* -------------------------------------------------------------------------
- * Superseded articles: the 301 and the hiding.
+ * Superseded articles: the hiding. The 301 is Rank Math's (inc/rank-math-redirects.php).
  * ---------------------------------------------------------------------- */
 
-/** The 301 from a superseded article to its replacement, at whatever address it answers. */
-function boi_superseded_redirect() {
-	if ( boi_sync_disabled() || is_admin() || is_preview() || is_feed() || ! boi_supersedes() ) {
-		return;
-	}
-	if ( is_singular() ) {
-		$pairs = boi_superseded_pairs();
-		$id    = (int) get_queried_object_id();
-		if ( isset( $pairs[ $id ] ) ) {
-			wp_safe_redirect( get_permalink( $pairs[ $id ] ), 301 );
-			exit;
-		}
-		return;
-	}
-	if ( ! is_404() || '' !== boi_sync_removal_block() ) {
-		return;
-	}
-	// After the old article is in the Trash its address is a 404. The last path segment is its slug, whatever
-	// the permalink base. Only an article the theme created and moved to the Trash qualifies.
-	$path = trim( (string) wp_parse_url( sanitize_text_field( wp_unslash( $_SERVER['REQUEST_URI'] ?? '' ) ), PHP_URL_PATH ), '/' );
-	$slug = sanitize_title( (string) basename( $path ) );
-	$map  = boi_supersedes();
-	if ( '' === $slug || ! isset( $map[ $slug ] ) ) {
-		return;
-	}
-	$old = get_posts( array( 'post_type' => 'post', 'post_status' => 'trash', 'numberposts' => 1, 'fields' => 'ids', 'meta_key' => '_boi_sync_key', 'meta_value' => $slug ) ); // phpcs:ignore WordPress.DB.SlowDBQuery.slow_query_meta_key,WordPress.DB.SlowDBQuery.slow_query_meta_value -- one lookup on a 404.
-	$new = get_page_by_path( $map[ $slug ], OBJECT, 'post' );
-	if ( $old && $new && 'publish' === $new->post_status ) {
-		wp_safe_redirect( get_permalink( $new ), 301 );
-		exit;
-	}
-}
-add_action( 'template_redirect', 'boi_superseded_redirect', 1 );
 
 /**
  * While the unlist module is in charge, superseded articles are part of its list (see boi_unlisted_ids()). When

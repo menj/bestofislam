@@ -4,6 +4,39 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.207.0] - 2026-12-12
+
+### Added
+
+- `inc/slugs.php`: every slug WordPress makes or an editor types, for posts, pages, Glossary entries and terms, is held to 60 characters through `wp_unique_post_slug` and `wp_unique_term_slug`. A longer slug loses its small words first (`boi_slug_stop_words`), then its last words, and is cut only at a hyphen, with room for a collision suffix. A stored slug that is not being changed is left alone.
+- `inc/rank-math-redirects.php`: the theme's moved addresses go to Rank Math's Redirections module as 301 rules (`boi_theme_redirect_rules`), once and again whenever the list changes. Without the module a dashboard notice says how many addresses are waiting.
+- `assets/js/search-permalinks.js`: the search form goes to `/search/term/` itself, filters kept as query arguments.
+- `bin/check-content.py` fails any bundled slug over 60 characters or not lowercase words joined by single hyphens (SSOT D80).
+- `tests/slugs-test.php` and `tests/reading-story-test.php`.
+
+### Changed
+
+- The reading order is one story from the site's premise back to it: whether belief is reasonable, what Islam teaches, the Prophet and the hard questions, how scripture was transmitted (the Quran first), the Bible and the Quran, history, and the Muslim world today, which ends with the call to worship one God. Each part has a lead sentence that ties it to the part before; the Read next card shows it where a part begins. The Start here steps follow the new opening.
+- Sections are listed in the same arc everywhere (`boi_section_order()`): the sections block, the HTML sitemap and the search filters.
+- The nine articles of Part 1 (whether belief is reasonable) read as one chain each: every entry opens from the question the last one left, and the bottom line returns to the question in the title and to the one God. Concessions to the critic are gone (VOICE section 1), among them "None of these is a proof" in `universe-demands-creator`, the closing hedges in `why-does-god-allow-suffering`, and the claim in `natural-world-verses` that mountains do not steady the earth; that entry now answers the critic's reading of "lest it shake with you" (16:15) and notes that pearls also form in fresh water. `universe-demands-creator` renames its last entry "The multiverse only moves the question back"; `why-does-god-allow-suffering` renames its last entry "The Creator's wisdom reaches past what a creature sees".
+- Part 2 (what Islam teaches): the entries of 12 articles are linked where they jumped, and the closes of `who-is-allah`, `five-pillars-explained`, `before-your-first-friday-prayer`, `quranic-ethics` and `uncreated-quran-and-the-logos` return to the one God. Concessions removed in `who-is-allah` ("A fair critic can still dispute"), `what-the-pagans-of-mecca-said-about-allah` ("a fair reply", "a reader is entitled to ask for more") and `why-five-prayers`. `quranic-ethics` now states Faruqi's societism as the moral consequence of al-tawhid. The other twelve Part 2 articles already ran as connected chains and are unchanged.
+- Part 3 (the Prophet and the hard questions): all 35 articles now open each entry from the one before it and close on the premise, the Prophet as messenger of the one God, with the burden of proof on the critic. Concessions removed in `muhammad-false-prophet-claim`, `will-every-non-muslim-go-to-hell`, `three-divorces-and-the-one-night-marriage`, `camel-urine-hadith`, `questions-about-aisha`, `was-muhammad-a-narcissist`, `women-in-the-prophets-life`, `prophets-marriages-zaynab-and-others`, `safiyya-and-the-women-captured-in-war`, `women-in-hell-and-deficient-intelligence-hadith`, `slavery-in-islam`, `magic-jinn-and-satan-hadiths` and `i-read-the-entire-quran-reply`. A garbled sentence in `end-of-the-world-prediction` and a doubled name in `satanic-verses-report` are fixed.
+
+- The Yahweh series now states the owner's thesis throughout: Yahweh is Satan, Yahweh is not Allah, and Elohim, the God of Abraham, is Allah, the One True God. All five articles (`is-yahweh-satan`, `who-was-yahweh-archaeological-origins`, `was-yahweh-one-of-many-gods`, `early-christians-yahweh-evil-gnosticism-marcion`, `is-yahweh-the-same-as-allah`) are rewritten with the evidence and the conclusion kept apart, and their titles, excerpts, abstracts, captions and category follow. `same-god` and `trinity-in-the-hebrew-bible-tested` link to the series accordingly. The rule is `.claude/VOICE.md` section 8.
+- The four-source theory (Documentary Hypothesis) is explained in brief in `is-yahweh-the-same-as-allah`, entry 3: Astruc and Wellhausen, the letters J, E, D and P, the Redactor, and the present debate over E (Rendtorff against Friedman and Baden). The entry states the owner's reading that the God of E is distinct from the god of J, and `was-yahweh-one-of-many-gods` and `early-christians-yahweh-evil-gnosticism-marcion` link to it where they name the sources. VOICE section 8 records the rule.
+- `who-was-yahweh-archaeological-origins` adds four finds, each cited to its excavator or author: Nissim Amzallag's case for Yahweh as the smiths' god of the Arabah, with the Timna tent shrine, Jethro's sacrifice and the molten calf of Exodus 32; the Pithos A drawing at Kuntillet Ajrud and the Gilula and Beck readings; the sacred precinct at Tel Dan (Biran, Greer) with Jeroboam's calves and the se'irim of 2 Chronicles 11:15; and Yosef Garfinkel's clay head from Khirbet Qeiyafa with the reply of Kisilevitz, Koch, Lipschits and Vanderhooft. The four Haaretz reports the owner supplied (Ariel David, Nir Hasson, Philippe Bohstrom) are cited by author and date with no link.
+- The same article's four images now show the finds: the excavation of the Hathor temple at Timna and the Tel Dan sacred precinct from the air (Haaretz photographs the owner holds the rights to, licence "Used with permission", SSOT D30), the Pithos A drawing from Kuntillet Ajrud (Wikimedia Commons, public domain) and the Beth Shemesh figurines beside the Qeiyafa head. The Sinai landscape, the Mesha Stele detail and the Tel Dan Stele leave the text; the Mesha Stele stays the featured image.
+- `README.md` names Rank Math as the plugin the theme's moved addresses depend on.
+- Card leads in the Read next block are set ragged, like the other short card text.
+
+### Fixed
+
+- A Rank Math save that fails no longer records the rule set, so the next admin request tries again.
+
+### Removed
+
+- The theme's own 301s: renamed and dated addresses (`boi_redirect_renamed_slugs`), `/?s=term` to `/search/term/` (`boi_redirect_search`) and superseded articles (`boi_superseded_redirect`). Redirects are Rank Math's alone, on the owner's rule of 2026-12-09.
+
 ## [1.206.4] - 2026-12-09
 
 No feature removed and no public identifier renamed.

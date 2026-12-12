@@ -287,6 +287,7 @@ function boi_render_search_filters() {
 	$second = '';
 
 	if ( ! is_wp_error( $terms ) && $terms ) {
+		$terms   = function_exists( 'boi_sort_sections' ) ? boi_sort_sections( $terms ) : $terms;
 		$url     = '' !== $kind ? add_query_arg( 'kind', $kind, $base ) : $base;
 		$second .= sprintf(
 			'<a class="boi-chip%1$s" href="%2$s">%3$s</a>',

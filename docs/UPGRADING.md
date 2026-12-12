@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.207.0
+
+Replace the theme files. The theme no longer sends any redirect; Rank Math does. Make sure Rank Math is active with its Redirections module on (Rank Math, Dashboard, Modules), then open the dashboard once as an administrator: the theme adds its renamed, dated and replaced addresses to Rank Math, Redirections, as 301 rules. Without the module those addresses answer 404, and a notice says how many are waiting. Searches still open at `/search/term/`, now sent there by the form itself. No existing slug changes: every bundled slug is already within 60 characters. The reading order and the order of the sections change with the theme files; publish dates already set stay as they are.
+
 ## Upgrading to 1.206.4
 
 Replace the theme files. Content only: unedited articles take the new text on the next page load; an edited article keeps its own text unless Replace edited articles (`sync_replace_edited`) is on or the `boi_sync_replace_edited` filter returns true.

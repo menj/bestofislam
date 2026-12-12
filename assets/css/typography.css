@@ -79,6 +79,7 @@ main .boi-path__first,
 main .boi-strip__item p,
 main .boi-related__item p,
 main .boi-lead p,
+main .boi-next__lead,
 main .boi-objection__answer p {
 	text-align: start;
 	-webkit-hyphens: manual;

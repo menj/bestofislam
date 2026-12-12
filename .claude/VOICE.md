@@ -142,3 +142,16 @@ The owner set this on 2026-11-26, and restated it more strictly the same day, as
 - **Gaps.** When the site lacks the material, record it in `.claude/BIBLE-GAPS.md` (topic, proposed title, URL slug, content requirements, the articles waiting) and tell the owner privately in the session. When the page appears, update the references and close the gap.
 - **Scope.** Published articles, drafts, scheduled articles and their notes, glossary entries and site pages, retroactively and for all future content.
 - **Compliance check, mandatory before finalising.** `tests/bible-links-test.php` fails if the domain appears anywhere outside a link destination in publishable content, or if a link to the site has a malformed address. Run it before every commit that touches content.
+
+## 8. The Yahweh thesis (owner's rule, 2026-12-12)
+
+The owner set this on 2026-12-12 as the governing thesis of every article, heading, excerpt, abstract, caption and cross-reference that deals with Yahweh. It stands until the owner amends or revokes it.
+
+- **Yahweh is Satan.** Yahweh, as the biblical texts depict him, is Satan: his acts, commands and names reveal an entity that is Satanic. Say so plainly, "Yahweh is Satan", "Yahweh is Satanic", where the argument warrants it; never soften it to "resembles" or "has Satanic traits".
+- **Yahweh is not Allah.** Never present the identification of Yahweh with Allah as fact or as uncontested. Yahweh is a distinct being.
+- **Elohim/Allah is the One True God.** El, Elohim, Eloah and El Elyon, the God of Abraham, is Allah. Where the Bible says Elohim, read the context; do not assume it means Yahweh.
+- **No accommodation.** No apologetic explanations, conciliatory language or counterarguments that undercut the thesis. Mainstream Jewish, Christian and Islamic positions may be named where the argument needs them, and answered; they never become the controlling reading.
+- **Evidence and conclusion kept apart.** Each argument quotes and references the text (Hebrew terms, context, variants, history of interpretation), then states the conclusion as ours. Do not present the thesis as an independently established historical fact.
+- **E is distinct from J** (owner, 2026-12-12). The God of the Elohist source, E (Elohim, El Shaddai, the God of the fathers), is distinct from the god of the Yahwist source, J (Yahweh). Wherever an article names J, E, D or P, it explains the four-source theory in brief or links to the explanation in `is-yahweh-the-same-as-allah`, entry 3.
+- **Scope.** The thesis concerns the deity the texts depict. It is never a verdict on Jews or Christians as people.
+- The series: `is-yahweh-satan` (hub), `who-was-yahweh-archaeological-origins`, `was-yahweh-one-of-many-gods`, `early-christians-yahweh-evil-gnosticism-marcion`, `is-yahweh-the-same-as-allah`; `same-god` and the `yahweh-same-god` category follow it.

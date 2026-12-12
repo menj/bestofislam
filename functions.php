@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BOI_VERSION', '1.206.4' );
+define( 'BOI_VERSION', '1.207.0' );
 define( 'BOI_DIR', get_stylesheet_directory() );
 define( 'BOI_URI', get_stylesheet_directory_uri() );
 
@@ -56,6 +56,8 @@ $boi_load = array(
 	BOI_DIR . '/inc/glossary.php',
 	BOI_DIR . '/inc/glossary-links.php',
 	BOI_DIR . '/inc/renamed-slugs.php',
+	BOI_DIR . '/inc/slugs.php',
+	BOI_DIR . '/inc/rank-math-redirects.php',
 	BOI_DIR . '/inc/error-pages.php',
 	BOI_DIR . '/inc/error-page-static.php',
 	BOI_DIR . '/inc/lock.php',
