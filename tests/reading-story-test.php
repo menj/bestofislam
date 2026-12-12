@@ -49,6 +49,9 @@ check( count( $all ) === count( array_unique( $all ) ), 'no article appears twic
 foreach ( array_diff( $all, $seeds ) as $s ) {
 	check( false, "$s is in the order but not seeded" );
 }
+foreach ( array_diff( $seeds, $all ) as $s ) {
+	check( false, "$s is seeded but not placed in the reading order" );
+}
 
 check( 'Whether belief is reasonable' === $order[0]['label'], 'the story opens with the case for God' );
 check( 'universe-demands-creator' === $order[0]['slugs'][0], 'the first article is the case for a Creator' );
