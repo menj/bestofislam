@@ -115,7 +115,8 @@ function boi_rank_math_push_redirects() {
 		return 0;
 	}
 
-	$done = 0;
+	$done   = 0;
+	$failed = 0;
 
 	foreach ( $rules as $rule ) {
 		$redirection = \RankMath\Redirections\Redirection::from(
@@ -133,10 +134,16 @@ function boi_rank_math_push_redirects() {
 
 		if ( $redirection->save() ) {
 			++$done;
+		} else {
+			++$failed;
 		}
 	}
 
-	update_option( BOI_RM_REDIRECTS_OPTION, $fp, false );
+	// Record the set only when every rule went in, so a failed save is
+	// retried on the next admin request.
+	if ( 0 === $failed ) {
+		update_option( BOI_RM_REDIRECTS_OPTION, $fp, false );
+	}
 
 	return $done;
 }

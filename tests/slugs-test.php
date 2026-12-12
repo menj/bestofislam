@@ -40,6 +40,9 @@ function wp_unique_post_slug( $slug, $id, $status, $type, $parent ) {
 	}
 	return boi_slug_limit_post( $out, $id, $status, $type, $parent, $slug );
 }
+function wp_unique_term_slug( $slug, $term ) { return $slug; }
+function get_term_field( $f, $id ) { return ''; }
+function is_wp_error( $x ) { return false; }
 function get_option( $k, $d = false ) { return array_key_exists( $k, $GLOBALS['t_options'] ) ? $GLOBALS['t_options'][ $k ] : $d; }
 function update_option( $k, $v ) { $GLOBALS['t_options'][ $k ] = $v; return true; }
 function current_user_can() { return true; }
@@ -49,7 +52,7 @@ function boi_renamed_paths() { return array( 'quran-4-34' => 'does-the-quran-all
 function boi_supersedes() { return array( 'old-piece' => 'new-piece' ); }
 function boi_sync_disabled() { return false; }
 
-eval( 'namespace RankMath\Redirections; class Redirection { private $d; public static function from( $d ) { $o = new self(); $o->d = $d; return $o; } public function save() { $GLOBALS["t_saved"][] = $this->d; return count( $GLOBALS["t_saved"] ); } }' ); // phpcs:ignore
+eval( 'namespace RankMath\Redirections; class Redirection { private $d; public static function from( $d ) { $o = new self(); $o->d = $d; return $o; } public function save() { if ( ! empty( $GLOBALS["t_fail_save"] ) ) { return false; } $GLOBALS["t_saved"][] = $this->d; return count( $GLOBALS["t_saved"] ); } }' ); // phpcs:ignore
 
 require BOI_DIR . '/inc/slugs.php';
 require BOI_DIR . '/inc/rank-math-redirects.php';
@@ -84,6 +87,11 @@ $GLOBALS['t_taken']     = array();
 $GLOBALS['t_stored'][7] = $long;
 check( $long === wp_unique_post_slug( $long, 7, 'publish', 'post', 0 ), 'a stored slug that is not changing is kept' );
 
+// Term slugs: the same limit through the term filter.
+$tlong = 'the-history-of-the-early-muslim-community-in-the-city-of-medina-and-its-neighbours';
+$tgot  = boi_slug_limit_term( $tlong, (object) array( 'term_id' => 0 ), $tlong );
+check( strlen( $tgot ) <= 60 && 0 === strpos( $tgot, 'the-history-early-muslim' ), 'new term slug held to 60: ' . $tgot );
+
 // Redirects: none from the theme, rules to Rank Math.
 foreach ( array( 'inc/slugs.php', 'inc/rank-math-redirects.php', 'inc/renamed-slugs.php', 'inc/search-permalinks.php', 'inc/content-sync.php' ) as $f ) {
 	$src = (string) file_get_contents( BOI_DIR . '/' . $f );
@@ -99,6 +107,9 @@ check( 4 === count( $rules ), 'renamed, dated and superseded rules: ' . count( $
 check( 'quran-4-34' === $rules[0]['from'] && '/does-the-quran-allow-wife-beating/' === $rules[0]['to'], 'renamed article rule' );
 check( 'regex' === $rules[2]['comparison'] && false !== @preg_match( '@' . $rules[2]['from'] . '@', '' ), 'dated rule is a valid regex' );
 check( '/my-slug/' === preg_replace( '@' . $rules[2]['from'] . '@', $rules[2]['to'], '2019/05/01/my-slug' ), 'dated rule maps to the slug' );
+$GLOBALS['t_fail_save'] = true;
+check( 0 === boi_rank_math_push_redirects() && false === get_option( BOI_RM_REDIRECTS_OPTION ), 'a failed save leaves the list unrecorded' );
+$GLOBALS['t_fail_save'] = false;
 check( 4 === boi_rank_math_push_redirects(), 'all rules handed to Rank Math' );
 check( 301 === $GLOBALS['t_saved'][0]['header_code'] && 'exact' === $GLOBALS['t_saved'][0]['sources'][0]['comparison'], 'rules are exact 301s' );
 check( 0 === boi_rank_math_push_redirects(), 'unchanged list is not handed over again' );
