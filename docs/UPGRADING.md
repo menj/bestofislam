@@ -64,7 +64,7 @@ twice.
 
 ## Upgrading to 1.208.0
 
-Content only. Re-run `php bin/seed-manifest.php`. One new article (253 in all), placed in Part 7 of the reading order after `islamophobia-facts`.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running. One new article (253 in all), placed in Part 7 of the reading order after `islamophobia-facts`.
 
 ## Upgrading to 1.207.0
 
