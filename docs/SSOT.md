@@ -384,6 +384,13 @@ manuscripts, places and objects. Credit is shown beneath every image and
 collected on the Sources page, although neither licence requires it, because
 a site built on citing its sources should cite its pictures too.
 
+One exception, the owner's decision of 2026-12-12: a photograph the owner holds
+the rights to may be bundled with the licence "Used with permission", credited
+to the photographer or institution the original publication names, with that
+publication as its source. The first are the Timna and Tel Dan photographs in
+`who-was-yahweh-archaeological-origins`, from the Haaretz reports the owner
+supplied.
+
 ### D31. The site does not name itself as apologetics
 
 Public copy never labels the site, its editor or its sections as
