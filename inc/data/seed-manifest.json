@@ -128,6 +128,7 @@
         "content\/matthew-fulfilment-quotations-checked.json": "8cbeb70d9106e04c523364c6e5bb5e42",
         "content\/medina-jewish-tribes-and-qurayza.json": "d626154188c0441ab56dc0bd4b0f6ef2",
         "content\/messenger-to-every-nation.json": "89d2134490327cf579b2b84705dd70d5",
+        "content\/milwaukee-mosque-shooting.json": "01119dc8842da148874eb2065c0cce71",
         "content\/monogenes-only-begotten.json": "37c50b6a96c7780067fcfc02fef1a039",
         "content\/moon-craters.json": "d671bbd9bfa74fe61a85d7bbd91af75a",
         "content\/morality-without-god.json": "58fdc42d68eef4a41a3e017eee344d7f",
@@ -252,8 +253,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "739683fbdc97bbd48f32c84118499b68",
         "content\/women-in-the-prophets-life.json": "4496796742e79221d4e054e87f11bd01",
         "content\/women-leading-prayer.json": "7e555aa14f87eb4d5da1da051a4e2e1b",
-        "inc\/data\/seed.json": "9b3a3a03d4310681b3165fafe5eef06f",
+        "inc\/data\/seed.json": "1a2c55ae734f2e2653f7f19e1f7c1f17",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "6eedaebf56aa160bbfe8950c47a2d56c"
+    "checksum": "c9e36e80e530705f11148417f45f7ac2"
 }

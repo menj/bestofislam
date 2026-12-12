@@ -3724,6 +3724,20 @@
 				"Bible",
 				"Polemics"
 			]
+		},
+		{
+			"slug": "milwaukee-mosque-shooting",
+			"title": "Milwaukee mosque shooting: 8 facts about the guard at the door",
+			"excerpt": "Dawud Alston died guarding a Milwaukee mosque at Friday prayer. 8 facts on the attack, the rhetoric behind it and the Quran's rule. Read on.",
+			"topic": "islamophobia",
+			"seo_title": "Milwaukee mosque shooting: 8 facts",
+			"category": "islamophobia",
+			"tags": [
+				"Islamophobia",
+				"Mosques",
+				"Terrorism",
+				"Violence"
+			]
 		}
 	],
 	"pages": {
@@ -4323,7 +4337,7 @@
 		"Tahrif": "The charge that scripture was altered, in the Quran and in the debates around it.",
 		"Taqiyya": "",
 		"Tawhid": "The oneness of God, the core of Islam.",
-		"Terrorism": "",
+		"Terrorism": "Attacks on civilians for a political or religious end, the data on who carries them out and who suffers them, and what the scholars say.",
 		"Textual criticism": "The study of manuscripts to recover what a text first said.",
 		"Torah": "The Torah God gave to Moses, as the Quran speaks of it.",
 		"Trinity": "The doctrine of the Trinity, tested against the Bible and the Quran.",

@@ -8179,5 +8179,33 @@
     "source": "https://commons.wikimedia.org/wiki/File:Folios_from_a_Qur'an_Manuscript_MET_sf26-161-1r.jpg"
    }
   ]
+ },
+ "milwaukee-mosque-shooting": {
+  "featured": {
+   "file": "milwaukee-mosque-shooting.avif",
+   "alt": "An aerial view of the Milwaukee Islamic Dawah Center, with police and investigators in its parking lot after the shooting",
+   "caption": "The Milwaukee Islamic Dawah Center on 11 December 2026, after the attack that killed its guard, Dawud Alston.",
+   "artist": "Bismika Allahuma",
+   "licence": "Used with permission",
+   "source": "https://bismikaallahuma.org/milwaukee-mosque-shooting/"
+  },
+  "inline": [
+   {
+    "file": "milwaukee-mosque-shooting-1.avif",
+    "alt": "Bar chart of anti-Muslim incidents aimed at US mosques and Islamic institutions counted by CAIR: 33 in 2025 and more than 70 in 2026",
+    "caption": "Anti-Muslim incidents aimed at US mosques and Islamic institutions, as counted by CAIR: 33 in 2025, more than 70 in 2026.",
+    "artist": "Best of Islam",
+    "licence": "Original artwork",
+    "source": "CAIR figures, as reported by CNN, 12 December 2026"
+   },
+   {
+    "file": "milwaukee-mosque-shooting-2.avif",
+    "alt": "Gold, blue and white star rings on a navy ground.",
+    "caption": "An original star pattern, drawn for this site. The Quran names mosques among the houses of God that believers must protect (22:40).",
+    "artist": "Best of Islam",
+    "licence": "Original artwork",
+    "source": "bin/make-original-graphics.py"
+   }
+  ]
  }
 }
