@@ -55,7 +55,7 @@
         "content\/dome-inscriptions.json": "7f0f1e9c238d09d35cb3bd959997c5ef",
         "content\/earliest-new-testament-lists.json": "590d44c664b9abd52207a9bb15eeee9c",
         "content\/early-christians-charged-others-with-corrupting-scripture.json": "6c15f517ebb61e3ed21dcc4635947341",
-        "content\/early-christians-yahweh-evil-gnosticism-marcion.json": "289cc44eb0319060ccf18fc45c4cbaf6",
+        "content\/early-christians-yahweh-evil-gnosticism-marcion.json": "cb024b77b4182b9088ef1fecbf233a9a",
         "content\/end-of-the-world-prediction.json": "900af54c23b4942e7be6aba4c01ae0cc",
         "content\/end-of-time.json": "8085444927dc25ec3f503df83e85e031",
         "content\/epimenides-paradox-in-titus.json": "c635b49db4934f89018f1ad8a24c7b0e",
@@ -94,7 +94,7 @@
         "content\/is-allah-baal-or-hubal.json": "602cba74040fb686aa4ee7f477ae99e5",
         "content\/is-the-cross-a-pagan-symbol.json": "d99e82cc9c468d74da11b0c4d75bbcbb",
         "content\/is-yahweh-satan.json": "02428ad3b7baf40d279611d317e87152",
-        "content\/is-yahweh-the-same-as-allah.json": "5a88c82874eff93caa535202690a04f8",
+        "content\/is-yahweh-the-same-as-allah.json": "6bcf71019ed1d029feee78567a2353ae",
         "content\/ishmael-in-the-quran-and-genesis.json": "026346d0470aac3aa8d348aeccbef90d",
         "content\/islam-and-evolution.json": "ab70ca54b4cafcf65ede05906e350b0f",
         "content\/islam-arian-heresy-claim.json": "e4f3e13b4940cf457b141197cd9a001c",
@@ -229,7 +229,7 @@
         "content\/was-jesus-born-on-christmas-day.json": "85fba1c14f1ad22456703d82b577152a",
         "content\/was-muhammad-a-narcissist.json": "c6ebe63d90bac753df06172f714dd930",
         "content\/was-muhammad-illiterate-ummi.json": "c621b36e84883897c9a7c90e1280aa00",
-        "content\/was-yahweh-one-of-many-gods.json": "3aad81563771b5debf261314cf54bb0b",
+        "content\/was-yahweh-one-of-many-gods.json": "e26faba91c64ca9847f72ee35204f4b2",
         "content\/western-scholars-of-islam.json": "33523973352da441bbf4c66548f9549e",
         "content\/what-former-muslims-testimonies-show.json": "58e8831b2ba88fb6ecef2b257323dd12",
         "content\/what-the-pagans-of-mecca-said-about-allah.json": "7d0d0e3f7f3c2b2f096d9da3c057516b",
@@ -255,5 +255,5 @@
         "inc\/data\/seed.json": "9b3a3a03d4310681b3165fafe5eef06f",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "98e5fdb4297376302c1e5fa3c1b5adf4"
+    "checksum": "1cfacac5b8f9dfcd53afab1a1e965c97"
 }
