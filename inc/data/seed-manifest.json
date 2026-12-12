@@ -241,7 +241,7 @@
         "content\/who-is-allah.json": "b3de9492cfe1b2b03f5f805d25661066",
         "content\/who-is-the-holy-spirit.json": "0dfd199b6a848e191d69180df0ca948d",
         "content\/who-saw-gabriel.json": "35b162c01d7a162378eed1b22e9fda94",
-        "content\/who-was-yahweh-archaeological-origins.json": "0b572852abf39533420333193fa8e821",
+        "content\/who-was-yahweh-archaeological-origins.json": "58d8aacc158727dc2c7812b9809cc567",
         "content\/who-wrote-the-quran.json": "22c8538a377715078273bd70029b96cf",
         "content\/why-does-god-allow-suffering.json": "a3e9b3b49181616507b4b2b9607b0453",
         "content\/why-five-prayers.json": "6215199b05a4211dda218e7bc2e07a10",
@@ -255,5 +255,5 @@
         "inc\/data\/seed.json": "9b3a3a03d4310681b3165fafe5eef06f",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "1b4a688b5cfcba1814787b9bd2e9fe6a"
+    "checksum": "0ab204babd49e8c75ccecc897f37fab1"
 }
