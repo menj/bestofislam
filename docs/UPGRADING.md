@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.209.0
+
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running. Two new articles (255 in all), placed in "The Bible and the Quran" after `deuteronomy-prophecy-and-the-paraclete` and `talmud-midrash-apocrypha-borrowing`.
+
 ## Upgrading to 1.208.0
 
 Replace the theme files. Content only: the seed manifest ships built, so nothing needs running. One new article (253 in all), placed in Part 7 of the reading order after `islamophobia-facts`.
