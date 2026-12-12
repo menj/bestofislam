@@ -171,6 +171,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Redirects are now Rank Math's alone. The theme sends none: it hands its moved addresses (renamed articles and Glossary entries, the old dated addresses, replaced articles) to Rank Math's Redirections module as 301 rules.
 * The search form goes straight to the readable /search/term/ address without a redirect.
 * The reading order now tells one story, from whether there is a God to the call to worship one God. Each part opens with a sentence that ties it to the part before, and the sections are listed in the same order.
+* The nine articles on whether belief is reasonable now read as connected arguments that close on the premise, with the remaining concessions to critics removed.
 
 = 1.206.4 =
 * "Paradise in Islam and in Christianity" answers two more charges, that the Quran's Paradise offers nothing to women and that it is an orgy, and sets the mansions, treasure and thrones the Gospels report beside the critic's own measure.
