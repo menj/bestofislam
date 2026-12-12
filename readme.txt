@@ -171,7 +171,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Redirects are now Rank Math's alone. The theme sends none: it hands its moved addresses (renamed articles and Glossary entries, the old dated addresses, replaced articles) to Rank Math's Redirections module as 301 rules.
 * The search form goes straight to the readable /search/term/ address without a redirect.
 * The reading order now tells one story, from whether there is a God to the call to worship one God. Each part opens with a sentence that ties it to the part before, and the sections are listed in the same order.
-* The articles on whether belief is reasonable, on what Islam teaches and on the Prophet and the hard questions now read as connected arguments that close on the premise, with the remaining concessions to critics removed.
+* The articles on whether belief is reasonable, on what Islam teaches, on the Prophet and the hard questions and on the keeping of the Quran now read as connected arguments that close on the premise, with the remaining concessions to critics removed.
 * The five articles on Yahweh state the site's thesis throughout: Yahweh is Satan, Yahweh is not Allah, and Elohim, the God of Abraham, is Allah.
 
 = 1.206.4 =

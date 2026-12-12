@@ -420,6 +420,8 @@ order in `inc/reading.php` gives them a sequence in seven parts, and four
 things follow it: the Read next card, the Start here path, the hero, and the
 seeded publish dates. Sections remain the way to browse; the order is the way
 to read. A new article is placed in the order when it is added.
+`tests/reading-story-test.php` fails any seeded article left out of the
+order.
 
 From 1.207.0 (the owner's request of 2026-12-09, "a story with an overarching
 narrative which goes back to the main premise and interconnected") the order
