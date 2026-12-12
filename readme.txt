@@ -172,6 +172,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * The search form goes straight to the readable /search/term/ address without a redirect.
 * The reading order now tells one story, from whether there is a God to the call to worship one God. Each part opens with a sentence that ties it to the part before, and the sections are listed in the same order.
 * The articles on whether belief is reasonable, on what Islam teaches and on the Prophet and the hard questions now read as connected arguments that close on the premise, with the remaining concessions to critics removed.
+* The five articles on Yahweh state the site's thesis throughout: Yahweh is Satan, Yahweh is not Allah, and Elohim, the God of Abraham, is Allah.
 
 = 1.206.4 =
 * "Paradise in Islam and in Christianity" answers two more charges, that the Quran's Paradise offers nothing to women and that it is an orgy, and sets the mansions, treasure and thrones the Gospels report beside the critic's own measure.

@@ -22,6 +22,14 @@ versioning.
 - Part 2 (what Islam teaches): the entries of 12 articles are linked where they jumped, and the closes of `who-is-allah`, `five-pillars-explained`, `before-your-first-friday-prayer`, `quranic-ethics` and `uncreated-quran-and-the-logos` return to the one God. Concessions removed in `who-is-allah` ("A fair critic can still dispute"), `what-the-pagans-of-mecca-said-about-allah` ("a fair reply", "a reader is entitled to ask for more") and `why-five-prayers`. `quranic-ethics` now states Faruqi's societism as the moral consequence of al-tawhid. The other twelve Part 2 articles already ran as connected chains and are unchanged.
 - Part 3 (the Prophet and the hard questions): all 35 articles now open each entry from the one before it and close on the premise, the Prophet as messenger of the one God, with the burden of proof on the critic. Concessions removed in `muhammad-false-prophet-claim`, `will-every-non-muslim-go-to-hell`, `three-divorces-and-the-one-night-marriage`, `camel-urine-hadith`, `questions-about-aisha`, `was-muhammad-a-narcissist`, `women-in-the-prophets-life`, `prophets-marriages-zaynab-and-others`, `safiyya-and-the-women-captured-in-war`, `women-in-hell-and-deficient-intelligence-hadith`, `slavery-in-islam`, `magic-jinn-and-satan-hadiths` and `i-read-the-entire-quran-reply`. A garbled sentence in `end-of-the-world-prediction` and a doubled name in `satanic-verses-report` are fixed.
 
+- The Yahweh series now states the owner's thesis throughout: Yahweh is Satan, Yahweh is not Allah, and Elohim, the God of Abraham, is Allah, the One True God. All five articles (`is-yahweh-satan`, `who-was-yahweh-archaeological-origins`, `was-yahweh-one-of-many-gods`, `early-christians-yahweh-evil-gnosticism-marcion`, `is-yahweh-the-same-as-allah`) are rewritten with the evidence and the conclusion kept apart, and their titles, excerpts, abstracts, captions and category follow. `same-god` and `trinity-in-the-hebrew-bible-tested` link to the series accordingly. The rule is `.claude/VOICE.md` section 8.
+- `README.md` names Rank Math as the plugin the theme's moved addresses depend on.
+- Card leads in the Read next block are set ragged, like the other short card text.
+
+### Fixed
+
+- A Rank Math save that fails no longer records the rule set, so the next admin request tries again.
+
 ### Removed
 
 - The theme's own 301s: renamed and dated addresses (`boi_redirect_renamed_slugs`), `/?s=term` to `/search/term/` (`boi_redirect_search`) and superseded articles (`boi_superseded_redirect`). Redirects are Rank Math's alone, on the owner's rule of 2026-12-09.
