@@ -550,7 +550,9 @@ function boi_render_html_sitemap() {
 
 	$index    = '';
 	$sections = '';
-	$total    = 0;
+	// Distinct articles: a post filed under two sections is listed in both
+	// but counted once in the summary.
+	$seen     = array();
 
 	if ( ! is_wp_error( $terms ) ) {
 		$terms = function_exists( 'boi_sort_sections' ) ? boi_sort_sections( $terms ) : $terms;
@@ -572,7 +574,9 @@ function boi_render_html_sitemap() {
 			);
 
 			$count  = count( $posts );
-			$total += $count;
+			foreach ( $posts as $p ) {
+				$seen[ (int) $p->ID ] = true;
+			}
 			$anchor = 'sitemap-' . $term->slug;
 			$link   = get_term_link( $term );
 			$link   = is_wp_error( $link ) ? '' : $link;
@@ -669,7 +673,7 @@ function boi_render_html_sitemap() {
 	$summary = sprintf(
 		/* translators: 1: number of articles, 2: number of sections. */
 		__( '%1$s articles in %2$s sections, each listed in reading order.', 'bestofislam' ),
-		number_format_i18n( $total ),
+		number_format_i18n( count( $seen ) ),
 		number_format_i18n( is_wp_error( $terms ) ? 0 : count( $terms ) )
 	);
 
@@ -900,3 +904,21 @@ function boi_render_hero_credit() {
 		esc_html__( 'Wikimedia Commons', 'bestofislam' )
 	);
 }
+
+/**
+ * Drops WordPress's emoji detection script and its styles from the front end
+ * (1.212.0). Every browser the theme supports draws emoji itself, so the
+ * script only cost an inline block in the head and a request for
+ * wp-emoji-release.min.js on every page, which PageSpeed Insights listed among
+ * the first-load requests. The feed and e-mail filters stay, so emoji in
+ * those still become images where a reader needs them.
+ *
+ * @return void
+ */
+function boi_remove_emoji_script() {
+	remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
+	remove_action( 'wp_print_styles', 'print_emoji_styles' );
+	remove_action( 'wp_enqueue_scripts', 'wp_enqueue_emoji_styles' );
+	add_filter( 'emoji_svg_url', '__return_false' );
+}
+add_action( 'init', 'boi_remove_emoji_script' );

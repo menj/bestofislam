@@ -4,6 +4,17 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.212.0] - 2026-12-13
+
+### Fixed
+
+- The Sitemap summary added up the section counts, so an article filed under two top-level sections was counted twice. `boi_render_html_sitemap()` now counts distinct articles; each section still lists and counts every article filed under it.
+
+### Changed
+
+- WordPress's emoji detection script, its styles and the `s.w.org` prefetch are no longer printed on the front end (`boi_remove_emoji_script()`); every supported browser draws emoji itself. PageSpeed Insights listed `wp-emoji-release.min.js` among the first-load requests.
+- The Sitemap's section cards take their corner radius from the theme's `--wp--custom--radius--md` token.
+
 ## [1.211.0] - 2026-12-13
 
 ### Fixed

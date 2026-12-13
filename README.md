@@ -4,7 +4,7 @@ A child theme of Twenty Twenty-Five (1.5) for bestofislam.org, a publication of
 numbered arguments: each article states the objections to Islam in their own
 terms and answers them from the Quran, the hadith and the historical record.
 
-Version 1.211.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme. The one plugin it works with is Rank Math: its Redirections module carries the theme's moved addresses as 301 rules, and without it those addresses return 404. See `docs/SSOT.md`
+Version 1.212.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme. The one plugin it works with is Rank Math: its Redirections module carries the theme's moved addresses as 301 rules, and without it those addresses return 404. See `docs/SSOT.md`
 for the decisions behind the design, `CHANGELOG.md` for the history,
 `docs/UPGRADING.md` for updates and `docs/CREDITS.md` for credits.
 
@@ -125,6 +125,13 @@ The desktop report of the same day (performance 83) still showed 1.161.0 on the 
 `listicle.css` (41 KB) still blocks the first paint on the front page, where the report counts 32 KB of it as unused. The header and footer use its rules, so splitting it is left for a later release.
 
 The rest of that report is outside the theme: Google Tag Manager and Google News `publisher.js` (Site Kit and the News plugin), core's navigation block stylesheet, and the server's 670 ms first byte.
+
+The reports of 2026-12-13 (1.210.0 live) scored performance 94 on mobile and 93 on desktop, with accessibility and SEO at 100. From them, 1.212.0 drops WordPress's emoji script (`boi_remove_emoji_script()` in `inc/front.php`). The rest is outside the theme or already done:
+
+- **HTTP/1.1.** The server answers in HTTP/1.1, which the report puts at about a second on mobile, since a browser then fetches six files at a time. HTTP/2 is a host setting (Apache `mod_http2`, or a proxy such as Cloudflare in front).
+- **Ads and tags.** AdSense, Funding Choices, Google Tag Manager and Google News `publisher.js` make up the unused JavaScript, the short cache lifetimes, the long main-thread tasks and the one console error (`lidar.js`).
+- **Fonts.** The font files are already Latin subsets; subsetting them again saves under 5 per cent.
+- **`/llms.txt`.** It answers in under a second from the database; the report's timeout did not repeat.
 
 ## Authoring a listicle
 
@@ -381,7 +388,7 @@ python3 bin/build-related.py                         # rebuild inc/related-artic
 python3 bin/convert-images.py                        # every image to AVIF
 python3 bin/commons-api.py info "File:Name.jpg"      # a Commons file's licence and author
 sh bin/install-hooks.sh                              # run the image scripts before each commit
-git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.211.0.zip HEAD   # the committed files: commit the release first
+git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.212.0.zip HEAD   # the committed files: commit the release first
 ```
 
 Every PHP script in `tests/` and `bin/` exits unless PHP runs it from the command line. CI runs `checks.yml` (content checks and PHP syntax), `images.yml` (Commons swaps and AVIF conversion, committed back) and `package.yml` on GitHub. The release zip is the one `package.yml` builds: it copies the checkout with `rsync`, leaving out `.git`, `.github`, `.githooks`, `/.claude`, `/.gitattributes`, `/.gitignore`, `/.editorconfig`, `bin`, `tests` and `dist`, then zips `dist/bestofislam`. The `git archive` line above gives the same files for a clean checkout, since `.gitattributes` export-ignores the same paths. `.gitattributes` keeps `.github`, `.githooks`, `.gitattributes`, `.gitignore`, `.editorconfig`, `bin`, `tests` and `.claude` out of the zip.
