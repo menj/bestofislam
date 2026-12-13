@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.213.0
+
+Replace the theme files. The Glossary version is now 32, so the first admin visit makes the 42 new entry pages and updates the aliases of the others; article links are rebuilt on first view. If a caching plugin is active, clear its page cache once that has run.
+
 ## Upgrading to 1.212.0
 
 Replace the theme files. Nothing needs running. If a caching plugin is active, clear its page cache so pages drop the emoji script and the Sitemap shows its new total.

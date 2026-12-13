@@ -985,5 +985,65 @@
     }
    ]
   }
+ },
+ {
+  "slug": "justin-martyr",
+  "title": "Justin Martyr",
+  "type": "person",
+  "ar": "",
+  "tr": "",
+  "def": "A second-century Christian teacher in Rome (d. about 165 CE), author of two Apologies and the Dialogue with Trypho.",
+  "what": [
+   "Born in Samaria, he taught in Rome and was executed there. In the <em>Dialogue with Trypho</em> he argues with a Jew over the Hebrew scriptures, and in chapter 56 he calls the one who appeared to Abraham “another God and Lord”, under the Maker of all things."
+  ],
+  "misread": "",
+  "sources": [
+   "His words place the Son below the Father, a view the creeds of the fourth century later ruled out. The doctrine of Nicaea was unknown to one of the earliest Christian apologists."
+  ],
+  "terms": [
+   "trinity",
+   "council-of-nicaea",
+   "isa"
+  ],
+  "articles": [
+   "septuagint",
+   "bible-alteration-claim-before-islam",
+   "early-christians-charged-others-with-corrupting-scripture"
+  ],
+  "aliases": [
+   "Dialogue with Trypho",
+   "Justin",
+   "St Justin"
+  ]
+ },
+ {
+  "slug": "josephus",
+  "title": "Josephus",
+  "type": "person",
+  "ar": "",
+  "tr": "",
+  "def": "Flavius Josephus (37–about 100 CE), Jewish historian of the war with Rome and of the history of the Jews.",
+  "what": [
+   "He commanded Jewish forces in Galilee, surrendered to the Romans and wrote in Rome the <em>Jewish War</em> and the <em>Antiquities of the Jews</em> (about 93 CE). Book 18 of the Antiquities contains a passage on Jesus, and Book 20 mentions James, “the brother of Jesus who was called Christ”."
+  ],
+  "misread": "",
+  "sources": [
+   "John P. Meier (<em>A Marginal Jew</em>, volume 1, 1991) argues that Christian copyists added the lines in Book 18 that, in its present form, have a Jew call Jesus the Christ. It is a case of later hands changing a text to suit Christian belief."
+  ],
+  "terms": [
+   "jews",
+   "isa",
+   "tahrif"
+  ],
+  "articles": [
+   "crucifixion-quran",
+   "jamnia-and-the-hebrew-canon",
+   "ishmael-in-the-quran-and-genesis"
+  ],
+  "aliases": [
+   "Flavius Josephus",
+   "Antiquities of the Jews",
+   "Testimonium Flavianum"
+  ]
  }
 ]

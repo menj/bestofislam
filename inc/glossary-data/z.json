@@ -270,5 +270,34 @@
     }
    ]
   }
+ },
+ {
+  "slug": "zabur",
+  "title": "Zabur",
+  "type": "scripture",
+  "ar": "الزبور",
+  "tr": "al-Zabūr",
+  "def": "The scripture God gave to David, usually identified with the Psalms.",
+  "what": [
+   "The Quran says, “To David We gave the Zabur” (4:163, 17:55). It also quotes the Zabur: “We wrote in the Zabur, after the Reminder, that My righteous servants shall inherit the earth” (21:105), a line that matches <a href=\"https://thebible.exposed/bible/psalms/37/#v29\">Psalm 37:29</a>."
+  ],
+  "misread": "",
+  "sources": [
+   "The Book of Psalms as it now stands gathers poems ascribed to many authors beside David. Muslims believe in the Zabur that David received, and the Quran’s own quotation of it is found in the Psalms today."
+  ],
+  "terms": [
+   "david",
+   "kutub",
+   "tawrat"
+  ],
+  "articles": [
+   "muhammad-and-the-hebrew-prophets",
+   "old-testament-variant-readings",
+   "was-yahweh-one-of-many-gods"
+  ],
+  "aliases": [
+   "Psalms",
+   "Zaboor"
+  ]
  }
 ]

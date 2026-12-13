@@ -547,8 +547,7 @@
    "scholars-who-shaped-islamic-study"
   ],
   "aliases": [
-   "Hasan B. Ali. B. Abi Talib",
-   "Al-Hasan"
+   "Hasan B. Ali. B. Abi Talib"
   ],
   "faruqi": [
    {
@@ -1827,10 +1826,7 @@
   ],
   "articles": [],
   "type": "belief",
-  "aliases": [
-   "Al-Hakim",
-   "Hakim"
-  ],
+  "aliases": [],
   "faruqi": {
    "page": 30,
    "term": "AL ḤAKĪM"
@@ -2465,5 +2461,36 @@
     }
    ]
   }
+ },
+ {
+  "slug": "hakim-al-naysaburi-al",
+  "title": "Hakim al-Naysaburi, al-",
+  "type": "person",
+  "ar": "الحاكم النيسابوري",
+  "tr": "al-Ḥākim al-Naysābūrī",
+  "def": "Abu Abd Allah al-Hakim of Nishapur (d. 405 AH/1014 CE), compiler of al-Mustadrak, a collection of reports he judged to meet the standard of al-Bukhari and Muslim.",
+  "what": [
+   "<em>al-Mustadrak ʿalā al-Ṣaḥīḥayn</em> gathers reports that al-Hakim held met the conditions of the two Sahih collections though neither included them. He also wrote <em>Maʿrifat ʿulūm al-ḥadīth</em>, an early handbook of the hadith sciences."
+  ],
+  "misread": "That a report is sound because al-Hakim called it sound.",
+  "sources": [
+   "Ibn al-Salah called al-Hakim lenient in grading, and al-Dhahabi went through the Mustadrak report by report and disagreed with many of his verdicts, so a report from it is read with al-Dhahabi's comment beside it."
+  ],
+  "terms": [
+   "hadith",
+   "sahih",
+   "isnad"
+  ],
+  "articles": [
+   "sira-ibn-ishaq-hisham-tabari",
+   "race-in-quran-and-hadith",
+   "kharijites-and-takfir"
+  ],
+  "aliases": [
+   "al-Hakim al-Naysaburi",
+   "Mustadrak",
+   "al-Mustadrak",
+   "al-Hakim al-Nishapuri"
+  ]
  }
 ]

@@ -16,13 +16,13 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.212.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.213.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
 | Settings | One option, `boi_settings` (`BOI_OPTION_KEY`); nine tabs under Appearance, Theme Options (`themes.php?page=boi-settings`): Display, Schema, Voting, Content, Search engines, Access, Security, Images, Errors. Contextual Links has its own screen (`boi_cl`) with Domains, Phrases and Rules |
-| Seeded content | 8 sections, 23 categories, 164 tags, 249 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 785 Glossary entries (`inc/glossary-data/`) |
-| Data versions | `BOI_GLOSSARY_VERSION` 27, `BOI_TERMS_VERSION` 3 |
+| Seeded content | 8 sections, 23 categories, 164 tags, 249 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 827 Glossary entries (`inc/glossary-data/`) |
+| Data versions | `BOI_GLOSSARY_VERSION` 32, `BOI_TERMS_VERSION` 3 |
 | Votes table | `{prefix}_boi_votes` |
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
 | Drop-in marker | `Best of Islam error drop-in` (`BOI_ERR_MARKER`); static copies in `wp-content/bestofislam-errors/` |
@@ -1029,6 +1029,19 @@ prophet or a person is tested only for the hyphen, so "the caliph
 al-Ma'mun" still links caliph. The link goes to the next plain mention.
 `tests/glossary-links-test.php` holds fixed cases for each branch, and any
 new false link found on the site is added there before it is fixed.
+
+From 1.213.0 a term is found however an article spells it. `boi_gl_needle()`
+lets each letter of a Glossary phrase match its marked forms (a as ā, h as
+ḥ, s as ṣ and so on) and allows the ʿayn and hamza marks (ʿ ʾ) after any
+letter and before the first, so "Qurʾān", "ʿĀʾisha" and "Abū Ḥanīfa" link
+as "Quran", "Aisha" and "Abu Hanifa" do; `boi_gl_fold()` gives the quick key
+test the same reading. An Arabic article joined by a hyphen is read past
+when the guard looks at the word before, so "ʿAbd al-Raḥmān" is a name and
+"Surah al-Ikhlas" (surah, sura and surat open no name) still links. A
+lowercase nasab or kunya after a capitalised name ("Hisham ibn Saʿd") is part
+of that name. The aliases "Al-Hasan" (Hasan ibn Ali) and all aliases of the
+divine name al-Hakim were dropped, since the articles use those words for
+other men.
 
 ### D64. Articles speak in the editorial voice, and every citation is checked
 

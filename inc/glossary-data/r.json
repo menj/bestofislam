@@ -1006,5 +1006,35 @@
     }
    ]
   }
+ },
+ {
+  "slug": "razi-fakhr-al-din-al",
+  "title": "Razi, Fakhr al-Din al-",
+  "type": "person",
+  "ar": "فخر الدين الرازي",
+  "tr": "Fakhr al-Dīn al-Rāzī",
+  "def": "Fakhr al-Din al-Razi (d. 606 AH/1210 CE), Ashʿari theologian and author of the vast commentary Mafatih al-Ghayb.",
+  "what": [
+   "Born in Rayy, he died in Herat. His <em>Mafātīḥ al-Ghayb</em>, also called <em>al-Tafsīr al-Kabīr</em>, sets out for each verse the questions a reader might raise and answers them from language, reason and earlier scholarship. He also wrote <em>ʿIṣmat al-anbiyāʾ</em>, a defence of the prophets against the reading that they committed sins, taking each verse critics cite in turn."
+  ],
+  "misread": "",
+  "sources": [],
+  "terms": [
+   "tafsir",
+   "ashari",
+   "prophets"
+  ],
+  "articles": [
+   "sun-muddy-spring-and-fixed-earth",
+   "satanic-verses-report",
+   "crucifixion-quran"
+  ],
+  "aliases": [
+   "Fakhr al-Din al-Razi",
+   "Fakhr al-Din Razi",
+   "Mafatih al-Ghayb",
+   "al-Tafsir al-Kabir",
+   "Imam al-Razi"
+  ]
  }
 ]

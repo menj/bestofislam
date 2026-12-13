@@ -4,6 +4,20 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.213.0] - 2026-12-13
+
+### Added
+
+- Forty-two Glossary entries (785 to 827), each with its related articles. Terms: Trinity, Tawrat, Zabur, Shiʿa, muhaymin, tawatur, bila kayf, iltifat. Scholars: al-Tabari, Ibn Kathir, Ibn Hajar al-Asqalani, al-Tirmidhi, Ibn Majah, al-Nasaʾi, Malik ibn Anas, al-Shafiʿi, Ahmad ibn Hanbal, Ibn Taymiyya, Ibn Saʿd, Fakhr al-Din al-Razi, Ibn al-Qayyim, al-Qurtubi, al-Suyuti, Ibn Khaldun, Ibn Qudama, al-Hakim al-Naysaburi. Christian record: Talmud, Septuagint, Masoretic Text, Apocrypha, Biblical canon, Council of Nicaea, Irenaeus, Justin Martyr, Origen, Tertullian, Augustine, Athanasius, Marcion, Josephus, Didache, Codex Sinaiticus. `BOI_GLOSSARY_VERSION` 32.
+
+### Changed
+
+- Glossary links match a term in any spelling with accents or the ʿayn and hamza marks (`boi_gl_needle()`, `boi_gl_fold()` in `inc/glossary-links.php`, D82). Across the seeded articles this adds links such as tafsīr, taḥrīf, Injīl, isnād, iʿtikāf, Abū Ḥanīfa and ʿĀʾisha. The rendered-link cache is keyed on the new rule.
+
+### Fixed
+
+- "ʿAbd al-Raḥmān" linked the divine name al-Rahman, "al-Hasan" linked Hasan ibn Ali where it named a later scholar, "al-Hakim" linked the divine name where it named the hadith scholar or the Fatimid caliph, and "Hisham ibn Saʿd" linked the historian Ibn Saʿd. The name guard reads past a hyphenated article and a lowercase nasab, and the two misleading aliases are gone. `tests/glossary-links-test.php` uses `boi_gl_needle()` and gains ten fixed cases.
+
 ## [1.212.0] - 2026-12-13
 
 ### Fixed

@@ -328,5 +328,35 @@
     }
    ]
   }
+ },
+ {
+  "slug": "nasai-al",
+  "title": "Nasa'i, al-",
+  "type": "person",
+  "ar": "النسائي",
+  "tr": "al-Nasāʾī",
+  "def": "Ahmad ibn Shuʿayb al-Nasa'i (d. 303 AH/915 CE), compiler of one of the six canonical books of hadith, known for his strict standard for narrators.",
+  "what": [
+   "From Nasa in Khurasan, he taught in Egypt. He compiled <em>al-Sunan al-Kubrā</em> and drew from it the shorter <em>al-Mujtabā</em>, the work usually meant by the Sunan of al-Nasa'i."
+  ],
+  "misread": "",
+  "sources": [],
+  "terms": [
+   "hadith",
+   "isnad",
+   "sahih"
+  ],
+  "articles": [
+   "kharijites-and-takfir",
+   "fly-hadith-and-adult-suckling",
+   "aisha-sheep-report-stoning-and-suckling-verses"
+  ],
+  "aliases": [
+   "al-Nasa'i",
+   "Nasa'i",
+   "Sunan al-Nasa'i",
+   "al-Nasai",
+   "Sunan an-Nasai"
+  ]
  }
 ]

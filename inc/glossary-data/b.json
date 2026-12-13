@@ -1712,5 +1712,65 @@
    "page": 62,
    "term": "BISMI ALLAH MAJRĀHĀ WA MURSĀHĀ."
   }
+ },
+ {
+  "slug": "bila-kayf",
+  "title": "Bila kayf",
+  "type": "belief",
+  "ar": "بلا كيف",
+  "tr": "bilā kayf",
+  "def": "“Without how”: affirming what God says of Himself without asking how it is, and without likening Him to creatures.",
+  "what": [
+   "When the Quran speaks of God’s hand, face or rising over the Throne, the formula affirms the words as revealed and leaves their manner to God, for “there is nothing like Him” (42:11). It is associated with al-Ashʿari and with the answer reported from Malik ibn Anas on the rising over the Throne."
+  ],
+  "misread": "That Muslims picture God in bodily form, or that they empty the words of meaning.",
+  "sources": [
+   "Al-Fārūqī read al-Ashʿari’s position this way: no likening of God to creatures, and no emptying of the revealed words through allegory. The Creator and the creature stay apart in wording as in doctrine."
+  ],
+  "terms": [
+   "divine-attributes",
+   "ashari",
+   "tawhid"
+  ],
+  "articles": [
+   "scholars-who-shaped-islamic-study",
+   "houris-and-paradise",
+   "fate-and-free-will"
+  ],
+  "aliases": [
+   "bila kaifa",
+   "bilā kayfa"
+  ]
+ },
+ {
+  "slug": "biblical-canon",
+  "title": "Biblical canon",
+  "type": "topic",
+  "ar": "",
+  "tr": "",
+  "def": "The list of books a church accepts as scripture. Churches still differ over it.",
+  "what": [
+   "The New Testament’s twenty-seven books first appear as an exact list in the Festal Letter of Athanasius in 367 CE; Hebrews, James, 2 Peter, Jude and Revelation were disputed for centuries. Protestant, Catholic, Orthodox and Ethiopian Bibles still hold different numbers of books."
+  ],
+  "misread": "",
+  "sources": [
+   "A canon decided by church leaders over centuries is a human judgement about which books to keep. The Quran was complete in the lifetime of the Prophet (peace be upon him), recited and written down as it was revealed, and no council ever voted on its contents."
+  ],
+  "terms": [
+   "bible",
+   "apocrypha",
+   "athanasius"
+  ],
+  "articles": [
+   "earliest-new-testament-lists",
+   "jamnia-and-the-hebrew-canon",
+   "disputed-books-of-the-new-testament"
+  ],
+  "aliases": [
+   "Canon of Scripture",
+   "New Testament canon",
+   "Old Testament canon",
+   "canon of the Bible"
+  ]
  }
 ]

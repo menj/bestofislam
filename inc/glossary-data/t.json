@@ -1313,5 +1313,223 @@
     }
    ]
   }
+ },
+ {
+  "slug": "tabari-al",
+  "title": "Tabari, al-",
+  "type": "person",
+  "ar": "الطبري",
+  "tr": "al-Ṭabarī",
+  "def": "Muhammad ibn Jarir al-Tabari (d. 310 AH/923 CE), author of the great early commentary on the Quran and of a universal history.",
+  "what": [
+   "Born in Amul in Tabaristan about 839 CE, he settled in Baghdad. His <em>Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān</em> gathers, verse by verse, the reports of the Companions and the Successors with their chains, then states which reading he holds to be correct and why. His <em>Tārīkh al-rusul wa al-mulūk</em> (History of the Messengers and Kings) runs from creation to his own day."
+  ],
+  "misread": "That every report al-Tabari records is one he vouches for.",
+  "sources": [
+   "Al-Tabari says in the preface to his History that he passes on reports as they reached him, and that a reader who finds one objectionable should know the fault lies with the transmitters named in its chain. A report taken from his History or his commentary is only as sound as that chain, which the critic who quotes it seldom shows."
+  ],
+  "terms": [
+   "tafsir",
+   "isnad",
+   "hadith"
+  ],
+  "articles": [
+   "covenant-of-the-prophets",
+   "fighting-verses-in-context",
+   "sira-ibn-ishaq-hisham-tabari"
+  ],
+  "aliases": [
+   "al-Tabari",
+   "Tabari",
+   "Tafsir al-Tabari",
+   "Jami al-Bayan",
+   "Jami' al-Bayan",
+   "Tarikh al-Tabari",
+   "History of al-Tabari"
+  ]
+ },
+ {
+  "slug": "tirmidhi-al",
+  "title": "Tirmidhi, al-",
+  "type": "person",
+  "ar": "الترمذي",
+  "tr": "al-Tirmidhī",
+  "def": "Muhammad ibn Isa al-Tirmidhi (d. 279 AH/892 CE), compiler of the Jamiʿ, one of the six canonical books of hadith.",
+  "what": [
+   "A student of al-Bukhari, he came from Tirmidh on the Oxus, in present-day Uzbekistan. His <em>Jāmiʿ</em>, often called the Sunan of al-Tirmidhi, states after most reports how sound he judges it, whether <em>ṣaḥīḥ</em>, <em>ḥasan</em> or weak, and which jurists acted on it. He also compiled <em>al-Shamāʾil</em>, on the appearance and manners of the Prophet (peace be upon him)."
+  ],
+  "misread": "That a report found in al-Tirmidhi is authentic because it is in one of the six books.",
+  "sources": [
+   "Al-Tirmidhi grades his own reports and marks some of them as weak. A critic who cites a report from his collection and leaves out the grading printed beside it has dropped the compiler’s own verdict."
+  ],
+  "terms": [
+   "hadith",
+   "hadith-al-hasan-al",
+   "hadith-al-daif-al"
+  ],
+  "articles": [
+   "jihad-meaning-quran-hadith-jurists",
+   "houris-and-paradise",
+   "prophets-marriages-zaynab-and-others"
+  ],
+  "aliases": [
+   "al-Tirmidhi",
+   "Tirmidhi",
+   "Jami at-Tirmidhi",
+   "Jami' al-Tirmidhi",
+   "Sunan al-Tirmidhi"
+  ]
+ },
+ {
+  "slug": "tawrat",
+  "title": "Tawrat",
+  "type": "scripture",
+  "ar": "التوراة",
+  "tr": "al-Tawrāh",
+  "def": "The scripture God gave to Moses, which the Quran calls guidance and light.",
+  "what": [
+   "The Quran says that God sent down the Torah, “in which is guidance and light” (5:44), that the prophets judged by it, and that the Quran confirms what came before it (3:3). Muslims believe in the Torah as revealed to Moses.",
+   "The five books Jews and Christians now call the Torah contain more than Moses received. <a href=\"https://thebible.exposed/bible/deuteronomy/34/#v5\">Deuteronomy 34:5</a> records his death and burial, and the Quran speaks of those who “write the scripture with their own hands, then say, ‘This is from God’” (2:79)."
+  ],
+  "misread": "That honouring the Torah means accepting every line of the present text.",
+  "sources": [
+   "Al-Fārūqī put the line where the Quran puts it: Islam faults the earlier scriptures in their historical form, in the texts their communities accepted, and honours the revelation God gave. Measuring the present books against that revelation is what the Quran asks of its reader."
+  ],
+  "terms": [
+   "kutub",
+   "moses",
+   "tahrif"
+  ],
+  "articles": [
+   "torah-on-the-cushion-hadith",
+   "quran-verses-on-torah-and-gospel",
+   "does-islam-teach-the-bible-was-corrupted"
+  ],
+  "aliases": [
+   "Torah",
+   "Taurat",
+   "Tawrah",
+   "Taurah"
+  ]
+ },
+ {
+  "slug": "tawatur",
+  "title": "Tawatur",
+  "type": "scripture",
+  "ar": "تواتر",
+  "tr": "tawātur",
+  "def": "Mass transmission: a report passed on by so many people at every stage that agreement on a falsehood is ruled out.",
+  "what": [
+   "A report with <em>tawātur</em> is called <em>mutawātir</em>. Al-Khatib al-Baghdadi, in <em>al-Kifāya</em>, holds that such a report yields certain knowledge, a higher grade than the soundest report passed on by a few.",
+   "The Quran is the leading case: in every generation, from the Companions on, it was recited by multitudes in many lands, so that its text never rested on one chain."
+  ],
+  "misread": "",
+  "sources": [
+   "The tests that critics apply to a single manuscript miss this. The text of the Quran was carried by memory and recitation across the Muslim world as well as in writing, and the copies and the reciters check each other."
+  ],
+  "terms": [
+   "quran",
+   "isnad",
+   "hadith"
+  ],
+  "articles": [
+   "seven-ahruf-cairo-edition-stoning-verse",
+   "muhammad-false-prophet-claim",
+   "why-five-prayers"
+  ],
+  "aliases": [
+   "Mutawatir",
+   "Mutawātir"
+  ]
+ },
+ {
+  "slug": "trinity",
+  "title": "Trinity",
+  "type": "belief",
+  "ar": "التثليث",
+  "tr": "al-tathlīth",
+  "def": "The Christian doctrine that God is one being in three persons, Father, Son and Holy Spirit, set in creeds of the fourth century.",
+  "what": [
+   "The word is not in the Bible. Theophilus of Antioch used the Greek <em>trias</em> about 180 CE and Tertullian the Latin <em>trinitas</em> about 213 CE. The doctrine took its formal shape at the councils of Nicaea (325 CE) and Constantinople (381 CE).",
+   "The verse that once stated it outright, “there are three that bear record in heaven”, is absent from the Greek manuscripts before the late Middle Ages and from most modern translations; <a href=\"https://thebible.exposed/bible/1-john/5/#v7\">1 John 5:7</a> now reads only “there are three that testify”."
+  ],
+  "misread": "That the Quran takes the Trinity to be Father, Mother and Son.",
+  "sources": [
+   "The Quran says “do not say three” (4:171) and condemns the claim that God is “the third of three” (5:73), without listing the three. In 5:116 it condemns taking Jesus and his mother as gods besides God, and Christian prayer to Mary is a matter of record. The critic supplies a list the verses never give."
+  ],
+  "terms": [
+   "tawhid",
+   "shirk",
+   "isa"
+  ],
+  "articles": [
+   "comma-johanneum",
+   "trinity-in-the-hebrew-bible-tested",
+   "islam-arian-heresy-claim"
+  ],
+  "aliases": [
+   "Trinitarian",
+   "Holy Trinity",
+   "Tathlith",
+   "the doctrine of the Trinity"
+  ]
+ },
+ {
+  "slug": "talmud",
+  "title": "Talmud",
+  "type": "book",
+  "ar": "التلمود",
+  "tr": "al-Talmūd",
+  "def": "The central work of rabbinic Judaism: the Mishnah, compiled about 200 CE, and the rabbis’ discussion of it.",
+  "what": [
+   "The Mishnah was edited by Judah ha-Nasi about 200 CE. The Jerusalem Talmud was completed about 400 CE and the larger Babylonian Talmud in the sixth and seventh centuries. Each sets out law and lore in the form of debates among named rabbis."
+  ],
+  "misread": "That parallels between the Talmud and the Quran show that the Quran copied it.",
+  "sources": [
+   "The Quran names its own context. When it says “We decreed for the Children of Israel that whoever kills a soul ... it is as if he had killed all mankind” (5:32), it states that this was decreed for Israel, and a parallel in the Mishnah (Sanhedrin 4:5) confirms what the verse itself says."
+  ],
+  "terms": [
+   "jews",
+   "fables-and-legends",
+   "tawrat"
+  ],
+  "articles": [
+   "what-the-talmud-says-about-jesus",
+   "talmud-midrash-apocrypha-borrowing",
+   "quran-iblis-fallen-angels-borrowing"
+  ],
+  "aliases": [
+   "Mishnah",
+   "Babylonian Talmud",
+   "Jerusalem Talmud"
+  ]
+ },
+ {
+  "slug": "tertullian",
+  "title": "Tertullian",
+  "type": "person",
+  "ar": "",
+  "tr": "",
+  "def": "A Christian writer of Carthage (d. about 220 CE) and the first to use the Latin word trinitas.",
+  "what": [
+   "In <em>Against Praxeas</em>, written about 213 CE, he speaks of a <em>trinitas</em> of one substance and three persons. In the same work, chapter 9, he writes that the Father is the whole substance and the Son “a derivation and portion of the whole”. In later life he joined the Montanists."
+  ],
+  "misread": "",
+  "sources": [
+   "The man who coined the word Trinity made the Son a portion of the Father, a view later creeds rejected. The term came before the doctrine was settled."
+  ],
+  "terms": [
+   "trinity",
+   "council-of-nicaea",
+   "isa"
+  ],
+  "articles": [
+   "early-christians-charged-others-with-corrupting-scripture",
+   "pauline-letters-authorship",
+   "is-the-cross-a-pagan-symbol"
+  ],
+  "aliases": [
+   "Against Praxeas"
+  ]
  }
 ]

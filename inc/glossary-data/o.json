@@ -37,5 +37,36 @@
     }
    ]
   }
+ },
+ {
+  "slug": "origen",
+  "title": "Origen",
+  "type": "person",
+  "ar": "",
+  "tr": "",
+  "def": "Origen of Alexandria (d. about 253 CE), the most learned Christian scholar of the third century, part of whose teaching was later condemned.",
+  "what": [
+   "He compiled the <em>Hexapla</em>, setting the Hebrew Old Testament beside Greek versions in parallel columns, and wrote commentaries, sermons and <em>Against Celsus</em>. There he calls the Son a “second God”. Teachings drawn from his work were condemned in 553 CE."
+  ],
+  "misread": "",
+  "sources": [
+   "The Church condemned a scholar it had honoured once its doctrine moved past him. His work shows how far third-century belief about Jesus stood from the later creeds."
+  ],
+  "terms": [
+   "trinity",
+   "septuagint",
+   "council-of-nicaea"
+  ],
+  "articles": [
+   "early-christians-charged-others-with-corrupting-scripture",
+   "bible-alteration-claim-before-islam",
+   "second-peter"
+  ],
+  "aliases": [
+   "Origen of Alexandria",
+   "Against Celsus",
+   "Contra Celsum",
+   "Hexapla"
+  ]
  }
 ]

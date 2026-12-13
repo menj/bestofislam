@@ -2179,6 +2179,7 @@
    "Ismail al Faruqi",
    "Ismail R. al Faruqi",
    "al Faruqi",
+   "al-Faruqi",
    "Faruqi",
    "Isma'il Faruqi",
    "Ismail Faruqi",
@@ -2196,5 +2197,301 @@
    "width": 800,
    "height": 995
   }
+ },
+ {
+  "slug": "ibn-kathir",
+  "title": "Ibn Kathir",
+  "type": "person",
+  "ar": "ابن كثير",
+  "tr": "Ibn Kathīr",
+  "def": "Ismail ibn Umar ibn Kathir (d. 774 AH/1373 CE), Damascus scholar whose commentary on the Quran is the most read in the Muslim world today.",
+  "what": [
+   "Born near Busra in Syria about 1300 CE, he studied in Damascus under Ibn Taymiyya, al-Mizzi and al-Dhahabi. His <em>Tafsīr al-Qurʾān al-ʿAẓīm</em> explains the Quran first by the Quran, then by the hadith, then by the sayings of the Companions and the Successors, and he warns readers against stories drawn from the People of the Book. He also wrote <em>al-Bidāya wa al-Nihāya</em>, a history from creation to his own time."
+  ],
+  "misread": "That the English abridgements of his commentary give his full text.",
+  "sources": [
+   "The English editions most often quoted online abridge the commentary and drop much of the discussion of chains and of competing views. A sentence quoted from them needs checking against the Arabic before it is put in his mouth."
+  ],
+  "terms": [
+   "tafsir",
+   "hadith",
+   "fables-and-legends"
+  ],
+  "articles": [
+   "seal-of-the-prophets",
+   "islamic-dilemma",
+   "covenant-of-the-prophets"
+  ],
+  "aliases": [
+   "Tafsir Ibn Kathir",
+   "Imam Ibn Kathir",
+   "al-Bidaya wa al-Nihaya"
+  ]
+ },
+ {
+  "slug": "ibn-hajar-al-asqalani",
+  "title": "Ibn Hajar al-Asqalani",
+  "type": "person",
+  "ar": "ابن حجر العسقلاني",
+  "tr": "Ibn Ḥajar al-ʿAsqalānī",
+  "def": "Ahmad ibn Ali ibn Hajar (d. 852 AH/1449 CE), Cairo hadith master and author of Fath al-Bari, the standard commentary on Sahih al-Bukhari.",
+  "what": [
+   "Born in Cairo in 773 AH/1372 CE, he served for years as Shafiʿi chief judge of Egypt. <em>Fatḥ al-Bārī</em> explains every report in al-Bukhari, collects its other chains and wordings, and records the jurists’ views. His <em>al-Iṣāba fī tamyīz al-ṣaḥāba</em> is a dictionary of the Companions, and his <em>Tahdhīb al-Tahdhīb</em> and <em>Taqrīb al-Tahdhīb</em> grade thousands of narrators."
+  ],
+  "misread": "",
+  "sources": [
+   "When a hadith is in dispute, his verdict on its chain and his gathering of its other wordings are where a careful reader starts. A critic who quotes one wording of a report without the others that Ibn Hajar sets beside it has left out the evidence that explains it."
+  ],
+  "terms": [
+   "bukhari-al",
+   "sahih",
+   "isnad"
+  ],
+  "articles": [
+   "women-in-the-prophets-life",
+   "temporary-marriage-mutah",
+   "gods-attributes-and-anthropomorphism"
+  ],
+  "aliases": [
+   "Ibn Hajar",
+   "Fath al-Bari",
+   "Fath al-Baari",
+   "al-Asqalani",
+   "al-'Asqalani"
+  ]
+ },
+ {
+  "slug": "ibn-majah",
+  "title": "Ibn Majah",
+  "type": "person",
+  "ar": "ابن ماجه",
+  "tr": "Ibn Mājah",
+  "def": "Muhammad ibn Yazid ibn Majah of Qazwin (d. 273 AH/887 CE), compiler of the Sunan counted as the sixth of the six books of hadith.",
+  "what": [
+   "His <em>Sunan</em> is arranged by the chapters of law. Later scholars added it to the five earlier collections, and some placed the Muwatta of Malik or the Sunan of al-Darimi in the sixth place instead, because Ibn Majah contains more weak reports than the other five."
+  ],
+  "misread": "That every report in his Sunan is authentic.",
+  "sources": [
+   "Al-Albani graded his reports one by one, and his gradings mark the weak and the fabricated among them. A report is weighed by its chain, whichever collection holds it."
+  ],
+  "terms": [
+   "hadith",
+   "hadith-al-daif-al",
+   "isnad"
+  ],
+  "articles": [
+   "does-the-quran-allow-wife-beating",
+   "aisha-sheep-report-stoning-and-suckling-verses",
+   "temporary-marriage-mutah"
+  ],
+  "aliases": [
+   "Sunan Ibn Majah"
+  ]
+ },
+ {
+  "slug": "ibn-taymiyya",
+  "title": "Ibn Taymiyya",
+  "type": "person",
+  "ar": "ابن تيمية",
+  "tr": "Ibn Taymiyya",
+  "def": "Taqi al-Din Ahmad ibn Taymiyya (d. 728 AH/1328 CE), Hanbali scholar of Damascus and author of the longest classical Muslim reply to Christianity.",
+  "what": [
+   "Born in Harran in 661 AH/1263 CE, he taught in Damascus and died a prisoner in its citadel. His <em>al-Jawāb al-ṣaḥīḥ li-man baddala dīn al-Masīḥ</em> (The Correct Answer to Those Who Changed the Religion of the Messiah) answers a Christian letter point by point, from the Bible, from reason and from the history of the Church. His <em>Muqaddima fī uṣūl al-tafsīr</em> sets the order for explaining the Quran."
+  ],
+  "misread": "That his rulings on war are a charter for attacks on civilians.",
+  "sources": [
+   "His fatwa on the town of Mardin classed it as a composite territory, neither an abode of Islam nor of war, where Muslims were to be treated as Muslims and others according to their due. In <em>al-Siyāsa al-sharʿiyya</em> he states that those who do not fight, such as women, children, monks and the old, are not to be killed. Readers who cite him for violence against civilians leave out both."
+  ],
+  "terms": [
+   "ahl-al-sunnah-wal-jamaah",
+   "tafsir",
+   "christians"
+  ],
+  "articles": [
+   "nabi-and-rasul",
+   "islamic-dilemma",
+   "gods-attributes-and-anthropomorphism"
+  ],
+  "aliases": [
+   "Ibn Taymiyyah",
+   "Ibn Taimiyya",
+   "al-Jawab al-Sahih"
+  ]
+ },
+ {
+  "slug": "ibn-sad",
+  "title": "Ibn Sa'd",
+  "type": "person",
+  "ar": "ابن سعد",
+  "tr": "Ibn Saʿd",
+  "def": "Muhammad ibn Saʿd (d. 230 AH/845 CE), compiler of the Tabaqat, the earliest large dictionary of the Companions and the generations after them.",
+  "what": [
+   "He was the secretary of the historian al-Waqidi, and many of his reports come through him. His <em>Kitāb al-Ṭabaqāt al-Kabīr</em> opens with a life of the Prophet (peace be upon him), then gives the Companions, the Successors and, in a volume of its own, the women, each with reports and their chains."
+  ],
+  "misread": "That a report in the Tabaqat is established because Ibn Sa'd records it.",
+  "sources": [
+   "Al-Bukhari called al-Waqidi abandoned (<em>matrūk</em>) as a narrator, and a report that rests on him is weak with him. Ibn Sa'd gives his chains so that readers can test them; a critic who cites the Tabaqat without the chain has skipped the test."
+  ],
+  "terms": [
+   "sira",
+   "isnad",
+   "companions-of-the-prophet"
+  ],
+  "articles": [
+   "prophets-marriages-zaynab-and-others",
+   "safiyya-and-the-women-captured-in-war",
+   "kaab-ibn-al-ashraf-and-the-poets"
+  ],
+  "aliases": [
+   "Ibn Saad",
+   "Tabaqat",
+   "al-Tabaqat al-Kabir",
+   "Tabaqat Ibn Sa'd",
+   "Tabaqat al-Kubra"
+  ]
+ },
+ {
+  "slug": "ibn-al-qayyim",
+  "title": "Ibn al-Qayyim",
+  "type": "person",
+  "ar": "ابن قيم الجوزية",
+  "tr": "Ibn Qayyim al-Jawziyya",
+  "def": "Shams al-Din Muhammad ibn Abi Bakr (d. 751 AH/1350 CE), student of Ibn Taymiyya and author of Zad al-Maʿad.",
+  "what": [
+   "His name comes from his father, superintendent (<em>qayyim</em>) of the Jawziyya school in Damascus. <em>Zād al-Maʿād</em> studies the life and practice of the Prophet (peace be upon him) as guidance for law and conduct. His <em>Hidāyat al-ḥayārā fī ajwibat al-Yahūd wa al-Naṣārā</em> answers Jewish and Christian objections to Islam and sets out the passages of their scriptures that Muslims read as foretelling the Prophet."
+  ],
+  "misread": "",
+  "sources": [],
+  "terms": [
+   "sunnah",
+   "christians",
+   "jews"
+  ],
+  "articles": [
+   "can-muslims-say-merry-christmas",
+   "jihad-meaning-quran-hadith-jurists",
+   "does-islam-teach-the-bible-was-corrupted"
+  ],
+  "aliases": [
+   "Ibn Qayyim",
+   "Ibn Qayyim al-Jawziyya",
+   "Ibn al-Qayyim al-Jawziyya",
+   "Zad al-Ma'ad",
+   "Zad al-Maad"
+  ]
+ },
+ {
+  "slug": "ibn-khaldun",
+  "title": "Ibn Khaldun",
+  "type": "person",
+  "ar": "ابن خلدون",
+  "tr": "Ibn Khaldūn",
+  "def": "Abd al-Rahman ibn Khaldun (d. 808 AH/1406 CE), historian and judge whose Muqaddima founded the study of society and the critique of historical reports.",
+  "what": [
+   "Born in Tunis in 732 AH/1332 CE, he served rulers across North Africa and Andalusia and died a Maliki judge in Cairo. The <em>Muqaddima</em>, the introduction to his history <em>Kitāb al-ʿIbar</em>, explains the rise and fall of states through group solidarity (<em>ʿaṣabiyya</em>).",
+   "He faults historians who repeat a report without asking whether it could have happened, and tests reports against what is known of human society."
+  ],
+  "misread": "",
+  "sources": [],
+  "terms": [
+   "sira",
+   "caliph",
+   "isnad"
+  ],
+  "articles": [
+   "end-of-time",
+   "fly-hadith-and-adult-suckling",
+   "race-in-quran-and-hadith"
+  ],
+  "aliases": [
+   "Muqaddima",
+   "Muqaddimah",
+   "the Muqaddimah"
+  ]
+ },
+ {
+  "slug": "ibn-qudama",
+  "title": "Ibn Qudama",
+  "type": "person",
+  "ar": "ابن قدامة",
+  "tr": "Ibn Qudāma",
+  "def": "Muwaffaq al-Din ibn Qudama (d. 620 AH/1223 CE), Hanbali jurist of Damascus and author of al-Mughni.",
+  "what": [
+   "Born near Nablus in 541 AH/1147 CE, he moved to Damascus as a boy. <em>al-Mughnī</em>, his great work of law, sets out the Hanbali position on each question beside the views of the other schools and of the Companions, with the evidence for each, so that it is read across all the schools as a work of comparative law."
+  ],
+  "misread": "",
+  "sources": [],
+  "terms": [
+   "fiqh",
+   "madhahib-al-khamsah-al",
+   "ahmad-ibn-hanbal"
+  ],
+  "articles": [
+   "no-compulsion-in-religion",
+   "women-in-islamic-law-testimony-inheritance",
+   "temporary-marriage-mutah"
+  ],
+  "aliases": [
+   "Ibn Qudamah",
+   "al-Mughni"
+  ]
+ },
+ {
+  "slug": "iltifat",
+  "title": "Iltifat",
+  "type": "term",
+  "ar": "التفات",
+  "tr": "iltifāt",
+  "def": "A sudden change of grammatical person, from he to you or from we to he, used for effect in Arabic rhetoric and throughout the Quran.",
+  "what": [
+   "Surah al-Fatiha speaks of God in the third person, “Praise be to God, Lord of the worlds”, then turns to address Him directly, “You alone we worship” (1:5). Arab rhetoricians, among them al-Zamakhshari in his commentary on this verse, treat the device as a mark of eloquence, and it is found in pre-Islamic poetry."
+  ],
+  "misread": "That shifts of person in the Quran are grammatical mistakes.",
+  "sources": [
+   "The charge mistakes a figure of speech for an error. The Bible uses the same turn: <a href=\"https://thebible.exposed/bible/psalms/23/\">Psalm 23</a> speaks of God as “he” and then, in verse 4, says “you are with me”. A critic who calls one a blunder has no ground to call the other poetry."
+  ],
+  "terms": [
+   "quran",
+   "arabic",
+   "tafsir"
+  ],
+  "articles": [
+   "quran-pronoun-shifts-iltifat",
+   "quran-grammar-errors-claim",
+   "hafs-warsh-one-quran"
+  ],
+  "aliases": [
+   "iltifāt"
+  ]
+ },
+ {
+  "slug": "irenaeus",
+  "title": "Irenaeus",
+  "type": "person",
+  "ar": "",
+  "tr": "",
+  "def": "Bishop of Lyon (d. about 202 CE) and author of Against Heresies, the first writer to argue that there must be exactly four Gospels.",
+  "what": [
+   "<em>Against Heresies</em>, written about 180 CE, attacks the Gnostic teachers and describes the Ebionites. In Book 3 Irenaeus argues that there are four Gospels because there are four zones of the world and four principal winds."
+  ],
+  "misread": "",
+  "sources": [
+   "Irenaeus defended four Gospels while other Christians read more or fewer, and the reason he gave came from a picture of the world. The New Testament list was still being argued over in his day."
+  ],
+  "terms": [
+   "biblical-canon",
+   "ebionites",
+   "injil"
+  ],
+  "articles": [
+   "early-christians-yahweh-evil-gnosticism-marcion",
+   "early-christians-charged-others-with-corrupting-scripture",
+   "christian-twin-of-the-islamic-dilemma"
+  ],
+  "aliases": [
+   "Against Heresies",
+   "Adversus Haereses",
+   "St Irenaeus"
+  ]
  }
 ]

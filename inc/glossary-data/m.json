@@ -1845,5 +1845,123 @@
     }
    ]
   }
+ },
+ {
+  "slug": "malik-ibn-anas",
+  "title": "Malik ibn Anas",
+  "type": "person",
+  "ar": "مالك بن أنس",
+  "tr": "Mālik ibn Anas",
+  "def": "The imam of Medina (d. 179 AH/795 CE), author of the Muwatta and founder of the Maliki school of law.",
+  "what": [
+   "Malik spent his life in Medina, the city of the Prophet (peace be upon him), and taught that its inherited practice (<em>ʿamal ahl al-Madīna</em>) is strong evidence of the Sunnah. His <em>al-Muwaṭṭaʾ</em> is one of the earliest surviving books of hadith and law, and al-Shafiʿi was among his students.",
+   "Asked how God rose over the Throne, he is reported to have answered that the rising is known, its manner unknown, belief in it a duty and asking about it an innovation, the classic statement of <em>bilā kayf</em>."
+  ],
+  "misread": "",
+  "sources": [],
+  "terms": [
+   "madhahib-al-khamsah-al",
+   "sunnah",
+   "bila-kayf"
+  ],
+  "articles": [
+   "schacht-isnads-dating-hadith",
+   "islam-religion-of-peace",
+   "kaab-ibn-al-ashraf-and-the-poets"
+  ],
+  "aliases": [
+   "Imam Malik",
+   "Muwatta",
+   "al-Muwatta'",
+   "al-Muwatta",
+   "Muwatta'"
+  ]
+ },
+ {
+  "slug": "muhaymin",
+  "title": "Muhaymin",
+  "type": "term",
+  "ar": "مهيمن",
+  "tr": "muhaymin",
+  "def": "Guardian and witness over what came before: the Quran’s word for its own relation to the earlier scriptures, and one of the names of God.",
+  "what": [
+   "The Quran says it was sent down “confirming the scripture that came before it and as a <em>muhaymin</em> over it” (5:48). Al-Tabari records the early explanations: a trustee, a witness and a judge over the earlier books. <em>Al-Muhaymin</em>, the Guardian, is also among the names of God (59:23)."
+  ],
+  "misread": "That the Quran confirms the Bible as it now stands.",
+  "sources": [
+   "The same verse that calls the Quran a confirmation calls it the guardian and judge over the earlier scripture. It confirms what is true in them and is the measure for the rest, as the verse goes on: “So judge between them by what God has sent down.”"
+  ],
+  "terms": [
+   "quran",
+   "kutub",
+   "tahrif"
+  ],
+  "articles": [
+   "islamic-dilemma",
+   "seal-of-the-prophets",
+   "revelatory-exegesis"
+  ],
+  "aliases": [
+   "al-Muhaymin",
+   "Muhayminan"
+  ]
+ },
+ {
+  "slug": "masoretic-text",
+  "title": "Masoretic Text",
+  "type": "book",
+  "ar": "النص الماسوري",
+  "tr": "al-naṣṣ al-māsūrī",
+  "def": "The standard Hebrew text of the Old Testament, with the vowels and notes added by the Masoretes between the seventh and tenth centuries CE.",
+  "what": [
+   "The oldest complete manuscripts are the Aleppo Codex (about 930 CE) and the Leningrad Codex (1008 CE). Where the Dead Sea Scrolls and the Septuagint differ from it, scholars weigh the readings. At <a href=\"https://thebible.exposed/bible/deuteronomy/32/#v8\">Deuteronomy 32:8</a> the Masoretic Text has “the sons of Israel” where a scroll from Qumran and the Septuagint have “the sons of God”."
+  ],
+  "misread": "",
+  "sources": [
+   "Its history confirms the Quran’s account of earlier scripture: the Hebrew text that Jews and Christians read today was shaped by later hands, and older witnesses show readings it changed."
+  ],
+  "terms": [
+   "bible",
+   "dead-sea-scrolls",
+   "tahrif"
+  ],
+  "articles": [
+   "old-testament-variant-readings",
+   "septuagint",
+   "was-yahweh-one-of-many-gods"
+  ],
+  "aliases": [
+   "Masoretic",
+   "Masoretes"
+  ]
+ },
+ {
+  "slug": "marcion",
+  "title": "Marcion",
+  "type": "person",
+  "ar": "",
+  "tr": "",
+  "def": "A second-century Christian teacher (d. about 160 CE) who held that the god of the Hebrew scriptures is a different being from the Father of Jesus.",
+  "what": [
+   "From Sinope on the Black Sea, he was expelled by the church at Rome about 144 CE. His scripture was an edited Gospel of Luke and ten letters of Paul, the first Christian canon on record, and his <em>Antitheses</em> set the acts of the god of the Hebrew scriptures against the teaching of Jesus."
+  ],
+  "misread": "",
+  "sources": [
+   "Marcion saw that the god of the Hebrew narratives acts in ways the Father of Jesus never does; his error was to make that god the Creator. We hold that Yahweh, as those texts depict him, is Satan, and that the Creator is the One God of Abraham, El Elyon, whom the Quran calls Allah."
+  ],
+  "terms": [
+   "biblical-canon",
+   "paul",
+   "allah"
+  ],
+  "articles": [
+   "early-christians-yahweh-evil-gnosticism-marcion",
+   "early-christians-charged-others-with-corrupting-scripture",
+   "pauline-letters-authorship"
+  ],
+  "aliases": [
+   "Marcionites",
+   "Marcionism"
+  ]
  }
 ]
