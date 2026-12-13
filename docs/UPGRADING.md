@@ -62,6 +62,12 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.209.0
+
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running. Two new articles (255 in all), placed in the reading order's "The Bible and the Quran" section after `deuteronomy-prophecy-and-the-paraclete` and `talmud-midrash-apocrypha-borrowing`.
+
+With Rank Math active, the theme now drops the block theme's second title tag, and its own description replaces Rank Math's template output wherever Rank Math's description field is empty. A description typed in that field is unchanged. Nothing needs running; check a page's source once for a single `<title>`.
+
 ## Upgrading to 1.208.0
 
 Replace the theme files. Content only: the seed manifest ships built, so nothing needs running. One new article (253 in all), placed in Part 7 of the reading order after `islamophobia-facts`.

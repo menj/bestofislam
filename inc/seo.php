@@ -157,8 +157,17 @@ function boi_title_parts( $parts ) {
 		// short form in its "seo_title" field.
 		$term = boi_glossary_term_by_slug( get_queried_object()->post_name );
 
-		if ( $term && ! empty( $term['seo_title'] ) ) {
+		if ( $term && ! empty( $term['seo_title'] ) && empty( $parts['boi_custom'] ) ) {
 			$parts['title'] = $term['seo_title'];
+		}
+
+		// Every title is unique: an entry named like a section or a tag says
+		// it is the definition, so the two pages do not share a title tag.
+		$name = isset( $parts['title'] ) ? wp_strip_all_tags( (string) $parts['title'] ) : '';
+
+		if ( $term && empty( $parts['boi_custom'] ) && '' !== $name && boi_glossary_title_collides( $name ) ) {
+			/* translators: %s: Glossary entry name. */
+			$parts['title'] = sprintf( __( '%s: definition', 'bestofislam' ), $name );
 		}
 	}
 
@@ -244,6 +253,14 @@ function boi_meta_description() {
 		return sprintf( /* translators: %s: author name. */ __( 'Articles by %s on Best of Islam: objections to Islam answered from the sources.', 'bestofislam' ), $author->display_name );
 	}
 
+	if ( function_exists( 'boi_is_glossary_page' ) && boi_is_glossary_page() ) {
+		$glossary = boi_glossary_description();
+
+		if ( '' !== $glossary ) {
+			return $glossary;
+		}
+	}
+
 	if ( is_singular() ) {
 		$post = get_post();
 
@@ -265,10 +282,91 @@ function boi_meta_description() {
 	}
 
 	if ( is_home() ) {
-		return __( 'Essays and shorter pieces from Best of Islam.', 'bestofislam' );
+		return __( 'Essays and shorter pieces from Best of Islam on the Quran, the hadith and the questions most often put to Muslims.', 'bestofislam' );
 	}
 
 	return get_bloginfo( 'description', 'display' );
+}
+
+/**
+ * Holds a description to the length a results page shows: whitespace
+ * collapsed, and anything past 160 characters cut at a word boundary.
+ *
+ * @param string $desc Description.
+ * @return string
+ */
+function boi_fit_description( $desc ) {
+	$desc = trim( preg_replace( '/\s+/u', ' ', wp_strip_all_tags( (string) $desc ) ) );
+	$max  = (int) apply_filters( 'boi_description_max_length', 160 );
+
+	if ( mb_strlen( $desc ) <= $max ) {
+		return $desc;
+	}
+
+	$cut   = mb_substr( $desc, 0, $max - 1 );
+	$space = mb_strrpos( $cut, ' ' );
+
+	if ( false !== $space && $space > $max / 2 ) {
+		$cut = mb_substr( $cut, 0, $space );
+	}
+
+	return rtrim( $cut, " \t,;:.-" ) . '…';
+}
+
+/**
+ * The description of a Glossary entry: its definition, with a closing line
+ * that names the term when the definition alone is too short to tell a
+ * searcher what the page holds. The index page keeps its own excerpt.
+ *
+ * @return string
+ */
+function boi_glossary_description() {
+	$post = get_queried_object();
+
+	if ( ! $post instanceof WP_Post || 'glossary' === $post->post_name || ! function_exists( 'boi_glossary_term_by_slug' ) ) {
+		return '';
+	}
+
+	$term = boi_glossary_term_by_slug( $post->post_name );
+
+	if ( ! $term || empty( $term['def'] ) ) {
+		return '';
+	}
+
+	$def = rtrim( trim( wp_strip_all_tags( (string) $term['def'] ) ), '.' ) . '.';
+
+	if ( mb_strlen( $def ) >= 70 ) {
+		return $def;
+	}
+
+	$name = wp_strip_all_tags( ! empty( $term['title'] ) ? (string) $term['title'] : get_the_title( $post ) );
+
+	/* translators: 1: definition, 2: term. */
+	$long = sprintf( __( '%1$s The meaning of %2$s in Islam, from the Best of Islam glossary.', 'bestofislam' ), $def, $name );
+
+	if ( mb_strlen( $long ) <= 160 ) {
+		return $long;
+	}
+
+	/* translators: %s: definition. */
+	return sprintf( __( '%s From the Best of Islam glossary.', 'bestofislam' ), $def );
+}
+
+/**
+ * Whether a Glossary entry's name is also the name of a section or a tag,
+ * whose archive would then carry the same title tag.
+ *
+ * @param string $name Entry name.
+ * @return bool
+ */
+function boi_glossary_title_collides( $name ) {
+	foreach ( array( 'listicle-topic', 'post_tag', 'category' ) as $taxonomy ) {
+		if ( taxonomy_exists( $taxonomy ) && get_term_by( 'name', $name, $taxonomy ) ) {
+			return true;
+		}
+	}
+
+	return false;
 }
 
 /**
@@ -287,9 +385,7 @@ function boi_print_meta_description() {
 		return;
 	}
 
-	if ( function_exists( 'mb_substr' ) && mb_strlen( $desc ) > 160 ) {
-		$desc = rtrim( mb_substr( $desc, 0, 157 ) ) . '…';
-	}
+	$desc = boi_fit_description( $desc );
 
 	printf( '<meta name="description" content="%s">' . "\n", esc_attr( $desc ) );
 }

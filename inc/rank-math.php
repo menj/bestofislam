@@ -133,13 +133,56 @@ function boi_rank_math_json_ld( $data, $jsonld = null ) {
  * @return string
  */
 function boi_rank_math_description( $description ) {
-	if ( '' !== trim( (string) $description ) ) {
+	$owner = boi_rank_math_owner_description();
+
+	// A description the owner typed in Rank Math is Rank Math's to print.
+	if ( true === $owner || ( null === $owner && '' !== trim( (string) $description ) ) ) {
 		return $description;
 	}
 
-	$ours = boi_meta_description();
+	// Otherwise Rank Math's text is its template output (the excerpt, often
+	// too long or too short), and the theme's description takes its place.
+	$ours = boi_fit_description( boi_meta_description() );
 
 	return '' !== $ours ? $ours : $description;
+}
+
+/**
+ * Whether the owner filled in Rank Math's description field for this view.
+ *
+ * @return bool|null True when filled, false when empty, null where the view
+ *                   has no field of its own (the front page and the other
+ *                   archives take theirs from Rank Math's settings).
+ */
+function boi_rank_math_owner_description() {
+	if ( is_front_page() || is_home() ) {
+		return null;
+	}
+
+	if ( is_singular() ) {
+		return '' !== trim( (string) get_post_meta( get_queried_object_id(), 'rank_math_description', true ) );
+	}
+
+	if ( is_category() || is_tag() || is_tax() ) {
+		return '' !== trim( (string) get_term_meta( get_queried_object_id(), 'rank_math_description', true ) );
+	}
+
+	return null;
+}
+
+/**
+ * Keeps one title tag on the page. Rank Math moves the title into its own
+ * block by hooking core's _wp_render_title_tag() to rank_math/head, but a
+ * block theme prints the title through _block_template_render_title_tag(),
+ * which Rank Math leaves in place, so every page carried two title tags.
+ *
+ * @return void
+ */
+function boi_rank_math_single_title() {
+	if ( has_action( 'rank_math/head', '_wp_render_title_tag' ) ) {
+		remove_action( 'wp_head', '_block_template_render_title_tag', 1 );
+		remove_action( 'wp_head', '_wp_render_title_tag', 1 );
+	}
 }
 
 /**
@@ -276,4 +319,5 @@ if ( boi_rank_math_active() ) {
 	add_filter( 'rank_math/frontend/robots', 'boi_rank_math_robots' );
 	add_filter( 'rank_math/sitemap/entry', 'boi_rank_math_sitemap_entry', 10, 3 );
 	add_filter( 'rank_math/frontend/canonical', 'boi_rank_math_canonical' );
+	add_action( 'wp_head', 'boi_rank_math_single_title', 0 );
 }

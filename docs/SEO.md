@@ -9,8 +9,8 @@ ranking, and the guide itself says to write for readers first.
 
 | Guide topic | What the theme does | Where |
 |---|---|---|
-| Unique, accurate page titles | Every title tag reads `<page> | Best of Islam` and stays under 60 characters (D47). Articles use a short `seo_title` from the seed where the headline is too long; Glossary entries with long names carry one in their data; section archives use the section name; the front page leads with its focus ("Objections to Islam, answered | Best of Islam"); an author archive reads "Articles by <name>", or "Who writes Best of Islam" when the author account carries the site's own name, so the tag never repeats it. Anything still too long is cut at a word boundary, and `bin/check-content.py` refuses a seed or Glossary title that would overflow. | `inc/seo.php` |
-| Description meta tag | One per page: the excerpt on articles and glossary entries (one line, under 160 characters), the section description on archives, a written promise on the front page. None on search results. | `inc/seo.php` |
+| Unique, accurate page titles | Every title tag reads `<page> | Best of Islam` and stays under 60 characters (D47). Articles use a short `seo_title` from the seed where the headline is too long; Glossary entries with long names carry one in their data; section archives use the section name; the front page leads with its focus ("Objections to Islam, answered | Best of Islam"); an author archive reads "Articles by <name>", or "Who writes Best of Islam" when the author account carries the site's own name, so the tag never repeats it. A Glossary entry named like a section or a tag reads "<name>: definition", so the two pages never share a title. Anything still too long is cut at a word boundary, and `bin/check-content.py` refuses a seed or Glossary title that would overflow. | `inc/seo.php` |
+| Description meta tag | One per page: the excerpt on articles, the definition on glossary entries (with a line naming the term when the definition is under 70 characters), every one cut at a word boundary within 160 characters, the section description on archives, a written promise on the front page. None on search results. | `inc/seo.php` |
 | URLs with words | Slugs are words (`/who-is-allah/`, `/glossary/hijab/`, `/topic/history/`). Set Settings, Permalinks to Post name so an article has one address; old dated addresses redirect by slug. | WordPress |
 | One version of a URL | Canonical link on every indexable view; `redirect_canonical` for the rest. | `inc/seo.php` |
 | Navigation and breadcrumbs | Eight sections in the header and footer, breadcrumb trail with BreadcrumbList markup, a "Read next" card and a Keep reading grid of six related articles (two rows of three) on every article, the first mention of each glossary term linked in the text, related terms and articles on glossary entries, and a text link for every article (no drop-downs or image maps). | `parts/`, `inc/seo.php`, `inc/reading.php`, `inc/glossary.php` |
@@ -60,8 +60,8 @@ supplies the plugin with what only the theme knows (`inc/rank-math.php`):
 
 | Concern | Without Rank Math | With Rank Math |
 |---|---|---|
-| Titles | Theme | Rank Math, held to `<page> \| Best of Islam` under 60 characters by the theme's `rank_math/frontend/title` filter |
-| Description | Theme | Rank Math; the theme's text fills in where Rank Math has none |
+| Titles | Theme | Rank Math, held to `<page> \| Best of Islam` under 60 characters by the theme's `rank_math/frontend/title` filter; the block theme's own title tag is dropped so the page has one (D81) |
+| Description | Theme | Rank Math where the owner filled its field for the post, page or term; otherwise the theme's text replaces Rank Math's template output (D81) |
 | Canonical link | Theme | Rank Math |
 | Robots directives | Theme (`wp_robots`) | Rank Math, told to noindex search results and paged archives |
 | XML sitemap | Core, filtered | Rank Math, told to leave out unlisted articles |

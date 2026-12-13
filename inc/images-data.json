@@ -4006,31 +4006,32 @@
  "nabi-and-rasul": {
   "featured": {
    "file": "nabi-and-rasul.avif",
-   "alt": "Star outlines in gold, blue and white around a gold centre on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A Quran page in large brown Kufic script on parchment.",
+   "caption": "A Quran folio in Kufic script, North Africa, 800s (Cleveland Museum of Art).",
+   "artist": "North Africa, Aghlabid or Abbasid, 9th century, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1993.39"
   },
   "inline": [
    {
     "file": "nabi-and-rasul-1.avif",
-    "alt": "Layered star outlines on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A Quran page in black script with gold verse markers.",
+    "caption": "A Quran folio from Seljuq Iran, 1100s. Every messenger is a prophet, and not every prophet is a messenger (Cleveland Museum of Art).",
+    "artist": "Iran, Seljuq period (1037–1194), Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1933.488"
    },
    {
     "file": "nabi-and-rasul-2.avif",
-    "alt": "Gold and blue star outlines around a gold dot on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A page of Persian verses in black script inside blue and gold borders.",
+    "caption": "Persian verses in calligraphy, Timurid Iran, 1400s. Persian and Turkish use one word where Arabic keeps two (Cleveland Museum of Art).",
+    "artist": "Iran, Timurid period (1370-1501), Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1944.490.b"
    },
    {
     "file": "nabi-and-rasul-3.avif",
-    "alt": "Ancient book pages with detailed Arabic calligraphy.",
+    "alt": "Ancient book pages written in Arabic calligraphy.",
     "caption": "Pages of an old Arabic book. The Quran uses two words, nabi and rasul, and once uses them side by side.",
     "artist": "Adam Noor",
     "licence": "Pexels licence",
@@ -4041,27 +4042,28 @@
  "messenger-to-every-nation": {
   "featured": {
    "file": "messenger-to-every-nation.avif",
-   "alt": "Concentric star outlines in the site palette on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A nineteenth-century print of a rocky coastline with ruins under a wide sky.",
+   "caption": "The coast of Syria in a lithograph after David Roberts, 1839 (Cleveland Museum of Art).",
+   "artist": "David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1927.77"
   },
   "inline": [
    {
     "file": "messenger-to-every-nation-1.avif",
-    "alt": "Gold, blue and white star rings on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A print of the Great Sphinx half buried in sand before the pyramids of Giza.",
+    "caption": "The Sphinx and the pyramids of Giza, after David Roberts, 1846. The Quran says it has not told the stories of every messenger (Cleveland Museum of Art).",
+    "artist": "Louis Haghe, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/2012.181"
    },
    {
     "file": "messenger-to-every-nation-2.avif",
-    "alt": "A many-pointed star in gold and blue lines on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A print of Cairo with domes and minarets seen from a height.",
+    "caption": "Cairo looking west, after David Roberts, 1838. The Prophet is sent to all people, and the earlier messengers to their own (Cleveland Museum of Art).",
+    "artist": "Louis Haghe, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1953.531"
    },
    {
     "file": "messenger-to-every-nation-3.avif",
@@ -4076,27 +4078,28 @@
  "muhammad-and-the-hebrew-prophets": {
   "featured": {
    "file": "muhammad-and-the-hebrew-prophets.avif",
-   "alt": "Nested star outlines in gold and blue on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A print of a stone pool in a valley below the walls of Jerusalem.",
+   "caption": "The lower pool of Siloam below Jerusalem, after David Roberts, 1839 (Cleveland Museum of Art).",
+   "artist": "David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1927.100"
   },
   "inline": [
    {
     "file": "muhammad-and-the-hebrew-prophets-1.avif",
-    "alt": "Concentric star outlines around a gold dot on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A print of travellers climbing among the bare granite ranges of Sinai.",
+    "caption": "The ascent of the lower range of Sinai, after David Roberts, 1839. The Quran knows the content of the law given there (Cleveland Museum of Art).",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.104"
    },
    {
     "file": "muhammad-and-the-hebrew-prophets-2.avif",
-    "alt": "Star rings in white, blue and gold on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A print of the town of Hebron with its walled shrine on a hillside.",
+    "caption": "Hebron, after David Roberts, 1839. The Quran names the prophets its argument needs, Abraham first among them (Cleveland Museum of Art).",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.140"
    },
    {
     "file": "muhammad-and-the-hebrew-prophets-3.avif",
@@ -4111,27 +4114,28 @@
  "ishmael-in-the-quran-and-genesis": {
   "featured": {
    "file": "ishmael-in-the-quran-and-genesis.avif",
-   "alt": "Star outlines in gold, blue and white around a gold centre on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A print of a sandstorm rolling across the desert towards travellers and camels.",
+   "caption": "A sandstorm approaching in the desert at Giza, after David Roberts, 1849. Genesis calls Hagar, the mother of Ishmael, an Egyptian (Cleveland Museum of Art).",
+   "artist": "Louis Haghe, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/2012.263"
   },
   "inline": [
    {
     "file": "ishmael-in-the-quran-and-genesis-1.avif",
-    "alt": "Layered star outlines on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A pen drawing of a camel led by a groom.",
+    "caption": "Camel and groom, a drawing from Safavid Iran, 1500s. Genesis promises Ishmael twelve princes and a great nation (Cleveland Museum of Art).",
+    "artist": "Shaykh Muhammad, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1944.489"
    },
    {
     "file": "ishmael-in-the-quran-and-genesis-2.avif",
-    "alt": "Gold and blue star outlines around a gold dot on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A prayer niche covered in blue and turquoise tiles with Arabic inscriptions.",
+    "caption": "A tiled mihrab in the style of Isfahan. Muslims pray towards the Kaaba that the Quran says Abraham and Ishmael raised (Cleveland Museum of Art).",
+    "artist": "Iran, Isfahan, in the style of the Safavid period (1501–1722), Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1962.23"
    },
    {
     "file": "ishmael-in-the-quran-and-genesis-3.avif",
@@ -4146,27 +4150,28 @@
  "no-compulsion-in-religion": {
   "featured": {
    "file": "no-compulsion-in-religion.avif",
-   "alt": "Concentric star outlines in the site palette on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A print of the Mosque of Sultan Hasan in Cairo rising above a crowded square.",
+   "caption": "The Mosque of Sultan Hasan, Cairo, after David Roberts, 1838 (Cleveland Museum of Art).",
+   "artist": "Louis Haghe, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1953.535"
   },
   "inline": [
    {
     "file": "no-compulsion-in-religion-1.avif",
-    "alt": "Gold, blue and white star rings on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A Quran page in Maghribi script with coloured vowel marks.",
+    "caption": "A Quran folio from southern Spain, 1200s to 1300s. Most scholars held that 2:256 stands (Cleveland Museum of Art).",
+    "artist": "Southern Spain, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1933.440"
    },
    {
     "file": "no-compulsion-in-religion-2.avif",
-    "alt": "A many-pointed star in gold and blue lines on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A print of the courtyard and domed facade of the Church of the Holy Sepulchre in Jerusalem.",
+    "caption": "The Church of the Holy Sepulchre, Jerusalem, after David Roberts, 1839. It stood under Muslim rule for most of the centuries after 637 CE (Cleveland Museum of Art).",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.103"
    },
    {
     "file": "no-compulsion-in-religion-3.avif",
@@ -4181,27 +4186,28 @@
  "holy-war-in-the-bible": {
   "featured": {
    "file": "holy-war-in-the-bible.avif",
-   "alt": "Nested star outlines in gold and blue on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A print of the plain of Jericho with a tower and palms below the hills.",
+   "caption": "Jericho, after David Roberts, 1839 (Cleveland Museum of Art).",
+   "artist": "David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1927.106"
   },
   "inline": [
    {
     "file": "holy-war-in-the-bible-1.avif",
-    "alt": "Concentric star outlines around a gold dot on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A long double-edged European sword with a cross guard.",
+    "caption": "A European sword of about 1400. First Samuel 15 commands the killing of children (Cleveland Museum of Art).",
+    "artist": "European, early 15th century, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1921.1252"
    },
    {
     "file": "holy-war-in-the-bible-2.avif",
-    "alt": "Star rings in white, blue and gold on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A bronze Corinthian helmet with narrow eye openings.",
+    "caption": "A Greek bronze helmet, 500 to 475 BCE. The Psalms and the prophets praise God as a warrior (Cleveland Museum of Art).",
+    "artist": "Greece, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1926.54"
    },
    {
     "file": "holy-war-in-the-bible-3.avif",
@@ -4224,27 +4230,28 @@
  "septuagint": {
   "featured": {
    "file": "septuagint.avif",
-   "alt": "Star outlines in gold, blue and white around a gold centre on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A print of the harbour of Alexandria with ships and a minaret.",
+   "caption": "Alexandria, where Jewish tradition places the translation of the Torah into Greek, after David Roberts, 1848 (Cleveland Museum of Art).",
+   "artist": "Louis Haghe, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/2012.174"
   },
   "inline": [
    {
     "file": "septuagint-1.avif",
-    "alt": "Layered star outlines on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A page of Greek handwriting in a bound manuscript.",
+    "caption": "A page of a Greek Gospel book with commentaries, about 1000 to 1100. The Greek Old Testament contains books the Hebrew Bible does not (Cleveland Museum of Art).",
+    "artist": "Byzantium, Constantinople, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1942.152.130.b"
    },
    {
     "file": "septuagint-2.avif",
-    "alt": "Gold and blue star outlines around a gold dot on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A page of Greek handwriting in two blocks of text.",
+    "caption": "A page of a Greek Gospel book with commentaries, about 1000 to 1100. The early Church treated the Greek as inspired (Cleveland Museum of Art).",
+    "artist": "Byzantium, Constantinople, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1942.152.109.b"
    },
    {
     "file": "septuagint-3.avif",
@@ -4267,31 +4274,32 @@
  "oldest-bible-codices": {
   "featured": {
    "file": "oldest-bible-codices.avif",
-   "alt": "Concentric star outlines in the site palette on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A print of the walled monastery of Saint Catherine at the foot of Mount Sinai.",
+   "caption": "The monastery of Saint Catherine below Mount Sinai, where Codex Sinaiticus was kept, after David Roberts, 1839 (Cleveland Museum of Art).",
+   "artist": "David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1927.90"
   },
   "inline": [
    {
     "file": "oldest-bible-codices-1.avif",
-    "alt": "Gold, blue and white star rings on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A print of the monastery of Saint Catherine looking out across a desert plain.",
+    "caption": "The monastery of Saint Catherine, after David Roberts, 1839. Its codex is now divided between four institutions (Cleveland Museum of Art).",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.116"
    },
    {
     "file": "oldest-bible-codices-2.avif",
-    "alt": "A many-pointed star in gold and blue lines on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A page of Greek handwriting in a bound manuscript.",
+    "caption": "A page of a Greek Gospel book, about 1000 to 1100. The oldest codices lack passages that many modern Bibles still print (Cleveland Museum of Art).",
+    "artist": "Byzantium, Constantinople, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1942.152.114.a"
    },
    {
     "file": "oldest-bible-codices-3.avif",
-    "alt": "An old book open at a page of Latin text on yellowed paper.",
+    "alt": "An ancient manuscript with Latin text on yellowed pages.",
     "caption": "An old book open at a page of Latin text. The three great Greek codices predate Islam; this photograph is of a much later book, not of a biblical codex.",
     "artist": "Alyona Nagel",
     "licence": "Pexels licence",
@@ -4310,27 +4318,28 @@
  "comma-johanneum": {
   "featured": {
    "file": "comma-johanneum.avif",
-   "alt": "Nested star outlines in gold and blue on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A bound Latin Bible open at two columns of Gothic script.",
+   "caption": "A Latin Vulgate Bible from southern France, about 1275 to 1300. The clause first appears in Latin (Cleveland Museum of Art).",
+   "artist": "Southern France, Toulouse or Avignon, 13th century, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/2008.2"
   },
   "inline": [
    {
     "file": "comma-johanneum-1.avif",
-    "alt": "Concentric star outlines around a gold dot on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A page of Greek handwriting in a bound manuscript.",
+    "caption": "A page of a Greek Gospel book, about 1000 to 1100. No Greek manuscript before the fourteenth century contains the clause (Cleveland Museum of Art).",
+    "artist": "Byzantium, Constantinople, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1942.152.115.b"
    },
    {
     "file": "comma-johanneum-2.avif",
-    "alt": "Star rings in white, blue and gold on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A page of Greek handwriting with commentary in the margins.",
+    "caption": "A page of a Greek Gospel book, about 1000 to 1100. The churches defended the clause for centuries (Cleveland Museum of Art).",
+    "artist": "Byzantium, Constantinople, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1942.152.24.a"
    },
    {
     "file": "comma-johanneum-3.avif",
@@ -4353,27 +4362,28 @@
  "old-testament-variant-readings": {
   "featured": {
    "file": "old-testament-variant-readings.avif",
-   "alt": "Star outlines in gold, blue and white around a gold centre on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A print of the Dead Sea with the mountains of Moab beyond.",
+   "caption": "The Dead Sea looking towards Moab, after David Roberts, 1839 (Cleveland Museum of Art).",
+   "artist": "David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1927.111"
   },
   "inline": [
    {
     "file": "old-testament-variant-readings-1.avif",
-    "alt": "Layered star outlines on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A Hebrew scroll of Esther with columns of text.",
+    "caption": "A scroll of Esther for the festival of Purim, about 1850. Jewish tradition names eighteen corrections of the scribes (Cleveland Museum of Art).",
+    "artist": "Europe (Eastern?), Hebrew, 19th century, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1917.894"
    },
    {
     "file": "old-testament-variant-readings-2.avif",
-    "alt": "Gold and blue star outlines around a gold dot on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A print of the wooded banks of the river Jordan.",
+    "caption": "The banks of the Jordan, after David Roberts, 1839. Deuteronomy 32:8 was changed for a theological reason (Cleveland Museum of Art).",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.78"
    },
    {
     "file": "old-testament-variant-readings-3.avif",
@@ -4396,27 +4406,28 @@
  "kings-and-chronicles-numbers": {
   "featured": {
    "file": "kings-and-chronicles-numbers.avif",
-   "alt": "Concentric star outlines in the site palette on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A print of the citadel of Jerusalem with its tower outside the walls.",
+   "caption": "The citadel of Jerusalem, after David Roberts, 1839 (Cleveland Museum of Art).",
+   "artist": "David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1927.96"
   },
   "inline": [
    {
     "file": "kings-and-chronicles-numbers-1.avif",
-    "alt": "Gold, blue and white star rings on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "An Assyrian stone relief of a winged protective spirit.",
+    "caption": "A protective spirit from the palace of Ashurnasirpal II at Nimrud, 883 to 859 BCE. Kings says Jehoiachin was eighteen and Chronicles says eight (Cleveland Museum of Art).",
+    "artist": "Neo-Assyrian (911–609 BCE), Iraq, Nimrud, Northwest Palace, reign of Ashurnasirpal II (883–859 BCE), Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1943.246"
    },
    {
     "file": "kings-and-chronicles-numbers-2.avif",
-    "alt": "A many-pointed star in gold and blue lines on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A carved ivory plaque of a man fighting a griffin.",
+    "caption": "A Phoenician ivory plaque from Nimrud, 900 to 800 BCE. Translators supplied the answer to who killed Goliath (Cleveland Museum of Art).",
+    "artist": "Phoenicia, Iraq, Nimrud, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1968.45"
    },
    {
     "file": "kings-and-chronicles-numbers-3.avif",
@@ -4439,27 +4450,28 @@
  "genealogies-of-jesus": {
   "featured": {
    "file": "genealogies-of-jesus.avif",
-   "alt": "Nested star outlines in gold and blue on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A print of Bethlehem on a hillside with its church and houses.",
+   "caption": "Bethlehem, after David Roberts, 1839 (Cleveland Museum of Art).",
+   "artist": "David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1927.131"
   },
   "inline": [
    {
     "file": "genealogies-of-jesus-1.avif",
-    "alt": "Concentric star outlines around a gold dot on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A print of women drawing water at a fountain in Nazareth.",
+    "caption": "The fountain at Nazareth, after David Roberts, 1839. The earliest Christian answer to the two lists was levirate marriage (Cleveland Museum of Art).",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.143"
    },
    {
     "file": "genealogies-of-jesus-2.avif",
-    "alt": "Star rings in white, blue and gold on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A print of Jerusalem seen from the hills to the north.",
+    "caption": "Jerusalem from the north, after David Roberts, 1839. Shealtiel, born in the exile, has three different fathers (Cleveland Museum of Art).",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.136"
    },
    {
     "file": "genealogies-of-jesus-3.avif",
@@ -4482,27 +4494,28 @@
  "bible-alteration-claim-before-islam": {
   "featured": {
    "file": "bible-alteration-claim-before-islam.avif",
-   "alt": "Star outlines in gold, blue and white around a gold centre on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A print of the town of Nablus in a valley between two mountains.",
+   "caption": "Nablus, below Mount Gerizim of the Samaritans, after David Roberts, 1839 (Cleveland Museum of Art).",
+   "artist": "David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1927.133"
   },
   "inline": [
    {
     "file": "bible-alteration-claim-before-islam-1.avif",
-    "alt": "Layered star outlines on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A print of rock-cut tomb entrances outside Jerusalem.",
+    "caption": "The Tombs of the Kings, Jerusalem, after David Roberts, 1839. Christians accused Jews of removing prophecies of Christ (Cleveland Museum of Art).",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.123"
    },
    {
     "file": "bible-alteration-claim-before-islam-2.avif",
-    "alt": "Gold and blue star outlines around a gold dot on navy.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A page of Greek handwriting in a bound manuscript.",
+    "caption": "A page of a Greek Gospel book, about 1000 to 1100. The Manichaeans made the Muslim argument in the fourth century (Cleveland Museum of Art).",
+    "artist": "Byzantium, Constantinople, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1942.152.120.b"
    },
    {
     "file": "bible-alteration-claim-before-islam-3.avif",
@@ -6624,43 +6637,44 @@
  "is-the-cross-a-pagan-symbol": {
   "featured": {
    "file": "is-the-cross-a-pagan-symbol.avif",
-   "alt": "Star outlines in gold, blue and white around a gold centre on navy.",
-   "artist": "Best of Islam",
-   "licence": "Original artwork",
-   "source": "bin/make-original-graphics.py"
+   "alt": "A gold monogram made of the Greek letters chi and rho set with stones.",
+   "caption": "A gold monogram of Christ, Syria, 500s (Cleveland Museum of Art).",
+   "artist": "Byzantium, Syria, early Byzantine period, 6th century, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1965.551"
   },
   "inline": [
    {
     "file": "is-the-cross-a-pagan-symbol-1.avif",
-    "alt": "Layered star outlines on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "An Egyptian textile with doves, an arch and the Greek word for fish.",
+    "caption": "A hanging from Byzantine Egypt, 500s, with doves and the Greek word ichthys, fish. The first Christian signs were a fish and a dove (Cleveland Museum of Art).",
+    "artist": "Egypt, Byzantine period, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1982.73"
    },
    {
     "file": "is-the-cross-a-pagan-symbol-2.avif",
-    "alt": "Layered star outlines on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A clay tomb plaque stamped with the chi-rho monogram under an arch.",
+    "caption": "A tomb plaque with the monogram of Christ, Spain, 400 to 800. The sign came early, and the picture came late (Cleveland Museum of Art).",
+    "artist": "Spain (Visigothic or Byzantine), Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1938.160"
    },
    {
     "file": "is-the-cross-a-pagan-symbol-3.avif",
-    "alt": "Layered star outlines on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "A gold coin showing a cross on three steps between two crowned figures.",
+    "caption": "A gold solidus of Constans II and Constantine IV with a cross on steps, 659 to 661. Constantine made the cross an emblem of the state (Cleveland Museum of Art).",
+    "artist": "Byzantium, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/2012.22.b"
    },
    {
     "file": "is-the-cross-a-pagan-symbol-4.avif",
-    "alt": "Layered star outlines on a navy ground.",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py",
-    "caption": "An original star pattern, drawn for this site."
+    "alt": "Egyptian hieroglyphs carved in sandstone, with two ankh signs.",
+    "caption": "Hieroglyphs carved in an Egyptian temple, with the ankh, the sign of life. Cross shapes are older than Christianity.",
+    "artist": "Александр Лич",
+    "licence": "Pexels licence",
+    "source": "https://www.pexels.com/photo/ancient-egyptian-inscriptions-20303263/"
    }
   ]
  },
@@ -8200,11 +8214,67 @@
    },
    {
     "file": "milwaukee-mosque-shooting-2.avif",
-    "alt": "Gold, blue and white star rings on a navy ground.",
-    "caption": "An original star pattern, drawn for this site. The Quran names mosques among the houses of God that believers must protect (22:40).",
-    "artist": "Best of Islam",
-    "licence": "Original artwork",
-    "source": "bin/make-original-graphics.py"
+    "alt": "A print of worshippers inside a Cairo mosque with tall arches and a carved pulpit.",
+    "caption": "The mosque of Sultan al-Ghuri, Cairo, after David Roberts, 1838. The Quran names mosques among the houses of God that believers must protect (22:40) (Cleveland Museum of Art).",
+    "artist": "Louis Haghe, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1953.534"
+   }
+  ]
+ },
+ "prophet-like-moses-from-israel": {
+  "featured": {
+   "file": "prophet-like-moses-from-israel.avif",
+   "alt": "A print of travellers climbing a rocky path towards the summit of Sinai.",
+   "caption": "The ascent to the summit of Sinai, after David Roberts, 1839 (Cleveland Museum of Art).",
+   "artist": "David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1927.119"
+  },
+  "inline": [
+   {
+    "file": "prophet-like-moses-from-israel-1.avif",
+    "alt": "A print of a small chapel and a small mosque on the bare summit of Sinai.",
+    "caption": "A chapel and a mosque side by side on the summit of Sinai, after David Roberts, 1839 (Cleveland Museum of Art).",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.102"
+   },
+   {
+    "file": "prophet-like-moses-from-israel-2.avif",
+    "alt": "A Quran page in large Kufic script on parchment.",
+    "caption": "A Quran folio in Kufic script, North Africa, 800s. The Quran says of the Prophet: \"It is no less than inspiration sent down to him\" (53:4) (Cleveland Museum of Art).",
+    "artist": "North Africa, Aghlabid or Abbasid Period, 9th century, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1993.39.2.a"
+   }
+  ]
+ },
+ "name-on-the-forehead-borrowing-claim": {
+  "featured": {
+   "file": "name-on-the-forehead-borrowing-claim.avif",
+   "alt": "A print of Jerusalem and the Dome of the Rock seen from the Mount of Olives.",
+   "caption": "Jerusalem from the Mount of Olives, with the Dome of the Rock on the Temple Mount, after David Roberts, 1839 (Cleveland Museum of Art).",
+   "artist": "David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1927.124"
+  },
+  "inline": [
+   {
+    "file": "name-on-the-forehead-borrowing-claim-1.avif",
+    "alt": "A print of the Damascus Gate of Jerusalem with travellers outside.",
+    "caption": "The Damascus Gate, Jerusalem, after David Roberts, 1839. Pirkei de-Rabbi Eliezer places the Ineffable Name on the forehead of God enthroned (Cleveland Museum of Art).",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.88"
+   },
+   {
+    "file": "name-on-the-forehead-borrowing-claim-2.avif",
+    "alt": "A Quran leaf in black script with gold ornaments.",
+    "caption": "A Quran leaf from Seljuk Iran, 1100s. The Prophet said that every prophet before him warned his people of the Dajjal (Cleveland Museum of Art).",
+    "artist": "Seljuk Iran, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1939.507"
    }
   ]
  }

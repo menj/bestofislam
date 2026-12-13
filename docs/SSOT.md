@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.208.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.209.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -980,6 +980,25 @@ the search form to `/search/term/` itself, and `/?s=term` still works
 without the script. Redirects after a form or an admin action, which return
 the user to the screen they came from, are not address redirects and stay.
 `tests/slugs-test.php` covers both rules.
+
+### D81. The theme's SEO is the default, and Rank Math's filled fields win
+
+The owner's rule of 2026-12-12: every page follows the Google SEO Starter
+Guide by default, and when Rank Math is active the theme defers to it,
+except where Rank Math has no such feature or its field is still empty. So a
+description the owner typed in Rank Math's field for a post, page or term is
+printed as typed; where the field is empty, Rank Math's template output (an
+excerpt, often too long or too short) gives way to the theme's description.
+The front page and the other archives have no field of their own and keep
+Rank Math's settings. Every description is cut at a word boundary within 160
+characters, and a Glossary definition under 70 characters gains a line that
+names the term. A Glossary entry named like a section or a tag reads
+"<name>: definition" in its title tag, so no two indexable pages share one.
+A block theme prints its title through `_block_template_render_title_tag()`,
+which Rank Math does not move into its own block as it moves
+`_wp_render_title_tag()`, so every page carried two title tags; the theme
+drops the block theme's one whenever Rank Math prints its own.
+`tests/seo-description-test.php` covers the rule.
 
 ### D64. Articles speak in the editorial voice, and every citation is checked
 

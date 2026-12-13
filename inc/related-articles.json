@@ -277,7 +277,7 @@
   "raids-badr-and-the-conquest-of-mecca",
   "women-in-the-prophets-life",
   "prophets-marriages-zaynab-and-others",
-  "david-wood-islam-beheaded"
+  "five-pillars-explained"
  ],
  "covenant-of-the-prophets": [
   "seal-of-the-prophets",
@@ -312,12 +312,12 @@
   "jihad-meaning-quran-hadith-jurists"
  ],
  "deuteronomy-prophecy-and-the-paraclete": [
+  "prophet-like-moses-from-israel",
   "shared-prophets",
   "ishmael-in-the-quran-and-genesis",
   "paul-and-food-offered-to-idols",
   "who-wrote-the-quran",
-  "scrolls-of-abraham",
-  "muhammad-and-the-hebrew-prophets"
+  "scrolls-of-abraham"
  ],
  "did-abraham-build-the-kaaba": [
   "ishmael-in-the-quran-and-genesis",
@@ -379,8 +379,8 @@
   "women-in-the-prophets-life",
   "funeral-dhikr-dua",
   "six-articles-of-faith",
-  "black-stone-and-kissing",
   "buraq-and-miracle-stories",
+  "black-stone-and-kissing",
   "prophet-died-poisoning"
  ],
  "does-god-require-blood-to-forgive": [
@@ -525,7 +525,7 @@
   "islam-religion-of-peace",
   "slavery-in-islam",
   "kharijites-and-takfir",
-  "raids-badr-and-the-conquest-of-mecca"
+  "blasphemy-and-insults-to-the-prophet"
  ],
  "first-and-the-last": [
   "islam-arian-heresy-claim",
@@ -621,7 +621,7 @@
   "david-wood-islam-beheaded",
   "temporary-marriage-mutah",
   "black-stone-and-kissing",
-  "funeral-dhikr-dua"
+  "five-pillars-explained"
  ],
  "haman-anachronism": [
   "quran-anachronism-claims",
@@ -680,12 +680,12 @@
   "who-is-allah"
  ],
  "i-read-the-entire-quran-reply": [
-  "quran-on-christians",
   "apes-and-pigs-and-the-jews",
+  "quran-on-christians",
   "buraq-and-miracle-stories",
   "medina-jewish-tribes-and-qurayza",
   "shared-prophets",
-  "relationship-with-god"
+  "islam-religion-of-peace"
  ],
  "iblis-and-the-command-to-prostrate": [
   "quran-iblis-fallen-angels-borrowing",
@@ -732,8 +732,8 @@
   "prophets-marriages-zaynab-and-others",
   "raids-badr-and-the-conquest-of-mecca",
   "prophets-you-may-not-know",
-  "qibla-change",
-  "black-stone-and-kissing"
+  "black-stone-and-kissing",
+  "qibla-change"
  ],
  "is-the-cross-a-pagan-symbol": [
   "septuagint",
@@ -741,7 +741,7 @@
   "slavery-in-islam",
   "pauline-letters-authorship",
   "paul-claim-to-apostleship",
-  "messenger-to-every-nation"
+  "sons-of-god-in-the-bible"
  ],
  "is-yahweh-satan": [
   "ishmael-in-the-quran-and-genesis",
@@ -850,10 +850,10 @@
  "jamnia-and-the-hebrew-canon": [
   "kings-and-chronicles-numbers",
   "is-yahweh-satan",
+  "name-on-the-forehead-borrowing-claim",
   "ezekiel-twenty-three-allegory",
   "revelation-warning-and-the-canon",
-  "muhammad-and-the-hebrew-prophets",
-  "revelatory-exegesis"
+  "muhammad-and-the-hebrew-prophets"
  ],
  "jeremiah-new-covenant-hebrews-and-the-quran": [
   "does-god-require-blood-to-forgive",
@@ -917,7 +917,7 @@
   "medina-jewish-tribes-and-qurayza",
   "can-a-muslim-befriend-a-non-muslim",
   "a-father-says-this-is-islam",
-  "milwaukee-mosque-shooting"
+  "ishmael-in-the-quran-and-genesis"
  ],
  "jihad-meaning-quran-hadith-jurists": [
   "war-and-killing-in-islam",
@@ -1028,8 +1028,8 @@
   "islamophobia-facts",
   "islamisation-of-the-west",
   "i-read-the-entire-quran-reply",
-  "end-of-time",
-  "islam-religion-of-peace"
+  "islam-religion-of-peace",
+  "end-of-time"
  ],
  "monogenes-only-begotten": [
   "jesus-not-god",
@@ -1110,6 +1110,14 @@
   "satanic-verses-report",
   "seal-of-the-prophets",
   "quran-on-christians"
+ ],
+ "name-on-the-forehead-borrowing-claim": [
+  "quran-on-christians",
+  "shared-prophets",
+  "ezra-and-mary",
+  "kings-and-chronicles-numbers",
+  "quran-mysteries-in-the-stories",
+  "muhammad-and-the-hebrew-prophets"
  ],
  "natural-world-verses": [
   "quran-on-christians",
@@ -1194,15 +1202,15 @@
  "paul-and-food-offered-to-idols": [
   "paul-and-the-law",
   "paul-peter-antioch-confrontation",
+  "prophet-like-moses-from-israel",
   "pauline-teachings-that-shaped-christian-theology",
   "christian-twin-of-the-islamic-dilemma",
-  "paul-james-faith-and-works",
-  "deuteronomy-prophecy-and-the-paraclete"
+  "paul-james-faith-and-works"
  ],
  "paul-and-the-law": [
   "paul-and-food-offered-to-idols",
-  "pauline-teachings-that-shaped-christian-theology",
   "christian-twin-of-the-islamic-dilemma",
+  "pauline-teachings-that-shaped-christian-theology",
   "paul-peter-antioch-confrontation",
   "paul-and-circumcision",
   "religious-practices-of-jesus-muslims-recognise"
@@ -1242,8 +1250,8 @@
  "pauline-letters-authorship": [
   "adam-and-eve-in-genesis-and-the-quran",
   "jeremiah-new-covenant-hebrews-and-the-quran",
-  "pauline-teachings-that-shaped-christian-theology",
   "paul-claim-to-apostleship",
+  "pauline-teachings-that-shaped-christian-theology",
   "bible-alteration-claim-before-islam",
   "oldest-bible-codices"
  ],
@@ -1256,8 +1264,8 @@
   "paul-and-the-law"
  ],
  "preservation-and-truth": [
-  "apes-and-pigs-and-the-jews",
   "quran-anachronism-claims",
+  "apes-and-pigs-and-the-jews",
   "i-read-the-entire-quran-reply",
   "who-wrote-the-quran",
   "haman-anachronism",
@@ -1279,13 +1287,21 @@
   "first-muslims-kept-the-faith",
   "do-muslims-worship-muhammad"
  ],
+ "prophet-like-moses-from-israel": [
+  "deuteronomy-prophecy-and-the-paraclete",
+  "messenger-to-every-nation",
+  "muhammad-and-the-hebrew-prophets",
+  "paul-and-food-offered-to-idols",
+  "paul-and-the-law",
+  "shared-prophets"
+ ],
  "prophets-marriages-zaynab-and-others": [
   "women-in-the-prophets-life",
   "slavery-in-islam",
   "david-wood-islam-beheaded",
   "first-muslims-kept-the-faith",
   "safiyya-and-the-women-captured-in-war",
-  "raids-badr-and-the-conquest-of-mecca"
+  "was-muhammad-a-narcissist"
  ],
  "prophets-you-may-not-know": [
   "muhammad-and-the-hebrew-prophets",
@@ -1341,7 +1357,7 @@
   "quran-challenge-met-claim",
   "quran-pronoun-shifts-iltifat",
   "can-a-muslim-befriend-a-non-muslim",
-  "black-stone-and-kissing"
+  "al-zutt-allegation"
  ],
  "quran-iblis-fallen-angels-borrowing": [
   "quran-mysteries-in-the-stories",
@@ -1490,8 +1506,8 @@
  "revelation-warning-and-the-canon": [
   "disputed-books-of-the-new-testament",
   "holy-war-in-the-bible",
-  "oldest-bible-codices",
   "was-jesus-born-on-christmas-day",
+  "oldest-bible-codices",
   "revelatory-exegesis",
   "islamic-dilemma"
  ],
@@ -1548,8 +1564,8 @@
   "taqiyya-myths",
   "women-in-the-prophets-life",
   "war-and-killing-in-islam",
-  "david-wood-islam-beheaded",
-  "a-god-who-hates"
+  "a-god-who-hates",
+  "david-wood-islam-beheaded"
  ],
  "sam-shamoun-under-oath": [
   "david-wood-islam-beheaded",
@@ -1840,8 +1856,8 @@
   "islamic-rites-before-islam"
  ],
  "was-yahweh-one-of-many-gods": [
-  "muhammad-and-the-hebrew-prophets",
   "who-was-yahweh-archaeological-origins",
+  "muhammad-and-the-hebrew-prophets",
   "quran-iblis-fallen-angels-borrowing",
   "is-yahweh-satan",
   "ishmael-in-the-quran-and-genesis",
@@ -1853,7 +1869,7 @@
   "islamic-rites-before-islam",
   "hanif-poets-and-musaylima",
   "muhammad-false-prophet-claim",
-  "qibla-change"
+  "ishmael-in-the-quran-and-genesis"
  ],
  "what-former-muslims-testimonies-show": [
   "kharijites-and-takfir",
