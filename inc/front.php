@@ -440,8 +440,101 @@ function boi_render_start_here() {
 }
 
 /**
+ * Whether the current view is the page that carries the HTML sitemap.
+ *
+ * @return bool
+ */
+function boi_is_sitemap_page() {
+	if ( ! is_page() ) {
+		return false;
+	}
+
+	$post = get_queried_object();
+
+	return $post instanceof WP_Post && has_block( 'bestofislam/html-sitemap', $post );
+}
+
+/**
+ * A sitemap section's articles, grouped by subcategory in reading order.
+ *
+ * Each group is array( 'term' => WP_Term|null, 'posts' => WP_Post[] ); a
+ * section whose articles carry no subcategory has one group with no term.
+ * Groups and the articles inside them follow the reading order, so the
+ * sitemap reads in the same sequence as the site; articles outside the
+ * order follow, newest first.
+ *
+ * @param WP_Post[] $posts Articles in the section.
+ * @return array
+ */
+function boi_sitemap_groups( $posts ) {
+	$order = function_exists( 'boi_reading_positions' ) ? boi_reading_positions() : array();
+	$rank  = static function ( $post ) use ( $order ) {
+		return isset( $order[ $post->post_name ] ) ? (int) $order[ $post->post_name ][0] : PHP_INT_MAX;
+	};
+
+	usort(
+		$posts,
+		static function ( $a, $b ) use ( $rank ) {
+			$diff = $rank( $a ) <=> $rank( $b );
+
+			return 0 !== $diff ? $diff : strcmp( $b->post_date, $a->post_date );
+		}
+	);
+
+	$groups = array();
+
+	foreach ( $posts as $post ) {
+		$term = null;
+
+		foreach ( get_the_category( $post->ID ) as $cat ) {
+			if ( $cat->parent ) {
+				$term = $cat;
+				break;
+			}
+		}
+
+		$key = $term ? 't' . $term->term_id : 'none';
+
+		if ( ! isset( $groups[ $key ] ) ) {
+			$groups[ $key ] = array(
+				'term'  => $term,
+				'posts' => array(),
+			);
+		}
+
+		$groups[ $key ]['posts'][] = $post;
+	}
+
+	// Articles with no subcategory read best after the named groups.
+	if ( isset( $groups['none'] ) && count( $groups ) > 1 ) {
+		$none = $groups['none'];
+		unset( $groups['none'] );
+		$groups['none'] = $none;
+	}
+
+	return array_values( $groups );
+}
+
+/**
+ * An ordered list of article links.
+ *
+ * @param WP_Post[] $posts Articles.
+ * @return string
+ */
+function boi_sitemap_list( $posts ) {
+	$items = '';
+
+	foreach ( $posts as $post ) {
+		$items .= sprintf( '<li class="boi-sitemap__item"><a href="%1$s">%2$s</a></li>', esc_url( get_permalink( $post ) ), esc_html( get_the_title( $post ) ) );
+	}
+
+	return '<ol class="boi-sitemap__list">' . $items . '</ol>';
+}
+
+/**
  * HTML sitemap, as the Search Engine Optimization Starter Guide recommends:
- * every section with its pieces, then the standing pages.
+ * an index of the sections, then every section with its articles grouped by
+ * subcategory in reading order, then the standing pages.
  *
  * @return string
  */
@@ -455,7 +548,9 @@ function boi_render_html_sitemap() {
 		)
 	);
 
-	$html = '';
+	$index    = '';
+	$sections = '';
+	$total    = 0;
 
 	if ( ! is_wp_error( $terms ) ) {
 		$terms = function_exists( 'boi_sort_sections' ) ? boi_sort_sections( $terms ) : $terms;
@@ -476,17 +571,62 @@ function boi_render_html_sitemap() {
 				)
 			);
 
-			$list = '';
+			$count  = count( $posts );
+			$total += $count;
+			$anchor = 'sitemap-' . $term->slug;
+			$link   = get_term_link( $term );
+			$link   = is_wp_error( $link ) ? '' : $link;
+			/* translators: %s: number of articles. */
+			$label = sprintf( _n( '%s article', '%s articles', $count, 'bestofislam' ), number_format_i18n( $count ) );
 
-			foreach ( $posts as $post ) {
-				$list .= sprintf( '<li><a href="%1$s">%2$s</a></li>', esc_url( get_permalink( $post ) ), esc_html( get_the_title( $post ) ) );
+			$index .= sprintf(
+				'<li><a class="boi-sitemap__jump" href="#%1$s"><span class="boi-sitemap__jump-name">%2$s</span><span class="boi-sitemap__jump-count">%3$s</span></a></li>',
+				esc_attr( $anchor ),
+				esc_html( $term->name ),
+				esc_html( $label )
+			);
+
+			$body = '';
+
+			if ( ! $posts ) {
+				$body = '<p class="boi-sitemap__empty">' . esc_html__( 'First pieces coming.', 'bestofislam' ) . '</p>';
+			} else {
+				$groups = boi_sitemap_groups( $posts );
+
+				foreach ( $groups as $group ) {
+					if ( 1 === count( $groups ) ) {
+						$body .= '<div class="boi-sitemap__group boi-sitemap__group--only">' . boi_sitemap_list( $group['posts'] ) . '</div>';
+						continue;
+					}
+
+					$name = $group['term'] ? $group['term']->name : __( 'More in this section', 'bestofislam' );
+					$url  = $group['term'] ? get_term_link( $group['term'] ) : '';
+					$name = ( $url && ! is_wp_error( $url ) ) ? sprintf( '<a href="%1$s">%2$s</a>', esc_url( $url ), esc_html( $name ) ) : esc_html( $name );
+
+					$body .= sprintf(
+						'<div class="boi-sitemap__group"><h3 class="boi-sitemap__sub">%1$s <span class="boi-sitemap__n">%2$s</span></h3>%3$s</div>',
+						$name,
+						esc_html( number_format_i18n( count( $group['posts'] ) ) ),
+						boi_sitemap_list( $group['posts'] )
+					);
+				}
 			}
 
-			$html .= sprintf(
-				'<section class="boi-sitemap__group"><h2><a href="%1$s">%2$s</a></h2>%3$s</section>',
-				esc_url( get_term_link( $term ) ),
-				esc_html( $term->name ),
-				'' !== $list ? '<ul>' . $list . '</ul>' : '<p>' . esc_html__( 'First pieces coming.', 'bestofislam' ) . '</p>'
+			$desc = trim( wp_strip_all_tags( term_description( $term ) ) );
+
+			$sections .= sprintf(
+				'<section class="boi-sitemap__section" id="%1$s" aria-labelledby="%1$s-title"><header class="boi-sitemap__head"><h2 class="boi-sitemap__title" id="%1$s-title">%2$s</h2><span class="boi-sitemap__count">%3$s</span>%4$s</header>%5$s<div class="boi-sitemap__body">%6$s</div></section>',
+				esc_attr( $anchor ),
+				$link ? sprintf( '<a href="%1$s">%2$s</a>', esc_url( $link ), esc_html( $term->name ) ) : esc_html( $term->name ),
+				esc_html( $label ),
+				$link ? sprintf(
+					'<a class="boi-sitemap__open" href="%1$s">%2$s</a>',
+					esc_url( $link ),
+					/* translators: %s: section name. */
+					esc_html( sprintf( __( 'Open %s', 'bestofislam' ), $term->name ) )
+				) : '',
+				'' !== $desc ? '<p class="boi-sitemap__desc">' . esc_html( $desc ) . '</p>' : '',
+				$body
 			);
 		}
 	}
@@ -504,18 +644,42 @@ function boi_render_html_sitemap() {
 	// Glossary entries have their own index on the Glossary page; listing
 	// several hundred of them here would bury the standing pages.
 	$glossary = function_exists( 'boi_glossary_parent' ) ? boi_glossary_parent() : null;
+	$current  = get_queried_object_id();
 
 	foreach ( $pages as $page ) {
-		if ( $glossary && in_array( $glossary->ID, get_post_ancestors( $page ), true ) ) {
+		if ( ( $glossary && in_array( $glossary->ID, get_post_ancestors( $page ), true ) ) || (int) $page->ID === (int) $current ) {
 			continue;
 		}
 
 		$list .= sprintf( '<li><a href="%1$s">%2$s</a></li>', esc_url( get_permalink( $page ) ), esc_html( get_the_title( $page ) ) );
 	}
 
-	$html .= sprintf( '<section class="boi-sitemap__group"><h2>%1$s</h2><ul>%2$s</ul></section>', esc_html__( 'Pages', 'bestofislam' ), $list );
+	$index .= sprintf(
+		'<li><a class="boi-sitemap__jump" href="#sitemap-pages"><span class="boi-sitemap__jump-name">%1$s</span><span class="boi-sitemap__jump-count">%2$s</span></a></li>',
+		esc_html__( 'Pages', 'bestofislam' ),
+		esc_html__( 'About, sources, glossary', 'bestofislam' )
+	);
 
-	return '<div class="boi-sitemap">' . $html . '</div>';
+	$sections .= sprintf(
+		'<section class="boi-sitemap__section boi-sitemap__section--pages" id="sitemap-pages" aria-labelledby="sitemap-pages-title"><header class="boi-sitemap__head"><h2 class="boi-sitemap__title" id="sitemap-pages-title">%1$s</h2></header><ul class="boi-sitemap__pages">%2$s</ul></section>',
+		esc_html__( 'Pages', 'bestofislam' ),
+		$list
+	);
+
+	$summary = sprintf(
+		/* translators: 1: number of articles, 2: number of sections. */
+		__( '%1$s articles in %2$s sections, each listed in reading order.', 'bestofislam' ),
+		number_format_i18n( $total ),
+		number_format_i18n( is_wp_error( $terms ) ? 0 : count( $terms ) )
+	);
+
+	return sprintf(
+		'<div class="boi-sitemap"><nav class="boi-sitemap__index" aria-label="%1$s"><p class="boi-sitemap__summary">%2$s</p><ol>%3$s</ol></nav>%4$s</div>',
+		esc_attr__( 'Sections of the sitemap', 'bestofislam' ),
+		esc_html( $summary ),
+		$index,
+		$sections
+	);
 }
 
 /**

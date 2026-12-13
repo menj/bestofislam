@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.210.0] - 2026-12-13
+
+### Changed
+
+- The HTML sitemap (`bestofislam/html-sitemap`, `boi_render_html_sitemap()`) is redesigned. An index of section cards with article counts leads; each section follows with its name, count, description and a link to the section, and its articles grouped by subcategory (`boi_sitemap_groups()`), numbered and in reading order, flowing through two balanced columns on a wide screen and one on a phone. The standing pages close it, without the Sitemap page itself.
+- The Sitemap page shows no contents box (it carries its own index), no drop cap on its intro, and no preferred-source button (`boi_is_sitemap_page()`).
+
 ## [1.209.0] - 2026-12-12
 
 ### Added
