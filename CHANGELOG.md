@@ -4,6 +4,12 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.215.0] - 2026-12-13
+
+### Added
+
+- Memes page (`/memes/`), seeded as a standing page and kept up to date by `boi_migrate_pages()` while unedited. Its `bestofislam/memes` block (`inc/memes.php`) lists `inc/data/memes.json`: each meme an 800×800 AVIF on the page and a full-size JPEG behind a download link saved as `best-of-islam-{slug}.jpg`. Five memes on the "yarkabun" slang claim. Footer link "Memes to share". `bin/check-content.py` and `bin/check-voice.py` cover the data; `tests/memes-test.php` covers the block (D84).
+
 ## [1.214.0] - 2026-12-13
 
 ### Added

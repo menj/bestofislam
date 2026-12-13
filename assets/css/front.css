@@ -1131,3 +1131,68 @@
 @media (prefers-reduced-motion: reduce) {
 	html { scroll-behavior: auto; }
 }
+
+/* Memes page (1.215.0): a grid of memes, each with a download link. */
+.boi-memes {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+	gap: 2.5rem 2rem;
+	margin: 2rem auto 0;
+	padding: 0;
+	list-style: none;
+}
+
+.boi-memes__item {
+	display: flex;
+	flex-direction: column;
+	margin: 0;
+	padding: 0;
+}
+
+.boi-memes__figure {
+	flex: 1;
+	margin: 0;
+}
+
+.boi-memes__open {
+	display: block;
+}
+
+.boi-memes__figure img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border: 1px solid var(--wp--preset--color--accent-6, #D9E3EF);
+	border-radius: var(--wp--custom--radius--md, 10px);
+}
+
+.boi-memes__caption {
+	margin-block-start: 0.75rem;
+	font-size: 0.95rem;
+	line-height: 1.5;
+	text-align: start;
+	hyphens: manual;
+}
+
+.boi-memes__title {
+	display: block;
+	margin-block-end: 0.25rem;
+	font-size: 1.05rem;
+}
+
+.boi-memes__download {
+	align-self: flex-start;
+	margin-block-start: 1rem;
+	padding: 0.6rem 1.1rem;
+	border-radius: 999px;
+	background: var(--wp--preset--color--contrast, #0D2B4E);
+	color: var(--wp--preset--color--base, #FFFFFF);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.boi-memes__download:hover,
+.boi-memes__download:focus-visible {
+	background: var(--wp--preset--color--accent-1, #1D6AC3);
+	color: #FFFFFF;
+}

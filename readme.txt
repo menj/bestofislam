@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.214.0
+Stable tag: 1.215.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.215.0 =
+* A Memes page at /memes/ holds memes readers may download and share: five on the claim that the Arabic verb yarkabun ("they ride") is sexual slang. Each shows with its caption and a button that downloads the full-size JPEG. The footer links to it as "Memes to share".
 
 = 1.214.0 =
 * Seven new articles answer questions readers search for: Song of Solomon 5:16 and Muhammad, Cain and Abel in the Quran, whether salvation in Islam is by works, whether the Mahdi is the Antichrist, the sects of Islam and the hadith of the 73 sects, who sold Joseph in Genesis, and Chrislam. Each has its abstract, three images and its place in the reading order.
@@ -750,6 +753,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.215.0 =
+Replace the theme files. The Memes page is created on the next page load.
 
 = 1.214.0 =
 Replace the theme files. The seven new articles are created on the next page load, and the Glossary pages are updated on the first admin visit.

@@ -4244,6 +4244,20 @@
 				]
 			]
 		},
+		"memes": {
+			"title": "Memes",
+			"slug": "memes",
+			"blocks": [
+				[
+					"p",
+					"Memes on the arguments critics of Islam keep making, and on the answers. Each one downloads as a full-size JPEG: share it, post it and send it on."
+				],
+				[
+					"html",
+					"<!-- wp:bestofislam/memes /-->\n"
+				]
+			]
+		},
 		"privacy": {
 			"title": "Privacy",
 			"blocks": [

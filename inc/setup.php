@@ -1131,7 +1131,7 @@ function boi_migrate_pages( $pages ) {
 
 	$seed = boi_seed_pages();
 
-	foreach ( array( 'about', 'faq', 'contact', 'sources', 'sitemap', 'privacy' ) as $key ) {
+	foreach ( array( 'about', 'faq', 'contact', 'sources', 'sitemap', 'privacy', 'memes' ) as $key ) {
 		if ( empty( $pages[ $key ] ) ) {
 			continue;
 		}

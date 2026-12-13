@@ -117,6 +117,8 @@ def sources():
     for slug, rec in json.load(open(os.path.join(ROOT, 'inc', 'images-data.json'), encoding='utf-8')).items():
         for img in ([rec.get('featured')] if rec.get('featured') else []) + rec.get('inline', []):
             yield 'caption:' + slug, img.get('caption', '') + ' ' + img.get('alt', '')
+    for m in json.load(open(os.path.join(ROOT, 'inc', 'data', 'memes.json'), encoding='utf-8')):
+        yield 'meme:' + m['slug'], m.get('title', '') + '. ' + m.get('caption', '') + ' ' + m.get('alt', '')
     for f in sorted(glob.glob(os.path.join(ROOT, 'templates', '*.html')) + glob.glob(os.path.join(ROOT, 'parts', '*.html'))):
         yield 'template:' + os.path.basename(f), re.sub(r'<!--.*?-->', ' ', open(f, encoding='utf-8').read(), flags=re.S)
     for k, c in seed.get('categories', {}).items():

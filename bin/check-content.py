@@ -240,6 +240,25 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'content', '*.json'))):
             if sups != list(range(1, items + 1)):
                 errors.append('%s: footnotes run to %d but the Notes list has %d items' % (rel, sups[-1], items))
 
+# Memes: every entry has its AVIF preview, its JPEG download, a title and alt text,
+# and no file in the folder is left without an entry.
+try:
+    memes = json.load(open(os.path.join(ROOT, 'inc', 'data', 'memes.json'), encoding='utf-8'))
+except (OSError, json.JSONDecodeError) as e:
+    memes = []
+    errors.append('inc/data/memes.json: cannot read (%s)' % e)
+meme_dir = os.path.join(ROOT, 'assets', 'images', 'memes')
+meme_files = set(os.listdir(meme_dir)) if os.path.isdir(meme_dir) else set()
+for m in memes:
+    for k in ('slug', 'title', 'alt', 'caption'):
+        if not (m.get(k) or '').strip():
+            errors.append('memes: "%s" has no %s' % (m.get('slug'), k))
+    for ext in ('.avif', '.jpg'):
+        if (m.get('slug') or '') + ext not in meme_files:
+            errors.append('memes: assets/images/memes/%s%s is missing' % (m.get('slug'), ext))
+for name in sorted(meme_files - {m.get('slug', '') + e for m in memes for e in ('.avif', '.jpg')}):
+    errors.append('memes: assets/images/memes/%s has no entry in inc/data/memes.json' % name)
+
 # Article images: AVIF or WebP only, and every credited file must exist.
 for folder in ('featured', 'inline'):
     for name in sorted(os.listdir(os.path.join(ROOT, 'assets', 'images', folder))):
