@@ -124,11 +124,16 @@ def sources():
     for x in seed['listicles']:
         yield 'seo-title:' + x['slug'], x.get('seo_title', '')
     # The theme's own interface strings: every translatable string in PHP.
-    gettext = re.compile(r"\b(?:__|_e|esc_html__|esc_html_e|esc_attr__|esc_attr_e|_x|_ex|_n)\(\s*'((?:[^'\\]|\\.)*)'")
+    # _n() and _nx() also carry a plural, the second argument.
+    gettext = re.compile(r"\b(?:__|_e|esc_html__|esc_html_e|esc_attr__|esc_attr_e|_x|_ex|_n|_nx)\(\s*'((?:[^'\\]|\\.)*)'"
+                         r"(?:\s*,\s*'((?:[^'\\]|\\.)*)')?")
     for f in sorted(glob.glob(os.path.join(ROOT, 'inc', '**', '*.php'), recursive=True) + glob.glob(os.path.join(ROOT, 'patterns', '*.php'))
                     + [os.path.join(ROOT, 'functions.php')]):
         for m in gettext.finditer(open(f, encoding='utf-8').read()):
-            yield 'php:' + os.path.relpath(f, ROOT), re.sub(r'%(?:\d+\$)?[sd]', 'X', m.group(1).replace("\\'", "'"))
+            # The second string is the plural of _n(), or else a context note
+            # or the text domain; reading those too is harmless.
+            text = m.group(1) + (' ' + m.group(2) if m.group(2) else '')
+            yield 'php:' + os.path.relpath(f, ROOT), re.sub(r'%(?:\d+\$)?[sd]', 'X', text.replace("\\'", "'"))
     for f in ['README.md', 'CHANGELOG.md', 'readme.txt', 'docs/UPGRADING.md', 'docs/SSOT.md', 'docs/CITATIONS.md',
               'docs/SEO.md', 'docs/CREDITS.md']:
         p = os.path.join(ROOT, f)

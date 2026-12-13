@@ -36,7 +36,7 @@
         "content\/comma-johanneum.json": "8d129fe5a845c6bdef2724db3890076f",
         "content\/companions-who-started-with-nothing.json": "6a90ea4d9028bfdaad953f1d3824eb1e",
         "content\/covenant-of-the-prophets.json": "289a1bdbc271fe6495316e874e192868",
-        "content\/crucifixion-quran.json": "86515cbbcd4aa550509baeb9f9416bb1",
+        "content\/crucifixion-quran.json": "d327481911452752bccf349ccc783c2a",
         "content\/crusades-facts.json": "17cab903bf10eae4b37e095dae5675f8",
         "content\/david-wood-islam-beheaded.json": "c3e5f200679014bd0248d63ef86d6b81",
         "content\/deuteronomy-prophecy-and-the-paraclete.json": "c9ce56f772369524bbc610dde02aa068",
@@ -69,7 +69,7 @@
         "content\/first-and-the-last.json": "9b2908a0de78d506918cabab469be116",
         "content\/first-muslims-kept-the-faith.json": "7542c6961193c3928f4e30512cf89afe",
         "content\/first-revelation-demonic-claim.json": "ffec52ef5f6c1441510685e6324ca519",
-        "content\/five-pillars-explained.json": "8356b12eacc8fb860958efcb835fb26a",
+        "content\/five-pillars-explained.json": "8cf6faa9a4e62e920bceb5df047c829c",
         "content\/fly-hadith-and-adult-suckling.json": "935d0b09b445e2c9daa53836ea343b17",
         "content\/former-christian-ministers-who-embraced-islam.json": "bbd10c648fa099b618faf5b2cab0bcdc",
         "content\/from-atheism-to-islam.json": "80a6a67ddf61e83f497df767f22615e9",
@@ -164,7 +164,7 @@
         "content\/prophet-like-moses-from-israel.json": "b69edc18e44453e251ad037bc67eef05",
         "content\/prophets-marriages-zaynab-and-others.json": "ca622a5cfd6693fd3e9f01d6f744f5ca",
         "content\/prophets-you-may-not-know.json": "3e5cbd9443fc510797094574935ed867",
-        "content\/qibla-change.json": "a420671ed64d120925f94e85d525f6d2",
+        "content\/qibla-change.json": "6a68c32a73351133c6d7b5d85e0a8579",
         "content\/questions-about-aisha.json": "142600ece252577340e609d763380f22",
         "content\/quran-anachronism-claims.json": "eb8b0950c1b61d883e9bde15ec52f497",
         "content\/quran-challenge-met-claim.json": "e9302947871eec18007e34f73b24588d",
@@ -172,7 +172,7 @@
         "content\/quran-grammar-errors-claim.json": "c0b59cdffceeefcede73bb7b5b85b351",
         "content\/quran-iblis-fallen-angels-borrowing.json": "b494d824aae1fc1458e326dd645bd026",
         "content\/quran-mysteries-in-the-stories.json": "de56ee3c52efb54fa0178b0d2cbc9d0b",
-        "content\/quran-on-christians.json": "1a43e82af8151478f405811ac979f326",
+        "content\/quran-on-christians.json": "55ac719443b0bbaf293bdcbe33b69072",
         "content\/quran-passages-in-christian-missions.json": "690933647807b3e699421b7aebf8bc80",
         "content\/quran-preservation-reddit.json": "2df024afc3e9ffc7fcd8ef224be253bc",
         "content\/quran-pronoun-shifts-iltifat.json": "e9a7cb2d92b63007d88e9e9b8dff1ba0",
@@ -258,5 +258,5 @@
         "inc\/data\/seed.json": "2feca1dabd6b20faf833e4ef7566f612",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "e85dbc48e7bf1682a5cd0f4887471259"
+    "checksum": "281fcc6dd60a0291e74450a996fe0e46"
 }
