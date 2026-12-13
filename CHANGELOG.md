@@ -4,6 +4,17 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.211.0] - 2026-12-13
+
+### Fixed
+
+- The Glossary links linked a term inside a proper name ("Apologetics" in "Acts 17 Apologetics", "Christianity" in "Christianity Today", "Rahman" in "Fazlur Rahman", "Rabbi" in "Rabbi Eleazar"), because the part-of-a-name test (`boi_gl_part_of_name()`) ran only for prophet and person entries. It now runs for every entry and reads through numbers between two capitalised words; a lowercase match of an entry that is not a name is tested only for a hyphenated compound, and a possessive or a word such as "Most" opens no name (D82). The rendered-link cache is keyed on the new rule, so every article is relinked. `tests/glossary-links-test.php` gains ten fixed cases.
+
+### Changed
+
+- `bin/check-voice.py` also reads every gettext string in `inc/`, `patterns/` and `functions.php`, the section descriptions and the listicle `seo_title`, and its stock-phrase and contrastive-negation lists follow the anti-AI writing skill in full.
+- Seven articles (`adam-and-eve-in-genesis-and-the-quran`, `authority-of-the-sunnah-quran-alone`, `crucifixion-quran`, `five-pillars-explained`, `is-yahweh-satan`, `qibla-change`, `quran-on-christians`) lose a three-part sentence pattern the skill rules out.
+
 ## [1.210.0] - 2026-12-13
 
 ### Changed

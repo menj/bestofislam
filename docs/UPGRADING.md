@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.211.0
+
+Replace the theme files. The Glossary links of every article are rebuilt on first view under the new rule, so nothing needs running. If a caching plugin is active, clear its page cache once.
+
 ## Upgrading to 1.210.0
 
 Replace the theme files. The Sitemap page renders its new layout from the same block, so nothing needs editing or running. If a caching plugin is active, clear its cache for `/sitemap/`.

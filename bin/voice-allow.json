@@ -1,5 +1,5 @@
 {
- "_comment": "Literal uses reviewed on 2026-12-07: travel, wealth, fostering, kingdoms, CSS alignment, the string-theory landscape, fiqh and lexicon terms, past changelog entries. A new entry is added only after reading the use.",
+ "_comment": "Literal uses reviewed on 2026-12-07: travel, wealth, fostering, kingdoms, CSS alignment, the string-theory landscape, fiqh and lexicon terms, past changelog entries. A new entry is added only after reading the use; 2026-12-13: the underscore character and \"highlight\" as a noun in theme settings.",
  "article:apes-and-pigs-and-the-jews": [
   "transformed"
  ],
@@ -363,5 +363,12 @@
  ],
  "notes:why-five-prayers": [
   "journey"
+ ],
+ "php:inc/search-permalinks.php": [
+  "underscores"
+ ],
+ "php:inc/settings.php": [
+  "underscores",
+  "highlight"
  ]
 }
