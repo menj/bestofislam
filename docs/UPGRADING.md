@@ -64,7 +64,7 @@ twice.
 
 ## Upgrading to 1.209.0
 
-Replace the theme files. Content only: the seed manifest ships built, so nothing needs running. Two new articles (255 in all), placed in "The Bible and the Quran" after `deuteronomy-prophecy-and-the-paraclete` and `talmud-midrash-apocrypha-borrowing`.
+Replace the theme files. Content only: the seed manifest ships built, so nothing needs running. Two new articles (255 in all), placed in the reading order's "The Bible and the Quran" section after `deuteronomy-prophecy-and-the-paraclete` and `talmud-midrash-apocrypha-borrowing`.
 
 ## Upgrading to 1.208.0
 
