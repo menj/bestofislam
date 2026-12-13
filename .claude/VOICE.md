@@ -107,6 +107,8 @@ Leave them as they are. These decisions set no rule for other articles.
 - British spelling. His/Him capitalised for God, never for Jesus.
 - Years (owner's rule, 2026-11-30): a year before 1500 carries CE after the number (632 CE, 1258 CE), every year before the common era carries BCE (586 BCE), never BC or AD; modern years from 1500 on take no marker (1924, 2018), since no AH year reaches them, except in a dual date. Every Hijri year carries AH (2 AH, 310 AH), and a dual date reads 310 AH/923 CE. Quotations, titles of works and legal citations keep their own wording.
 - The other sites are never called "sister sites" or a "network".
+- Gospel with a capital G (owner's rule, 2026-12-13) only for the Gospel God gave Jesus, the Injīl ("the Torah and the Gospel"). The canonical gospels and any text Christians hold as canonical take a small g: the gospels, the four gospels, the gospel of John, Mark's gospel, the synoptic gospels. Quotations and the titles of published works keep their own spelling.
+- Keyword density (owner's rule, 2026-12-13): each target keyword of an article appears at 1 to 3 percent of its words (occurrences of the phrase divided by the word count), lower in a long article and higher in a short one, always where the sentence reads naturally. The keywords are the search terms the article is written for, and they also go into its title, excerpt, tags and at least one entry title.
 
 ## 5. Citations
 

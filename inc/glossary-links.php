@@ -56,6 +56,102 @@ function boi_gl_stoplist() {
 }
 
 /**
+ * Letters a transliteration may mark (1.213.0): the plain letter in a
+ * Glossary phrase also matches these in the text, so "tafsir" links
+ * "tafsīr", "Aisha" links "ʿĀʾisha" and "Salah" links "ṣalāh".
+ *
+ * @return array Plain lowercase letter => marked forms, lower and upper.
+ */
+function boi_gl_marked_letters() {
+	return array(
+		'a' => 'āáàâäĀÁÀÂÄ',
+		'i' => 'īíìîïĪÍÌÎÏ',
+		'u' => 'ūúùûüŪÚÙÛÜ',
+		'e' => 'ēéèêëĒÉÈÊË',
+		'o' => 'ōóòôöŌÓÒÔÖ',
+		'h' => 'ḥḫẖḤḪ',
+		's' => 'ṣšśṢŠŚ',
+		't' => 'ṭṬ',
+		'd' => 'ḍḏḌḎ',
+		'z' => 'ẓžẒŽ',
+		'g' => 'ġĠ',
+		'k' => 'ḳḲ',
+	);
+}
+
+/**
+ * Text folded for the quick key test: marked letters read as plain ones and
+ * the ʿayn and hamza marks (ʿ ʾ) dropped, in lowercase. Only the key test
+ * uses it; the match itself runs on the text as written.
+ *
+ * @param string $text Text token.
+ * @return string
+ */
+function boi_gl_fold( $text ) {
+	static $map = null;
+	if ( null === $map ) {
+		$map = array( "\u{02BF}" => '', "\u{02BE}" => '' );
+		foreach ( boi_gl_marked_letters() as $plain => $marked ) {
+			foreach ( preg_split( '//u', $marked, -1, PREG_SPLIT_NO_EMPTY ) as $c ) {
+				$map[ $c ] = $plain;
+			}
+		}
+	}
+	return strtolower( strtr( $text, $map ) );
+}
+
+/**
+ * The escaped, quoted pattern for a phrase: & as &amp;, an apostrophe in any
+ * form (or as ʿayn or hamza), and since 1.213.0 each letter in its marked
+ * forms too, with an ʿayn or hamza allowed after any letter and before the
+ * first (Qurʾān, Shīʿa, ʿUmar).
+ *
+ * @param string $phrase Phrase as the Glossary writes it.
+ * @return string
+ */
+function boi_gl_needle( $phrase ) {
+	$needle = preg_quote( htmlspecialchars( $phrase, ENT_NOQUOTES, 'UTF-8' ), '/' );
+	$needle = str_replace( '&amp;', '(?:&amp;|&)', $needle );
+	$needle = str_replace( "'", "(?:'|&#8217;|&#039;|\xE2\x80\x99|\x{02BF}|\x{02BE})", $needle );
+
+	if ( ! preg_match( '/[a-z]/i', $phrase ) ) {
+		return $needle;
+	}
+
+	$marked = boi_gl_marked_letters();
+	$mark   = '[\x{02BF}\x{02BE}]?';
+	// Rebuild letter by letter outside escapes and groups already written.
+	$out = '';
+	$len = strlen( $needle );
+	for ( $i = 0; $i < $len; $i++ ) {
+		$c = $needle[ $i ];
+		if ( '\\' === $c && $i + 1 < $len ) {
+			$out .= $c . $needle[ ++$i ];
+			continue;
+		}
+		if ( '(' === $c ) {
+			$close = strpos( $needle, ')', $i );
+			$out  .= substr( $needle, $i, $close - $i + 1 );
+			$i     = $close;
+			continue;
+		}
+		if ( '&' === $c && preg_match( '/^&[a-z#0-9]+;/i', substr( $needle, $i ), $ent ) ) {
+			$out .= $ent[0];
+			$i   += strlen( $ent[0] ) - 1;
+			continue;
+		}
+		$low = strtolower( $c );
+		if ( ctype_alpha( $c ) ) {
+			$out .= ( isset( $marked[ $low ] ) ? '[' . $c . $marked[ $low ] . ']' : $c ) . $mark;
+			continue;
+		}
+		$out .= $c;
+	}
+
+	return $mark . $out;
+}
+
+/**
  * The pattern for an escaped phrase: whole words only, and not one half of a
  * word joined by an apostrophe ("Isma" in "Isma'il").
  *
@@ -132,6 +228,11 @@ function boi_gl_no_epithet() {
 function boi_gl_part_of_name( $tok, $start, $end, $name = true ) {
 	$word = substr( $tok, $start, $end - $start );
 
+	// A nasab or kunya written in lower case (ibn Sa'd, bin Baz) after a
+	// capitalised name belongs to that name: "Hisham ibn Sa'd" is another man.
+	if ( preg_match( '/^(?:ibn|bin|bint|abu|abū)[\s\x{00A0}]/u', $word ) && preg_match( '/\p{Lu}[\p{L}\'\x{2019}]*(?:[\s\x{00A0}]|&nbsp;)+$/u', substr( $tok, 0, $start ) ) ) {
+		return true;
+	}
 	if ( preg_match( '/[\s\x{00A0}]|&nbsp;/u', $word ) ) {
 		return false;
 	}
@@ -140,7 +241,9 @@ function boi_gl_part_of_name( $tok, $start, $end, $name = true ) {
 	$before = html_entity_decode( substr( $tok, 0, $start ), ENT_QUOTES | ENT_HTML5, 'UTF-8' );
 	$after  = html_entity_decode( substr( $tok, $end ), ENT_QUOTES | ENT_HTML5, 'UTF-8' );
 	$sp     = '[\s\x{00A0}]+';
-	$upper  = (bool) preg_match( '/^\p{Lu}/u', $word );
+	// A leading ʿayn or hamza (ʿUmar, ʾIbrāhīm) and the article (al-Raḥmān)
+	// are read past for case, so "ʿAbd al-Raḥmān" is seen as a name.
+	$upper  = (bool) preg_match( '/^(?:al-)?[\x{02BF}\x{02BE}]?\p{Lu}/u', $word );
 
 	// A compound joined by a hyphen (mid-afternoon, father-in-law,
 	// Joseph-Marie, al-Ismail) is never linked by one of its parts.
@@ -159,36 +262,36 @@ function boi_gl_part_of_name( $tok, $start, $end, $name = true ) {
 	if ( preg_match( '/^(?:' . $sp . '(?:(?:al|el|ad|ar|as|at|az|an|ash|ath|adh|al)(?:' . $sp . '|-)\p{L}|(?:ibn|bin|bint|bt\.?|b\.)(?!\p{L}))|-\p{L})/iu', $after ) ) {
 		return true;
 	}
-	if ( preg_match( '/(?<![\p{L}])(?:al|el|ad|ar|as|at|az|an|ash|ath|adh)-$/iu', $before ) ) {
-		$before = '';
-	}
+	// An article joined by a hyphen (al-Raḥmān, as-Salam) is read past, so
+	// the word before it still counts: "ʿAbd al-Raḥmān" is a name.
+	$before = preg_replace( '/(?<![\p{L}])(?:al|el|ad|ar|as|at|az|an|ash|ath|adh)-$/iu', '', $before );
 	if ( preg_match( '/(?:\p{L}-|(?<!\p{L})(?:ibn|bin|bint|abu|abū|umm|mr|mrs|ms|miss|dr|prof|rev|fr|sr|st|sir|dame|lord|lady|pastor|father|bishop|brother|sister|sheikh|shaykh)\.?' . $sp . '|(?<!\p{L})\p{Lu}\.' . $sp . ')$/iu', $before ) ) {
 		return true;
 	}
 
-	if ( ! preg_match( '/^\p{Lu}/u', $word ) ) {
+	if ( ! $upper ) {
 		return false;
 	}
 
 	// A capitalised word beside another capitalised name (Joseph Smith,
 	// Edward Ismail), unless that word is a title or one that may open a
 	// sentence.
-	if ( preg_match( '/^' . $sp . '\p{Lu}/u', $after ) ) {
+	if ( preg_match( '/^' . $sp . '[\x{02BF}\x{02BE}]?\p{Lu}/u', $after ) ) {
 		return true;
 	}
 	// Numbers between the two do not break the name (Acts 17 Apologetics,
 	// Surah 2 Commentary).
-	if ( preg_match( '/(?<![\p{L}\'\x{2019}])(\p{Lu}[\p{L}\'\x{2019}]*)(?:' . $sp . '\p{N}+[\p{N}:.,\-]*)*' . $sp . '$/u', $before, $m ) ) {
+	if ( preg_match( '/(?<![\p{L}\'\x{2019}])[\x{02BF}\x{02BE}]?(\p{Lu}[\p{L}\'\x{2019}]*)(?:' . $sp . '\p{N}+[\p{N}:.,\-]*)*' . $sp . '$/u', $before, $m ) ) {
 		$ok = array(
 			'most', 'many', 'some', 'all', 'every', 'each', 'no', 'few', 'several', 'other', 'such', 'any', 'more', 'its', 'my', 'your', 'which', 'whose',
-			'prophet', 'imam', 'sayyidina', 'sayyiduna', 'god', 'allah', 'the', 'a', 'an', 'in', 'of', 'and', 'but', 'for', 'when', 'as', 'to', 'by', 'from',
+			'him', 'surah', 'sura', 'surat', 'prophet', 'imam', 'sayyidina', 'sayyiduna', 'god', 'allah', 'the', 'a', 'an', 'in', 'of', 'and', 'but', 'for', 'when', 'as', 'to', 'by', 'from',
 			'like', 'with', 'that', 'so', 'if', 'after', 'before', 'while', 'then', 'later', 'here', 'there', 'yet', 'only', 'even', 'both',
 			'once', 'since', 'because', 'although', 'though', 'where', 'why', 'how', 'what', 'who', 'this', 'these', 'those', 'it', 'he', 'she',
 			'they', 'we', 'his', 'her', 'their', 'our', 'not', 'or', 'nor', 'also', 'thus', 'hence', 'indeed', 'was', 'is', 'were', 'did', 'does',
 			'at', 'on', 'until', 'unlike', 'about', 'did', 'see', 'said', 'says', 'tells', 'told', 'asked', 'ask',
 		);
 		// A possessive (God's Messenger, the Quran's Iblis) opens no name.
-		if ( ! preg_match( '/[\'\x{2019}]s$/u', $m[1] ) && ! in_array( function_exists( 'mb_strtolower' ) ? mb_strtolower( $m[1] ) : strtolower( $m[1] ), $ok, true ) ) {
+		if ( ! preg_match( '/[\'\x{2019}]s$/u', $m[1] ) && ! in_array( boi_gl_fold( $m[1] ), $ok, true ) ) {
 			return true;
 		}
 	}
@@ -280,17 +383,15 @@ function boi_gl_compiled( $items ) {
 
 	// The version is in the hash so rendered links cached under an older
 	// rule (the _boi_gl_cache meta keys on it) are rebuilt.
-	$hash = md5( 'gl-1.211.0|' . serialize( $items ) );
+	$hash = md5( 'gl-1.213.0|' . serialize( $items ) );
 
 	if ( isset( $cache[ $hash ] ) ) {
 		return $cache[ $hash ];
 	}
 
 	foreach ( $items as $n => $item ) {
-		// The text is already escaped and texturized: match & as &amp;, and an apostrophe in any form.
-		$needle = preg_quote( htmlspecialchars( $item['phrase'], ENT_NOQUOTES, 'UTF-8' ), '/' );
-		$needle = str_replace( '&amp;', '(?:&amp;|&)', $needle );
-		$needle = str_replace( "'", "(?:'|&#8217;|&#039;|\xE2\x80\x99)", $needle );
+		// The text is already escaped and texturized (boi_gl_needle()).
+		$needle = boi_gl_needle( (string) $item['phrase'] );
 
 		$key = '';
 		if ( preg_match_all( '/[\x20-\x25\x28-\x3B\x3D\x3F-\x7E]+/', (string) $item['phrase'], $runs ) ) {
@@ -430,7 +531,8 @@ function boi_gl_apply( $content, $compiled, $budget ) {
 		// The Kelvin sign and the long s fold to k and s, so the plain-text key
 		// cannot be trusted on text that holds them.
 		$prefilter = false === strpos( $tok, "\xE2\x84\xAA" ) && false === strpos( $tok, "\xC5\xBF" );
-		$lower     = strtolower( $tok );
+		// Marked letters fold to plain ones, so "tafsīr" passes the "tafsir" key.
+		$lower     = preg_match( '/[\x80-\xFF]/', $tok ) ? boi_gl_fold( $tok ) : strtolower( $tok );
 		$items     = $all;
 
 		if ( $prefilter ) {

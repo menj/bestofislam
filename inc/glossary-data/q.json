@@ -560,5 +560,35 @@
     }
    ]
   }
+ },
+ {
+  "slug": "qurtubi-al",
+  "title": "Qurtubi, al-",
+  "type": "person",
+  "ar": "القرطبي",
+  "tr": "al-Qurṭubī",
+  "def": "Muhammad ibn Ahmad al-Qurtubi (d. 671 AH/1273 CE), Maliki scholar from Cordoba and author of a commentary on the Quran centred on its law.",
+  "what": [
+   "Born in Cordoba, he left Andalusia and died in Upper Egypt. His <em>al-Jāmiʿ li-aḥkām al-Qurʾān</em> explains every verse, and at each verse that bears on law it sets out the rulings, the evidence and the views of the schools in numbered questions."
+  ],
+  "misread": "",
+  "sources": [],
+  "terms": [
+   "tafsir",
+   "fiqh",
+   "madhahib-al-khamsah-al"
+  ],
+  "articles": [
+   "quran-grammar-errors-claim",
+   "iblis-and-the-command-to-prostrate",
+   "no-compulsion-in-religion"
+  ],
+  "aliases": [
+   "al-Qurtubi",
+   "Qurtubi",
+   "Tafsir al-Qurtubi",
+   "al-Jami' li-Ahkam al-Qur'an",
+   "al-Jami li-Ahkam al-Quran"
+  ]
  }
 ]

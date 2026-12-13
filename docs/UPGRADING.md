@@ -62,6 +62,14 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.214.0
+
+Replace the theme files. The seven new articles are created on the next page load, and the Glossary version is now 33, so the first admin visit updates the Glossary pages with the new spelling of "gospel". Articles already on the site that changed in this release (sixteen with new keyword text or links, and those with "gospel" spelt anew) are listed under Theme Options, Content, as differing from this version; update them there. If a caching plugin is active, clear its page cache once that has run.
+
+## Upgrading to 1.213.0
+
+Replace the theme files. The Glossary version is now 32, so the first admin visit makes the 42 new entry pages and updates the aliases of the others; article links are rebuilt on first view. If a caching plugin is active, clear its page cache once that has run.
+
 ## Upgrading to 1.212.0
 
 Replace the theme files. Nothing needs running. If a caching plugin is active, clear its page cache so pages drop the emoji script and the Sitemap shows its new total.

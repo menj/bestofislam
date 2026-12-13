@@ -2156,5 +2156,127 @@
     }
    ]
   }
+ },
+ {
+  "slug": "shafii-al",
+  "title": "Shafi'i, al-",
+  "type": "person",
+  "ar": "الشافعي",
+  "tr": "al-Shāfiʿī",
+  "def": "Muhammad ibn Idris al-Shafi'i (d. 204 AH/820 CE), founder of the Shafi'i school and of the science of the principles of law.",
+  "what": [
+   "Born in Gaza in 150 AH/767 CE, he studied with Malik in Medina and taught in Baghdad and Egypt, where he died. His <em>al-Risāla</em> is the first systematic work on <em>uṣūl al-fiqh</em>: it sets out how the Quran, the Sunnah, consensus and analogy work together, and argues that an authentic report from the Prophet (peace be upon him) binds the believer even when it comes through a single chain."
+  ],
+  "misread": "",
+  "sources": [],
+  "terms": [
+   "madhahib-al-khamsah-al",
+   "sunnah",
+   "qiyas"
+  ],
+  "articles": [
+   "schacht-isnads-dating-hadith",
+   "jizya",
+   "no-compulsion-in-religion"
+  ],
+  "aliases": [
+   "al-Shafi'i",
+   "Imam al-Shafi'i",
+   "al-Shafii",
+   "Imam Shafi'i"
+  ]
+ },
+ {
+  "slug": "suyuti-al",
+  "title": "Suyuti, al-",
+  "type": "person",
+  "ar": "السيوطي",
+  "tr": "al-Suyūṭī",
+  "def": "Jalal al-Din al-Suyuti (d. 911 AH/1505 CE), Cairo scholar who wrote on almost every Islamic science.",
+  "what": [
+   "Born in Cairo in 849 AH/1445 CE, he wrote several hundred works. <em>al-Itqān fī ʿulūm al-Qurʾān</em> is the standard handbook of the Quranic sciences, from the order of revelation to abrogation and the readings. He completed the <em>Tafsīr al-Jalālayn</em> and gathered reports on each verse in <em>al-Durr al-manthūr</em>."
+  ],
+  "misread": "That every report he gathers is one he accepts.",
+  "sources": [
+   "<em>al-Durr al-manthūr</em> and <em>al-Itqān</em> collect what earlier books contained, sound and weak alike, and al-Suyuti often says which is which. A critic who lifts a report from them without its grading treats a collector’s inventory as a verdict."
+  ],
+  "terms": [
+   "tafsir",
+   "tafsir-al-jalalayn",
+   "naskh"
+  ],
+  "articles": [
+   "end-of-the-world-prediction",
+   "seven-ahruf-cairo-edition-stoning-verse",
+   "i-read-the-entire-quran-reply"
+  ],
+  "aliases": [
+   "al-Suyuti",
+   "Suyuti",
+   "al-Itqan",
+   "al-Durr al-Manthur"
+  ]
+ },
+ {
+  "slug": "shia",
+  "title": "Shi'a",
+  "type": "group",
+  "ar": "الشيعة",
+  "tr": "al-Shīʿa",
+  "def": "Muslims who hold that leadership after the Prophet (peace be upon him) passed by designation to Ali ibn Abi Talib and the imams of his line.",
+  "what": [
+   "The name means “the party” of Ali. Most Shiʿa are Twelvers, who follow twelve imams from Ali to Muhammad al-Mahdi; the Zaydis of Yemen and the Ismailis are the other main branches. They share with Sunni Muslims the Quran, the shahada, the prayer, the fast of Ramadan, zakat and the hajj, and the Amman Message of 2004 to 2005 named the Jaʿfari and Zaydi schools among the recognised schools of Islamic law."
+  ],
+  "misread": "That Shiʿa Muslims have a different Quran.",
+  "sources": [
+   "Shiʿa scholars from al-Shaykh al-Saduq (d. 381 AH/991 CE) onward stated that the Quran is what lies between the two covers of the copy in every Muslim's hands, and the copies printed in Tehran and Najaf carry the same text as those printed in Cairo and Medina."
+  ],
+  "terms": [
+   "ali-ibn-abi-talib",
+   "imam",
+   "ahl-al-sunnah-wal-jamaah"
+  ],
+  "articles": [
+   "temporary-marriage-mutah",
+   "ridda-wars-abu-bakr-fadak",
+   "end-of-time"
+  ],
+  "aliases": [
+   "Shia",
+   "Shiʿa",
+   "Shiite",
+   "Shiites",
+   "Shi'i",
+   "Shi'ites",
+   "Shia Islam"
+  ]
+ },
+ {
+  "slug": "septuagint",
+  "title": "Septuagint",
+  "type": "book",
+  "ar": "الترجمة السبعينية",
+  "tr": "al-Tarjama al-Sabʿīniyya",
+  "def": "The Greek translation of the Hebrew scriptures made in Alexandria from the third century BCE, the Old Testament of the early Church.",
+  "what": [
+   "The Letter of Aristeas tells of seventy-two translators who rendered the Law into Greek for Ptolemy II, which gives the name. The New Testament writers quote it more often than the Hebrew, and it differs from the later Hebrew text in many places, among them <a href=\"https://thebible.exposed/bible/isaiah/7/#v14\">Isaiah 7:14</a>, where it reads <em>parthenos</em>, “virgin”, for the Hebrew <em>ʿalmah</em>, “young woman”."
+  ],
+  "misread": "",
+  "sources": [
+   "Muslims believe in the virgin birth because the Quran states it (3:47, 19:20), and the dispute between Christians and Jews over Isaiah 7:14 does not touch that belief. The Septuagint’s many differences from the Hebrew show how the text of the Old Testament moved before it was fixed."
+  ],
+  "terms": [
+   "bible",
+   "masoretic-text",
+   "maryam"
+  ],
+  "articles": [
+   "septuagint",
+   "old-testament-variant-readings",
+   "prophet-like-moses-from-israel"
+  ],
+  "aliases": [
+   "LXX"
+  ]
  }
 ]

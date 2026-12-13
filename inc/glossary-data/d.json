@@ -11,7 +11,7 @@
   ],
   "misread": "",
   "sources": [
-   "Muslims need not rely on a novel. Their own argument from the Quran and the Gospels is made on its own terms, and does not depend on a theory about Constantine."
+   "Muslims need not rely on a novel. Their own argument from the Quran and the gospels is made on its own terms, and does not depend on a theory about Constantine."
   ],
   "terms": [
    "arius",
@@ -1355,5 +1355,33 @@
     }
    ]
   }
+ },
+ {
+  "slug": "didache",
+  "title": "Didache",
+  "type": "book",
+  "ar": "",
+  "tr": "",
+  "def": "The Teaching of the Twelve Apostles, an early Christian manual from the late first or early second century.",
+  "what": [
+   "It was rediscovered in 1873 in a manuscript at Constantinople and published in 1883. It gives rules for conduct, fasting, prayer and the eucharist, and its eucharist prayers call Jesus God’s servant (<em>pais</em>) and give thanks without mentioning his death."
+  ],
+  "misread": "",
+  "sources": [
+   "One of the oldest Christian texts outside the New Testament speaks of Jesus as the servant of God, the term the Quran uses (19:30)."
+  ],
+  "terms": [
+   "isa",
+   "injil",
+   "biblical-canon"
+  ],
+  "articles": [
+   "why-five-prayers",
+   "paul-and-food-offered-to-idols",
+   "did-jesus-fast"
+  ],
+  "aliases": [
+   "Teaching of the Twelve Apostles"
+  ]
  }
 ]

@@ -907,7 +907,7 @@
   "aliases": [],
   "portrait": {
    "file": "adoptionism.avif",
-   "alt": "The opening of the Gospel of Matthew in Papyrus 1, an early Greek manuscript",
+   "alt": "The opening of the gospel of Matthew in Papyrus 1, an early Greek manuscript",
    "artist": "Penn Museum",
    "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Papyrus_1_-_recto.jpg",
@@ -5317,5 +5317,124 @@
     }
    ]
   }
+ },
+ {
+  "slug": "ahmad-ibn-hanbal",
+  "title": "Ahmad ibn Hanbal",
+  "type": "person",
+  "ar": "أحمد بن حنبل",
+  "tr": "Aḥmad ibn Ḥanbal",
+  "def": "The Baghdad scholar (d. 241 AH/855 CE) who compiled the Musnad, founded the Hanbali school and refused under torture to call the Quran created.",
+  "what": [
+   "Born in Baghdad in 164 AH/780 CE, he travelled widely for hadith and compiled <em>al-Musnad</em>, arranged by the Companion who narrated each report. Under the caliphs al-Maʾmun and al-Muʿtasim the state required scholars to profess that the Quran was created; Ahmad refused, was imprisoned and flogged, and his stand became the model of a scholar who will not bend revelation to power."
+  ],
+  "misread": "",
+  "sources": [],
+  "terms": [
+   "musnad-al",
+   "madhahib-al-khamsah-al",
+   "hadith"
+  ],
+  "articles": [
+   "taqiyya-myths",
+   "schacht-isnads-dating-hadith",
+   "nabi-and-rasul"
+  ],
+  "aliases": [
+   "Ibn Hanbal",
+   "Imam Ahmad",
+   "Ahmad b. Hanbal"
+  ]
+ },
+ {
+  "slug": "apocrypha",
+  "title": "Apocrypha",
+  "type": "book",
+  "ar": "الأسفار المنحولة",
+  "tr": "al-asfār al-manḥūla",
+  "def": "Books whose place in the Bible is disputed among Christians, and early Christian writings left out of the New Testament.",
+  "what": [
+   "The Catholic and Orthodox Old Testaments contain books absent from the Hebrew Bible, among them Tobit, Judith, Wisdom, Sirach and 1 and 2 Maccabees. Protestants call them the Apocrypha; Catholics call them deuterocanonical, and the Council of Trent fixed their place in 1546.",
+   "The New Testament apocrypha include gospels of the childhood of Jesus, such as the Infancy Gospel of Thomas."
+  ],
+  "misread": "That the Quran took its account of Jesus forming birds from clay (3:49) from the Infancy Gospel of Thomas.",
+  "sources": [
+   "A Christian writing that tells of the same miracle shows that Christians remembered it. The Quran gives it as revelation, with its own wording and meaning: Jesus acts “by God’s permission” (3:49), which the infancy story lacks."
+  ],
+  "terms": [
+   "bible",
+   "biblical-canon",
+   "injil"
+  ],
+  "articles": [
+   "talmud-midrash-apocrypha-borrowing",
+   "shared-prophets",
+   "birth-of-jesus-in-surah-maryam"
+  ],
+  "aliases": [
+   "Deuterocanonical",
+   "Infancy Gospel of Thomas",
+   "apocryphal gospels"
+  ]
+ },
+ {
+  "slug": "augustine",
+  "title": "Augustine",
+  "type": "person",
+  "ar": "",
+  "tr": "",
+  "def": "Augustine of Hippo (354–430 CE), North African bishop whose writings shaped Western Christian teaching on original sin and the Trinity.",
+  "what": [
+   "He wrote the <em>Confessions</em>, <em>The City of God</em> and <em>On the Trinity</em>. He read <a href=\"https://thebible.exposed/bible/romans/5/#v12\">Romans 5:12</a> in a Latin version where all sinned “in whom”, meaning in Adam. Paul’s Greek reads “because all sinned”. Augustine built his doctrine of inherited guilt on the Latin."
+  ],
+  "misread": "",
+  "sources": [
+   "Al-Fārūqī held that man begins sound, with no original sin. The doctrine he answered rests in large part on Augustine’s Latin reading of one verse."
+  ],
+  "terms": [
+   "adam",
+   "trinity",
+   "paul"
+  ],
+  "articles": [
+   "original-sin",
+   "quran-iblis-fallen-angels-borrowing",
+   "bible-alteration-claim-before-islam"
+  ],
+  "aliases": [
+   "Augustine of Hippo",
+   "St Augustine",
+   "Saint Augustine"
+  ]
+ },
+ {
+  "slug": "athanasius",
+  "title": "Athanasius",
+  "type": "person",
+  "ar": "",
+  "tr": "",
+  "def": "Bishop of Alexandria (d. 373 CE), leading opponent of Arius and the first to list the twenty-seven books of the New Testament.",
+  "what": [
+   "He attended the Council of Nicaea as a deacon and spent his years as bishop defending its creed; he was exiled five times. His Festal Letter of 367 CE names the twenty-seven books now in the New Testament."
+  ],
+  "misread": "",
+  "sources": [
+   "The first exact list of the New Testament came three centuries after Jesus, from a bishop in the middle of a fight over who Jesus was."
+  ],
+  "terms": [
+   "arius",
+   "council-of-nicaea",
+   "biblical-canon"
+  ],
+  "articles": [
+   "second-peter",
+   "who-changed-the-bible",
+   "verses-read-differently"
+  ],
+  "aliases": [
+   "Athanasius of Alexandria",
+   "St Athanasius",
+   "Festal Letter"
+  ]
  }
 ]

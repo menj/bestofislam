@@ -963,5 +963,65 @@
     }
    ]
   }
+ },
+ {
+  "slug": "council-of-nicaea",
+  "title": "Council of Nicaea",
+  "type": "event",
+  "ar": "",
+  "tr": "",
+  "def": "The council of bishops called by the emperor Constantine in 325 CE, which condemned Arius and declared the Son “of one substance” with the Father.",
+  "what": [
+   "The bishops met at Nicaea, now İznik in Turkey. The creed they issued used the word <em>homoousios</em>, “of the same substance”, a term found nowhere in the Bible. The Council of Constantinople in 381 CE enlarged the creed with its article on the Holy Spirit."
+  ],
+  "misread": "That the council chose the books of the Bible.",
+  "sources": [
+   "The council settled who Jesus is, by the vote of bishops under an emperor, three centuries after Jesus. Its creed is the work of that meeting, and the Quran’s account of Jesus as servant and messenger of God (4:171) owes nothing to it."
+  ],
+  "terms": [
+   "arius",
+   "trinity",
+   "eusebius"
+  ],
+  "articles": [
+   "islam-arian-heresy-claim",
+   "is-the-cross-a-pagan-symbol",
+   "early-christians-charged-others-with-corrupting-scripture"
+  ],
+  "aliases": [
+   "Nicaea",
+   "Nicene Creed",
+   "First Council of Nicaea",
+   "Council of Nicea",
+   "Nicea"
+  ]
+ },
+ {
+  "slug": "codex-sinaiticus",
+  "title": "Codex Sinaiticus",
+  "type": "book",
+  "ar": "",
+  "tr": "",
+  "def": "A Greek Bible of the fourth century CE, the oldest complete manuscript of the New Testament.",
+  "what": [
+   "Constantin von Tischendorf found it at St Catherine’s Monastery in Sinai in 1844 and 1859; most of it is now in the British Library. It ends Mark at 16:8, lacks the story of the woman taken in adultery in John 8, and includes the Epistle of Barnabas and the Shepherd of Hermas."
+  ],
+  "misread": "",
+  "sources": [
+   "The oldest complete New Testament lacks passages that later Bibles printed as scripture and holds books later Bibles dropped. The gospel text grew and the list of books changed after it was copied."
+  ],
+  "terms": [
+   "bible",
+   "biblical-canon",
+   "injil"
+  ],
+  "articles": [
+   "oldest-bible-codices",
+   "manuscript-transmission",
+   "comma-johanneum"
+  ],
+  "aliases": [
+   "Sinaiticus"
+  ]
  }
 ]

@@ -73,7 +73,7 @@ function test_map() {
 	return $map;
 }
 
-/** The loop of boi_gl_filter() in 1.89.0, unchanged. */
+/** The loop of boi_gl_filter() in 1.89.0, with the 1.213.0 pattern from boi_gl_needle(). */
 function boi_gl_apply_old( $content, $items, $budget ) {
 	$skip   = array( 'a', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'code', 'pre', 'script', 'style', 'button', 'figcaption', 'blockquote', 'cite' );
 	$depth  = array_fill_keys( $skip, 0 );
@@ -107,9 +107,7 @@ function boi_gl_apply_old( $content, $items, $budget ) {
 			if ( isset( $used[ $item['id'] ] ) || isset( $found_ids[ $item['id'] ] ) || ( $budget < 1 && empty( $item['always'] ) ) ) {
 				continue;
 			}
-			$needle = preg_quote( htmlspecialchars( $item['phrase'], ENT_NOQUOTES, 'UTF-8' ), '/' );
-			$needle = str_replace( '&amp;', '(?:&amp;|&)', $needle );
-			$needle = str_replace( "'", "(?:'|&#8217;|&#039;|\xE2\x80\x99)", $needle );
+			$needle = boi_gl_needle( $item['phrase'] );
 			$mm = boi_gl_first_match( boi_gl_rx( $needle ), $tok, ! empty( $item['name'] ) );
 			if ( $mm ) {
 				list( $start, $end ) = $mm;
@@ -215,6 +213,17 @@ $cases = array(
 	'Then the caliph al-Ma&#8217;mun ruled.'                 => 'Then the [caliph→caliph] al-Ma&#8217;mun ruled.',
 	'He is God&#8217;s Messenger.'                           => 'He is God&#8217;s [Messenger→apostle].',
 	'Most Sunni scholars agree.'                             => 'Most [Sunni→ahl-al-sunnah-wal-jamaah] scholars agree.',
+	'The tafsīr says so.'                                    => 'The [tafsīr→tafsir] says so.',
+	'He asked ʿĀʾisha about it.'                             => 'He asked [ʿĀʾisha→aisha-bint-abi-bakr]{} about it.',
+	'The Qurʾān says so.'                                    => 'The [Qurʾān→quran] says so.',
+	'Read Sūrat al-Furqān today.'                            => 'Read Sūrat al-[Furqān→furqan] today.',
+	'Until you and ʿAbd al-Raḥmān marry.'                    => 'Until you and ʿAbd al-Raḥmān marry.',
+	'Fakhr al-Dīn al-Rāzī wrote it.'                         => '[Fakhr al-Dīn al-Rāzī→razi-fakhr-al-din-al] wrote it.',
+	'His son ʿAbd al-Raḥmān spoke.'                          => 'His son ʿAbd al-Raḥmān spoke.',
+	'He wrote to al-Ḥasan about it.'                         => 'He wrote to al-Ḥasan about it.',
+	'Al-Ḥākim records it.'                                   => 'Al-Ḥākim records it.',
+	'From Hisham ibn Sa&#8217;d, from Zayd.'                 => 'From Hisham ibn Sa&#8217;d, from Zayd.',
+	'His secretary Ibn Sa&#8217;d wrote it.'                 => 'His secretary [Ibn Sa&#8217;d→ibn-sad] wrote it.',
 );
 $compiled = boi_gl_compiled( $map );
 foreach ( $cases as $in => $want ) {

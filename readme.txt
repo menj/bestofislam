@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.212.0
+Stable tag: 1.214.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -14,7 +14,7 @@ The child theme of Twenty Twenty-Five that runs bestofislam.org: numbered object
 
 Best of Islam is a block child theme for one site, bestofislam.org. Each article is a numbered list. An entry states an objection to Islam in the objector's own terms, then answers it.
 
-Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 241 articles, each with a featured image and at least 2 more in its text. A Glossary of 785 Arabic and Islamic terms sits at /glossary/.
+Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 262 articles, each with a featured image and at least 2 more in its text. A Glossary of 827 Arabic and Islamic terms sits at /glossary/.
 
 Twenty Twenty-Five 1.5 or later must stay installed. Best of Islam takes its templates and base styles from it.
 
@@ -25,7 +25,7 @@ Twenty Twenty-Five 1.5 or later must stay installed. Best of Islam takes its tem
 * A section taxonomy (listicle-topic) at /topic/<section>/, with categories and tags on every seeded article.
 * A reading order in 7 parts, with a "Read next" card at the foot of every article.
 * 45 questions with short answers, linked to their articles, on the front page and in a panel on each article.
-* A Glossary of 785 entries with Arabic script, a search box and an A to Z index, linked from the first mention of a term in an article.
+* A Glossary of 827 entries with Arabic script, a search box and an A to Z index, linked from the first mention of a term in an article.
 * Contextual links from phrases in articles to other articles here and to inner pages of other sites, set under Appearance, Contextual Links.
 * Optional visitor voting, rate limited and stored in its own table. It is off by default.
 * A contact form with a nonce, a honeypot and a rate limit, sent with wp_mail().
@@ -165,6 +165,16 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.214.0 =
+* Seven new articles answer questions readers search for: Song of Solomon 5:16 and Muhammad, Cain and Abel in the Quran, whether salvation in Islam is by works, whether the Mahdi is the Antichrist, the sects of Islam and the hadith of the 73 sects, who sold Joseph in Genesis, and Chrislam. Each has its abstract, three images and its place in the reading order.
+* Nine articles carry their search phrase through the text, among them contradictions in the Quran, sharia law, taqiyya, predestination, the Satanic Verses and whether the Quran has been changed; seven more link to the new articles.
+* "Gospel" keeps its capital only for the Gospel given to Jesus, the Injil. The four gospels and the other books of the New Testament take a small g across the articles, the Glossary and the image captions.
+
+= 1.213.0 =
+* Glossary links now find a term however it is spelled in an article, with or without its accents and the marks for ʿayn and hamza: tafsīr, Qurʾān, ʿĀʾisha and Abū Ḥanīfa link as tafsir, Quran, Aisha and Abu Hanifa do.
+* Forty-two new Glossary entries: the Trinity, the Torah (Tawrat), the Psalms (Zabur), the Shiʿa, muhaymin, tawatur, bila kayf and iltifat; eighteen classical scholars, among them al-Tabari, Ibn Kathir, Ibn Hajar, al-Tirmidhi, Malik, al-Shafiʿi and Ibn Taymiyya; and seventeen on the Christian record, among them the Septuagint, the Masoretic Text, the Council of Nicaea, Irenaeus, Origen, Tertullian, Augustine and Codex Sinaiticus.
+* "Al-Hasan" and "al-Hakim" no longer link to Hasan ibn Ali and the divine name al-Hakim, since the articles use them for other men, and "Hisham ibn Saʿd" no longer links to the historian Ibn Saʿd.
 
 = 1.212.0 =
 * The Sitemap page counts each article once in its summary, even when the article is filed under two sections.
@@ -740,6 +750,12 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.214.0 =
+Replace the theme files. The seven new articles are created on the next page load, and the Glossary pages are updated on the first admin visit.
+
+= 1.213.0 =
+Replace the theme files. The Glossary pages are made again on the first admin visit, and article links are rebuilt on first view.
 
 = 1.212.0 =
 Replace the theme files. JPEG pictures in the media library are converted to AVIF in the background, and the JPEG files deleted. Clear any page cache once the conversion ends.

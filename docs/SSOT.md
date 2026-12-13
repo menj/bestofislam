@@ -16,13 +16,13 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.212.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.214.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
 | Settings | One option, `boi_settings` (`BOI_OPTION_KEY`); nine tabs under Appearance, Theme Options (`themes.php?page=boi-settings`): Display, Schema, Voting, Content, Search engines, Access, Security, Images, Errors. Contextual Links has its own screen (`boi_cl`) with Domains, Phrases and Rules |
-| Seeded content | 8 sections, 23 categories, 164 tags, 249 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 785 Glossary entries (`inc/glossary-data/`) |
-| Data versions | `BOI_GLOSSARY_VERSION` 27, `BOI_TERMS_VERSION` 3 |
+| Seeded content | 8 sections, 23 categories, 164 tags, 262 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 827 Glossary entries (`inc/glossary-data/`) |
+| Data versions | `BOI_GLOSSARY_VERSION` 33, `BOI_TERMS_VERSION` 3 |
 | Votes table | `{prefix}_boi_votes` |
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
 | Drop-in marker | `Best of Islam error drop-in` (`BOI_ERR_MARKER`); static copies in `wp-content/bestofislam-errors/` |
@@ -1014,6 +1014,27 @@ which Rank Math does not move into its own block as it moves
 drops the block theme's one whenever Rank Math prints its own.
 `tests/seo-description-test.php` covers the rule.
 
+### D83. Gospel and gospel; keywords run at 1 to 3 per cent
+
+The owner's rules of 2026-12-13. "Gospel" with a capital G names the Gospel
+given to Jesus, the Injil of the Quran ("the people of the Gospel", "the Torah
+and the Gospel"). The books Christians hold as canonical take a small g: the
+gospels, the four gospels, the gospel of John, Mark's gospel, the synoptic
+gospels, a Greek gospel book. Quotations and the titles of published works
+keep their own spelling, and so do the titles of works outside the canon (the
+Gospel of Thomas, the Gospel of Barnabas, the Arabic Gospel of the Infancy).
+The Glossary linker already leaves "gospel" and "gospels" unlinked
+(`boi_gl_stoplist()`), so the Injil entry is reached by "Injil".
+
+Each keyword an article targets runs at 1 to 3 per cent of its words (the
+count of the phrase divided by the word count), with the exact figure set by
+the length of the article and what reads naturally. The keyword also stands in
+the title, the excerpt, the SEO title where it fits, and at least one entry
+title. In 1.214.0 seven listicles answer questions found in a competitor's
+ranking keywords, nine existing articles carry their own phrase at that rate,
+and seven more link to the new pieces. `.claude/VOICE.md` section 4 holds both
+rules.
+
 ### D82. A Glossary term inside a proper name is never linked
 
 The owner's rule of 2026-12-13, after "Apologetics" was linked inside "Acts
@@ -1029,6 +1050,19 @@ prophet or a person is tested only for the hyphen, so "the caliph
 al-Ma'mun" still links caliph. The link goes to the next plain mention.
 `tests/glossary-links-test.php` holds fixed cases for each branch, and any
 new false link found on the site is added there before it is fixed.
+
+From 1.213.0 a term is found however an article spells it. `boi_gl_needle()`
+lets each letter of a Glossary phrase match its marked forms (a as ā, h as
+ḥ, s as ṣ and so on) and allows the ʿayn and hamza marks (ʿ ʾ) after any
+letter and before the first, so "Qurʾān", "ʿĀʾisha" and "Abū Ḥanīfa" link
+as "Quran", "Aisha" and "Abu Hanifa" do; `boi_gl_fold()` gives the quick key
+test the same reading. An Arabic article joined by a hyphen is read past
+when the guard looks at the word before, so "ʿAbd al-Raḥmān" is a name and
+"Surah al-Ikhlas" (surah, sura and surat open no name) still links. A
+lowercase nasab or kunya after a capitalised name ("Hisham ibn Saʿd") is part
+of that name. The aliases "Al-Hasan" (Hasan ibn Ali) and all aliases of the
+divine name al-Hakim were dropped, since the articles use those words for
+other men.
 
 ### D64. Articles speak in the editorial voice, and every citation is checked
 
