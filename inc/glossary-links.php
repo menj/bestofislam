@@ -73,7 +73,11 @@ function boi_gl_rx( $needle ) {
  *
  * @param string $rx    Pattern from boi_gl_rx().
  * @param string $tok   Text token.
- * @param bool   $guard Apply boi_gl_part_of_name() (prophet and person entries).
+ * @param bool   $guard The entry is a prophet or a person. Since 1.211.0
+ *                      boi_gl_part_of_name() tests every entry, so a term
+ *                      inside a proper name (Acts 17 Apologetics, Christianity
+ *                      Today) is never linked on its own; this only widens
+ *                      the test for a lowercase match.
  * @return int[]|null array( start, end ) in bytes, or null.
  */
 function boi_gl_first_match( $rx, $tok, $guard ) {
@@ -83,7 +87,7 @@ function boi_gl_first_match( $rx, $tok, $guard ) {
 	foreach ( $mm[1] as $hit ) {
 		$start = $hit[1];
 		$end   = $start + strlen( $hit[0] );
-		if ( ! $guard || ! boi_gl_part_of_name( $tok, $start, $end ) ) {
+		if ( ! boi_gl_part_of_name( $tok, $start, $end, $guard ) ) {
 			return array( $start, $end );
 		}
 	}
@@ -120,9 +124,12 @@ function boi_gl_no_epithet() {
  * @param string $tok   Text token.
  * @param int    $start Byte offset of the match.
  * @param int    $end   Byte offset after the match.
+ * @param bool   $name  The entry is a prophet or a person. For any other
+ *                      entry a lowercase match is only tested for a hyphen,
+ *                      so "the caliph al-Ma'mun" still links caliph.
  * @return bool
  */
-function boi_gl_part_of_name( $tok, $start, $end ) {
+function boi_gl_part_of_name( $tok, $start, $end, $name = true ) {
 	$word = substr( $tok, $start, $end - $start );
 
 	if ( preg_match( '/[\s\x{00A0}]|&nbsp;/u', $word ) ) {
@@ -133,12 +140,22 @@ function boi_gl_part_of_name( $tok, $start, $end ) {
 	$before = html_entity_decode( substr( $tok, 0, $start ), ENT_QUOTES | ENT_HTML5, 'UTF-8' );
 	$after  = html_entity_decode( substr( $tok, $end ), ENT_QUOTES | ENT_HTML5, 'UTF-8' );
 	$sp     = '[\s\x{00A0}]+';
+	$upper  = (bool) preg_match( '/^\p{Lu}/u', $word );
 
-	// Whatever its case, the word is part of a longer name when it comes
-	// before an Arabic article or a nasab (Isma'il al Faruqi, Ismail
-	// al-Faruqi, Ismail ibn Kathir, Ismail b. Ali), is joined by a hyphen
-	// (Joseph-Marie, al-Ismail), or follows a kunya or a courtesy title or
-	// an initial (Abu Ismail, Mr Ismail, Dr. Ibrahim, J. Joseph).
+	// A compound joined by a hyphen (mid-afternoon, father-in-law,
+	// Joseph-Marie, al-Ismail) is never linked by one of its parts.
+	if ( preg_match( '/^-\p{L}/u', $after ) || ( preg_match( '/\p{L}-$/u', $before ) && ! preg_match( '/(?<![\p{L}])(?:al|el|ad|ar|as|at|az|an|ash|ath|adh)-$/iu', $before ) ) ) {
+		return true;
+	}
+	if ( ! $name && ! $upper ) {
+		return false;
+	}
+
+	// A name in any case, and any other capitalised word, is part of a
+	// longer name when it comes before an Arabic article or a nasab
+	// (Isma'il al Faruqi, Ismail ibn Kathir, Ismail b. Ali, Kitab al-Hayawan)
+	// or follows a kunya or a courtesy title or an initial (Abu Ismail,
+	// Mr Ismail, Dr. Ibrahim, J. Joseph, Shaykh al-Azhar).
 	if ( preg_match( '/^(?:' . $sp . '(?:(?:al|el|ad|ar|as|at|az|an|ash|ath|adh|al)(?:' . $sp . '|-)\p{L}|(?:ibn|bin|bint|bt\.?|b\.)(?!\p{L}))|-\p{L})/iu', $after ) ) {
 		return true;
 	}
@@ -159,15 +176,19 @@ function boi_gl_part_of_name( $tok, $start, $end ) {
 	if ( preg_match( '/^' . $sp . '\p{Lu}/u', $after ) ) {
 		return true;
 	}
-	if ( preg_match( '/(?<![\p{L}\'\x{2019}])(\p{Lu}[\p{L}\'\x{2019}]*)' . $sp . '$/u', $before, $m ) ) {
+	// Numbers between the two do not break the name (Acts 17 Apologetics,
+	// Surah 2 Commentary).
+	if ( preg_match( '/(?<![\p{L}\'\x{2019}])(\p{Lu}[\p{L}\'\x{2019}]*)(?:' . $sp . '\p{N}+[\p{N}:.,\-]*)*' . $sp . '$/u', $before, $m ) ) {
 		$ok = array(
+			'most', 'many', 'some', 'all', 'every', 'each', 'no', 'few', 'several', 'other', 'such', 'any', 'more', 'its', 'my', 'your', 'which', 'whose',
 			'prophet', 'imam', 'sayyidina', 'sayyiduna', 'god', 'allah', 'the', 'a', 'an', 'in', 'of', 'and', 'but', 'for', 'when', 'as', 'to', 'by', 'from',
 			'like', 'with', 'that', 'so', 'if', 'after', 'before', 'while', 'then', 'later', 'here', 'there', 'yet', 'only', 'even', 'both',
 			'once', 'since', 'because', 'although', 'though', 'where', 'why', 'how', 'what', 'who', 'this', 'these', 'those', 'it', 'he', 'she',
 			'they', 'we', 'his', 'her', 'their', 'our', 'not', 'or', 'nor', 'also', 'thus', 'hence', 'indeed', 'was', 'is', 'were', 'did', 'does',
 			'at', 'on', 'until', 'unlike', 'about', 'did', 'see', 'said', 'says', 'tells', 'told', 'asked', 'ask',
 		);
-		if ( ! in_array( function_exists( 'mb_strtolower' ) ? mb_strtolower( $m[1] ) : strtolower( $m[1] ), $ok, true ) ) {
+		// A possessive (God's Messenger, the Quran's Iblis) opens no name.
+		if ( ! preg_match( '/[\'\x{2019}]s$/u', $m[1] ) && ! in_array( function_exists( 'mb_strtolower' ) ? mb_strtolower( $m[1] ) : strtolower( $m[1] ), $ok, true ) ) {
 			return true;
 		}
 	}
@@ -257,7 +278,9 @@ add_action( 'boi_glossary_continue', 'boi_gl_flush' );
 function boi_gl_compiled( $items ) {
 	static $cache = array();
 
-	$hash = md5( serialize( $items ) );
+	// The version is in the hash so rendered links cached under an older
+	// rule (the _boi_gl_cache meta keys on it) are rebuilt.
+	$hash = md5( 'gl-1.211.0|' . serialize( $items ) );
 
 	if ( isset( $cache[ $hash ] ) ) {
 		return $cache[ $hash ];

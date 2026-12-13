@@ -204,6 +204,17 @@ $cases = array(
 	'It is in Sahih Muslim.'                                 => 'It is in [Sahih Muslim→sahih].',
 	'Imam Muslim reports it.'                                => '[Imam Muslim→muslim-ibn-al-hajjaj] reports it.',
 	'Al-Bukhari and Muslim report it.'                       => '[Al-Bukhari→bukhari-al] and Muslim report it.',
+	// 1.211.0: every entry, not only names, is skipped inside a proper name.
+	'He founded Acts 17 Apologetics in 2007.'                => 'He founded Acts 17 Apologetics in 2007.',
+	'Christian apologetics is old.'                          => 'Christian [apologetics→apologetics] is old.',
+	'An editorial in Christianity Today said so.'            => 'An editorial in Christianity Today said so.',
+	'Fazlur Rahman wrote it.'                                => 'Fazlur Rahman wrote it.',
+	'It is in the Han Kitab.'                                => 'It is in the Han Kitab.',
+	'It went to Saudi Arabia.'                               => 'It went to Saudi Arabia.',
+	'They pray at mid-afternoon.'                            => 'They pray at mid-afternoon.',
+	'Then the caliph al-Ma&#8217;mun ruled.'                 => 'Then the [caliph→caliph] al-Ma&#8217;mun ruled.',
+	'He is God&#8217;s Messenger.'                           => 'He is God&#8217;s [Messenger→apostle].',
+	'Most Sunni scholars agree.'                             => 'Most [Sunni→ahl-al-sunnah-wal-jamaah] scholars agree.',
 );
 $compiled = boi_gl_compiled( $map );
 foreach ( $cases as $in => $want ) {

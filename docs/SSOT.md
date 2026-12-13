@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.210.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.211.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -1007,6 +1007,22 @@ which Rank Math does not move into its own block as it moves
 `_wp_render_title_tag()`, so every page carried two title tags; the theme
 drops the block theme's one whenever Rank Math prints its own.
 `tests/seo-description-test.php` covers the rule.
+
+### D82. A Glossary term inside a proper name is never linked
+
+The owner's rule of 2026-12-13, after "Apologetics" was linked inside "Acts
+17 Apologetics": a Glossary link never lands on part of a proper name. The
+part-of-a-name test (`boi_gl_part_of_name()`) runs for every entry. A
+capitalised match beside another capitalised word, with any numbers between
+them, is part of a name, unless that word may open a sentence (The, Most,
+Prophet and the like) or is a possessive (God's Messenger). A capitalised
+match before an Arabic article or a nasab, or after a kunya, a title or an
+initial, is part of a name. A part of a hyphenated compound (mid-afternoon,
+father-in-law) is never linked. A lowercase match of an entry that is not a
+prophet or a person is tested only for the hyphen, so "the caliph
+al-Ma'mun" still links caliph. The link goes to the next plain mention.
+`tests/glossary-links-test.php` holds fixed cases for each branch, and any
+new false link found on the site is added there before it is fixed.
 
 ### D64. Articles speak in the editorial voice, and every citation is checked
 

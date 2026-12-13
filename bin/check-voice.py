@@ -33,7 +33,11 @@ PHRASES = [r"in today's", r"(?:it is|it's) (?:important|worth) not(?:e|ing)", r'
            r'\bwhat makes this particularly\b', r'\bthe implications here\b', r'\bin other words\b', r'\bit goes without saying\b',
            r'\bnobody\b', r"\bmost people don't realize\b", r'\bin this article,? (?:i|we) will\b', r'\bpractical solutions\b',
            r'\bhope this helps\b', r'\bthe power of\b', r'\bnew era\b', r'\bdigital (?:age|landscape)\b', r'\bdeep dive\b',
-           r'\bimagine a world\b', r'^picture this\b', r'\bserves as\b', r'\bstands as\b', r'\bmarks a\b', r'\bboasts a\b']
+           r'\bimagine a world\b', r'^picture this\b', r'\bserves as\b', r'\bstands as\b', r'\bmarks a\b', r'\bboasts a\b',
+           r'\bchallenges and future prospects\b', r'\b(?:great|wonderful|what an interesting) question\b', r'\bthanks for sharing\b',
+           r'\bi appreciate you sharing\b', r'\bi love how you\b', r'\b(?:genuinely captivating|absolutely fascinating|truly remarkable)\b',
+           r'\bhope this clarifies\b', r'\bcommon sense solutions\b', r'\binnovative solutions\b', r'\b10x your\b',
+           r'\byou(?:\'re| are) not ready for this\b', r'\bare you paying attention\b', r'\bdespite its [^.]{1,60} faces challenges\b']
 TRANSITIONS = [r'\bfurthermore\b', r'\badditionally\b', r'\bmoreover\b', r'\bthat (?:being )?said\b', r'\bwith that in mind\b',
                r'\bit is also worth mentioning\b', r'\bon top of that\b', r'(?:^|[.!?]\s+)(?:in summary|in conclusion|overall|all in all)\b']
 BAIT = [r'\blet that sink in\b', r'\bread that again\b', r'\bthis changes everything\b', r'\bfull stop\b']
@@ -41,7 +45,10 @@ CONTRACTION = r"\b(?:\w+n['’]t|(?:it|that|there|here|what|who|he|she|let)['’
 NEGPAR = [r"\b(?:is|was|are|were) not (?:just |only |merely |simply )?[^.;:]{1,60}?[,;] (?:but|it is|it was|they are) ",
           r"\bnot only\b[^.]{1,80}\bbut also\b", r"\bit is not about\b", r"\bless [a-z]+, more [a-z]+\b",
           r"(?:^|[.!?]\s)(?:This|It|That) (?:is|was) not [^.]{1,60}\. (?:This|It|That) (?:is|was) ",
-          r"\bwhile [^.]{3,60} might seem\b", r"\bnot [a-z]+ but [a-z]+\b"]
+          r"\bwhile [^.]{3,60} might seem\b", r"\bnot [a-z]+ but [a-z]+\b",
+          r"\bthe question (?:is not|isn't) [^.]{1,60}[.;,] the question is\b", r"(?:^|[.!?]\s)Stop thinking [^.]{1,40}\. Start thinking\b",
+          r"(?:^|[.!?]\s)Forget [^.]{1,40}\. (?:This|It) is\b", r"\bno [a-z]+, no [a-z]+, just [a-z]+\b",
+          r"\byou do(?:n't| not) need [^.]{1,40}\. you need\b"]
 EMOJI = r'[\U0001F300-\U0001FAFF☀-➿]'
 PLACEHOLDER = r'\[(?:your|insert|describe|todo)[^\]]*\]|\b(?!BOI_|WP_|WPLANG)[A-Z]{3,}_HERE\b|\b\d{4}-XX-XX\b'
 EMDASH = '—'
@@ -112,6 +119,21 @@ def sources():
             yield 'caption:' + slug, img.get('caption', '') + ' ' + img.get('alt', '')
     for f in sorted(glob.glob(os.path.join(ROOT, 'templates', '*.html')) + glob.glob(os.path.join(ROOT, 'parts', '*.html'))):
         yield 'template:' + os.path.basename(f), re.sub(r'<!--.*?-->', ' ', open(f, encoding='utf-8').read(), flags=re.S)
+    for k, c in seed.get('categories', {}).items():
+        yield 'category:' + k, c.get('description', '')
+    for x in seed['listicles']:
+        yield 'seo-title:' + x['slug'], x.get('seo_title', '')
+    # The theme's own interface strings: every translatable string in PHP.
+    # _n() and _nx() also carry a plural, the second argument.
+    gettext = re.compile(r"\b(?:__|_e|esc_html__|esc_html_e|esc_attr__|esc_attr_e|_x|_ex|_n|_nx)\(\s*'((?:[^'\\]|\\.)*)'"
+                         r"(?:\s*,\s*'((?:[^'\\]|\\.)*)')?")
+    for f in sorted(glob.glob(os.path.join(ROOT, 'inc', '**', '*.php'), recursive=True) + glob.glob(os.path.join(ROOT, 'patterns', '*.php'))
+                    + [os.path.join(ROOT, 'functions.php')]):
+        for m in gettext.finditer(open(f, encoding='utf-8').read()):
+            # The second string is the plural of _n(), or else a context note
+            # or the text domain; reading those too is harmless.
+            text = m.group(1) + (' ' + m.group(2) if m.group(2) else '')
+            yield 'php:' + os.path.relpath(f, ROOT), re.sub(r'%(?:\d+\$)?[sd]', 'X', text.replace("\\'", "'"))
     for f in ['README.md', 'CHANGELOG.md', 'readme.txt', 'docs/UPGRADING.md', 'docs/SSOT.md', 'docs/CITATIONS.md',
               'docs/SEO.md', 'docs/CREDITS.md']:
         p = os.path.join(ROOT, f)
