@@ -48,6 +48,7 @@ add_action( 'init', 'boi_register_memes_block' );
  */
 function boi_render_memes() {
 	$items = '';
+	$shown = 0;
 
 	foreach ( boi_memes() as $meme ) {
 		$slug = sanitize_title( $meme['slug'] ?? '' );
@@ -61,15 +62,19 @@ function boi_render_memes() {
 		$size = size_format( (int) filesize( BOI_DIR . $jpeg ), 0 );
 
 		$items .= sprintf(
-			'<li class="boi-memes__item"><figure class="boi-memes__figure"><a class="boi-memes__open" href="%1$s"><img src="%2$s" width="800" height="800" alt="%3$s" loading="lazy" decoding="async"></a><figcaption class="boi-memes__caption"><strong class="boi-memes__title">%4$s</strong> %5$s</figcaption></figure><a class="boi-memes__download" href="%1$s" download="%6$s">%7$s</a></li>',
+			'<li class="boi-memes__card"><a class="boi-memes__media" href="%1$s"><img src="%2$s" width="800" height="800" alt="%3$s" loading="%11$s" decoding="async"></a><div class="boi-memes__body"><p class="boi-memes__kicker">%4$s</p><h2 class="boi-memes__title">%5$s</h2><p class="boi-memes__caption">%6$s</p><a class="boi-memes__download" href="%1$s" download="%7$s">%8$s<span>%9$s</span><span class="boi-memes__size">%10$s</span></a></div></li>',
 			esc_url( BOI_URI . $jpeg ),
 			esc_url( BOI_URI . $avif ),
 			esc_attr( $meme['alt'] ?? '' ),
+			esc_html( $meme['topic'] ?? '' ),
 			esc_html( $meme['title'] ?? '' ),
 			wp_kses( $meme['caption'] ?? '', array( 'a' => array( 'href' => true ) ) ),
 			esc_attr( 'best-of-islam-' . $slug . '.jpg' ),
-			/* translators: %s: file size, such as 510 KB. */
-			esc_html( sprintf( __( 'Download (JPEG, %s)', 'bestofislam' ), $size ) )
+			function_exists( 'boi_ui_icon' ) ? boi_ui_icon( 'download' ) : '',
+			esc_html__( 'Download JPEG', 'bestofislam' ),
+			esc_html( $size ),
+			// The first row is above the fold on a wide screen; the rest load as they near it.
+			$shown++ < 3 ? 'eager' : 'lazy'
 		);
 	}
 
@@ -77,5 +82,5 @@ function boi_render_memes() {
 		return '';
 	}
 
-	return '<ul class="boi-memes alignwide">' . $items . '</ul>';
+	return '<ul class="boi-memes">' . $items . '</ul>';
 }

@@ -1025,7 +1025,7 @@ download, since the apps where memes are shared take JPEG everywhere and AVIF
 only in some. The AVIF-only rule of 1.212.0 governs the media library, so
 these theme files sit outside it. The download link carries the `download`
 attribute with the name `best-of-islam-{slug}.jpg`, so a phone or browser
-saves the file under the site's name. The first five answer the claim that the
+saves the file under the site's name. Each meme is a card in the front page's style, on a grid that steps out of the reading column to the wide size, and the page carries no contents box, since its card titles are no outline, and no drop cap: the owner asked for neither (2026-12-13). The first five answer the claim that the
 verb yarkabun ("they ride") is sexual slang; their banners carry the owner's
 line "Without lies Christianity dies" in place of the address of the site they
 first ran on. Captions follow `.claude/VOICE.md`: Bible verses quoted in the

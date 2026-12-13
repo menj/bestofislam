@@ -78,6 +78,7 @@ $boi_need = array_merge(
 		BOI_DIR . '/inc/contextual-links.php',
 		BOI_DIR . '/inc/data/image-credits.json',
 		BOI_DIR . '/inc/data/network-links.json',
+		BOI_DIR . '/inc/data/memes.json',
 		BOI_DIR . '/inc/data/questions.json',
 		BOI_DIR . '/inc/data/abstracts.json',
 		BOI_DIR . '/inc/data/schema-entities.json',

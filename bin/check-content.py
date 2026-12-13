@@ -250,7 +250,9 @@ except (OSError, json.JSONDecodeError) as e:
 meme_dir = os.path.join(ROOT, 'assets', 'images', 'memes')
 meme_files = set(os.listdir(meme_dir)) if os.path.isdir(meme_dir) else set()
 for m in memes:
-    for k in ('slug', 'title', 'alt', 'caption'):
+    if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', m.get('slug') or ''):
+        errors.append('memes: slug "%s" must be lower case letters, digits and hyphens, as sanitize_title() leaves it' % m.get('slug'))
+    for k in ('slug', 'topic', 'title', 'alt', 'caption'):
         if not (m.get(k) or '').strip():
             errors.append('memes: "%s" has no %s' % (m.get('slug'), k))
     for ext in ('.avif', '.jpg'):
