@@ -110,7 +110,10 @@ function boi_seed_data( $part ) {
  * @return bool
  */
 function boi_seed_ready() {
-	return boi_seed_data( 'topics' ) && boi_seed_data( 'listicles' ) && boi_seed_data( 'pages' );
+	// The newest standing page (Memes, 1.215.0) must be in the seed too: a
+	// file-by-file upload can run new code against the old seed.json, and the
+	// migration would record the version without making the page.
+	return boi_seed_data( 'topics' ) && boi_seed_data( 'listicles' ) && isset( boi_seed_data( 'pages' )['memes'] );
 }
 
 /**
@@ -1131,7 +1134,7 @@ function boi_migrate_pages( $pages ) {
 
 	$seed = boi_seed_pages();
 
-	foreach ( array( 'about', 'faq', 'contact', 'sources', 'sitemap', 'privacy' ) as $key ) {
+	foreach ( array( 'about', 'faq', 'contact', 'sources', 'sitemap', 'privacy', 'memes' ) as $key ) {
 		if ( empty( $pages[ $key ] ) ) {
 			continue;
 		}

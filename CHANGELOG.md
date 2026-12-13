@@ -4,6 +4,12 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.215.0] - 2026-12-13
+
+### Added
+
+- Memes page (`/memes/`), seeded as a standing page and kept up to date by `boi_migrate_pages()` while unedited. Its `bestofislam/memes` block (`inc/memes.php`) lists `inc/data/memes.json`: each meme an 800×800 AVIF on the page and a full-size JPEG behind a download link saved as `best-of-islam-{slug}.jpg`. Five memes on the "yarkabun" slang claim. Each is a card in the front page's style (topic label, Platypi title, caption, azure download pill with a Lucide download icon) on a grid that steps out to the wide size; the page has no contents box and no drop cap. Footer link "Memes to share". `boi_seed_ready()` now also waits for the Memes page in the seed, so an upload that brings the new code before the new `seed.json` does not record the version without making the page; `inc/data/memes.json` is among the files the incomplete-upload guard waits for. `bin/check-content.py` and `bin/check-voice.py` cover the data; `tests/memes-test.php` covers the block (D84).
+
 ## [1.214.0] - 2026-12-13
 
 ### Added

@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.215.0
+
+Replace the theme files. The Memes page is created at /memes/ on the next page load, and the footer links to it. If a page already sits at that address, the theme leaves it alone and does not add the memes to it: put the block `<!-- wp:bestofislam/memes /-->` on it by hand. If a caching plugin is active, clear its page cache so the footer shows the new link.
+
 ## Upgrading to 1.214.0
 
 Replace the theme files. The seven new articles are created on the next page load, and the Glossary version is now 33, so the first admin visit updates the Glossary pages with the new spelling of "gospel". Articles already on the site that changed in this release (sixteen with new keyword text or links, and those with "gospel" spelt anew) are listed under Theme Options, Content, as differing from this version; update them there. If a caching plugin is active, clear its page cache once that has run.
