@@ -1194,5 +1194,6 @@
 .boi-memes__download:hover,
 .boi-memes__download:focus-visible {
 	background: var(--wp--preset--color--accent-1, #1D6AC3);
-	color: #FFFFFF;
+	/* Base flips with the appearance: white on azure (5.4:1), navy on sky in dark (6.4:1). */
+	color: var(--wp--preset--color--base, #FFFFFF);
 }
