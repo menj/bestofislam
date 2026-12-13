@@ -11,6 +11,17 @@ versioning.
 - `prophet-like-moses-from-israel`: "The prophet must come from Israel", 7 answers on Deuteronomy 18. A reply to the Substack essay of 1 December 2026 that reads three Hebrew words of Deuteronomy 18:15 as confining the promised prophet to Israel: the Septuagint and Acts read the verse without "from your midst"; the Torah calls Edom and Ishmael Israel's brothers, and the law of the king needs a clause of its own to exclude a foreigner; Numbers 12, Deuteronomy 34:10 and Maimonides set Moses apart from every prophet of Israel; the Sifre finds a prophet comparable to Moses among the nations, and Bava Batra 15b lists seven prophets to the nations; the Gospels record the expectation of one prophet distinct from the Messiah; the words put in the prophet's mouth; and the test of fulfilled prophecy, met by Quran 30:2–4. Placed in "The Bible and the Quran" after `deuteronomy-prophecy-and-the-paraclete`.
 - `name-on-the-forehead-borrowing-claim`: "Borrowed from the rabbis", 6 facts about the name on the forehead. A reply to a critic on X who said the Prophet took the writing on the Dajjal's forehead from Jewish messianic texts: al-Bukhari 7131 and 3337 on the warning every prophet gave; Pirkei de-Rabbi Eliezer 4 puts the Ineffable Name on the forehead of God enthroned and never mentions the Messiah; the hadith's mark is the reverse of the midrash's; chapter 30 of the midrash names Ishmael's wives 'Ayeshah and Fatimah and Sefaria dates its editing to the eighth or ninth century; the foreheads of Revelation and Ezekiel; and the shared warning. Placed in "The Bible and the Quran" after `talmud-midrash-apocrypha-borrowing`.
 
+### Changed
+
+- The 51 generated star-pattern images in 17 articles are replaced with CC0 pieces from the Cleveland Museum of Art's open-access collection and one Pexels photograph, each with its own alt text and caption (`bin/stock-images.json`).
+- With Rank Math active, a description the owner typed in its field for a post, page or term is kept; where the field is empty, the theme's description replaces Rank Math's template output (`boi_rank_math_owner_description()`, D81).
+- Every description is cut at a word boundary within 160 characters (`boi_fit_description()`), and a Glossary definition under 70 characters gains a line naming the term (`boi_glossary_description()`).
+- A Glossary entry named like a section or a tag reads "<name>: definition" in its title tag (`boi_glossary_title_collides()`).
+
+### Fixed
+
+- With Rank Math active, every page carried two title tags: Rank Math moves `_wp_render_title_tag()` into its own block, but a block theme prints the title through `_block_template_render_title_tag()`. `boi_rank_math_single_title()` drops the second.
+
 ## [1.208.0] - 2026-12-12
 
 ### Added

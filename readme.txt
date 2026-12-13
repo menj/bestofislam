@@ -168,6 +168,8 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 
 = 1.209.0 =
 * Two new articles: seven answers to the essay that says the prophet like Moses in Deuteronomy 18 must come from Israel, and six facts on the claim that the Prophet borrowed the mark on the Dajjal's forehead from Jewish texts.
+* The 51 generated star pictures in 17 articles are replaced with museum pieces and photographs.
+* With Rank Math active, every page carried two title tags; it now carries one. The theme's description fills any Rank Math field left empty, every description stays within 160 characters, and a Glossary entry named like a section has a title of its own.
 
 = 1.208.0 =
 * New article: the Milwaukee mosque shooting of 11 December 2026, in eight facts, from the guard who died at the door and the rhetoric behind the attack to the Quran's rule that every house where God is remembered must be defended.
@@ -727,7 +729,7 @@ Earlier releases are in CHANGELOG.md.
 == Upgrade Notice ==
 
 = 1.209.0 =
-Replace the theme files. Two new articles.
+Replace the theme files. Two new articles, new pictures, and one title tag per page under Rank Math.
 
 = 1.208.0 =
 Replace the theme files. One new article.

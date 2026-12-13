@@ -981,6 +981,25 @@ without the script. Redirects after a form or an admin action, which return
 the user to the screen they came from, are not address redirects and stay.
 `tests/slugs-test.php` covers both rules.
 
+### D81. The theme's SEO is the default, and Rank Math's filled fields win
+
+The owner's rule of 2026-12-12: every page follows the Google SEO Starter
+Guide by default, and when Rank Math is active the theme defers to it,
+except where Rank Math has no such feature or its field is still empty. So a
+description the owner typed in Rank Math's field for a post, page or term is
+printed as typed; where the field is empty, Rank Math's template output (an
+excerpt, often too long or too short) gives way to the theme's description.
+The front page and the other archives have no field of their own and keep
+Rank Math's settings. Every description is cut at a word boundary within 160
+characters, and a Glossary definition under 70 characters gains a line that
+names the term. A Glossary entry named like a section or a tag reads
+"<name>: definition" in its title tag, so no two indexable pages share one.
+A block theme prints its title through `_block_template_render_title_tag()`,
+which Rank Math does not move into its own block as it moves
+`_wp_render_title_tag()`, so every page carried two title tags; the theme
+drops the block theme's one whenever Rank Math prints its own.
+`tests/seo-description-test.php` covers the rule.
+
 ### D64. Articles speak in the editorial voice, and every citation is checked
 
 The owner asked on 2026-11-23 for every article, glossary entry and site page to follow three of his writing skills: his voice profile, his anti-AI writing style and his academic-research method. `.claude/VOICE.md` is the working summary. Articles speak as an editorial *we*; they open with the claim being answered and state their purpose once, in paragraph 2 or 3 ("This article aims to provide context to [...], insha'Allah"); contested terms from the opponent's vocabulary are put in quotation marks; paragraphs run to one to three sentences; the verdict comes last, under "The bottom line". The sentence rules ban contractions, em dashes, contrastive negation and a list of overused words and phrases. Every citation is checked against its source for existence and faithfulness, and the results are kept in `docs/CITATIONS.md`. The site's own conventions stay: "(peace be upon him)" at first mention and the rest of D20. The work is done in phases across the 191 articles, the glossary and the pages. From 1.203.0 the full skill is kept at `.claude/skills/anti-ai-writing-style/SKILL.md`, and `bin/check-voice.py` audits every human-facing text against its hard rules in CI; reviewed literal uses are listed by location in `bin/voice-allow.json`. The owner ruled on 2026-12-07 that articles carry no grading labels ("Strength:", "Verdict:", tallies by strength, "graded" in titles); each point is stated plainly. Hadith grading stays.
