@@ -1412,9 +1412,8 @@ add_filter( 'page_template_hierarchy', 'boi_glossary_template_hierarchy' );
 /**
  * The "Add as a preferred source on Google" button belongs to the G Preferred
  * plugin (wp-content/plugins/g-preferred), which puts it before the content
- * of every page in a the_content filter. It has no place on the Glossary, so
- * on the index and its entries the plugin's the_content callbacks are taken
- * off. The plugin's hook has no stable name the theme can rely on, so each
+ * of every page in a the_content filter. It has no place on the Glossary or
+ * the sitemap, so there the plugin's the_content callbacks are taken off. The plugin's hook has no stable name the theme can rely on, so each
  * callback is recognised by its class or function name (GPR_*, gpr_*).
  * Everywhere else the button stays.
  *
@@ -1423,7 +1422,9 @@ add_filter( 'page_template_hierarchy', 'boi_glossary_template_hierarchy' );
 function boi_glossary_drop_preferred_source() {
 	global $wp_filter;
 
-	if ( ! boi_is_glossary_page() || empty( $wp_filter['the_content'] ) || ! is_object( $wp_filter['the_content'] ) ) {
+	$sitemap = function_exists( 'boi_is_sitemap_page' ) && boi_is_sitemap_page();
+
+	if ( ! ( boi_is_glossary_page() || $sitemap ) || empty( $wp_filter['the_content'] ) || ! is_object( $wp_filter['the_content'] ) ) {
 		return;
 	}
 
@@ -1455,7 +1456,7 @@ add_action( 'wp', 'boi_glossary_drop_preferred_source', 99 );
  * @return string
  */
 function boi_glossary_strip_preferred_source( $content ) {
-	if ( false === strpos( $content, 'gpr-slot' ) || ! boi_is_glossary_page() ) {
+	if ( false === strpos( $content, 'gpr-slot' ) || ! ( boi_is_glossary_page() || ( function_exists( 'boi_is_sitemap_page' ) && boi_is_sitemap_page() ) ) ) {
 		return $content;
 	}
 

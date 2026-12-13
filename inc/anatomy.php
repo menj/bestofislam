@@ -850,7 +850,8 @@ function boi_toc_view_tree() {
 	$tree = array();
 	$post = boi_toc_post();
 
-	if ( ! $post || boi_toc_plugin_active() || ! boi_anatomy_on( 'article_contents' ) || boi_toc_has_shortcode( $post ) || boi_anatomy_has_jump_list( $post ) ) {
+	if ( ! $post || boi_toc_plugin_active() || ! boi_anatomy_on( 'article_contents' ) || boi_toc_has_shortcode( $post ) || boi_anatomy_has_jump_list( $post ) || has_block( 'bestofislam/html-sitemap', $post ) ) {
+		// The sitemap carries its own index of sections.
 		return $tree;
 	}
 

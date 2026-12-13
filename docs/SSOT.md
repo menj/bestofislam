@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.209.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.210.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -370,6 +370,14 @@ long page room without monotony. Features borrowed from Kolofon, editor's
 picks, an HTML sitemap and a print stylesheet, sit alongside. Every module
 renders from live data and hides itself when it has nothing to show, so no
 band can advertise content that does not exist.
+
+The HTML sitemap (redesigned in 1.210.0 at the owner's request) opens with an
+index of section cards and their article counts, then gives each section its
+own band: name, count, description and a link to the section, and its
+articles grouped by subcategory, numbered and in reading order, flowing
+through two balanced columns. Its links are a list, so they sit flush left
+in the text colour, and the page carries no contents box, drop cap or
+preferred-source button.
 
 ### D30. Images are from free sources, are credited, and never depict a prophet
 
