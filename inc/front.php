@@ -96,7 +96,7 @@ function boi_hero_stack_set( $post ) {
  * @return array[] Sets from boi_hero_stack_set().
  */
 function boi_hero_stack_sets() {
-	$cached = get_transient( 'boi_hero_sets' );
+	$cached = get_transient( 'boi_hero_sets_v2' );
 
 	if ( is_array( $cached ) && $cached ) {
 		return $cached;
@@ -150,8 +150,10 @@ function boi_hero_stack_sets() {
 		}
 	}
 
-	if ( $sets ) {
-		set_transient( 'boi_hero_sets', $sets, HOUR_IN_SECONDS );
+	// While JPEGs are being converted to AVIF (inc/avif-only.php) the sets
+	// are not cached, so no cached set names a JPEG the conversion deletes.
+	if ( $sets && get_option( 'boi_jpeg_done' ) === BOI_VERSION ) {
+		set_transient( 'boi_hero_sets_v2', $sets, HOUR_IN_SECONDS );
 	}
 
 	return $sets;
@@ -257,7 +259,7 @@ function boi_site_counts() {
 function boi_flush_site_counts() {
 	delete_transient( 'boi_site_counts' );
 	delete_transient( 'boi_auto_picks' );
-	delete_transient( 'boi_hero_sets' );
+	delete_transient( 'boi_hero_sets_v2' );
 	delete_transient( 'boi_reading_urls' );
 }
 add_action( 'save_post_post', 'boi_flush_site_counts' );
@@ -550,7 +552,9 @@ function boi_render_html_sitemap() {
 
 	$index    = '';
 	$sections = '';
-	$total    = 0;
+	// Distinct articles: a post filed under two sections is listed in both
+	// but counted once in the summary.
+	$seen     = array();
 
 	if ( ! is_wp_error( $terms ) ) {
 		$terms = function_exists( 'boi_sort_sections' ) ? boi_sort_sections( $terms ) : $terms;
@@ -572,7 +576,9 @@ function boi_render_html_sitemap() {
 			);
 
 			$count  = count( $posts );
-			$total += $count;
+			foreach ( $posts as $p ) {
+				$seen[ (int) $p->ID ] = true;
+			}
 			$anchor = 'sitemap-' . $term->slug;
 			$link   = get_term_link( $term );
 			$link   = is_wp_error( $link ) ? '' : $link;
@@ -669,7 +675,7 @@ function boi_render_html_sitemap() {
 	$summary = sprintf(
 		/* translators: 1: number of articles, 2: number of sections. */
 		__( '%1$s articles in %2$s sections, each listed in reading order.', 'bestofislam' ),
-		number_format_i18n( $total ),
+		number_format_i18n( count( $seen ) ),
 		number_format_i18n( is_wp_error( $terms ) ? 0 : count( $terms ) )
 	);
 
@@ -732,6 +738,43 @@ function boi_hero_image() {
 }
 
 /**
+ * The largest rendition of an image no wider than $max, preferring AVIF
+ * (1.212.0). The background sits under a dark tint, so 1536 pixels is sharp
+ * enough on any screen; the original (up to 2560 pixels, and 475 KB for one
+ * older JPEG) was what GTmetrix flagged. A JPEG rendition is used only while
+ * no AVIF one exists yet, and the original only when there is no rendition.
+ *
+ * @param int $id  Attachment ID.
+ * @param int $max Widest rendition wanted, in pixels.
+ * @return string|false URL.
+ */
+function boi_hero_rendition( $id, $max ) {
+	$meta  = wp_get_attachment_metadata( $id );
+	$sizes = is_array( $meta ) && ! empty( $meta['sizes'] ) ? $meta['sizes'] : array();
+	$best  = null;
+
+	foreach ( $sizes as $name => $size ) {
+		if ( empty( $size['width'] ) || (int) $size['width'] > $max ) {
+			continue;
+		}
+		$avif = isset( $size['mime-type'] ) && 'image/avif' === $size['mime-type'];
+		$rank = array( $avif ? 1 : 0, (int) $size['width'] );
+		if ( null === $best || $rank > $best['rank'] ) {
+			$best = array( 'rank' => $rank, 'name' => $name );
+		}
+	}
+
+	if ( $best ) {
+		$url = wp_get_attachment_image_url( $id, $best['name'] );
+		if ( $url ) {
+			return $url;
+		}
+	}
+
+	return wp_get_attachment_image_url( $id, 'full' );
+}
+
+/**
  * An article's featured image as a hero background, with its credit, or the
  * image bundled with the theme when none is attached yet.
  *
@@ -740,7 +783,7 @@ function boi_hero_image() {
  */
 function boi_hero_image_for( $post ) {
 	$id    = (int) get_post_thumbnail_id( $post );
-	$large = $id ? wp_get_attachment_image_url( $id, 'full' ) : false;
+	$large = $id ? boi_hero_rendition( $id, 1536 ) : false;
 
 	if ( $large ) {
 		$credit = get_post_meta( $id, '_boi_credit', true );
@@ -748,7 +791,7 @@ function boi_hero_image_for( $post ) {
 		return array(
 			'post_id' => (int) $post->ID,
 			'large'   => $large,
-			'small'   => wp_get_attachment_image_url( $id, 'medium_large' ) ?: $large,
+			'small'   => boi_hero_rendition( $id, 768 ) ?: $large,
 			'artist'  => is_array( $credit ) && ! empty( $credit['artist'] ) ? $credit['artist'] : '',
 			'licence' => is_array( $credit ) && ! empty( $credit['licence'] ) ? $credit['licence'] : '',
 			'source'  => is_array( $credit ) && ! empty( $credit['source'] ) ? $credit['source'] : '',
@@ -900,3 +943,21 @@ function boi_render_hero_credit() {
 		esc_html__( 'Wikimedia Commons', 'bestofislam' )
 	);
 }
+
+/**
+ * Drops WordPress's emoji detection script and its styles from the front end
+ * (1.212.0). Every browser the theme supports draws emoji itself, so the
+ * script only cost an inline block in the head and a request for
+ * wp-emoji-release.min.js on every page, which PageSpeed Insights listed among
+ * the first-load requests. The feed and e-mail filters stay, so emoji in
+ * those still become images where a reader needs them.
+ *
+ * @return void
+ */
+function boi_remove_emoji_script() {
+	remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
+	remove_action( 'wp_print_styles', 'print_emoji_styles' );
+	remove_action( 'wp_enqueue_scripts', 'wp_enqueue_emoji_styles' );
+	add_filter( 'emoji_svg_url', '__return_false' );
+}
+add_action( 'init', 'boi_remove_emoji_script' );

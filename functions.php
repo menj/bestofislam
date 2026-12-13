@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BOI_VERSION', '1.211.0' );
+define( 'BOI_VERSION', '1.212.0' );
 define( 'BOI_DIR', get_stylesheet_directory() );
 define( 'BOI_URI', get_stylesheet_directory_uri() );
 
@@ -36,6 +36,7 @@ $boi_load = array(
 	BOI_DIR . '/inc/front.php',
 	BOI_DIR . '/inc/inline-images.php',
 	BOI_DIR . '/inc/images.php',
+	BOI_DIR . '/inc/avif-only.php',
 	BOI_DIR . '/inc/questions.php',
 	BOI_DIR . '/inc/reading.php',
 	BOI_DIR . '/inc/anatomy.php',

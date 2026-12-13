@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.211.0
+Stable tag: 1.212.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,12 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.212.0 =
+* The Sitemap page counts each article once in its summary, even when the article is filed under two sections.
+* Pages no longer load WordPress's emoji script, one request fewer on every page.
+* AVIF is the only format for JPEG pictures in the media library: a JPEG upload becomes AVIF, and the JPEGs already there are converted in the background, a few a minute, with their JPEG files deleted.
+* The front-page hero loads an AVIF picture no wider than 1536 pixels, where it loaded the original upload of up to 475 KB.
 
 = 1.211.0 =
 * A Glossary link no longer lands on a word inside a proper name: "Apologetics" in "Acts 17 Apologetics", "Arabia" in "Saudi Arabia", "Rahman" in "Fazlur Rahman" and the like are left as written, and the link goes to the next plain mention.
@@ -734,6 +740,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.212.0 =
+Replace the theme files. JPEG pictures in the media library are converted to AVIF in the background, and the JPEG files deleted. Clear any page cache once the conversion ends.
 
 = 1.211.0 =
 Replace the theme files. Glossary links skip words inside proper names.
