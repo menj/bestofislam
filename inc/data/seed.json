@@ -96,7 +96,7 @@
 		"jesus-and-trinity": {
 			"name": "Jesus and the Trinity",
 			"parent": "comparative-religion",
-			"description": "Who Jesus was in the Quran and the Gospels, the crucifixion, and the claims made for the Trinity."
+			"description": "Who Jesus was in the Quran and the gospels, the crucifixion, and the claims made for the Trinity."
 		},
 		"yahweh-same-god": {
 			"name": "Yahweh, Allah and the God of Abraham",
@@ -207,7 +207,7 @@
 		{
 			"slug": "did-muhammad-perform-miracles",
 			"title": "Did Muhammad perform miracles? 6 answers",
-			"excerpt": "The Quran calls him only a warner, critics say, so he had no signs. 6 answers from the Quran, the hadith and the Gospels. Read on.",
+			"excerpt": "The Quran calls him only a warner, critics say, so he had no signs. 6 answers from the Quran, the hadith and the gospels. Read on.",
 			"topic": "history",
 			"seo_title": "Did Muhammad perform miracles?",
 			"category": "prophets-life",
@@ -353,7 +353,7 @@
 			"seo_title": "Matthew's fulfilled prophecies, checked",
 			"category": "bible-text",
 			"tags": [
-				"Gospels",
+				"gospels",
 				"Biblical prophecy",
 				"Old Testament",
 				"Jesus"
@@ -491,7 +491,7 @@
 				"Prophet Muhammad",
 				"Biblical prophecy",
 				"Moses",
-				"Gospels"
+				"gospels"
 			]
 		},
 		{
@@ -532,14 +532,14 @@
 			"tags": [
 				"Jesus",
 				"Divinity of Jesus",
-				"Gospels",
+				"gospels",
 				"Trinity"
 			]
 		},
 		{
 			"slug": "did-jesus-pray-to-whom",
 			"title": "Did Jesus pray, and to whom? 7 answers",
-			"excerpt": "If Jesus is God, to whom did he pray? 7 answers from the Gospels, the church councils and the Quran's account of Jesus. Read the sources.",
+			"excerpt": "If Jesus is God, to whom did he pray? 7 answers from the gospels, the church councils and the Quran's account of Jesus. Read the sources.",
 			"topic": "comparative-religion",
 			"seo_title": "Did Jesus pray, and to whom?",
 			"category": "jesus-and-trinity",
@@ -547,7 +547,7 @@
 				"Jesus",
 				"Divinity of Jesus",
 				"Prayer",
-				"Gospels"
+				"gospels"
 			]
 		},
 		{
@@ -618,7 +618,7 @@
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
 				"Injil",
-				"Gospels",
+				"gospels",
 				"Jesus",
 				"Tahrif"
 			]
@@ -633,7 +633,7 @@
 			"tags": [
 				"Paul",
 				"Torah",
-				"Gospels",
+				"gospels",
 				"Early Christianity"
 			]
 		},
@@ -933,9 +933,9 @@
 		{
 			"slug": "quran-preservation-reddit",
 			"title": "Quran preservation on Reddit: 5 points from the scholars' debate",
-			"excerpt": "Was the Quran preserved? What Reddit's academic Quran forum concluded, and where Muslims should agree. Read on.",
+			"excerpt": "Has the Quran been changed? What Reddit's academic Quran forum concluded on its preservation, and where Muslims should agree. Read on.",
 			"topic": "history",
-			"seo_title": "Quran preservation: the Reddit debate",
+			"seo_title": "Has the Quran been changed? Reddit debate",
 			"category": "history",
 			"tags": [
 				"Quran preservation",
@@ -977,7 +977,7 @@
 			"title": "The crucifixion and the Quran: 6 facts about Quran 4:157",
 			"excerpt": "Was Jesus crucified? What historians hold, what Quran 4:157 says, and why Islam rejects atonement by proxy. Read on.",
 			"topic": "comparative-religion",
-			"seo_title": "The crucifixion and Quran 4:157",
+			"seo_title": "Was Jesus crucified? Quran 4:157, 6 facts",
 			"category": "jesus-and-trinity",
 			"tags": [
 				"Crucifixion",
@@ -1046,9 +1046,9 @@
 		{
 			"slug": "fate-and-free-will",
 			"title": "Fate and free will in Islam: 7 questions answered",
-			"excerpt": "If God knows everything, are we free? Seven questions about qadar, answered from the Quran, the hadith and the scholars. Read on.",
+			"excerpt": "Is there predestination in Islam? If God knows everything, are we free? Seven questions on qadar, from the Quran and the scholars. Read on.",
 			"topic": "belief-and-practices",
-			"seo_title": "Fate and free will in Islam",
+			"seo_title": "Predestination and free will in Islam",
 			"category": "creed-theology",
 			"tags": [
 				"Divine decree",
@@ -1099,10 +1099,10 @@
 		},
 		{
 			"slug": "sharia-and-hudud",
-			"title": "5 myths about sharia and the hudud punishments",
-			"excerpt": "Is sharia a fixed code and the hudud its core? 5 myths about Islamic law, answered from the sources and the jurists. Read on.",
+			"title": "6 myths about sharia law and the hudud punishments",
+			"excerpt": "What is sharia law, and are the hudud its core? 6 myths about Islamic law, answered from the sources and the jurists. Read on.",
 			"topic": "belief-and-practices",
-			"seo_title": "5 myths about sharia and hudud",
+			"seo_title": "6 myths about sharia law and hudud",
 			"category": "law-ethics",
 			"tags": [
 				"Sharia",
@@ -1463,7 +1463,8 @@
 				"Myths",
 				"Shia Islam",
 				"Islamophobia"
-			]
+			],
+			"seo_title": "Taqiyya and lying in Islam: 5 myths"
 		},
 		{
 			"slug": "before-your-first-friday-prayer",
@@ -1732,7 +1733,7 @@
 		{
 			"slug": "quran-contradictions-claims",
 			"title": "Contradictions in the Quran? 6 points on the cases critics cite",
-			"excerpt": "Six days or eight, a thousand years or fifty thousand, and who takes the soul: the classical answers. 6 points. Read on.",
+			"excerpt": "Are there contradictions in the Quran? Six days or eight, a thousand years or fifty thousand, and who takes the soul. Read on.",
 			"topic": "faith-and-reason",
 			"seo_title": "Contradictions in the Quran? 6 points",
 			"category": "quran-text-revelation",
@@ -1780,7 +1781,7 @@
 				"Miracles",
 				"Isra and Miraj",
 				"Jerusalem",
-				"Gospels"
+				"gospels"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -2483,7 +2484,7 @@
 			"category": "bible-text",
 			"tags": [
 				"Jesus",
-				"Gospels",
+				"gospels",
 				"Biblical contradictions",
 				"Mary"
 			]
@@ -2513,7 +2514,7 @@
 				"Islamic Dilemma",
 				"Revelation",
 				"Old Testament",
-				"Gospels",
+				"gospels",
 				"Quran commentary"
 			]
 		},
@@ -2587,7 +2588,7 @@
 			"tags": [
 				"Textual criticism",
 				"New Testament",
-				"Gospels",
+				"gospels",
 				"Tahrif",
 				"Manuscripts"
 			]
@@ -2595,7 +2596,7 @@
 		{
 			"slug": "muhammad-never-wrote-it-down",
 			"title": "Muhammad never wrote it down: 7 answers on the Quran and hadith",
-			"excerpt": "Muhammad wrote nothing himself, so why trust the Quran and hadith? Named scribes, graded chains and a fair test for the Gospels too. Read on.",
+			"excerpt": "Muhammad wrote nothing himself, so why trust the Quran and hadith? Named scribes, graded chains and a fair test for the gospels too. Read on.",
 			"topic": "faith-and-reason",
 			"seo_title": "Muhammad never wrote it down: 7 answers",
 			"category": "quran-text-revelation",
@@ -2603,7 +2604,7 @@
 				"Quran preservation",
 				"Isnad",
 				"Hadith criticism",
-				"Gospels",
+				"gospels",
 				"Companions of the Prophet"
 			]
 		},
@@ -2616,7 +2617,7 @@
 			"category": "jesus-and-trinity",
 			"tags": [
 				"Crucifixion",
-				"Gospels",
+				"gospels",
 				"Old Testament",
 				"Quran commentary",
 				"Abraham"
@@ -2944,7 +2945,7 @@
 			"tags": [
 				"Jesus",
 				"Prayer",
-				"Gospels",
+				"gospels",
 				"Worship",
 				"Old Testament"
 			],
@@ -2952,16 +2953,16 @@
 		},
 		{
 			"slug": "did-jesus-fast",
-			"title": "Did Jesus fast? 5 facts from the Gospels, the Torah and the Quran",
+			"title": "Did Jesus fast? 5 facts from the gospels, the Torah and the Quran",
 			"excerpt": "Jesus fasted forty days, taught his disciples to fast in secret and foretold their fasting: 5 facts set beside Ramadan. Read on.",
 			"topic": "comparative-religion",
-			"seo_title": "Did Jesus fast? 5 facts from the Gospels",
+			"seo_title": "Did Jesus fast? 5 facts from the gospels",
 			"category": "prophets-both-scriptures",
 			"tags": [
 				"Jesus",
 				"Fasting",
 				"Ramadan",
-				"Gospels",
+				"gospels",
 				"Early Christianity"
 			],
 			"publish_on": "2027-01-30T01:00:00Z"
@@ -2984,14 +2985,14 @@
 		},
 		{
 			"slug": "jesus-and-the-sabbath",
-			"title": "Did Jesus break the Sabbath? 5 controversies in the Gospels",
+			"title": "Did Jesus break the Sabbath? 5 controversies in the gospels",
 			"excerpt": "Grain, a withered hand, a bent woman, dropsy and a mat: 5 Sabbath disputes, and what they show about Jesus and the Law. Read on.",
 			"topic": "comparative-religion",
 			"seo_title": "Did Jesus break the Sabbath? 5 disputes",
 			"category": "bible-text",
 			"tags": [
 				"Jesus",
-				"Gospels",
+				"gospels",
 				"Torah",
 				"Jews"
 			],
@@ -3087,7 +3088,7 @@
 				"Jesus",
 				"Divinity of Jesus",
 				"Trinity",
-				"Gospels",
+				"gospels",
 				"Quran commentary"
 			],
 			"publish_on": "2026-12-21T01:00:00Z"
@@ -3188,7 +3189,7 @@
 		{
 			"slug": "camel-method",
 			"title": "The Camel Method: 6 facts about a Christian missionary approach to Muslims",
-			"excerpt": "Missionaries ask Muslims to read Surah Al Imran 3:42 to 55 and follow it to the Gospel. What does the passage say? Six facts. Read on.",
+			"excerpt": "Missionaries ask Muslims to read Surah Al Imran 3:42 to 55 and follow it to the gospel. What does the passage say? Six facts. Read on.",
 			"topic": "comparative-religion",
 			"seo_title": "The Camel Method: 6 facts",
 			"category": "answering-polemics",
@@ -3220,7 +3221,7 @@
 		{
 			"slug": "does-the-virgin-birth-make-jesus-divine",
 			"title": "Does the virgin birth make Jesus divine? 5 answers from the Quran",
-			"excerpt": "The Quran affirms that Jesus was born without a father. Does that make him divine? Five answers from the Quran and the Gospels. Read on.",
+			"excerpt": "The Quran affirms that Jesus was born without a father. Does that make him divine? Five answers from the Quran and the gospels. Read on.",
 			"topic": "comparative-religion",
 			"seo_title": "Does the virgin birth make Jesus divine?",
 			"category": "jesus-and-trinity",
@@ -3304,7 +3305,7 @@
 		{
 			"slug": "was-jesus-born-on-christmas-day",
 			"title": "Was Jesus born on 25 December? 6 facts from the historical record",
-			"excerpt": "Was Jesus born on 25 December, or is Christmas a renamed pagan festival? Six facts from the Gospels and early Christian records. Read on.",
+			"excerpt": "Was Jesus born on 25 December, or is Christmas a renamed pagan festival? Six facts from the gospels and early Christian records. Read on.",
 			"topic": "comparative-religion",
 			"seo_title": "Was Jesus born on 25 December? 6 facts",
 			"category": "jesus-and-trinity",
@@ -3312,7 +3313,7 @@
 				"Christmas",
 				"Jesus",
 				"Early Christianity",
-				"Gospels"
+				"gospels"
 			],
 			"publish_on": "2027-11-06T01:00:00Z"
 		},
@@ -3327,7 +3328,7 @@
 				"Christmas",
 				"Jesus",
 				"Mary",
-				"Gospels",
+				"gospels",
 				"Quran commentary"
 			],
 			"publish_on": "2027-11-16T01:00:00Z"
@@ -3527,7 +3528,7 @@
 			"category": "bible-text",
 			"tags": [
 				"Paul",
-				"Gospels",
+				"gospels",
 				"Early Christianity",
 				"New Testament"
 			],
@@ -3566,14 +3567,14 @@
 		{
 			"slug": "jesus-prayed-at-night-and-before-dawn",
 			"title": "4 occasions when Jesus prayed at night or before dawn",
-			"excerpt": "Did Jesus pray at night like Muslims who rise for tahajjud? Four occasions in the Gospels when he prayed in the dark. Read on.",
+			"excerpt": "Did Jesus pray at night like Muslims who rise for tahajjud? Four occasions in the gospels when he prayed in the dark. Read on.",
 			"topic": "comparative-religion",
 			"seo_title": "4 times Jesus prayed at night",
 			"category": "jesus-and-trinity",
 			"tags": [
 				"Jesus",
 				"Prayer",
-				"Gospels",
+				"gospels",
 				"Worship"
 			],
 			"publish_on": "2027-12-16T01:00:00Z"
@@ -3581,7 +3582,7 @@
 		{
 			"slug": "religious-practices-of-jesus-muslims-recognise",
 			"title": "6 religious practices of Jesus that Muslims recognise",
-			"excerpt": "Prayer, prostration, fasting, charity, one God and obedience: six practices of Jesus in the Gospels that Muslims recognise. Read on.",
+			"excerpt": "Prayer, prostration, fasting, charity, one God and obedience: six practices of Jesus in the gospels that Muslims recognise. Read on.",
 			"topic": "comparative-religion",
 			"seo_title": "6 practices of Jesus Muslims recognise",
 			"category": "prophets-both-scriptures",
@@ -3663,7 +3664,7 @@
 				"Jesus",
 				"Divinity of Jesus",
 				"New Testament",
-				"Gospels",
+				"gospels",
 				"Tawhid"
 			]
 		},
@@ -3742,7 +3743,7 @@
 		{
 			"slug": "prophet-like-moses-from-israel",
 			"title": "\"The prophet must come from Israel\": 7 answers on Deuteronomy 18",
-			"excerpt": "A Substack essay says Deuteronomy 18 rules out Muhammad. Seven answers from the Hebrew, the Greek Torah, the rabbis and the Gospels. Read on.",
+			"excerpt": "A Substack essay says Deuteronomy 18 rules out Muhammad. Seven answers from the Hebrew, the Greek Torah, the rabbis and the gospels. Read on.",
 			"topic": "comparative-religion",
 			"seo_title": "Must the prophet be from Israel? 7 answers",
 			"category": "prophets-both-scriptures",
@@ -3765,6 +3766,104 @@
 				"Jews",
 				"Polemics",
 				"Signs of the Hour"
+			]
+		},
+		{
+			"slug": "song-of-solomon-mahamaddim-muhammad",
+			"title": "Song of Solomon 5:16 and Muhammad: 6 facts on the Hebrew word",
+			"excerpt": "Does Song of Solomon 5:16 name Muhammad? Six facts on the Hebrew word, its root, its plural and how the church read the Song. Read on.",
+			"topic": "comparative-religion",
+			"seo_title": "Song of Solomon 5:16 and Muhammad: 6 facts",
+			"category": "prophets-both-scriptures",
+			"tags": [
+				"Prophet Muhammad",
+				"Biblical prophecy",
+				"Old Testament",
+				"Polemics"
+			]
+		},
+		{
+			"slug": "cain-and-abel-in-the-quran",
+			"title": "Cain and Abel in the Quran: 6 answers on the raven and the \"borrowing\" claim",
+			"excerpt": "Did the Quran take the raven of Cain and Abel from Jewish legend? Six answers from the Quran, Genesis, the Targum and the midrash. Read on.",
+			"topic": "comparative-religion",
+			"seo_title": "Cain and Abel in the Quran: 6 answers",
+			"category": "answering-polemics",
+			"tags": [
+				"Sources of the Quran",
+				"Jews",
+				"Polemics",
+				"Old Testament"
+			]
+		},
+		{
+			"slug": "salvation-in-islam-by-works-claim",
+			"title": "Is salvation in Islam by works? 6 answers from the Quran and the Bible",
+			"excerpt": "Is salvation in Islam earned by works? Six answers from the Prophet, the Quran and the Bible on mercy, faith and deeds. Read on.",
+			"topic": "belief-and-practices",
+			"seo_title": "Is salvation in Islam by works? 6 answers",
+			"category": "creed-theology",
+			"tags": [
+				"Day of Judgement",
+				"Repentance",
+				"Tawhid",
+				"Atonement"
+			]
+		},
+		{
+			"slug": "is-the-mahdi-the-antichrist",
+			"title": "Is the Mahdi the Antichrist? 6 answers from the hadith and the Bible",
+			"excerpt": "Some Christian writers say the Mahdi of Islam is the Antichrist. Six answers from the hadith, John’s letters and Paul. Read on.",
+			"topic": "belief-and-practices",
+			"seo_title": "Is the Mahdi the Antichrist? 6 answers",
+			"category": "creed-theology",
+			"tags": [
+				"Signs of the Hour",
+				"Day of Judgement",
+				"Jesus",
+				"Polemics"
+			]
+		},
+		{
+			"slug": "sects-in-islam-hadith-of-the-sects",
+			"title": "Sects in Islam: 6 facts on the hadith of the 73 sects",
+			"excerpt": "How many sects in Islam, and does division disprove it? Six facts on the hadith of 73 sects, Sunni and Shia, and the Amman Message. Read on.",
+			"topic": "belief-and-practices",
+			"seo_title": "Sects in Islam: 6 facts on the 73 sects",
+			"category": "creed-theology",
+			"tags": [
+				"Shia Islam",
+				"Hadith",
+				"Kharijites",
+				"Christians"
+			]
+		},
+		{
+			"slug": "who-sold-joseph-ishmaelites-or-midianites",
+			"title": "Ishmaelites or Midianites? 6 facts on who sold Joseph in Genesis and the Quran",
+			"excerpt": "Did Ishmaelites or Midianites sell Joseph into Egypt? Six facts from Genesis 37, Judges 8 and Surah Yusuf. Read on.",
+			"topic": "comparative-religion",
+			"seo_title": "Ishmaelites or Midianites? Who sold Joseph",
+			"category": "bible-text",
+			"tags": [
+				"Biblical contradictions",
+				"Old Testament",
+				"Prophets",
+				"Ishmael"
+			]
+		},
+		{
+			"slug": "what-is-chrislam",
+			"title": "What is Chrislam? 6 facts on why Islam keeps its own creed",
+			"excerpt": "What is Chrislam, and does Islam accept it? Six facts on the Lagos movements, their practices and the Quran’s answer. Read on.",
+			"topic": "the-muslim-world",
+			"seo_title": "What is Chrislam? 6 facts",
+			"category": "muslim-world",
+			"tags": [
+				"Christians",
+				"Tawhid",
+				"Freedom of religion",
+				"Muslim societies"
 			]
 		}
 	],
@@ -4272,7 +4371,7 @@
 		"Gabriel": "Jibril, the angel who brought the revelation to the Prophet.",
 		"Gnosticism": "Early Christian sects that set a higher god against the god of the Old Testament.",
 		"Golden Age": "The centuries when Muslim cities led the world in science, medicine and learning.",
-		"Gospels": "Matthew, Mark, Luke and John: what they say and how they came to be written.",
+		"gospels": "Matthew, Mark, Luke and John: what they say and how they came to be written.",
 		"Hadith": "The reports of what the Prophet said and did, and how scholars graded them.",
 		"Hadith criticism": "Reports critics cite against Islam, tested by the methods hadith scholars use.",
 		"Hajj": "The pilgrimage to Mecca, its rites and their origin with Abraham.",
@@ -4300,7 +4399,7 @@
 		"Justice": "The Quran's demand for justice in trade, in law and between people.",
 		"Kaaba": "The House in Mecca that Abraham and Ishmael raised, and its history.",
 		"Khadija": "Khadija bint Khuwaylid, the Prophet's first wife and the first to believe.",
-		"Kharijites": "",
+		"Kharijites": "The Kharijites, the first group to break from the main body of Muslims, and the doctrine of takfir.",
 		"Laylat al-Qadr": "",
 		"Libraries": "The great libraries of the Muslim world, and the stories told about their loss.",
 		"Manuscripts": "The oldest copies of the Quran and the Bible, and what they show about the text.",

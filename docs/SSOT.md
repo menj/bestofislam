@@ -16,13 +16,13 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.213.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.214.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
 | Settings | One option, `boi_settings` (`BOI_OPTION_KEY`); nine tabs under Appearance, Theme Options (`themes.php?page=boi-settings`): Display, Schema, Voting, Content, Search engines, Access, Security, Images, Errors. Contextual Links has its own screen (`boi_cl`) with Domains, Phrases and Rules |
-| Seeded content | 8 sections, 23 categories, 164 tags, 249 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 827 Glossary entries (`inc/glossary-data/`) |
-| Data versions | `BOI_GLOSSARY_VERSION` 32, `BOI_TERMS_VERSION` 3 |
+| Seeded content | 8 sections, 23 categories, 164 tags, 262 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 827 Glossary entries (`inc/glossary-data/`) |
+| Data versions | `BOI_GLOSSARY_VERSION` 33, `BOI_TERMS_VERSION` 3 |
 | Votes table | `{prefix}_boi_votes` |
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
 | Drop-in marker | `Best of Islam error drop-in` (`BOI_ERR_MARKER`); static copies in `wp-content/bestofislam-errors/` |
@@ -1013,6 +1013,27 @@ which Rank Math does not move into its own block as it moves
 `_wp_render_title_tag()`, so every page carried two title tags; the theme
 drops the block theme's one whenever Rank Math prints its own.
 `tests/seo-description-test.php` covers the rule.
+
+### D83. Gospel and gospel; keywords run at 1 to 3 per cent
+
+The owner's rules of 2026-12-13. "Gospel" with a capital G names the Gospel
+given to Jesus, the Injil of the Quran ("the people of the Gospel", "the Torah
+and the Gospel"). The books Christians hold as canonical take a small g: the
+gospels, the four gospels, the gospel of John, Mark's gospel, the synoptic
+gospels, a Greek gospel book. Quotations and the titles of published works
+keep their own spelling, and so do the titles of works outside the canon (the
+Gospel of Thomas, the Gospel of Barnabas, the Arabic Gospel of the Infancy).
+The Glossary linker already leaves "gospel" and "gospels" unlinked
+(`boi_gl_stoplist()`), so the Injil entry is reached by "Injil".
+
+Each keyword an article targets runs at 1 to 3 per cent of its words (the
+count of the phrase divided by the word count), with the exact figure set by
+the length of the article and what reads naturally. The keyword also stands in
+the title, the excerpt, the SEO title where it fits, and at least one entry
+title. In 1.214.0 seven listicles answer questions found in a competitor's
+ranking keywords, nine existing articles carry their own phrase at that rate,
+and seven more link to the new pieces. `.claude/VOICE.md` section 4 holds both
+rules.
 
 ### D82. A Glossary term inside a proper name is never linked
 

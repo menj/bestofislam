@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.213.0
+Stable tag: 1.214.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -14,7 +14,7 @@ The child theme of Twenty Twenty-Five that runs bestofislam.org: numbered object
 
 Best of Islam is a block child theme for one site, bestofislam.org. Each article is a numbered list. An entry states an objection to Islam in the objector's own terms, then answers it.
 
-Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 241 articles, each with a featured image and at least 2 more in its text. A Glossary of 827 Arabic and Islamic terms sits at /glossary/.
+Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 262 articles, each with a featured image and at least 2 more in its text. A Glossary of 827 Arabic and Islamic terms sits at /glossary/.
 
 Twenty Twenty-Five 1.5 or later must stay installed. Best of Islam takes its templates and base styles from it.
 
@@ -165,6 +165,11 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.214.0 =
+* Seven new articles answer questions readers search for: Song of Solomon 5:16 and Muhammad, Cain and Abel in the Quran, whether salvation in Islam is by works, whether the Mahdi is the Antichrist, the sects of Islam and the hadith of the 73 sects, who sold Joseph in Genesis, and Chrislam. Each has its abstract, three images and its place in the reading order.
+* Nine articles carry their search phrase through the text, among them contradictions in the Quran, sharia law, taqiyya, predestination, the Satanic Verses and whether the Quran has been changed; seven more link to the new articles.
+* "Gospel" keeps its capital only for the Gospel given to Jesus, the Injil. The four gospels and the other books of the New Testament take a small g across the articles, the Glossary and the image captions.
 
 = 1.213.0 =
 * Glossary links now find a term however it is spelled in an article, with or without its accents and the marks for ʿayn and hamza: tafsīr, Qurʾān, ʿĀʾisha and Abū Ḥanīfa link as tafsir, Quran, Aisha and Abu Hanifa do.
@@ -745,6 +750,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.214.0 =
+Replace the theme files. The seven new articles are created on the next page load, and the Glossary pages are updated on the first admin visit.
 
 = 1.213.0 =
 Replace the theme files. The Glossary pages are made again on the first admin visit, and article links are rebuilt on first view.

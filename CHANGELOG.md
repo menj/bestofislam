@@ -4,6 +4,17 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.214.0] - 2026-12-13
+
+### Added
+
+- Seven listicles on questions the site had not answered: `song-of-solomon-mahamaddim-muhammad`, `cain-and-abel-in-the-quran`, `salvation-in-islam-by-works-claim`, `is-the-mahdi-the-antichrist`, `sects-in-islam-hadith-of-the-sects`, `who-sold-joseph-ishmaelites-or-midianites` and `what-is-chrislam`, with seed entries, abstracts, a featured and two inline images each (CC0, Cleveland Museum of Art), places in `boi_reading_order()` and rebuilt related articles. 262 seeded articles. Sources are in `docs/CITATIONS.md`.
+
+### Changed
+
+- Nine articles carry their target phrase at 1 to 3 per cent of their words, with matching SEO titles and excerpts where they lacked it: `quran-contradictions-claims`, `is-allah-a-deceiver-makr`, `quran-preservation-reddit`, `sharia-and-hudud` (now titled "6 myths", matching its six entries), `taqiyya-myths`, `same-god`, `crucifixion-quran`, `satanic-verses-report` and `fate-and-free-will`. Seven more link to the new articles (D83).
+- "Gospel" keeps its capital only for the Injil; the canonical gospels take a small g in 84 files of articles, Glossary entries, seed data, abstracts and image captions. Quotations, the titles of works and the non-canonical gospels keep their spelling (D83). `BOI_GLOSSARY_VERSION` 33, so the Glossary pages take the new text.
+
 ## [1.213.0] - 2026-12-13
 
 ### Added
