@@ -914,7 +914,9 @@ A PageSpeed report on the front page (mobile, 2026-12-01) scored performance at 
 
 The tracking scripts of the Google plugins and the server's response time are the host's and the plugins' to fix, and the README lists them.
 
-The reports of 2026-12-13 scored 94 on mobile and 93 on desktop. From them 1.212.0 drops WordPress's emoji script and styles on the front end (`boi_remove_emoji_script()`). Their largest item, HTTP/1.1, is the server's; the README lists the rest.
+The reports of 2026-12-13 scored 94 on mobile and 93 on desktop. A GTmetrix report of the same day scored 79 and found the hero loading original uploads. From them 1.212.0 drops WordPress's emoji script and styles on the front end (`boi_remove_emoji_script()`) and gives the hero the largest AVIF rendition up to 1536 pixels (`boi_hero_rendition()`).
+
+The owner ruled on 2026-12-13 that AVIF is the default and that no JPEG version is kept. `inc/avif-only.php` converts a JPEG upload to AVIF before its attachment exists, and converts each JPEG attachment already in the library in place by WP-Cron, deleting its JPEG files. The attachment ID stays, so featured images, the hero and the cards follow without edits; the article bodies hold no library URLs, since their inline pictures are bundled AVIF files. PNG is left alone. Their largest item, HTTP/1.1, is the server's; the README lists the rest.
 
 ### D75. Citations in the Notes link to their sources
 

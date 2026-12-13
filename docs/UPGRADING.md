@@ -66,6 +66,8 @@ twice.
 
 Replace the theme files. Nothing needs running. If a caching plugin is active, clear its page cache so pages drop the emoji script and the Sitemap shows its new total.
 
+Within a minute WP-Cron starts converting every JPEG in the media library to AVIF, four a minute, and deletes the JPEG files; a library of 250 JPEGs takes about an hour. It needs a server whose image editor writes AVIF (Imagick or GD built with AVIF, as for the theme's own images). When the option `boi_jpeg_done` reads 1.212.0 the conversion is finished; then clear the page cache, since a cached page may still name a deleted JPEG. An attachment that could not be converted is listed in `boi_jpeg_failed` and keeps its files.
+
 ## Upgrading to 1.211.0
 
 Replace the theme files. The Glossary links of every article are rebuilt on first view under the new rule, so nothing needs running. If a caching plugin is active, clear its page cache once.

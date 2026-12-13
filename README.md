@@ -24,7 +24,7 @@ for the decisions behind the design, `CHANGELOG.md` for the history,
 ### Reading
 
 - **Honorific guard.** `inc/honorific-guard.php` runs last on `the_content` and `the_excerpt` and removes an Arabic honorific that a plugin adds after a surname in a case name, such as "In re Marriage of Gabriel".
-- **Front page.** Nine full-width bands that tell one story (`docs/SSOT.md`, D51): the hero, whose numbered cards and background cycle every seven seconds through up to eight articles, each with its own featured image and credit (`boi_hero_stack_sets()` in `inc/front.php`, cached an hour as `boi_hero_sets`; `assets/js/hero-stack.js`, paused on hover and focus, still under reduced motion); a strip of four facts of the faith, each linked to the page that explains it (`boi_render_stats()`); then six numbered steps, the questions, the editor's picks, the newest article, the latest articles, a three-step start and the sections; and the mission. The hero background is preloaded. The featured card farther down lazy-loads its photo and uses the hero rendition when both show the same article.
+- **Front page.** Nine full-width bands that tell one story (`docs/SSOT.md`, D51): the hero, whose numbered cards and background cycle every seven seconds through up to eight articles, each with its own featured image and credit (`boi_hero_stack_sets()` in `inc/front.php`, cached an hour as `boi_hero_sets_v2`; `assets/js/hero-stack.js`, paused on hover and focus, still under reduced motion); a strip of four facts of the faith, each linked to the page that explains it (`boi_render_stats()`); then six numbered steps, the questions, the editor's picks, the newest article, the latest articles, a three-step start and the sections; and the mission. The hero background is preloaded, at the largest AVIF rendition up to 1536 pixels on wide screens and up to 768 on phones (`boi_hero_rendition()`). The featured card farther down lazy-loads its photo and uses the hero rendition when both show the same article.
 - **Articles.** Reading time, the updated and reviewed dates, an "In short" box of key points with the questions the piece answers, a contents list for articles and pages of three or more sections, with the subsections nested and a `[boi_contents]` shortcode to place it in the text (a jump list on lists), a next step before the third section, a FAQ style for Details blocks, ruled tables, share buttons, an author card, related pieces, and "Read next".
 - **Footnotes.** The main article renderer links numbered superscripts to the corresponding items in Notes. It uses HTML fragments, typically with the `#note-N` ids in the citation data.
 - **Search.** Relevance-ordered results with links straight to matching entries, filters for kind and section, and readable addresses such as `/search/Paul/`. The base word is set on the Search engines tab or in Settings, Permalinks.
@@ -126,11 +126,12 @@ The desktop report of the same day (performance 83) still showed 1.161.0 on the 
 
 The rest of that report is outside the theme: Google Tag Manager and Google News `publisher.js` (Site Kit and the News plugin), core's navigation block stylesheet, and the server's 670 ms first byte.
 
-The reports of 2026-12-13 (1.210.0 live) scored performance 94 on mobile and 93 on desktop, with accessibility and SEO at 100. From them, 1.212.0 drops WordPress's emoji script (`boi_remove_emoji_script()` in `inc/front.php`). The rest is outside the theme or already done:
+The reports of 2026-12-13 (1.210.0 live) scored performance 94 on mobile and 93 on desktop, with accessibility and SEO at 100. A GTmetrix report of the same day (performance 79, structure 94) found the hero backgrounds loading the original uploads on wide screens: 80 KB for an AVIF and 475 KB for an older JPEG. From these reports, 1.212.0 drops WordPress's emoji script (`boi_remove_emoji_script()` in `inc/front.php`) and serves the hero the largest AVIF rendition up to 1536 pixels (`boi_hero_rendition()`). At the owner's rule of the same day, AVIF is the only format for JPEG pictures in the media library (`inc/avif-only.php`): a JPEG upload is converted to AVIF before its attachment is made, and each JPEG attachment already there is converted in place by WP-Cron, four a minute, with its sizes made again in AVIF and every JPEG file deleted. The rest is outside the theme or already done:
 
 - **HTTP/1.1.** The server answers in HTTP/1.1, which the report puts at about a second on mobile, since a browser then fetches six files at a time. HTTP/2 is a host setting (Apache `mod_http2`, or a proxy such as Cloudflare in front).
 - **Ads and tags.** AdSense, Funding Choices, Google Tag Manager and Google News `publisher.js` make up the unused JavaScript, the short cache lifetimes, the long main-thread tasks and the one console error (`lidar.js`).
 - **Fonts.** The font files are already Latin subsets; subsetting them again saves under 5 per cent.
+- **Server response.** GTmetrix timed the first byte at 672 to 903 ms, about half of the largest paint. A page cache on the server (the host's, or a plugin such as WP Super Cache) brings that well down.
 - **`/llms.txt`.** It answers in under a second from the database; the report's timeout did not repeat.
 
 ## Authoring a listicle
@@ -154,7 +155,7 @@ bestofislam/
 │                        util, taxonomy, blocks, schema, voting, settings,
 │                        setup, schedule, content-sync, appearance, reflections, search, sections,
 │                        seo, icons, features, lead-list, contact, front, inline-images,
-│                        images, questions, reading, anatomy, endmark, abstract, basmala,
+│                        images, avif-only, questions, reading, anatomy, endmark, abstract, basmala,
 │                        structured-data,
 │                        schema-graph, social-meta, rank-math, unlist,
 │                        search-permalinks, reading-progress, login,

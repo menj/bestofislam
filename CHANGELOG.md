@@ -12,6 +12,8 @@ versioning.
 
 ### Changed
 
+- AVIF is the only format for JPEG pictures in the media library (`inc/avif-only.php`, the owner's rule of 2026-12-13). A JPEG upload or sideload is converted to AVIF on `wp_handle_upload`, before its attachment is made. Each JPEG attachment already in the library is converted in place by WP-Cron (`boi_convert_jpeg`, four a minute, under the image lock): the same attachment points at an AVIF made from the original, its sizes are made again in AVIF, and every JPEG file it had is deleted. One that fails is set aside in `boi_jpeg_failed`. Nothing changes where the server cannot write AVIF. `tests/avif-only-test.php` covers it.
+- The hero background takes the largest AVIF rendition up to 1536 pixels on wide screens and 768 on phones (`boi_hero_rendition()`), where it took the original upload; GTmetrix found the originals at 80 KB (AVIF) and 475 KB (JPEG). The featured card and the login screen reuse it. The hero cache is renamed `boi_hero_sets_v2`.
 - WordPress's emoji detection script, its styles and the `s.w.org` prefetch are no longer printed on the front end (`boi_remove_emoji_script()`); every supported browser draws emoji itself. PageSpeed Insights listed `wp-emoji-release.min.js` among the first-load requests.
 - The Sitemap's section cards take their corner radius from the theme's `--wp--custom--radius--md` token.
 

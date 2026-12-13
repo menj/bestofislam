@@ -36,6 +36,7 @@ $boi_load = array(
 	BOI_DIR . '/inc/front.php',
 	BOI_DIR . '/inc/inline-images.php',
 	BOI_DIR . '/inc/images.php',
+	BOI_DIR . '/inc/avif-only.php',
 	BOI_DIR . '/inc/questions.php',
 	BOI_DIR . '/inc/reading.php',
 	BOI_DIR . '/inc/anatomy.php',
