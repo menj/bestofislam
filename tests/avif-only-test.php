@@ -57,6 +57,9 @@ function wp_get_image_editor( $file ) { return file_exists( $file ) ? new Stub_E
 
 /** Stub metadata: makes 300, 768 and 1536 sizes beside the file, in its type. */
 function wp_generate_attachment_metadata( $id, $file ) {
+	if ( ! empty( $GLOBALS['meta_fails'] ) ) {
+		return false;
+	}
 	$ext   = pathinfo( $file, PATHINFO_EXTENSION );
 	$base  = pathinfo( $file, PATHINFO_FILENAME );
 	$sizes = array();
@@ -103,6 +106,17 @@ check( 'image/avif' === $GLOBALS['mime'][7], 'attachment type is AVIF' );
 check( "$dir/old.avif" === get_attached_file( 7 ), 'attachment points at the AVIF made from the original' );
 check( array() === glob( "$dir/old*.jp*g" ), 'every JPEG of the attachment deleted: ' . implode( ', ', glob( "$dir/old*.jp*g" ) ) );
 check( 4 === count( glob( "$dir/old*.avif" ) ), 'AVIF original and three AVIF sizes on disk' );
+
+// 2b. Metadata fails: the attachment is put back and keeps its JPEGs.
+file_put_contents( "$dir/keep.jpg", 'jpeg' );
+$GLOBALS['file'][5] = "$dir/keep.jpg";
+$GLOBALS['meta'][5] = array( 'file' => 'keep.jpg', 'sizes' => array() );
+$GLOBALS['meta_fails'] = true;
+check( ! boi_convert_jpeg_attachment( 5 ), 'failed metadata reports failure' );
+$GLOBALS['meta_fails'] = false;
+check( "$dir/keep.jpg" === get_attached_file( 5 ) && file_exists( "$dir/keep.jpg" ), 'failed conversion keeps the JPEG' );
+check( 'image/jpeg' === $GLOBALS['mime'][5], 'failed conversion restores the type' );
+check( ! file_exists( "$dir/keep.avif" ), 'failed conversion removes its AVIF' );
 
 // 3. The hero rendition: the widest AVIF within the width, never the original.
 // boi_hero_rendition() is lifted out of inc/front.php, which needs WordPress.

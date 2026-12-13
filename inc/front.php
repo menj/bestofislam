@@ -150,7 +150,9 @@ function boi_hero_stack_sets() {
 		}
 	}
 
-	if ( $sets ) {
+	// While JPEGs are being converted to AVIF (inc/avif-only.php) the sets
+	// are not cached, so no cached set names a JPEG the conversion deletes.
+	if ( $sets && get_option( 'boi_jpeg_done' ) === BOI_VERSION ) {
 		set_transient( 'boi_hero_sets_v2', $sets, HOUR_IN_SECONDS );
 	}
 

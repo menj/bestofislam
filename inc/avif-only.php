@@ -127,8 +127,9 @@ function boi_convert_jpeg_attachment( $id ) {
 		return false;
 	}
 
-	$old  = boi_attachment_files( $id );
-	$avif = boi_jpeg_to_avif_file( $source );
+	$old      = boi_attachment_files( $id );
+	$was_file = get_attached_file( $id );
+	$avif     = boi_jpeg_to_avif_file( $source );
 
 	if ( ! $avif ) {
 		return false;
@@ -142,10 +143,21 @@ function boi_convert_jpeg_attachment( $id ) {
 		)
 	);
 
+	// Without new metadata the attachment would point at the AVIF while its
+	// sizes still named JPEG files: put it back as it was and keep the JPEGs.
 	$meta = wp_generate_attachment_metadata( $id, $avif );
-	if ( $meta && ! is_wp_error( $meta ) ) {
-		wp_update_attachment_metadata( $id, $meta );
+	if ( ! $meta || is_wp_error( $meta ) || empty( $meta['file'] ) ) {
+		update_attached_file( $id, $was_file );
+		wp_update_post(
+			array(
+				'ID'             => $id,
+				'post_mime_type' => 'image/jpeg',
+			)
+		);
+		wp_delete_file( $avif );
+		return false;
 	}
+	wp_update_attachment_metadata( $id, $meta );
 
 	$keep = boi_attachment_files( $id );
 	foreach ( array_diff( $old, $keep ) as $file ) {
@@ -205,6 +217,13 @@ function boi_convert_jpeg_cron() {
 	$ids    = array_slice( array_diff( boi_jpeg_attachments( $batch + count( $failed ) ), $failed ), 0, $batch );
 
 	foreach ( $ids as $id ) {
+		// Encoding a large AVIF can take seconds: renew the lock before each
+		// one so it never lapses mid-batch, and skip an attachment another
+		// run has already converted.
+		update_option( 'boi_images_lock', time(), false );
+		if ( 'image/jpeg' !== get_post_mime_type( (int) $id ) ) {
+			continue;
+		}
 		if ( ! boi_convert_jpeg_attachment( (int) $id ) ) {
 			$failed[] = (int) $id;
 		}
