@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.216.0
+
+Replace the theme files. The article on Adam and Eve in Genesis and the Quran changed in this release, so Theme Options, Content lists it as differing from this version; update it there. If a caching plugin is active, clear its page cache once that has run.
+
 ## Upgrading to 1.215.0
 
 Replace the theme files. The Memes page is created at /memes/ on the next page load, and the footer links to it. If a page already sits at that address, the theme leaves it alone and does not add the memes to it: put the block `<!-- wp:bestofislam/memes /-->` on it by hand. If a caching plugin is active, clear its page cache so the footer shows the new link.

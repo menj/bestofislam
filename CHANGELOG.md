@@ -4,6 +4,12 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.216.0] - 2026-12-18
+
+### Changed
+
+- `adam-and-eve-in-genesis-and-the-quran`: three paragraphs in the entry on repentance set the rabbinic verdict on Adam against the Quran's. Sanhedrin 38b (Adam "was a heretic", "a denier of the fundamental principle") and Genesis Rabbah 21:7 (the view that he was sent out of the Garden of Eden of the World to Come), against Quran 20:122 and 3:33. Notes 10 to 12; sources in `docs/CITATIONS.md`.
+
 ## [1.215.0] - 2026-12-13
 
 ### Added

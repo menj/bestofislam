@@ -466,3 +466,12 @@ Every quotation in the seven new articles was read at its source before use. Qur
 - `what-is-chrislam`: Slick's CARM article of 18 May 2021; Marloes Janson, "Unity through diversity", *Africa* 86 (2016), read on the Cambridge Core page for every quotation (the 1970s origin, Ifeoluwa and Oke Tude, Tella's rejection of Oke Tude, the Bible and Qur'an bought by new members, the imam's eight prayers a day); *A Common Word* of 13 October 2007 and its 138 signatories, checked against an encyclopaedia summary; al-Faruqi, *Al Tawhid*, chapter 4, section IV.
 
 The keyword passes of the same release added no new citations. The sentences added to the nine existing articles restate what those articles already source.
+
+## Adam and Eve: the rabbinic verdict on Adam (1.216.0, 2026-12-18)
+
+Three paragraphs added to `adam-and-eve-in-genesis-and-the-quran`, each quotation read at its source before use.
+
+- Babylonian Talmud, Sanhedrin 38b, in the William Davidson translation (Koren, Steinsaltz) on Sefaria: Rav's "was a heretic" and "where has your heart turned", Rabbi Yitzḥak on the foreskin, and Rav Naḥman's "a denier of the fundamental principle". Checked against the owner's screenshot of the Koren-Steinsaltz page.
+- Genesis Rabbah 21:7, in Sefaria's Midrash Rabbah translation (2022): Rabbi Yehuda's "and he [also] sent him out of the Garden of Eden of the World to Come", Rabbi Neḥemya's narrower view, and the midrash's naming of the two as harsh and merciful. Checked against the owner's screenshot of the Sefaria page.
+- Genesis 3:9 and Hosea 6:7 (WEB), each link opened to confirm its verse anchor.
+- Quran 3:33 and 20:122, A. Yusuf Ali, checked on corpus.quran.com.
