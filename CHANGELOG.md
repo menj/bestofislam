@@ -4,6 +4,27 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.217.0] - 2026-12-18
+
+### Added
+
+- `bin/audit-quality.py`, the owner's content quality framework (v2.0) as mechanical checks over every article, with a mechanical score per article and the checks that need a reader marked unverified (D85).
+
+### Changed
+
+- 108 Bible and Quran references that were plain text in 24 articles now link to the verse; every Bible anchor was fetched and confirmed, and every bare "(chapter:verse)" was read in context so that a Bible reference or a volume and page is not taken for the Quran.
+- Three paragraphs over 150 words are split at a sentence (`apostasy-in-islam`, `muhammad-false-prophet-claim`, `paradise-in-islam-and-christianity`).
+- 46 notes that cited a hadith collection without a number now give the number and link to the report (64 links), each matched against the text of the report; four notes that cite a chapter heading or Muslim's Introduction link to that book.
+- 28 notes now link their source: six that pointed to "the site's article" or the Glossary, and web pages whose address was confirmed.
+- Claims made for unnamed "historians" and "scholars" now name the source in `crusades-facts` (Konrad Hirschler, with a new note), `library-of-alexandria`, `islamic-art-and-the-one-god` and `who-wrote-the-quran`; "in recent years" is dated in `hajj-rites-explained` and `islamophobia-facts`.
+- Contextual links between articles: the first mention of a topic with its own article links to it, outside quotations, headings and notes, at most three per article and never to an article scheduled later; plain-text references to other articles by title now link, and four that gave an old count in the title now give the current one.
+
+## [1.216.0] - 2026-12-18
+
+### Changed
+
+- `adam-and-eve-in-genesis-and-the-quran`: three paragraphs in the entry on repentance set the rabbinic verdict on Adam against the Quran's. Sanhedrin 38b (Adam "was a heretic", "a denier of the fundamental principle") and Genesis Rabbah 21:7 (the view that he was sent out of the Garden of Eden of the World to Come), against Quran 20:122 and 3:33. Notes 10 to 12; sources in `docs/CITATIONS.md`.
+
 ## [1.215.0] - 2026-12-13
 
 ### Added

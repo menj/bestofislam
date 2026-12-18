@@ -466,3 +466,21 @@ Every quotation in the seven new articles was read at its source before use. Qur
 - `what-is-chrislam`: Slick's CARM article of 18 May 2021; Marloes Janson, "Unity through diversity", *Africa* 86 (2016), read on the Cambridge Core page for every quotation (the 1970s origin, Ifeoluwa and Oke Tude, Tella's rejection of Oke Tude, the Bible and Qur'an bought by new members, the imam's eight prayers a day); *A Common Word* of 13 October 2007 and its 138 signatories, checked against an encyclopaedia summary; al-Faruqi, *Al Tawhid*, chapter 4, section IV.
 
 The keyword passes of the same release added no new citations. The sentences added to the nine existing articles restate what those articles already source.
+
+## Adam and Eve: the rabbinic verdict on Adam (1.216.0, 2026-12-18)
+
+Three paragraphs added to `adam-and-eve-in-genesis-and-the-quran`, each quotation read at its source before use.
+
+- Babylonian Talmud, Sanhedrin 38b, in the William Davidson translation (Koren, Steinsaltz) on Sefaria: Rav's "was a heretic" and "where has your heart turned", Rabbi Yitzḥak on the foreskin, and Rav Naḥman's "a denier of the fundamental principle". Checked against the owner's screenshot of the Koren-Steinsaltz page.
+- Genesis Rabbah 21:7, in Sefaria's Midrash Rabbah translation (2022): Rabbi Yehuda's "and he [also] sent him out of the Garden of Eden of the World to Come", Rabbi Neḥemya's narrower view, and the midrash's naming of the two as harsh and merciful. Checked against the owner's screenshot of the Sefaria page.
+- Genesis 3:9 and Hosea 6:7 (WEB), each link opened to confirm its verse anchor.
+- Quran 3:33 and 20:122, A. Yusuf Ali, checked on corpus.quran.com.
+
+## Quality audit, first pass (1.217.0, 2026-12-18)
+
+- Bible references: each new link was fetched and its verse anchor found on the page before it was written. Two bare references in `paradise-in-islam-and-christianity` that follow a Gospel and a Pauline quotation link to Matthew 19:28–29 and 1 Corinthians 7:7–9.
+- Hadith numbers: each was matched against the English text of the report in an independent edition of the collections (fawazahmed0's hadith-api); Muslim is numbered by ʿAbd al-Bāqī. Al-Bukhari 1, 2, 3, 8, 33, 660, 843, 1145, 1597, 2731, 2947, 3166, 3207, 3634, 3688, 4330, 4986, 4987, 4990, 5133, 5889, 6057, 6094, 6298, 6467; Muslim 8a, 54a, 59a, 162a, 482, 595a, 948, 1059a, 1163a, 1218a, 1598, 2363, 2451, 2607a, 2639a, 2816a; Abu Dawud 3038, 3878; al-Tirmidhi 623, 994, 3193, 3194 (with the gradings of Ahmad Shakir and al-Albani as given there), 3507; al-Nasaʾi 2450; al-Muwatta, Book of Jihad, 8.
+- Konrad Hirschler, "The Jerusalem Conquest of 492/1099 in the Medieval Arabic Historiography of the Crusades", *Crusades* 13 (2014): 37–76: both points were checked against the article's introduction, as reproduced by Medievalists.net: the contemporary Arabic texts "contain no evidence of large-scale carnage of the town's population that was any greater" than at Antioch, Caesarea or Maʿarrat al-Nuʿmān, and Ibn al-Athir's account is "to say the least, of limited value for a historical reconstruction of the conquest of Jerusalem". The body of the article was not reachable (SOAS and Academia.edu refused automated fetches). It answers Benjamin Z. Kedar, *Crusades* 3 (2004): 15–75.
+- Home Office, *Hate crime, England and Wales, year ending March 2025*: Muslims the most frequent targets of religious hate crime in raw numbers, as in the earlier bulletins.
+- GASTAT hajj statistics for 2023 and 2024: between one and a half and two million pilgrims.
+- Web sources given addresses: each page was fetched, or found by search at that exact address, and its title matched the note. Pages behind a bot check that could not be confirmed (the State Department reports, Etymonline, the World History Encyclopedia, Smarthistory) were left without an address.

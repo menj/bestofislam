@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.215.0
+Stable tag: 1.217.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,12 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.217.0 =
+* A quality audit of every article. Bible and Quran references that were plain text now link to the verse, hadith notes give the number of the report and link to it, notes that pointed to "the site's article" or to a web page now link to it, and unnamed "scholars" and "historians" are named. Many articles now link to the articles they mention.
+
+= 1.216.0 =
+* The article on Adam and Eve in Genesis and the Quran sets the rabbis' verdict on Adam beside the Quran's. The Babylonian Talmud (Sanhedrin 38b) calls him a heretic and a denier of God, and Genesis Rabbah 21:7 records a view that he was shut out of the World to Come. The Quran says his Lord chose him.
 
 = 1.215.0 =
 * A Memes page at /memes/ holds memes readers may download and share: five on the claim that the Arabic verb yarkabun ("they ride") is sexual slang. Each shows with its caption and a button that downloads the full-size JPEG. The footer links to it as "Memes to share".
@@ -753,6 +759,12 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.217.0 =
+Replace the theme files, then update the changed articles under Theme Options, Content.
+
+= 1.216.0 =
+Replace the theme files, then update the changed article under Theme Options, Content.
 
 = 1.215.0 =
 Replace the theme files. The Memes page is created on the next page load.
