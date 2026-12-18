@@ -98,7 +98,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'content', '*.json'))):
     first = re.split(r'<!-- wp:bestofislam/entry|<h2', body, maxsplit=1)[0]
     intro = ' '.join(text(p) for p in re.findall(r'<p\b[^>]*>(.*?)</p>', first, re.S))
     if len(intro.split()) > 180:
-        add('CQ-02', 'medium', 'opening runs to %d words before the first entry' % len(intro.split()))
+        add('CQ-02', 'low', 'opening runs to %d words before the first entry; check that the answer comes in the first 100' % len(intro.split()))
 
     # CQ-12 structure: long paragraphs.
     for p in ps:
@@ -130,6 +130,11 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'content', '*.json'))):
         for m in re.finditer(r'\b(?:[123] )?(?:%s) \d+:\d+' % BOOKS, plain):
             add('CQ-15', 'medium', 'unlinked Bible reference "%s"' % m.group(0))
         for m in re.finditer(r'\((?:Quran |Q\.? ?)?(\d{1,3}):(\d{1,3})\)', plain):
+            # A bare (19:28) after a Bible quotation, or a volume and page
+            # after a book title, is no Quran reference.
+            before = plain[max(0, m.start() - 160):m.start()]
+            if re.search(r'\b(?:%s)\b' % BOOKS, before) or re.search(r'</em>\s*$', b[:b.find(m.group(0))] if m.group(0) in b else ''):
+                continue
             if int(m.group(1)) <= 114:
                 add('CQ-15', 'medium', 'unlinked Quran reference "%s"' % m.group(0))
 

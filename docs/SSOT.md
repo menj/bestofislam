@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.216.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.217.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -1013,6 +1013,10 @@ which Rank Math does not move into its own block as it moves
 `_wp_render_title_tag()`, so every page carried two title tags; the theme
 drops the block theme's one whenever Rank Math prints its own.
 `tests/seo-description-test.php` covers the rule.
+
+### D85. Every article is audited against the owner's quality framework
+
+The owner asked on 2026-12-18 for his AI content quality framework (version 2.0: forty checks on intent, evidence, citations, links, claims and accountability) to be applied to the whole site. `bin/audit-quality.py` runs the checks a script can make with evidence: notes that name no source, Bible and Quran references left unlinked, internal links to unknown addresses, articles that link to fewer than two others, unnamed authorities ("scholars say") with no source in the paragraph, filler, undated time words, images without alt text, excerpt length and paragraphs repeated across articles. Quotations are skipped, since a quotation keeps its words. It gives each article a mechanical score and no quality score: accuracy, originality and experience need a reader, and the framework withholds a score where the evidence is short. The owner's rules in `.claude/VOICE.md` and `.claude/FARUQI.md` govern where the two differ; the framework's call to "disclose bias" never means a concession to a critic of Islam. The framework forbids publishing without human approval, so its findings and fixes go to the owner, and a merge is the approval. The first pass (1.217.0) linked 108 scripture references, gave 46 hadith notes their numbers, linked web and internal sources in 28 notes, named the authority in four claims and dated two, and added contextual links between articles, each first mention outside quotations, headings and notes, never to an article scheduled later. The open items are kept in `.claude/QUALITY-AUDIT.md`.
 
 ### D84. Memes are shared as JPEG, from the theme's own folder
 

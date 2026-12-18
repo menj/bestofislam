@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.217.0
+
+Replace the theme files. Many articles changed in this release (links and notes), so Theme Options, Content lists them as differing from this version; update them there. If a caching plugin is active, clear its page cache once that has run.
+
 ## Upgrading to 1.216.0
 
 Replace the theme files. The article on Adam and Eve in Genesis and the Quran changed in this release, so Theme Options, Content lists it as differing from this version; update it there. If a caching plugin is active, clear its page cache once that has run.
