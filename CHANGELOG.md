@@ -10,6 +10,10 @@ versioning.
 
 - `isaiah-virgin-birth-double-fulfilment`: a listicle answering Crossway's "Is the Virgin Birth Actually Fulfilling Scripture?" (Köstenberger and Stewart) in eight points: the authors' own admission that Isaiah's son probably fulfilled Isaiah 7:14, the Hebrew *hāʿalmāh hārāh*, *ʿalmāh* against *bətūlāh* in their proof text Genesis 24, the Septuagint's *parthenos* for Dinah (Genesis 34:3), the sign's deadline in 7:16, the name Immanuel, adoption against "from your body" (2 Samuel 7:12) and the Quran on the birth of Jesus. With an abstract, a reading-order place after the Matthew fulfilment article, a public-domain photograph of the Great Isaiah Scroll and three CC0 images from the Cleveland Museum of Art.
 
+### Fixed
+
+- `bill-warner-political-islam-claims`: a stray word ("Bill") at the end of the third entry is removed, and the second entry now notes that CSPII's table fails its own sum: its rows of "Kafir" words add up to 557,190 against the 548,190 it prints, so without the Sira the share is 42 percent by the rows and 41 percent by the printed total.
+
 ## [1.220.0] - 2026-12-19
 
 ### Added
