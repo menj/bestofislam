@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.220.0
+
+Replace the theme files. Two new articles arrive in this release; publish them under Theme Options, Content. If a caching plugin is active, clear its page cache once that has run.
+
 ## Upgrading to 1.219.0
 
 Replace the theme files. Four new articles arrive in this release; publish them under Theme Options, Content. On the same run the tags take their lowercase names (a tag you renamed yourself keeps your name). The Glossary version is now 35, so the first admin visit updates the Glossary pages. If a caching plugin is active, clear its page cache once that has run.

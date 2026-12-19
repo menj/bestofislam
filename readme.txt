@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.219.0
+Stable tag: 1.220.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.220.0 =
+* A new listicle answers eight charges against Muhammad from one post on X: child marriage, rape, murder, war, adultery, a slave woman "in his wife's bed", owning and selling slaves, and "60,000 terrorist attacks". Each charge is read against the source it cites, and each points to the full article on the subject. A second new listicle checks nine claims from the bookstore of Bill Warner's Political Islam, from "51% of Islamic doctrine is about non-Muslims" to the slave trade, against the sources it names.
 
 = 1.219.0 =
 * Four listicles answer a ministry page that tells readers Islam has killed 270 million people, is 84 percent politics, threatens the US Constitution through sharia, and is exposed by former terrorists: each claim is traced to its source and checked. Tag names are now lowercase. In the Glossary, 1,599 Quran references and 14 hadith citations now link to the text, 716 related-term links run both ways, 44 entries list related articles, and 24 short entries and 7 people without dates are filled in.
@@ -765,6 +768,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.220.0 =
+Replace the theme files, then publish the two new articles under Theme Options, Content.
 
 = 1.219.0 =
 Replace the theme files, then publish the four new articles under Theme Options, Content. Tags take their lowercase names and the Glossary pages update on the first admin visit.
