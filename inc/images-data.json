@@ -8585,5 +8585,77 @@
     "source": "https://clevelandart.org/art/1975.145"
    }
   ]
+ },
+ "charges-against-muhammad-answered": {
+  "featured": {
+   "file": "charges-against-muhammad-answered.avif",
+   "alt": "A page of large brown Arabic script with red and blue marks on pale parchment.",
+   "caption": "A page from a Quran manuscript in Maghribi Kufic script, from the chapter of Light (24:59–61), southern Spain, 1200s to 1300s (Cleveland Museum of Art).",
+   "artist": "Southern Spain, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1933.440.b"
+  },
+  "inline": [
+   {
+    "file": "charges-against-muhammad-answered-1.avif",
+    "alt": "A rounded cap of dark blue silk woven with pale bands of Arabic inscription and crescents.",
+    "caption": "A cap of striped silk woven with inscriptions, Mamluk Egypt or Syria, 1300s (Cleveland Museum of Art).",
+    "artist": "Mamluk Sultanate, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1985.5"
+   },
+   {
+    "file": "charges-against-muhammad-answered-2.avif",
+    "alt": "A round steel shield etched in gold with radiating bands and medallions.",
+    "caption": "A round shield (rondache), Milan, about 1570 (Cleveland Museum of Art).",
+    "artist": "Italy, Milan, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1916.1504"
+   },
+   {
+    "file": "charges-against-muhammad-answered-3.avif",
+    "alt": "Two manuscript pages with rows of animals, plants, jewels and coins between bands of Persian text.",
+    "caption": "Pages on animals, precious stones and coins from the Mu'nis al-Ahrar of Muhammad ibn Badr al-Din Jajarmi, Shiraz, about 1341 CE (Cleveland Museum of Art).",
+    "artist": "Iran, Shiraz, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1945.385"
+   }
+  ]
+ },
+ "bill-warner-political-islam-claims": {
+  "featured": {
+   "file": "bill-warner-political-islam-claims.avif",
+   "alt": "A silver pocket sundial engraved with hour numerals around a small compass.",
+   "caption": "A Butterfield pocket sundial with a compass, France, 1700s (Cleveland Museum of Art).",
+   "artist": "France, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1942.490"
+  },
+  "inline": [
+   {
+    "file": "bill-warner-political-islam-claims-1.avif",
+    "alt": "Lines of black Persian calligraphy on a gold-flecked page inside a red and blue border.",
+    "caption": "Calligraphy of a ghazal of Fakhr al-Din Iraqi and a verse of Jami, by Muhammad Rizavi Hindi, Mughal India, about 1760 (Cleveland Museum of Art).",
+    "artist": "Muhammad Rizavi Hindi, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/2013.349.b"
+   },
+   {
+    "file": "bill-warner-political-islam-claims-2.avif",
+    "alt": "A linen fragment printed in brown with rows of stylised fish.",
+    "caption": "A fragment of block-printed linen with fish, Mamluk Egypt, 1200s to 1300s (Cleveland Museum of Art).",
+    "artist": "Mamluk Egypt, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1929.845"
+   },
+   {
+    "file": "bill-warner-political-islam-claims-3.avif",
+    "alt": "A tall knotted fibre cap patterned with crossing raised bands.",
+    "caption": "A prestige cap (mpu ngola) in Kongo style, Central Africa, late 1800s to early 1900s (Cleveland Museum of Art).",
+    "artist": "Kongo-style maker, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1997.180"
+   }
+  ]
  }
 }

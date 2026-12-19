@@ -501,3 +501,20 @@ Each quotation was read at its source before use; where the original could not b
 - Quran references: sura and verse checked against the verse counts of the Tanzil metadata (114 suras, 6,236 verses); one Mishnah reference (Sanhedrin 4:5) left unlinked.
 - Hadith: Sahih al-Bukhari 1, 1243, 3331, 3539, 4474, 4712, 5013, 5136, 5896, 2924, 3364 and 7; Sahih Muslim 719, 983, 1066, 2135 and 2424; Sunan Abi Dawud 4282 and 4285; Jami' al-Tirmidhi 2230: each read in fawazahmed0's hadith-api, Muslim by ʿAbd al-Bāqī's numbering.
 - Short entries: facts checked against the Wikipedia articles on each person, with editions confirmed on Open Library (Faris's *Book of Idols*, Princeton 1952; Barton's *The Christian Approach to Islam*, 1918, and *Story of Near East Relief*, 1930; Ahmad Hasan's *Sunan Abu Dawud*, Lahore 1984; Cairo editions of al-Baydawi's commentary). Translations of 56:29 and 25:38 compared on corpus.quran.com.
+
+## Charges against Muhammad, answered (1.220.0, 2026-12-19)
+
+- Elias (@SirWorkesley), posts on X of 14 December 2026, read in the saved page of the thread.
+- Hadith: Sahih al-Bukhari 947, 2141, 2468, 3015, 4450, 4785, 4912, 5086, 5133 and 6716; Sahih Muslim 997a and 2328; Sunan Abi Dawud 3931; Sunan al-Nasa'i 3959: each read in fawazahmed0's hadith-api, Muslim by ʿAbd al-Bāqī's numbering. The six books (al-Bukhari, Muslim, Abu Dawud, al-Tirmidhi, al-Nasa'i, Ibn Majah) were searched in the same English texts for Hafsa together with a slave girl, Mariya, a Coptic woman or a bed; only al-Bukhari 2468 and al-Nasa'i 3959 name the two wives in the matter of 66:1, and none mentions a bed.
+- Quran 2:190, 5:32, 22:39, 24:33, 33:28–29, 33:37, 33:50, 66:1 and 66:4 in A. Yusuf Ali, read through api.alquran.cloud (en.yusufali) and linked to corpus.quran.com.
+- Numbers 31:17–18 and Leviticus 25:44–46 opened on the Bible site.
+- CSPII, cspii.org/attacks (counter "Attacks 50208 Killed 322156" and the entries quoted) and cspii.org/list-of-attacks-methodology, both read on 19 December 2026; thereligionofpeace.com redirects to CSPII.
+
+## Bill Warner's political Islam (1.220.0, 2026-12-19)
+
+- Political Islam (CSPII), bookstore page of politicalislam.com, saved by the owner on 19 December 2026: the banner and the book descriptions quoted.
+- "Author Bios", politicalislam.com/about-2/author-bios/, and CSPII, "Amount of Text Devoted to the Kafir", cspii.org, both read on 19 December 2026; the 42 percent is computed from that table's own figures with the Sira removed.
+- Word count of the Arabic Quran: the Tanzil "simple clean" text read through api.alquran.cloud, words separated by spaces counted (82,823 in all, with the counts of suras 3 to 9 used in the article).
+- Hadith: Sahih al-Bukhari 617, 3166 and 3925; Sahih Muslim 2328; Jami al-Tirmidhi 3895; Sunan Abi Dawud 2146: each read in fawazahmed0's hadith-api.
+- Quran 3:75, 3:113–114, 5:8, 17:106, 33:4–5, 33:37, 41:43, 46:9, 98:4 and 98:6 in A. Yusuf Ali, read through api.alquran.cloud (en.yusufali). Daniel 12:2 and Malachi 4:1 opened on the Bible site.
+- Wikipedia, "Afonso I of Kongo", "Kingdom of Kongo" and "Dahomey", read on 19 December 2026 (the Afonso sentences read in the article's source text).

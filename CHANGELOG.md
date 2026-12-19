@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.220.0] - 2026-12-19
+
+### Added
+
+- `charges-against-muhammad-answered`: a listicle answering the eight charges in one post on X (14 December 2026), with an abstract, a reading-order place after the Kirk listicles and three CC0 images from the Cleveland Museum of Art. Five charges point to the articles that already cover them; three are answered in full here: the "slave girl in his wife's bed" story (al-Bukhari 4912 and al-Nasa'i 3959 on Quran 66:1, and a search of the six books), the sale of a slave (al-Bukhari 6716 and Muslim 997a, the price returned to the owner) and the "60,000 attacks" count (CSPII's own counter and its stated criteria).
+- `bill-warner-political-islam-claims`: a listicle checking nine claims from the bookstore page of politicalislam.com against their sources: Warner's doctorate (physics, by his own biography), the 51 percent banner (CSPII's table counts an English translation and reaches 51 percent only with the Sira; without it, 42 percent), "the worst of people" (98:6 with 98:4 and 3:113–114), "ethical dualism" (3:75), Medina's conversion (al-Bukhari 3925), Judgment Day as "a Christian concept" (Daniel 12:2), the claim that the suras are ordered by length, "Muslim wholesalers" of the Atlantic trade (Catholic Kongo and Vodun Dahomey) and the adoption law. With an abstract, a reading-order place and three CC0 images from the Cleveland Museum of Art.
+
 ## [1.219.0] - 2026-12-19
 
 ### Added

@@ -19,6 +19,7 @@
         "content\/before-your-first-friday-prayer.json": "1a820c5f84148a5183409a322790ed70",
         "content\/bible-alteration-claim-before-islam.json": "edf643cf389e062fd3d3798ea1049172",
         "content\/biblical-anthropomorphism.json": "84a2dee46bc14dd99a4fd403509b435e",
+        "content\/bill-warner-political-islam-claims.json": "792e4ef5759ab6177d26aff2416d2cd6",
         "content\/birth-of-jesus-in-surah-maryam.json": "f66792550c4d8a5de724f5eaec3c94d4",
         "content\/black-stone-and-kissing.json": "654e3dc03ec84dc3b65227c6f40cdea9",
         "content\/blasphemy-and-insults-to-the-prophet.json": "7bccead73ae332a8decfd6a94b25cc58",
@@ -29,6 +30,7 @@
         "content\/can-a-muslim-befriend-a-non-muslim.json": "42bf99753cfe738e6d318825c49c4a5b",
         "content\/can-god-die.json": "3059382fe1c447b2bbcc6056f6715565",
         "content\/can-muslims-say-merry-christmas.json": "14b85932a4da17fef62fa5642acf2737",
+        "content\/charges-against-muhammad-answered.json": "30a9079cfd7a5aa7daade30d1ca13a01",
         "content\/charlie-kirk-six-charges-against-islam.json": "52ce678347840ad5957beab1f85888c7",
         "content\/child-marriage-in-islam.json": "92e1735cf298115287a1d8511c1d377d",
         "content\/christian-twin-of-the-islamic-dilemma.json": "d1b51b8651a4f41bd669dc2c8288d029",
@@ -266,8 +268,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "463e3063ebe64f899fa7a22c88db85cd",
         "content\/women-in-the-prophets-life.json": "4496796742e79221d4e054e87f11bd01",
         "content\/women-leading-prayer.json": "7e555aa14f87eb4d5da1da051a4e2e1b",
-        "inc\/data\/seed.json": "5dc5591991e592d2540d6a7e99f319ee",
+        "inc\/data\/seed.json": "b0455a660cd71c6d2c58c23413fbf354",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "bcfc6c7b5f38769751e869754a9ef2a7"
+    "checksum": "d384fb56637e3679508b40973869fb89"
 }
