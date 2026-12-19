@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.217.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.218.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -1013,6 +1013,10 @@ which Rank Math does not move into its own block as it moves
 `_wp_render_title_tag()`, so every page carried two title tags; the theme
 drops the block theme's one whenever Rank Math prints its own.
 `tests/seo-description-test.php` covers the rule.
+
+### D86. Bible links are checked against the Bible site's own source
+
+The owner restated on 2026-12-19 that every Bible verse cited links to the Bible site (`.claude/VOICE.md` section 7), and named its theme's repository (menj/TBE) as the source. The site gives a verse its `#vN` anchor only when the verse is in its text, so a well-formed address can still land nowhere: the ESV omits John 5:4, and the site's 4 Ezra is 2 Esdras 3 to 14 numbered 1 to 12. `bin/tbe-verse-map.py` reads a checkout of that repository (the 66 books from `data/esv/`, the further books from `data/further/` as listed in `data/canons.json`) and writes `tests/tbe-verses.json`; `tests/bible-links-test.php` fails a link to a chapter or verse not in it, a "Book chapter:verse" reference with no link, and a reference that continues a linked one with no link of its own. Chapter references ("Acts 9") link to the chapter page. A further book cited in its standard numbering keeps that reference as the anchor and links to the site's place for the verse (1 Enoch 1:9 at 2:1, 4 Ezra 14:9 at 12:9). References the site cannot serve (the Ascension of Isaiah, 3 Enoch, a Septuagint numbering, a reference inside a cited title or a plain-text caption) stay unlinked and are listed in the test with the reason. Rebuild the map when the site adds a book.
 
 ### D85. Every article is audited against the owner's quality framework
 

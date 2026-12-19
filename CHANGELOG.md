@@ -4,6 +4,19 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.218.0] - 2026-12-19
+
+### Added
+
+- `tests/tbe-verses.json`, the chapters and verses the Bible site has, built from its theme's source (menj/TBE) by the new `bin/tbe-verse-map.py`: the 66 books from its ESV text and the further books (Sirach, 1 Enoch, Jubilees, 4 Ezra and the rest) in its own numbering.
+- `tests/bible-links-test.php` now fails a link to a chapter or verse the site does not have (it anchors only the verses in its text, so the ESV's omitted John 5:4 has no anchor), a "Book chapter:verse" reference with no link, and a reference that continues a linked one ("; 6:6") with no link of its own. Four references are left unlinked on purpose and listed in the test with the reason.
+
+### Changed
+
+- 355 Bible references in 86 articles and eight Glossary letters that were plain text now link (VOICE section 7), 178 to the verse and 177 to the chapter page: references that continued a linked one ("Genesis 3:8; 6:6; 18:20 to 21"), chapter references ("Acts 9", "Psalm 82", "Ezekiel 16 and 23"), and single references such as Jude 3, 4 and 14, Jubilees 48:2 and Psalm 151. Titles of books and articles, the name "Acts 17 Apologetics" and the Protevangelium of James are left as they are.
+- Three links corrected: 4 Ezra 14:9 pointed to a chapter 14 the site does not have (its 4 Ezra is 2 Esdras 3 to 14, numbered 1 to 12, so the verse is at 12:9); "Ascension of Isaiah 1:8–11" linked to Isaiah 1:8, and now has no link; John 1:19–21 pointed to verse 21. 1 Enoch 1:9 links to 2:1, where the site's translation (Richard Laurence) has the verse Jude quotes.
+- `BOI_GLOSSARY_VERSION` 34, so the Glossary pages take the new links.
+
 ## [1.217.0] - 2026-12-18
 
 ### Added

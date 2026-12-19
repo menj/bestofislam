@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.217.0
+Stable tag: 1.218.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.218.0 =
+* Every Bible reference in the articles and the Glossary now links to its verse or chapter. References that followed a linked one ("Genesis 6:5; 6:6") and chapter references such as "Acts 9" were plain text; 355 now link. Each link was checked against the source of the Bible site, and three that pointed to the wrong place were corrected.
 
 = 1.217.0 =
 * A quality audit of every article. Bible and Quran references that were plain text now link to the verse, hadith notes give the number of the report and link to it, notes that pointed to "the site's article" or to a web page now link to it, and unnamed "scholars" and "historians" are named. Many articles now link to the articles they mention.
@@ -759,6 +762,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.218.0 =
+Replace the theme files, then update the changed articles under Theme Options, Content. The Glossary pages update on the first admin visit.
 
 = 1.217.0 =
 Replace the theme files, then update the changed articles under Theme Options, Content.

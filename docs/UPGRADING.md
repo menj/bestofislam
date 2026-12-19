@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.218.0
+
+Replace the theme files. Many articles changed in this release (Bible links), so Theme Options, Content lists them as differing from this version; update them there. The Glossary version is now 34, so the first admin visit updates the Glossary pages. If a caching plugin is active, clear its page cache once that has run.
+
 ## Upgrading to 1.217.0
 
 Replace the theme files. Many articles changed in this release (links and notes), so Theme Options, Content lists them as differing from this version; update them there. If a caching plugin is active, clear its page cache once that has run.
