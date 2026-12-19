@@ -8657,5 +8657,41 @@
     "source": "https://clevelandart.org/art/1997.180"
    }
   ]
+ },
+ "isaiah-virgin-birth-double-fulfilment": {
+  "featured": {
+   "file": "isaiah-virgin-birth-double-fulfilment.avif",
+   "alt": "Columns of Hebrew script on rows of worn, torn parchment from the Great Isaiah Scroll.",
+   "caption": "The Great Isaiah Scroll (1QIsaᵃ) from Qumran, about 125 BCE, the oldest complete copy of the Book of Isaiah (Israel Museum).",
+   "artist": "Photographs by Ardon Bar Hama",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg"
+  },
+  "inline": [
+   {
+    "file": "isaiah-virgin-birth-double-fulfilment-1.avif",
+    "alt": "A carved ivory plaque of a cow bending her head to a suckling calf, beneath a flat bar.",
+    "caption": "A decorative ivory plaque of a cow nursing its calf, Phoenician work found at Nimrud, Iraq, 900 to 800 BCE (Cleveland Museum of Art).",
+    "artist": "Phoenicia, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1968.48"
+   },
+   {
+    "file": "isaiah-virgin-birth-double-fulfilment-2.avif",
+    "alt": "A torn parchment leaf covered in columns of Greek uncial script.",
+    "caption": "A leaf from a Christian homily in Greek, Egypt, Coptic period, 500s to 600s (Cleveland Museum of Art).",
+    "artist": "Egypt, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1954.590.a"
+   },
+   {
+    "file": "isaiah-virgin-birth-double-fulfilment-3.avif",
+    "alt": "Large black Kufic lines with red vowel marks on a ground of brown and gold scrollwork.",
+    "caption": "A page from a Quran with Sura al-Nisa 4, verses 157 to 158, Seljuk Iran, 1100s (Cleveland Museum of Art).",
+    "artist": "Seljuk Iran, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1939.507.a"
+   }
+  ]
  }
 }

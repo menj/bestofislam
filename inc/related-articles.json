@@ -137,8 +137,8 @@
  ],
  "bible-alteration-claim-before-islam": [
   "early-christians-charged-others-with-corrupting-scripture",
-  "septuagint",
   "torah-on-the-cushion-hadith",
+  "septuagint",
   "earliest-new-testament-lists",
   "early-christians-yahweh-evil-gnosticism-marcion",
   "pauline-letters-authorship"
@@ -267,8 +267,8 @@
   "revelatory-exegesis",
   "early-christians-charged-others-with-corrupting-scripture",
   "paul-and-the-law",
-  "shared-prophets",
   "islamic-dilemma",
+  "shared-prophets",
   "bible-alteration-claim-before-islam"
  ],
  "christmas-quran-jesus-birth": [
@@ -434,10 +434,10 @@
  "does-the-virgin-birth-make-jesus-divine": [
   "birth-of-jesus-in-surah-maryam",
   "christmas-quran-jesus-birth",
+  "isaiah-virgin-birth-double-fulfilment",
   "who-is-the-holy-spirit",
   "jesus-the-word-of-god-in-the-quran",
-  "genealogies-of-jesus",
-  "shared-prophets"
+  "genealogies-of-jesus"
  ],
  "dome-inscriptions": [
   "five-pillars-explained",
@@ -465,8 +465,8 @@
  ],
  "early-christians-yahweh-evil-gnosticism-marcion": [
   "bible-alteration-claim-before-islam",
-  "early-christians-charged-others-with-corrupting-scripture",
   "is-yahweh-satan",
+  "early-christians-charged-others-with-corrupting-scripture",
   "christian-twin-of-the-islamic-dilemma",
   "septuagint",
   "verses-read-differently"
@@ -522,8 +522,8 @@
  "ezra-and-mary": [
   "bible-alteration-claim-before-islam",
   "prophets-you-may-not-know",
-  "ishmael-in-the-quran-and-genesis",
   "quran-iblis-fallen-angels-borrowing",
+  "ishmael-in-the-quran-and-genesis",
   "genealogies-of-jesus",
   "nine-questions-from-the-floor-islamic-dilemma-debate"
  ],
@@ -624,12 +624,12 @@
   "a-god-who-hates"
  ],
  "genealogies-of-jesus": [
+  "isaiah-virgin-birth-double-fulfilment",
   "septuagint",
   "quran-anachronism-claims",
   "shared-prophets",
   "ishmael-in-the-quran-and-genesis",
-  "kings-and-chronicles-numbers",
-  "ezra-and-mary"
+  "kings-and-chronicles-numbers"
  ],
  "gods-attributes-and-anthropomorphism": [
   "six-articles-of-faith",
@@ -661,7 +661,7 @@
   "is-yahweh-satan",
   "quran-iblis-fallen-angels-borrowing",
   "ishmael-in-the-quran-and-genesis",
-  "david-wood-islam-beheaded"
+  "who-was-yahweh-archaeological-origins"
  ],
  "hanif-poets-and-musaylima": [
   "islamic-rites-before-islam",
@@ -700,8 +700,8 @@
   "aisha-fatima-and-the-moral-model",
   "women-in-islamic-law-testimony-inheritance",
   "before-you-convert-women-and-marriage",
-  "companions-who-started-with-nothing",
-  "apostasy-in-islam"
+  "apostasy-in-islam",
+  "companions-who-started-with-nothing"
  ],
  "houris-and-paradise": [
   "quran-on-christians",
@@ -802,9 +802,17 @@
  "is-yahweh-the-same-as-allah": [
   "same-god",
   "ishmael-in-the-quran-and-genesis",
-  "was-yahweh-one-of-many-gods",
   "scrolls-of-abraham",
+  "was-yahweh-one-of-many-gods",
   "is-yahweh-satan",
+  "shared-prophets"
+ ],
+ "isaiah-virgin-birth-double-fulfilment": [
+  "genealogies-of-jesus",
+  "is-yahweh-the-same-as-allah",
+  "septuagint",
+  "birth-of-jesus-in-surah-maryam",
+  "does-the-virgin-birth-make-jesus-divine",
   "shared-prophets"
  ],
  "ishmael-in-the-quran-and-genesis": [
@@ -1058,10 +1066,10 @@
  "matthew-fulfilment-quotations-checked": [
   "ishmael-in-the-quran-and-genesis",
   "shared-prophets",
+  "isaiah-virgin-birth-double-fulfilment",
   "trinity-in-the-hebrew-bible-tested",
   "christmas-quran-jesus-birth",
-  "birth-of-jesus-in-surah-maryam",
-  "iblis-and-the-command-to-prostrate"
+  "birth-of-jesus-in-surah-maryam"
  ],
  "medina-jewish-tribes-and-qurayza": [
   "kaab-ibn-al-ashraf-and-the-poets",
@@ -1192,8 +1200,8 @@
   "shared-prophets"
  ],
  "no-compulsion-in-religion": [
-  "quran-on-christians",
   "abrogation-and-the-sword-verse",
+  "quran-on-christians",
   "fighting-verses-in-context",
   "jizya",
   "apostasy-in-islam",
@@ -1208,12 +1216,12 @@
   "first-revelation-demonic-claim"
  ],
  "old-testament-variant-readings": [
-  "was-yahweh-one-of-many-gods",
   "kings-and-chronicles-numbers",
+  "was-yahweh-one-of-many-gods",
   "septuagint",
   "is-yahweh-the-same-as-allah",
   "prophet-like-moses-from-israel",
-  "bible-alteration-claim-before-islam"
+  "isaiah-virgin-birth-double-fulfilment"
  ],
  "oldest-bible-codices": [
   "who-changed-the-bible",
@@ -1243,8 +1251,8 @@
   "quran-on-christians",
   "same-god",
   "paul-james-faith-and-works",
-  "is-yahweh-satan",
   "where-did-jesus-say-he-is-god",
+  "is-yahweh-satan",
   "pauline-teachings-that-shaped-christian-theology"
  ],
  "paul-and-circumcision": [
@@ -1332,8 +1340,8 @@
   "before-you-convert-to-islam",
   "can-a-muslim-befriend-a-non-muslim",
   "why-five-prayers",
-  "sam-shamoun-against-himself",
-  "sharia-and-hudud"
+  "sharia-and-hudud",
+  "sam-shamoun-against-himself"
  ],
  "prophet-died-poisoning": [
   "raids-badr-and-the-conquest-of-mecca",
@@ -1500,8 +1508,8 @@
   "messenger-to-every-nation",
   "did-muhammad-perform-miracles",
   "muhammad-and-the-hebrew-prophets",
-  "ishmael-in-the-quran-and-genesis",
-  "islamic-rites-before-islam"
+  "islamic-rites-before-islam",
+  "ishmael-in-the-quran-and-genesis"
  ],
  "race-in-quran-and-hadith": [
   "companions-who-started-with-nothing",
@@ -1562,10 +1570,10 @@
  "revelation-warning-and-the-canon": [
   "paul-claim-to-apostleship",
   "bible-alteration-claim-before-islam",
+  "isaiah-virgin-birth-double-fulfilment",
   "holy-war-in-the-bible",
   "revelatory-exegesis",
-  "who-changed-the-bible",
-  "earliest-new-testament-lists"
+  "who-changed-the-bible"
  ],
  "revelatory-exegesis": [
   "seal-of-the-prophets",
@@ -1612,8 +1620,8 @@
   "will-every-non-muslim-go-to-hell",
   "pauline-teachings-that-shaped-christian-theology",
   "i-read-the-entire-quran-reply",
-  "shared-prophets",
-  "women-in-hell-and-deficient-intelligence-hadith"
+  "women-in-hell-and-deficient-intelligence-hadith",
+  "shared-prophets"
  ],
  "sam-shamoun-against-himself": [
   "quran-on-christians",
@@ -1629,7 +1637,7 @@
   "war-and-killing-in-islam",
   "bill-warner-political-islam-claims",
   "sam-shamoun-against-himself",
-  "david-wood-islam-beheaded"
+  "charges-against-muhammad-answered"
  ],
  "sam-shamoun-under-oath": [
   "david-wood-islam-beheaded",
@@ -1669,7 +1677,7 @@
   "muhammad-never-wrote-it-down",
   "aisha-sheep-report-stoning-and-suckling-verses",
   "islamic-rites-before-islam",
-  "i-read-the-entire-quran-reply"
+  "gods-attributes-and-anthropomorphism"
  ],
  "scholars-who-shaped-islamic-study": [
   "quran-on-christians",
@@ -1948,8 +1956,8 @@
   "muhammad-and-the-hebrew-prophets",
   "who-was-yahweh-archaeological-origins",
   "is-yahweh-satan",
-  "old-testament-variant-readings",
-  "scrolls-of-abraham"
+  "scrolls-of-abraham",
+  "old-testament-variant-readings"
  ],
  "western-scholars-of-islam": [
   "apes-and-pigs-and-the-jews",
