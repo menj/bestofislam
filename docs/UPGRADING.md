@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.221.1
+
+Replace the theme files. The article on Isaiah 7:14 and the virgin birth changed in this release, so Theme Options, Content lists it as differing from this version; update it there. If a caching plugin is active, clear its page cache once that has run.
+
 ## Upgrading to 1.221.0
 
 Replace the theme files. One new article arrives in this release; publish it under Theme Options, Content. If a caching plugin is active, clear its page cache once that has run.

@@ -4,11 +4,17 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.221.1] - 2026-12-19
+
+### Changed
+
+- `isaiah-virgin-birth-double-fulfilment` argues from the texts alone: the quotations from a publisher's article and the names of its authors are gone, the first entry rests on Isaiah 8:3–4, the sixth adds Isaiah 8:8 and 8:10, and the notes are renumbered. New title ("Does Isaiah 7:14 predict the virgin birth? 8 answers"), excerpt and abstract.
+
 ## [1.221.0] - 2026-12-19
 
 ### Added
 
-- `isaiah-virgin-birth-double-fulfilment`: a listicle answering Crossway's "Is the Virgin Birth Actually Fulfilling Scripture?" (Köstenberger and Stewart) in eight points: the authors' own admission that Isaiah's son probably fulfilled Isaiah 7:14, the Hebrew *hāʿalmāh hārāh*, *ʿalmāh* against *bətūlāh* in their proof text Genesis 24, the Septuagint's *parthenos* for Dinah (Genesis 34:3), the sign's deadline in 7:16, the name Immanuel, adoption against "from your body" (2 Samuel 7:12) and the Quran on the birth of Jesus. With an abstract, a reading-order place after the Matthew fulfilment article, a public-domain photograph of the Great Isaiah Scroll and three CC0 images from the Cleveland Museum of Art.
+- `isaiah-virgin-birth-double-fulfilment`: a listicle answering the double fulfilment reading of Isaiah 7:14 in eight points: the first fulfilment in Isaiah's son, the Hebrew *hāʿalmāh hārāh*, *ʿalmāh* against *bətūlāh* in Genesis 24, the Septuagint's *parthenos* for Dinah (Genesis 34:3), the sign's deadline in 7:16, the name Immanuel, adoption against "from your body" (2 Samuel 7:12) and the Quran on the birth of Jesus. With an abstract, a reading-order place after the Matthew fulfilment article, a public-domain photograph of the Great Isaiah Scroll and three CC0 images from the Cleveland Museum of Art.
 
 ### Fixed
 

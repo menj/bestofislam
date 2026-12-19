@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.221.0
+Stable tag: 1.221.1
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -166,8 +166,11 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 
 == Changelog ==
 
+= 1.221.1 =
+* The article on Isaiah 7:14 and the virgin birth now argues from the Hebrew, the Greek and the Quran alone, under a new title: "Does Isaiah 7:14 predict the virgin birth? 8 answers".
+
 = 1.221.0 =
-* A new listicle answers Crossway's case that Isaiah 7:14 has a "double fulfilment" in the virgin birth. It reads the verse in Hebrew and Greek, sets out what the authors themselves concede about the first fulfilment, and ends with what the Quran teaches about the birth of Jesus.
+* A new listicle answers the case that Isaiah 7:14 has a "double fulfilment" in the virgin birth. It reads the verse in Hebrew and Greek, sets out what that reading concedes about the first fulfilment, and ends with what the Quran teaches about the birth of Jesus.
 
 = 1.220.0 =
 * A new listicle answers eight charges against Muhammad from one post on X: child marriage, rape, murder, war, adultery, a slave woman "in his wife's bed", owning and selling slaves, and "60,000 terrorist attacks". Each charge is read against the source it cites, and each points to the full article on the subject. A second new listicle checks nine claims from the bookstore of Bill Warner's Political Islam, from "51% of Islamic doctrine is about non-Muslims" to the slave trade, against the sources it names.
@@ -771,6 +774,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.221.1 =
+Replace the theme files, then update the Isaiah 7:14 article under Theme Options, Content.
 
 = 1.221.0 =
 Replace the theme files, then publish the new article under Theme Options, Content.
