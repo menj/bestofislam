@@ -7,7 +7,7 @@
   "tr": "ʿibāda",
   "def": "Worship and devotion to God, in ritual and in the whole of a life lived for Him.",
   "what": [
-   "The Quran says: “I have only created Jinns and men, that they may serve Me” (51:56). The five pillars are its core acts, but the Prophet (peace be upon him) taught that every good deed done for God’s sake is worship, even a kind word or removing harm from the road (Sahih al-Bukhari, Sahih Muslim). Prayer, fasting, charity and pilgrimage are called ibadat in law, as distinct from dealings between people."
+   "The Quran says: “I have only created Jinns and men, that they may serve Me” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=51&amp;verse=56\">51:56</a>). The five pillars are its core acts, but the Prophet (peace be upon him) taught that every good deed done for God’s sake is worship, even a kind word or removing harm from the road (Sahih al-Bukhari, Sahih Muslim). Prayer, fasting, charity and pilgrimage are called ibadat in law, as distinct from dealings between people."
   ],
   "misread": "",
   "sources": [],
@@ -15,7 +15,9 @@
    "salah",
    "sawm",
    "hajj",
-   "iman"
+   "iman",
+   "abada",
+   "aqama"
   ],
   "articles": [],
   "aliases": [
@@ -48,16 +50,19 @@
   "tr": "Iblīs",
   "def": "The devil, who refused to prostrate to Adam and now tempts humanity; in the Quran he is one of the jinn, not an angel.",
   "what": [
-   "The Quran says Iblis refused to prostrate to Adam, saying “I am better than he: Thou didst create me from fire, and him from clay” (7:12). He asked for respite until the Day of Judgement and vowed to lead people astray, though “you have no authority over My servants” (7:14–18, 15:42). He is “one of the jinn” (18:50) and not an angel. “The Devil” and “devils” (<em>shayāṭīn</em>) also refer to evil beings who whisper to people (114:4–6)."
+   "The Quran says Iblis refused to prostrate to Adam, saying “I am better than he: Thou didst create me from fire, and him from clay” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=12\">7:12</a>). He asked for respite until the Day of Judgement and vowed to lead people astray, though “you have no authority over My servants” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=14\">7:14–18</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=42\">15:42</a>). He is “one of the jinn” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=50\">18:50</a>) and not an angel. “The Devil” and “devils” (<em>shayāṭīn</em>) also refer to evil beings who whisper to people (<a href=\"https://corpus.quran.com/translation.jsp?chapter=114&amp;verse=4\">114:4–6</a>)."
   ],
   "misread": "That Islam teaches Satan is an angel who rebelled, as in some Christian tradition.",
   "sources": [
-   "The Quran says that angels “who flinch not (from executing) the Commands they receive from Allah” (66:6), so Iblis, who disobeyed, is not one of them. The Prophet (peace be upon him) taught believers to seek refuge from Satan and said that he flows in the human being like blood (<a href=\"https://sunnah.com/bukhari:2035\">Sahih al-Bukhari 2035</a>); the remedy is the remembrance of God."
+   "The Quran says that angels “who flinch not (from executing) the Commands they receive from Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=66&amp;verse=6\">66:6</a>), so Iblis, who disobeyed, is not one of them. The Prophet (peace be upon him) taught believers to seek refuge from Satan and said that he flows in the human being like blood (<a href=\"https://sunnah.com/bukhari:2035\">Sahih al-Bukhari 2035</a>); the remedy is the remembrance of God."
   ],
   "terms": [
    "adam",
    "jinn",
-   "angels"
+   "angels",
+   "eve",
+   "sajada",
+   "evil"
   ],
   "articles": [
    "six-articles-of-faith"
@@ -103,7 +108,8 @@
   "terms": [
    "companions-of-the-prophet",
    "tafsir",
-   "isnad"
+   "isnad",
+   "abbas-ibn-abd-al-muttalib"
   ],
   "articles": [
    "scholars-who-shaped-islamic-study",
@@ -200,7 +206,7 @@
   "tr": "ʿidda",
   "def": "The waiting period a woman observes after divorce or the death of her husband.",
   "what": [
-   "A divorced woman waits three monthly cycles (2:228), a widow four months and ten days (2:234), and a pregnant woman until she delivers (65:4). The wisdom is to be sure of paternity, to give husband and wife time to reconcile, and for a widow to mourn. During it the husband must provide for a divorced wife and not force her out (65:1, 65:6)."
+   "A divorced woman waits three monthly cycles (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=228\">2:228</a>), a widow four months and ten days (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=234\">2:234</a>), and a pregnant woman until she delivers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=65&amp;verse=4\">65:4</a>). The wisdom is to be sure of paternity, to give husband and wife time to reconcile, and for a widow to mourn. During it the husband must provide for a divorced wife and not force her out (<a href=\"https://corpus.quran.com/translation.jsp?chapter=65&amp;verse=1\">65:1</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=65&amp;verse=6\">65:6</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -236,7 +242,7 @@
   "epithet": "عليه السلام",
   "def": "A prophet the Quran describes as truthful and raised to a high station.",
   "what": [
-   "“Mention in the Book Idris; he was a man of truth, a prophet, and We raised him to a high place” (19:56–57). He is also named among the patient (21:85). The Quran does not give his story or say where he lived; he has often been identified with Enoch, whom the Bible says “God took”, and the Quran does not say so."
+   "“Mention in the Book Idris; he was a man of truth, a prophet, and We raised him to a high place” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=56\">19:56–57</a>). He is also named among the patient (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=85\">21:85</a>). The Quran does not give his story or say where he lived; he has often been identified with Enoch, whom the Bible says “God took”, and the Quran does not say so."
   ],
   "misread": "",
   "sources": [],
@@ -259,14 +265,15 @@
   "tr": "iḥrām",
   "def": "The state of consecration entered for the pilgrimage, with its simple dress and restrictions.",
   "what": [
-   "A pilgrim enters ihram at a set place with the intention for Hajj or Umrah. Men wear two unsewn white cloths and women their normal modest dress; all avoid perfume, cutting hair or nails, hunting, marital relations and quarrelling (2:196–197, 5:95). The equal dress removes marks of rank so that the rich and poor stand alike before God."
+   "A pilgrim enters ihram at a set place with the intention for Hajj or Umrah. Men wear two unsewn white cloths and women their normal modest dress; all avoid perfume, cutting hair or nails, hunting, marital relations and quarrelling (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=196\">2:196–197</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=95\">5:95</a>). The equal dress removes marks of rank so that the rich and poor stand alike before God."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "hajj",
    "umrah",
-   "kaaba"
+   "kaaba",
+   "haram-al"
   ],
   "articles": [
    "hajj-rites-explained"
@@ -293,7 +300,7 @@
   "tr": "Iḥsān",
   "def": "Excellence in faith and conduct: to worship God as though you see Him.",
   "what": [
-   "In the hadith of Gabriel, the Prophet (peace be upon him) defines <em>iḥsān</em> as worshipping God as though you see Him, for if you do not see Him, He sees you (<a href=\"https://sunnah.com/bukhari:50\">Sahih al-Bukhari 50</a>; <a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8</a>). The Quran says God commands justice and ihsan (16:90), and asks: “Is the reward for ihsan anything but ihsan?” (55:60)."
+   "In the hadith of Gabriel, the Prophet (peace be upon him) defines <em>iḥsān</em> as worshipping God as though you see Him, for if you do not see Him, He sees you (<a href=\"https://sunnah.com/bukhari:50\">Sahih al-Bukhari 50</a>; <a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8</a>). The Quran says God commands justice and ihsan (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=90\">16:90</a>), and asks: “Is the reward for ihsan anything but ihsan?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=60\">55:60</a>)."
   ],
   "misread": "That Islam is mostly rules and legal duties.",
   "sources": [
@@ -301,7 +308,11 @@
   ],
   "terms": [
    "taqwa",
-   "sharia"
+   "sharia",
+   "ethics-and-conduct",
+   "adversity",
+   "din",
+   "modesty-and-dress"
   ],
   "articles": [
    "five-pillars-explained"
@@ -334,7 +345,7 @@
   "tr": "Ijmāʿ",
   "def": "Consensus of the scholars of a period on a ruling; one of the sources of Islamic law.",
   "what": [
-   "The Sunni schools take four sources of law: the Quran, the Sunnah, <em>ijmāʿ</em> and analogy (<em>qiyās</em>). Consensus means agreement among qualified scholars of an age on a point of law. The Prophet (peace be upon him) is reported to have said that his community will not agree on error (Ibn Majah, graded hasan by some), and the idea is also argued from the Quran (4:115)."
+   "The Sunni schools take four sources of law: the Quran, the Sunnah, <em>ijmāʿ</em> and analogy (<em>qiyās</em>). Consensus means agreement among qualified scholars of an age on a point of law. The Prophet (peace be upon him) is reported to have said that his community will not agree on error (Ibn Majah, graded hasan by some), and the idea is also argued from the Quran (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=115\">4:115</a>)."
   ],
   "misread": "Some picture it as a vote of the general public or a majority decision, but it refers to the agreement of those qualified to give legal rulings.",
   "sources": [
@@ -344,7 +355,9 @@
    "sharia",
    "fiqh",
    "ijtihad",
-   "qiyas"
+   "qiyas",
+   "al-qawaid-al-usuliyyah",
+   "usul-fiqh"
   ],
   "articles": [
    "morality-without-god",
@@ -390,7 +403,9 @@
    "ijma",
    "qiyas",
    "hukm",
-   "fiqh"
+   "fiqh",
+   "usul-fiqh",
+   "al-qawaid-al-usuliyyah"
   ],
   "articles": [
    "sharia-and-hudud"
@@ -425,7 +440,7 @@
   "tr": "ʿIlliyyūn",
   "def": "The high register in which the deeds of the righteous are recorded.",
   "what": [
-   "“Nay, verily the record of the Righteous is (preserved) in 'Illiyin. And what will explain to thee what 'Illiyun is? (There is) a Register (fully) inscribed, To which bear witness those Nearest (to Allah)” (83:18–21). It contrasts with Sijjin, the register of the wicked (83:7–9)."
+   "“Nay, verily the record of the Righteous is (preserved) in 'Illiyin. And what will explain to thee what 'Illiyun is? (There is) a Register (fully) inscribed, To which bear witness those Nearest (to Allah)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=83&amp;verse=18\">83:18–21</a>). It contrasts with Sijjin, the register of the wicked (<a href=\"https://corpus.quran.com/translation.jsp?chapter=83&amp;verse=7\">83:7–9</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -461,11 +476,12 @@
   ],
   "misread": "That Islam demands violence in answer to insult.",
   "sources": [
-   "The Quran says to leave those who mock (4:140, 6:68), and the Prophet bore insults with patience. The Quran’s answer to mockery is to leave the company of those who mock (4:140)."
+   "The Quran says to leave those who mock (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=140\">4:140</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=68\">6:68</a>), and the Prophet bore insults with patience. The Quran’s answer to mockery is to leave the company of those who mock (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=140\">4:140</a>)."
   ],
   "terms": [
    "blasphemy",
-   "shirk"
+   "shirk",
+   "desecration-of-the-quran"
   ],
   "articles": [
    "islamic-art-and-the-one-god"
@@ -498,9 +514,16 @@
    "In every mosque the imam leads the congregation, and the Prophet (peace be upon him) said: “The imam is appointed to be followed” (<a href=\"https://sunnah.com/bukhari:722\">Sahih al-Bukhari 722</a>). The title is also given to great scholars, such as Imam Abu Hanifa or Imam al-Shafi‘i."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Quran uses the word of Abraham, whom God made a leader: “I will make thee an Imam to the Nations”, adding that the promise “is not within the reach of evil-doers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=124\">2:124</a>). In Shi‘i belief the Imams are the line of leaders descended from Ali and Fatima."
+  ],
   "terms": [
-   "caliph"
+   "caliph",
+   "shia",
+   "astaghfiru-allah-li-wa-lakum",
+   "iqamah",
+   "istawu-yarhamukum-allah",
+   "jumuah-al"
   ],
   "articles": [
    "before-your-first-friday-prayer"
@@ -534,16 +557,19 @@
   "tr": "Īmān",
   "def": "Faith: belief in God, His angels, scriptures and messengers, the Last Day and the decree, which the Quran joins with righteous deeds.",
   "what": [
-   "“it is righteousness- to believe in Allah and the Last Day, and the Angels, and the Book, and the Messengers” (2:177). The Quran adds works: “those who believe and do righteous deeds” appears dozens of times. It describes the believers as those whose hearts tremble when God is mentioned and whose faith grows when His verses are recited (8:2–4). It distinguishes outward submission (<em>islām</em>) from faith (<em>īmān</em>) in the heart (49:14)."
+   "“it is righteousness- to believe in Allah and the Last Day, and the Angels, and the Book, and the Messengers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=177\">2:177</a>). The Quran adds works: “those who believe and do righteous deeds” appears dozens of times. It describes the believers as those whose hearts tremble when God is mentioned and whose faith grows when His verses are recited (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=2\">8:2–4</a>). It distinguishes outward submission (<em>islām</em>) from faith (<em>īmān</em>) in the heart (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=14\">49:14</a>)."
   ],
   "misread": "",
   "sources": [
-   "The Quran asks Muslims to believe in all revelations: “We make no distinction (they say) between one and another of His messengers” (2:285). That includes the earlier scriptures, and the Quran tells the Prophet (peace be upon him) that if he doubts, he should ask those who have been reading the Book before him (10:94)."
+   "The Quran asks Muslims to believe in all revelations: “We make no distinction (they say) between one and another of His messengers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=285\">2:285</a>). That includes the earlier scriptures, and the Quran tells the Prophet (peace be upon him) that if he doubts, he should ask those who have been reading the Book before him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=94\">10:94</a>)."
   ],
   "terms": [
    "ihsan",
    "aqeeda",
-   "kutub"
+   "kutub",
+   "deeds",
+   "din",
+   "islam"
   ],
   "articles": [],
   "aliases": [
@@ -585,7 +611,7 @@
   "tr": "ḥaml Maryam",
   "def": "The Quran says that Mary was protected from Satan at her birth, and that Jesus was born miraculously without a father.",
   "what": [
-   "Mary’s mother prayed: “I commend her and her offspring to Thy protection from the Evil One, the Rejected” (3:36). The Prophet (peace be upon him) said that every child is touched by Satan at birth, except Mary and her son (<a href=\"https://sunnah.com/bukhari:4548\">Sahih al-Bukhari 4548</a>; <a href=\"https://sunnah.com/muslim:2366a\">Sahih Muslim 2366</a>). The Quran says that God breathed His spirit into Mary (66:12), and that Jesus was created by God’s word as Adam was created without parents (3:45–47, 3:59)."
+   "Mary’s mother prayed: “I commend her and her offspring to Thy protection from the Evil One, the Rejected” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=36\">3:36</a>). The Prophet (peace be upon him) said that every child is touched by Satan at birth, except Mary and her son (<a href=\"https://sunnah.com/bukhari:4548\">Sahih al-Bukhari 4548</a>; <a href=\"https://sunnah.com/muslim:2366a\">Sahih Muslim 2366</a>). The Quran says that God breathed His spirit into Mary (<a href=\"https://corpus.quran.com/translation.jsp?chapter=66&amp;verse=12\">66:12</a>), and that Jesus was created by God’s word as Adam was created without parents (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=45\">3:45–47</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=59\">3:59</a>)."
   ],
   "misread": "Islam has no doctrine of original sin, so there is nothing to be “immaculate” from in the Christian sense. The Muslim teaching is of protection, and of miraculous birth, from a God who creates as He wills.",
   "sources": [],
@@ -609,9 +635,9 @@
   "tr": "ʿImrān",
   "def": "The name of the family of Mary, whom the Quran says God chose, and after which the third surah is named.",
   "what": [
-   "“God chose Adam and Noah, the family of Abraham and the family of Imran over all peoples” (3:33). The wife of Imran made a vow for what was in her womb (3:35), and Mary is called “daughter of Imran” (66:12)."
+   "“God chose Adam and Noah, the family of Abraham and the family of Imran over all peoples” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=33\">3:33</a>). The wife of Imran made a vow for what was in her womb (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=35\">3:35</a>), and Mary is called “daughter of Imran” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=66&amp;verse=12\">66:12</a>)."
   ],
-  "misread": "Mary is called “sister of Aaron” (19:28). The Prophet (peace be upon him) explained that the people of earlier times were named after the prophets and righteous people before them (Sahih Muslim 2135), and the Imran here is the father of Mary.",
+  "misread": "Mary is called “sister of Aaron” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=28\">19:28</a>). The Prophet (peace be upon him) explained that the people of earlier times were named after the prophets and righteous people before them (<a href=\"https://sunnah.com/muslim:2135\">Sahih Muslim 2135</a>), and the Imran here is the father of Mary.",
   "sources": [],
   "terms": [
    "maryam",
@@ -639,7 +665,7 @@
   "tr": "Imruʾ al-Qays",
   "def": "A prince of the Kinda tribe in the sixth century, usually reckoned the greatest of the pre-Islamic poets.",
   "what": [
-   "His ode, one of the Mu‘allaqat, begins with the famous lines about stopping to weep at an abandoned camp, and it is a model of Arabic poetry before the Quran. The Quran came to a people proud of their eloquence, and challenged them to produce a surah like it (2:23). It is the reason that the Arabic poetry of the age is studied closely in Quranic interpretation."
+   "His ode, one of the Mu‘allaqat, begins with the famous lines about stopping to weep at an abandoned camp, and it is a model of Arabic poetry before the Quran. The Quran came to a people proud of their eloquence, and challenged them to produce a surah like it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=23\">2:23</a>). It is the reason that the Arabic poetry of the age is studied closely in Quranic interpretation."
   ],
   "misread": "",
   "sources": [],
@@ -663,16 +689,18 @@
   "tr": "Mīrāth",
   "def": "The Quran sets fixed shares for family heirs and allows a bequest of up to a third.",
   "what": [
-   "The Quran fixes shares for children, parents, spouses and siblings (4:11–12, 4:176). A son receives twice the share of a daughter, but each parent receives a sixth, and the mother and father may receive equal shares. A person can leave a bequest of up to one third of his estate to others, as the Prophet (peace be upon him) told Sa’d ibn Abi Waqqas (<a href=\"https://sunnah.com/bukhari:1295\">Sahih al-Bukhari 1295</a>)."
+   "The Quran fixes shares for children, parents, spouses and siblings (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=11\">4:11–12</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=176\">4:176</a>). A son receives twice the share of a daughter, but each parent receives a sixth, and the mother and father may receive equal shares. A person can leave a bequest of up to one third of his estate to others, as the Prophet (peace be upon him) told Sa’d ibn Abi Waqqas (<a href=\"https://sunnah.com/bukhari:1295\">Sahih al-Bukhari 1295</a>)."
   ],
   "misread": "That Islam values a woman as half a man.",
   "sources": [
-   "The reason usually given for the difference in the son’s share is that the male is required to support the household, to pay the dowry and to maintain his wife and children, while a woman’s inheritance, dowry and earnings are hers alone and she is under no obligation to spend them. The Quran gave women a right to inherit at a time when in many societies they did not (4:7)."
+   "The reason usually given for the difference in the son’s share is that the male is required to support the household, to pay the dowry and to maintain his wife and children, while a woman’s inheritance, dowry and earnings are hers alone and she is under no obligation to spend them. The Quran gave women a right to inherit at a time when in many societies they did not (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=7\">4:7</a>)."
   ],
   "terms": [
    "sharia",
    "fiqh",
-   "zakat"
+   "zakat",
+   "dowry",
+   "equality"
   ],
   "articles": [],
   "aliases": [
@@ -700,7 +728,7 @@
   "tr": "Injīl",
   "def": "The Gospel: the revelation God gave to Jesus, which the Quran says confirmed the Torah.",
   "what": [
-   "The Quran says God gave Jesus the Gospel, “in it guidance and light, confirming the Torah” (5:46), and tells “the people of the Gospel” to judge by what God revealed in it (5:47). Muslims understand the <em>Injīl</em> as the message revealed to Jesus himself, not as the four gospels, which are accounts about him by his followers."
+   "The Quran says God gave Jesus the Gospel, “in it guidance and light, confirming the Torah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=46\">5:46</a>), and tells “the people of the Gospel” to judge by what God revealed in it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=47\">5:47</a>). Muslims understand the <em>Injīl</em> as the message revealed to Jesus himself, not as the four gospels, which are accounts about him by his followers."
   ],
   "misread": "That Muslims have no use for the gospels, or say they simply contradict the Quran.",
   "sources": [
@@ -709,7 +737,10 @@
   "terms": [
    "kutub",
    "tahrif",
-   "isa"
+   "isa",
+   "bible",
+   "ahmad",
+   "paul"
   ],
   "articles": [
    "where-is-the-injil",
@@ -743,14 +774,17 @@
   "tr": "shafāʿa",
   "def": "Pleading on someone’s behalf before God, which is possible only by God’s permission.",
   "what": [
-   "“Who is there can intercede in His presence except as He permitteth?” (2:255); “Intercession belongs wholly to God” (39:44). Yet the Prophet (peace be upon him) said he will be given the right of intercession on the Day of Judgement, and will fall in prostration before God before it is allowed (Sahih al-Bukhari, Sahih Muslim). It is for the believers who are in need of mercy: “My intercession will be for those of my community who have committed major sins” (Sunan Abi Dawud 4739)."
+   "“Who is there can intercede in His presence except as He permitteth?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=255\">2:255</a>); “Intercession belongs wholly to God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=44\">39:44</a>). Yet the Prophet (peace be upon him) said he will be given the right of intercession on the Day of Judgement, and will fall in prostration before God before it is allowed (Sahih al-Bukhari, Sahih Muslim). It is for the believers who are in need of mercy: “My intercession will be for those of my community who have committed major sins” (Sunan Abi Dawud 4739)."
   ],
-  "misread": "Some Muslims, in popular devotion, call on saints to intercede. Others regard calling on anyone but God as shirk, and teach that one asks God directly, since He is near (2:186). This is a disagreement within the community, and not between Islam and its critics.",
+  "misread": "Some Muslims, in popular devotion, call on saints to intercede. Others regard calling on anyone but God as shirk, and teach that one asks God directly, since He is near (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=186\">2:186</a>). This is a disagreement within the community, and not between Islam and its critics.",
   "sources": [],
   "terms": [
    "shirk",
    "tawhid",
-   "akhira"
+   "akhira",
+   "shafaah",
+   "shafa",
+   "wali"
   ],
   "articles": [
    "end-of-time",
@@ -781,16 +815,18 @@
   "tr": "Khamr",
   "def": "The Quran prohibits intoxicants in stages, and calls them “an abomination of Satan’s handiwork” (5:90).",
   "what": [
-   "The first verse says “In them is great sin, and some profit, for men; but the sin is greater than the profit” (2:219). The second says “Approach not prayers with a mind befogged, until ye can understand all that ye say” (4:43). The last says: “Intoxicants, gambling, idols and divining arrows are an abomination of Satan’s work; avoid it” (5:90–91). The Prophet (peace be upon him) said “every intoxicant is <em>khamr</em>, and every <em>khamr</em> is forbidden” (<a href=\"https://sunnah.com/muslim:2003a\">Sahih Muslim 2003</a>), a rule that covers drugs that intoxicate."
+   "The first verse says “In them is great sin, and some profit, for men; but the sin is greater than the profit” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=219\">2:219</a>). The second says “Approach not prayers with a mind befogged, until ye can understand all that ye say” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=43\">4:43</a>). The last says: “Intoxicants, gambling, idols and divining arrows are an abomination of Satan’s work; avoid it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=90\">5:90–91</a>). The Prophet (peace be upon him) said “every intoxicant is <em>khamr</em>, and every <em>khamr</em> is forbidden” (<a href=\"https://sunnah.com/muslim:2003a\">Sahih Muslim 2003</a>), a rule that covers drugs that intoxicate."
   ],
   "misread": "That the Quran promises wine in Paradise, so it contradicts its own ban.",
   "sources": [
-   "The wine of Paradise is described as different: “no headache nor intoxication from it” (37:47, 56:19). The drink of Paradise causes no headache and no intoxication (37:47, 56:19), and the harm of the drink is what is forbidden here."
+   "The wine of Paradise is described as different: “no headache nor intoxication from it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=47\">37:47</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=56&amp;verse=19\">56:19</a>). The drink of Paradise causes no headache and no intoxication (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=47\">37:47</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=56&amp;verse=19\">56:19</a>), and the harm of the drink is what is forbidden here."
   ],
   "terms": [
    "gambling",
    "sharia",
-   "akhira"
+   "akhira",
+   "halal-and-haram-food",
+   "rijs"
   ],
   "articles": [
    "instruments-islamic-world",
@@ -823,7 +859,7 @@
   "tr": "Iram",
   "def": "A place named in the Quran as the home of the ancient people of ‘Ad, “of the pillars”.",
   "what": [
-   "“Seest thou not how thy Lord dealt with the 'Ad (people),- Of the (city of) Iram, with lofty pillars, The like of which were not produced in (all) the land?” (89:6–8). The people of ‘Ad were warned by the prophet Hud and were destroyed by a violent wind (7:65–72, 69:6–8)."
+   "“Seest thou not how thy Lord dealt with the 'Ad (people),- Of the (city of) Iram, with lofty pillars, The like of which were not produced in (all) the land?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=89&amp;verse=6\">89:6–8</a>). The people of ‘Ad were warned by the prophet Hud and were destroyed by a violent wind (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=65\">7:65–72</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=69&amp;verse=6\">69:6–8</a>)."
   ],
   "misread": "",
   "sources": [
@@ -850,9 +886,9 @@
   "tr": "ḥadīd",
   "def": "The Quran says God “sent down” iron, and gives it the title of the fifty-seventh surah.",
   "what": [
-   "“We sent down iron, in which is great strength and benefits for people” (57:25). Iron is also the metal of the barrier that Dhu al-Qarnayn built (18:96) and of David’s mail (34:10–11)."
+   "“We sent down iron, in which is great strength and benefits for people” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=25\">57:25</a>). Iron is also the metal of the barrier that Dhu al-Qarnayn built (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=96\">18:96</a>) and of David’s mail (<a href=\"https://corpus.quran.com/translation.jsp?chapter=34&amp;verse=10\">34:10–11</a>)."
   ],
-  "misread": "Some modern writers say “sent down” means that iron fell from space. The same verb is used in the Quran for livestock (39:6) and clothing (7:26), and Arabic usage means “provided”, so no argument rests on it.",
+  "misread": "Some modern writers say “sent down” means that iron fell from space. The same verb is used in the Quran for livestock (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=6\">39:6</a>) and clothing (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=26\">7:26</a>), and Arabic usage means “provided”, so no argument rests on it.",
   "sources": [],
   "terms": [
    "commission-on-scientific-signs",
@@ -891,17 +927,20 @@
   "tr": "ʿĪsā",
   "def": "Jesus, son of Mary: the Messiah and a mighty messenger of God in Islam.",
   "what": [
-   "The Quran calls him the Messiah, “honoured in this world and the next” (3:45), and says he was born of the virgin Mary (3:47, 19:16–21), spoke as an infant (19:30–33), and, by God’s leave, healed the sick, raised the dead and gave life to clay birds (3:49, 5:110). It names him “a Word from God” and “a spirit from Him” (4:171).",
+   "The Quran calls him the Messiah, “honoured in this world and the next” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=45\">3:45</a>), and says he was born of the virgin Mary (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=47\">3:47</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=16\">19:16–21</a>), spoke as an infant (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=30\">19:30–33</a>), and, by God’s leave, healed the sick, raised the dead and gave life to clay birds (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=49\">3:49</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=110\">5:110</a>). It names him “a Word from God” and “a spirit from Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>).",
    "Muslims love and honour him, and believe he will return before the end of time (<a href=\"https://sunnah.com/bukhari:3448\">Sahih al-Bukhari 3448</a>)."
   ],
   "misread": "That Islam denies or insults Jesus.",
   "sources": [
-   "The Quran does not accept that he is God or God’s son (5:72–75, 5:116–117), and says that his creation was like Adam’s, from dust (3:59). The disagreement is about what Jesus said of himself, and about the crucifixion (4:157). Both are taken up in the articles linked here."
+   "The Quran does not accept that he is God or God’s son (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=72\">5:72–75</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=116\">5:116–117</a>), and says that his creation was like Adam’s, from dust (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=59\">3:59</a>). The disagreement is about what Jesus said of himself, and about the crucifixion (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=157\">4:157</a>). Both are taken up in the articles linked here."
   ],
   "terms": [
    "maryam",
    "injil",
-   "tawhid"
+   "tawhid",
+   "ahmad",
+   "christians",
+   "yahya"
   ],
   "articles": [
    "jesus-not-god",
@@ -926,11 +965,11 @@
   "epithet": "عليه السلام",
   "def": "Son of Abraham and Sarah and father of Jacob, named as a prophet in the Quran.",
   "what": [
-   "Angels gave Abraham and his wife the good news of Isaac, and of Jacob after him, when she was old (11:71–73; 37:112). “We bestowed on him Isaac and, as an additional gift, (a grandson), Jacob, and We made righteous men of every one (of them)” (6:84). Isaac is among those whom God made leaders who guide by His command (21:72–73)."
+   "Angels gave Abraham and his wife the good news of Isaac, and of Jacob after him, when she was old (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=71\">11:71–73</a>; <a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=112\">37:112</a>). “We bestowed on him Isaac and, as an additional gift, (a grandson), Jacob, and We made righteous men of every one (of them)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=84\">6:84</a>). Isaac is among those whom God made leaders who guide by His command (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=72\">21:72–73</a>)."
   ],
   "misread": "",
   "sources": [
-   "The Quran does not name the son whom Abraham was told to sacrifice (37:99–113). Reports name both, and the Quran gives the good news of Isaac after the sacrifice is over (37:112), which points to Ishmael. Muslims believe the Quran leaves it open on purpose, and the lesson of submission is the same."
+   "The Quran does not name the son whom Abraham was told to sacrifice (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=99\">37:99–113</a>). Reports name both, and the Quran gives the good news of Isaac after the sacrifice is over (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=112\">37:112</a>), which points to Ishmael. Muslims believe the Quran leaves it open on purpose, and the lesson of submission is the same."
   ],
   "terms": [
    "abraham",
@@ -957,7 +996,7 @@
   "epithet": "عليه السلام",
   "def": "Son of Abraham and Hagar, a prophet and messenger who helped his father raise the Kaaba.",
   "what": [
-   "“Also mention in the Book (the story of) Isma'il: He was (strictly) true to what he promised, and he was a messenger (and) a prophet” (19:54). Abraham and Ishmael raised the foundations of the House, praying: “Our Lord, accept it from us” (2:127). According to a report in Sahih al-Bukhari, Hagar ran between Safa and Marwa seeking water for her infant son, and Zamzam sprang up; the rite of sa‘i at Hajj recalls her."
+   "“Also mention in the Book (the story of) Isma'il: He was (strictly) true to what he promised, and he was a messenger (and) a prophet” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=54\">19:54</a>). Abraham and Ishmael raised the foundations of the House, praying: “Our Lord, accept it from us” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=127\">2:127</a>). According to a report in Sahih al-Bukhari, Hagar ran between Safa and Marwa seeking water for her infant son, and Zamzam sprang up; the rite of sa‘i at Hajj recalls her."
   ],
   "misread": "",
   "sources": [
@@ -966,7 +1005,10 @@
   "terms": [
    "abraham",
    "hajj",
-   "kaaba"
+   "kaaba",
+   "safa-and-marwa",
+   "arabs",
+   "hajar"
   ],
   "articles": [
    "five-pillars-explained",
@@ -987,14 +1029,17 @@
   "tr": "islām",
   "def": "Submission to God, the name the Quran gives to the religion of all the prophets.",
   "what": [
-   "The word comes from the root s-l-m, which means submission and also peace and wholeness. “The religion with God is Islam” (3:19), and “Today I have perfected your religion for you, completed My favour on you and approved Islam as your religion” (5:3). Abraham “was neither Jew nor Christian but a Muslim, upright” (3:67), and Muslims call each prophet’s message by the same name. In the hadith of Gabriel Islam is the five pillars, as faith is the six articles and ihsan is worshipping God as if one sees Him (<a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8</a>)."
+   "The word comes from the root s-l-m, which means submission and also peace and wholeness. “The religion with God is Islam” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=19\">3:19</a>), and “Today I have perfected your religion for you, completed My favour on you and approved Islam as your religion” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=3\">5:3</a>). Abraham “was neither Jew nor Christian but a Muslim, upright” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=67\">3:67</a>), and Muslims call each prophet’s message by the same name. In the hadith of Gabriel Islam is the five pillars, as faith is the six articles and ihsan is worshipping God as if one sees Him (<a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "iman",
    "ihsan",
-   "five-pillars"
+   "five-pillars",
+   "din",
+   "al-urwah-al-wuthqa",
+   "muhtadi"
   ],
   "articles": [
    "apostasy-in-islam",
@@ -1069,7 +1114,7 @@
   "tr": "rihāb al-Islām",
   "def": "Prejudice, hostility or discrimination against Muslims because of their faith.",
   "what": [
-   "Many governments and rights bodies use the word for hatred of Muslims, and records show attacks on mosques and on people in Europe and North America. Criticising a belief is different from hating the people who hold it, and Muslims welcome an honest discussion of their religion. The Quran says: “let not the hatred of others to you make you swerve to wrong and depart from justice. Be just: that is next to piety” (5:8), and teaches kindness to those who do not fight Muslims over religion (60:8)."
+   "Many governments and rights bodies use the word for hatred of Muslims, and records show attacks on mosques and on people in Europe and North America. Criticising a belief is different from hating the people who hold it, and Muslims welcome an honest discussion of their religion. The Quran says: “let not the hatred of others to you make you swerve to wrong and depart from justice. Be just: that is next to piety” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=8\">5:8</a>), and teaches kindness to those who do not fight Muslims over religion (<a href=\"https://corpus.quran.com/translation.jsp?chapter=60&amp;verse=8\">60:8</a>)."
   ],
   "misread": "",
   "sources": [
@@ -1081,7 +1126,9 @@
   ],
   "articles": [
    "islamophobia-facts",
-   "islamisation-of-the-west"
+   "islamisation-of-the-west",
+   "jihad-killed-millions-claim",
+   "former-terrorist-testimonies"
   ],
   "aliases": [
    "Islamisation",
@@ -1096,7 +1143,7 @@
   "tr": "ʿiṣma",
   "def": "The belief that God protected the prophets from major sin and from error in conveying His message.",
   "what": [
-   "In Sunni creed, prophets are preserved from lying, from hiding the message and from grave sins. The Quran speaks openly of their lapses: Adam’s slip (20:121), Moses striking a man (28:15–16), David’s test (38:24) and the frown of the Prophet (peace be upon him) at the blind man (80:1). Each is followed by repentance and forgiveness. They show that prophets are human, and teach how to return to God."
+   "In Sunni creed, prophets are preserved from lying, from hiding the message and from grave sins. The Quran speaks openly of their lapses: Adam’s slip (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=121\">20:121</a>), Moses striking a man (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=15\">28:15–16</a>), David’s test (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=24\">38:24</a>) and the frown of the Prophet (peace be upon him) at the blind man (<a href=\"https://corpus.quran.com/translation.jsp?chapter=80&amp;verse=1\">80:1</a>). Each is followed by repentance and forgiveness. They show that prophets are human, and teach how to return to God."
   ],
   "misread": "",
   "sources": [],
@@ -1134,7 +1181,11 @@
   ],
   "terms": [
    "hadith",
-   "sunnah"
+   "sunnah",
+   "sahih",
+   "dirayah-al-hadith",
+   "hadith-al-mawdu-al",
+   "mustalah-al-hadith"
   ],
   "articles": [],
   "type": "scripture",
@@ -1148,7 +1199,7 @@
   "tr": "al-Isrāʾ wa-l-Miʿrāj",
   "def": "The night journey of the Prophet (peace be upon him) from Mecca to Jerusalem and his ascent through the heavens, reported in the Quran and in hadith.",
   "what": [
-   "The Quran begins chapter 17: “Glory to Him who took His servant by night from the Sacred Mosque to the Farthest Mosque, whose surroundings We have blessed” (17:1). Chapter 53 describes his seeing “at the Lote Tree of the Boundary” (53:13–18). The hadith, such as the long report in Sahih al-Bukhari, add the ascent through the seven heavens and the prayers being fixed at five a day."
+   "The Quran begins chapter 17: “Glory to Him who took His servant by night from the Sacred Mosque to the Farthest Mosque, whose surroundings We have blessed” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=1\">17:1</a>). Chapter 53 describes his seeing “at the Lote Tree of the Boundary” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=53&amp;verse=13\">53:13–18</a>). The hadith, such as the long report in Sahih al-Bukhari, add the ascent through the seven heavens and the prayers being fixed at five a day."
   ],
   "misread": "That there was no “Farthest Mosque” (al-Aqsa) in Jerusalem in the Prophet’s time.",
   "sources": [
@@ -1157,7 +1208,10 @@
   "terms": [
    "salah",
    "jerusalem",
-   "wahy"
+   "wahy",
+   "miraj-al",
+   "dome-of-the-rock",
+   "isra-al"
   ],
   "articles": [
    "dome-inscriptions",
@@ -1187,14 +1241,16 @@
   "tr": "Isrāʾīl",
   "def": "The Quranic name of the prophet Jacob, and of his descendants, the Children of Israel.",
   "what": [
-   "“All food was lawful to the Children of Israel except what Israel made unlawful for himself” (3:93), where Israel is Jacob. The Quran tells of their rescue from Pharaoh (2:49–50), of favour shown them above the peoples of their time (2:47, 45:16), and also of their disobedience (5:78). It praises the faithful among them (7:159, 3:113–114)."
+   "“All food was lawful to the Children of Israel except what Israel made unlawful for himself” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=93\">3:93</a>), where Israel is Jacob. The Quran tells of their rescue from Pharaoh (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=49\">2:49–50</a>), of favour shown them above the peoples of their time (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=47\">2:47</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=45&amp;verse=16\">45:16</a>), and also of their disobedience (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=78\">5:78</a>). It praises the faithful among them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=159\">7:159</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=113\">3:113–114</a>)."
   ],
   "misread": "The Quranic term is for a people of the past and in Jewish scripture; it does not name the modern state. Its criticisms of some people’s actions, as of Muslims’ own, are about conduct and not about blood.",
   "sources": [],
   "terms": [
    "jacob",
    "moses",
-   "ahl-al-kitab"
+   "ahl-al-kitab",
+   "jews",
+   "qarun"
   ],
   "articles": [
    "ezra-and-mary",
@@ -1216,14 +1272,17 @@
   "tr": "Istighfār",
   "def": "Asking God’s forgiveness, which the Quran urges and links with blessing and relief.",
   "what": [
-   "“Seek forgiveness from your Lord; He is ever Forgiving; He will send down rain upon you in abundance” (71:10–11). The Prophet (peace be upon him) is reported to have sought God’s forgiveness more than seventy times a day (<a href=\"https://sunnah.com/bukhari:6307\">Sahih al-Bukhari 6307</a>). “Astaghfir Allah” is said after the prayer."
+   "“Seek forgiveness from your Lord; He is ever Forgiving; He will send down rain upon you in abundance” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=71&amp;verse=10\">71:10–11</a>). The Prophet (peace be upon him) is reported to have sought God’s forgiveness more than seventy times a day (<a href=\"https://sunnah.com/bukhari:6307\">Sahih al-Bukhari 6307</a>). “Astaghfir Allah” is said after the prayer."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "dua",
    "atonement-and-repentance",
-   "common-phrases"
+   "common-phrases",
+   "istaghfara",
+   "forgiveness",
+   "jonah"
   ],
   "articles": [],
   "aliases": [
@@ -1250,14 +1309,15 @@
   "tr": "iʿtikāf",
   "def": "Spending days in the mosque in devotion, especially in the last ten days of Ramadan.",
   "what": [
-   "The Quran mentions staying in the mosques in worship (2:187). Aisha reported that the Prophet (peace be upon him) used to do itikaf in the last ten days of Ramadan until God took his soul, and that his wives did it after him (<a href=\"https://sunnah.com/bukhari:2026\">Sahih al-Bukhari 2026</a>). The one who does it leaves the mosque only for need, and spends the time in prayer, Quran and remembrance, hoping for the Night of Power."
+   "The Quran mentions staying in the mosques in worship (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=187\">2:187</a>). Aisha reported that the Prophet (peace be upon him) used to do itikaf in the last ten days of Ramadan until God took his soul, and that his wives did it after him (<a href=\"https://sunnah.com/bukhari:2026\">Sahih al-Bukhari 2026</a>). The one who does it leaves the mosque only for need, and spends the time in prayer, Quran and remembrance, hoping for the Night of Power."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "sawm",
    "laylat-al-qadr",
-   "mosque"
+   "mosque",
+   "janabah-al"
   ],
   "articles": [],
   "aliases": [
@@ -1319,7 +1379,7 @@
   "tr": "Iʿjāz al-Qurʾān",
   "def": "The inimitability of the Quran: the claim that no one can produce its like, which shows its divine origin.",
   "what": [
-   "<em>Iʿjāz</em> means making others unable to match something. <em>Iʿjāz al-Qurʾān</em> is the doctrine that the Quran cannot be equalled in its language, meaning and effect, and that this is evidence of its divine origin. The Quran itself issues the challenge to produce a surah like it (2:23, 10:38), and to bring ten (11:13) or even the whole of it (17:88), even if humans and jinn united to try.",
+   "<em>Iʿjāz</em> means making others unable to match something. <em>Iʿjāz al-Qurʾān</em> is the doctrine that the Quran cannot be equalled in its language, meaning and effect, and that this is evidence of its divine origin. The Quran itself issues the challenge to produce a surah like it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=23\">2:23</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=38\">10:38</a>), and to bring ten (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=13\">11:13</a>) or even the whole of it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=88\">17:88</a>), even if humans and jinn united to try.",
    "Muslims have found the inimitability in the Quran’s Arabic style and rhythm, its structure, its knowledge of the unseen and its effect on listeners. Scholars such as al-Baqillani and al-Jurjani wrote on its eloquence. Faruqi stresses that the Quran is the verbatim word of God, and on this view its form cannot be separated from its meaning, which is why translation never reproduces it fully."
   ],
   "misread": "It is mistaken for a claim that the Quran is simply beautiful poetry, while the claim is that the whole work cannot be matched by any human effort.",
@@ -1441,7 +1501,7 @@
   "tr": "Ikhlāṣ",
   "def": "Sincerity: pure devotion to God, with firm conviction and loyalty to Him and commitment to His will.",
   "what": [
-   "<em>Ikhlāṣ</em> means purifying one’s religion and one’s deeds for God alone. The Quran commands: “they have been commanded no more than this: To worship Allah, offering Him sincere devotion” (98:5; also 39:2). It is the inner side of worship, joined to firm belief, faithfulness to God and the resolve to do what He wills. A hadith in Sahih al-Bukhari and Sahih Muslim says that deeds are judged by their intentions, and al-Bukhari placed it first in his collection (Sahih al-Bukhari 1), for the place of sincerity in every act. Surah 112, which declares God’s oneness, is called Surat al-Ikhlāṣ, and the sincerity of faith is understood as the opposite of showing off (<em>riyāʾ</em>) and of associating partners with God."
+   "<em>Ikhlāṣ</em> means purifying one’s religion and one’s deeds for God alone. The Quran commands: “they have been commanded no more than this: To worship Allah, offering Him sincere devotion” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=98&amp;verse=5\">98:5</a>; also <a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=2\">39:2</a>). It is the inner side of worship, joined to firm belief, faithfulness to God and the resolve to do what He wills. A hadith in Sahih al-Bukhari and Sahih Muslim says that deeds are judged by their intentions, and al-Bukhari placed it first in his collection (<a href=\"https://sunnah.com/bukhari:1\">Sahih al-Bukhari 1</a>), for the place of sincerity in every act. Surah 112, which declares God’s oneness, is called Surat al-Ikhlāṣ, and the sincerity of faith is understood as the opposite of showing off (<em>riyāʾ</em>) and of associating partners with God."
   ],
   "misread": "It is rendered “sincerity” only, though in Islam it means directing the whole intention to God, not simply being honest about one’s feelings.",
   "sources": [],
@@ -1511,17 +1571,18 @@
   "tr": "al-ʿIlm",
   "def": "Knowledge of the patterns God has set in creation, in nature, in the person and in society, reached through the senses, intuition and reason.",
   "what": [
-   "<em>ʿIlm</em> means knowledge, and the Quran gives it great honour: “Are those equal, those who know and those who do not know?” (39:9). Faruqi defines it as knowledge of the patterns of God in creation. These patterns are found in nature, which the natural and exact sciences study, in the personal sphere, which the humanities study, and in society, which the social sciences study. The patterns can be known through the senses, through intuition, theoretical and practical, and through reason. The Quran also commands the prayer, “O my Lord! advance me in knowledge” (20:114). On this view, to study creation is to study the signs of God, and no real conflict exists between faith and the pursuit of knowledge."
+   "<em>ʿIlm</em> means knowledge, and the Quran gives it great honour: “Are those equal, those who know and those who do not know?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=9\">39:9</a>). Faruqi defines it as knowledge of the patterns of God in creation. These patterns are found in nature, which the natural and exact sciences study, in the personal sphere, which the humanities study, and in society, which the social sciences study. The patterns can be known through the senses, through intuition, theoretical and practical, and through reason. The Quran also commands the prayer, “O my Lord! advance me in knowledge” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=114\">20:114</a>). On this view, to study creation is to study the signs of God, and no real conflict exists between faith and the pursuit of knowledge."
   ],
   "misread": "It is often limited to religious learning, though the word covers every field in which the patterns of creation are studied.",
   "sources": [
-   "The Quran says that those who truly fear God among His servants are the people of knowledge (35:28). In the classical period the word was carried into medicine, astronomy, mathematics and other fields."
+   "The Quran says that those who truly fear God among His servants are the people of knowledge (<a href=\"https://corpus.quran.com/translation.jsp?chapter=35&amp;verse=28\">35:28</a>). In the classical period the word was carried into medicine, astronomy, mathematics and other fields."
   ],
   "terms": [
    "knowledge",
    "education",
    "reason-and-faith",
-   "philosophy"
+   "philosophy",
+   "khabir-al"
   ],
   "articles": [],
   "type": "term",
@@ -1593,7 +1654,7 @@
   "tr": "In shāʾ Allāh",
   "def": "“If God wills”: said whenever one speaks of the future, in acknowledgement that outcomes rest with God.",
   "what": [
-   "<em>In shāʾ Allāh</em> means “if God wills”. Muslims say it whenever they speak of something they intend to do, and they say it as an acknowledgement that no plan comes to pass unless God allows it. The Quran teaches it directly: “Nor say of anything, 'I shall be sure to do so and so tomorrow'- Without adding, 'So please Allah!'” (18:23–24). Examples of the phrase appear in the Quran in the speech of prophets, as when Ishmael tells his father that he will find him patient “if God wills” (37:102). People use the phrase when making promises, arranging meetings and stating hopes. It reminds the speaker that his own effort is real but depends on God’s decree."
+   "<em>In shāʾ Allāh</em> means “if God wills”. Muslims say it whenever they speak of something they intend to do, and they say it as an acknowledgement that no plan comes to pass unless God allows it. The Quran teaches it directly: “Nor say of anything, 'I shall be sure to do so and so tomorrow'- Without adding, 'So please Allah!'” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=23\">18:23–24</a>). Examples of the phrase appear in the Quran in the speech of prophets, as when Ishmael tells his father that he will find him patient “if God wills” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=102\">37:102</a>). People use the phrase when making promises, arranging meetings and stating hopes. It reminds the speaker that his own effort is real but depends on God’s decree."
   ],
   "misread": "It is often taken as a polite way of saying “maybe” or “probably not”, while the phrase expresses the speaker’s intention together with trust in God.",
   "sources": [],
@@ -1635,7 +1696,7 @@
   "tr": "Inna Allāha wa-malāʾikatahu yuṣallūna ʿalā al-nabiyy; yā ayyuhā alladhīna āmanū ṣallū ʿalayhi wa-sallimū taslīmā",
   "def": "“God and His angels bless the Prophet; O believers, invoke blessings and peace upon him”: the verse recited in the Friday sermon.",
   "what": [
-   "These words are the Quran’s verse 33:56. They state that God and His angels bless the Prophet Muhammad (peace be upon him) and call on the believers to ask for blessings and peace on him. The imam recites the verse in the <em>khuṭba</em>, the Friday sermon, and the congregation answers quietly with the proper invocation, such as “May God bless him and grant him peace”. The verse is the basis for the practice of invoking blessings on the Prophet whenever his name is spoken or heard. Scholars teach that the invocation expresses love and gratitude toward the messenger through whom the Quran came. In the daily prayer, Muslims also recite the blessings in the closing sitting."
+   "These words are the Quran’s verse <a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=56\">33:56</a>. They state that God and His angels bless the Prophet Muhammad (peace be upon him) and call on the believers to ask for blessings and peace on him. The imam recites the verse in the <em>khuṭba</em>, the Friday sermon, and the congregation answers quietly with the proper invocation, such as “May God bless him and grant him peace”. The verse is the basis for the practice of invoking blessings on the Prophet whenever his name is spoken or heard. Scholars teach that the invocation expresses love and gratitude toward the messenger through whom the Quran came. In the daily prayer, Muslims also recite the blessings in the closing sitting."
   ],
   "misread": "The invocation is sometimes mistaken for worship of the Prophet, but the verse asks for God’s blessings on him and so keeps all worship for God.",
   "sources": [
@@ -1663,7 +1724,7 @@
   "tr": "Innā lillāhi wa-innā ilayhi rājiʿūn",
   "def": "“We belong to God and to Him we shall return”: said on meeting loss, grief or the news of a death.",
   "what": [
-   "This phrase comes from the Quran (2:156), which describes those who are patient as the ones “who, when affliction strikes them, say: ‘We belong to God, and to Him we shall return.’” Muslims say it on hearing of a death, and on any loss, tragedy or sorrow. It affirms that life, health and possessions all belong to God, and that every person will return to Him. The saying is reported in Sahih Muslim, in the account of Umm Salama, that the Prophet (peace be upon him) taught it together with a prayer: “O God, reward me in my affliction and give me something better in its place.” People often say it at funerals and when they offer condolences."
+   "This phrase comes from the Quran (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=156\">2:156</a>), which describes those who are patient as the ones “who, when affliction strikes them, say: ‘We belong to God, and to Him we shall return.’” Muslims say it on hearing of a death, and on any loss, tragedy or sorrow. It affirms that life, health and possessions all belong to God, and that every person will return to Him. The saying is reported in Sahih Muslim, in the account of Umm Salama, that the Prophet (peace be upon him) taught it together with a prayer: “O God, reward me in my affliction and give me something better in its place.” People often say it at funerals and when they offer condolences."
   ],
   "misread": "Observers sometimes see it as a statement of resignation. It is a statement of trust in God and an expression of patience.",
   "sources": [],
@@ -1727,7 +1788,7 @@
   "tr": "Iqāmah",
   "def": "The second call, given just before a congregational prayer begins; from the root meaning to establish.",
   "what": [
-   "<em>Iqāmah</em> comes from <em>aqāma</em>, meaning to set up or establish. Faruqi defines it as the beginning of <em>ṣalāh</em> or of any other ritual of worship. In practice the word names the call said inside the mosque just before a congregational prayer starts, in words close to those of the <em>adhān</em>, with the addition of <em>qad qāmat al-ṣalāh</em>, “the prayer has begun”. The congregation stands in rows after the call and the imam begins. The related Quranic phrase <em>aqīmū al-ṣalāh</em> (2:43) means to establish the prayer, which is to perform it fully and regularly. The term thus links the call with the larger idea of keeping the ritual of worship in being."
+   "<em>Iqāmah</em> comes from <em>aqāma</em>, meaning to set up or establish. Faruqi defines it as the beginning of <em>ṣalāh</em> or of any other ritual of worship. In practice the word names the call said inside the mosque just before a congregational prayer starts, in words close to those of the <em>adhān</em>, with the addition of <em>qad qāmat al-ṣalāh</em>, “the prayer has begun”. The congregation stands in rows after the call and the imam begins. The related Quranic phrase <em>aqīmū al-ṣalāh</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=43\">2:43</a>) means to establish the prayer, which is to perform it fully and regularly. The term thus links the call with the larger idea of keeping the ritual of worship in being."
   ],
   "misread": "It is sometimes called a second adhan, as if it only repeated the first. It announces that the prayer itself is starting.",
   "sources": [],
@@ -1766,8 +1827,8 @@
   "tr": "al-Isrāʾ",
   "def": "The Prophet’s night journey from Mecca to Jerusalem, and back to Mecca, named in Quran 17:1.",
   "what": [
-   "<em>Al-Isrāʾ</em> is the night journey of Muhammad (peace be upon him) from Mecca to Jerusalem (<em>al-Quds</em>) and back. The Quran begins surah 17: “Glory to Him who took His servant by night from the Sacred Mosque to the Farthest Mosque, around which We have blessed” (17:1). The surah takes its name from this event, which the tradition places in the later Meccan years.",
-   "Hadith accounts add that the Prophet then ascended through the heavens, an event called the <em>miʿrāj</em>, and that the daily prayers were prescribed on that occasion (Sahih al-Bukhari, Sahih Muslim). Many Muslims commemorate the night with prayer. Reports differ on whether the journey was of the body and spirit together, and the Quran says that God took “His servant” (17:1)."
+   "<em>Al-Isrāʾ</em> is the night journey of Muhammad (peace be upon him) from Mecca to Jerusalem (<em>al-Quds</em>) and back. The Quran begins surah 17: “Glory to Him who took His servant by night from the Sacred Mosque to the Farthest Mosque, around which We have blessed” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=1\">17:1</a>). The surah takes its name from this event, which the tradition places in the later Meccan years.",
+   "Hadith accounts add that the Prophet then ascended through the heavens, an event called the <em>miʿrāj</em>, and that the daily prayers were prescribed on that occasion (Sahih al-Bukhari, Sahih Muslim). Many Muslims commemorate the night with prayer. Reports differ on whether the journey was of the body and spirit together, and the Quran says that God took “His servant” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=1\">17:1</a>)."
   ],
   "misread": "",
   "sources": [
@@ -1779,7 +1840,9 @@
    "muhammad",
    "kaaba"
   ],
-  "articles": [],
+  "articles": [
+   "buraq-and-miracle-stories"
+  ],
   "type": "event",
   "aliases": [
    "Al-Isra'",
@@ -1818,7 +1881,7 @@
   "tr": "Istaḍʿafa",
   "def": "To exploit the weak or to impose domination over them; the act of the oppressor toward the vulnerable.",
   "what": [
-   "<em>Istaḍʿafa</em> means to treat someone as weak and so to exploit or dominate him. The Quran uses the verb for Pharaoh, who “oppressed a group of them, killing their sons and sparing their women” (28:4). The passive form describes the victims, “those who were being depressed in the land” (28:5), whom God promises to favour. The related word <em>mustaḍʿafūn</em>, the oppressed, appears in 4:75, where believers are urged to fight for the oppressed men, women and children who cry out for a protector. Faruqi includes the verb among the key terms because it names a basic wrong: to take advantage of the helplessness of others or to impose imperial rule over them."
+   "<em>Istaḍʿafa</em> means to treat someone as weak and so to exploit or dominate him. The Quran uses the verb for Pharaoh, who “oppressed a group of them, killing their sons and sparing their women” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=4\">28:4</a>). The passive form describes the victims, “those who were being depressed in the land” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=5\">28:5</a>), whom God promises to favour. The related word <em>mustaḍʿafūn</em>, the oppressed, appears in <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=75\">4:75</a>, where believers are urged to fight for the oppressed men, women and children who cry out for a protector. Faruqi includes the verb among the key terms because it names a basic wrong: to take advantage of the helplessness of others or to impose imperial rule over them."
   ],
   "misread": "",
   "sources": [],
@@ -1854,7 +1917,7 @@
   "tr": "Istaghfara",
   "def": "To seek God’s forgiveness by asking Him to cover and pardon one’s sins.",
   "what": [
-   "<em>Istaghfara</em> means to ask for forgiveness (<em>maghfira</em>), and in Islamic usage to ask God to pardon one’s sins. The Quran presents it as a path open to all: “Seek forgiveness of your Lord; He is ever Forgiving” (71:10), and it describes the God-conscious as those who remember God and seek forgiveness for their sins when they err (3:135). Muslims say <em>astaghfir Allāh</em>, “I seek God’s forgiveness”, after prayers and in daily life. The Prophet (peace be upon him) himself sought forgiveness more than seventy times a day, according to Sahih al-Bukhari, which shows that the practice belongs to the best of people as well as to sinners. The noun is <em>istighfār</em>."
+   "<em>Istaghfara</em> means to ask for forgiveness (<em>maghfira</em>), and in Islamic usage to ask God to pardon one’s sins. The Quran presents it as a path open to all: “Seek forgiveness of your Lord; He is ever Forgiving” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=71&amp;verse=10\">71:10</a>), and it describes the God-conscious as those who remember God and seek forgiveness for their sins when they err (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=135\">3:135</a>). Muslims say <em>astaghfir Allāh</em>, “I seek God’s forgiveness”, after prayers and in daily life. The Prophet (peace be upon him) himself sought forgiveness more than seventy times a day, according to Sahih al-Bukhari, which shows that the practice belongs to the best of people as well as to sinners. The noun is <em>istighfār</em>."
   ],
   "misread": "",
   "sources": [],
@@ -1890,7 +1953,7 @@
   "tr": "Istakbara",
   "def": "To be arrogant by falsely supposing oneself greater than others, and above God’s command.",
   "what": [
-   "<em>Istakbara</em> means to consider oneself great and to behave accordingly. Faruqi defines it as falsely assuming that one is the greater. The Quran uses the verb of Iblis, who refused to bow to Adam: “he refused and was haughty: He was of those who reject Faith” (2:34). It uses it also for Pharaoh and his hosts, who “arrogant and insolent in the land, beyond reason” (28:39). The Quran treats arrogance as a root of rejecting the truth, because it keeps a person from accepting guidance. The related noun <em>istikbār</em> names the condition. In Islamic teaching only God is truly great (<em>al-Kabīr</em>), and anyone who claims greatness for himself takes a position that belongs to God alone."
+   "<em>Istakbara</em> means to consider oneself great and to behave accordingly. Faruqi defines it as falsely assuming that one is the greater. The Quran uses the verb of Iblis, who refused to bow to Adam: “he refused and was haughty: He was of those who reject Faith” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=34\">2:34</a>). It uses it also for Pharaoh and his hosts, who “arrogant and insolent in the land, beyond reason” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=39\">28:39</a>). The Quran treats arrogance as a root of rejecting the truth, because it keeps a person from accepting guidance. The related noun <em>istikbār</em> names the condition. In Islamic teaching only God is truly great (<em>al-Kabīr</em>), and anyone who claims greatness for himself takes a position that belongs to God alone."
   ],
   "misread": "",
   "sources": [
@@ -1961,7 +2024,8 @@
    "qiyas",
    "ijtihad",
    "abu-hanifa",
-   "sharia"
+   "sharia",
+   "istishab-al"
   ],
   "articles": [],
   "type": "law",
@@ -1981,7 +2045,7 @@
   "tr": "Istikbār",
   "def": "Arrogant power: the excessive and unjust claim to greatness made by tyrants.",
   "what": [
-   "<em>Istikbār</em> is the noun of <em>istakbara</em>. It names the assumption of excessive power by tyrants, a claim to greatness that no human has. The Quran gives Pharaoh and his armies as the standing example: “he was arrogant and insolent in the land, beyond reason,- He and his hosts: they thought that they would not have to return to Us” (28:39). In Quranic teaching, <em>istikbār</em> goes together with refusing the truth and with oppressing the weak (<em>istiḍʿāf</em>). The powerful who think themselves above accountability stand opposed to those they exploit. Modern Muslim writers sometimes use the word for the arrogant powers of the world that dominate other peoples, in the same sense as the Quran’s account of earlier tyrants."
+   "<em>Istikbār</em> is the noun of <em>istakbara</em>. It names the assumption of excessive power by tyrants, a claim to greatness that no human has. The Quran gives Pharaoh and his armies as the standing example: “he was arrogant and insolent in the land, beyond reason,- He and his hosts: they thought that they would not have to return to Us” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=39\">28:39</a>). In Quranic teaching, <em>istikbār</em> goes together with refusing the truth and with oppressing the weak (<em>istiḍʿāf</em>). The powerful who think themselves above accountability stand opposed to those they exploit. Modern Muslim writers sometimes use the word for the arrogant powers of the world that dominate other peoples, in the same sense as the Quran’s account of earlier tyrants."
   ],
   "misread": "",
   "sources": [
@@ -2019,7 +2083,7 @@
   "tr": "Istiʿmār",
   "def": "Mankind’s commission to build up the earth and human society in line with the patterns God revealed to the Prophet.",
   "what": [
-   "The root of <em>istiʿmār</em> means to inhabit, cultivate and build. The Quran says: “He produced you from the earth and made you settle in it” (11:61), using the verb <em>istaʿmara</em>. Faruqi takes the word in this Quranic sense: the divine commission to reconstruct the material and human world in fulfilment of the patterns that God revealed to His Prophet (peace be upon him). It makes human beings responsible for developing the earth, in farming, building, learning and just social order. The task is part of the trust (<em>amāna</em>) that God gave to humankind. On this view work in the world is a form of obedience when it follows God’s guidance."
+   "The root of <em>istiʿmār</em> means to inhabit, cultivate and build. The Quran says: “He produced you from the earth and made you settle in it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=61\">11:61</a>), using the verb <em>istaʿmara</em>. Faruqi takes the word in this Quranic sense: the divine commission to reconstruct the material and human world in fulfilment of the patterns that God revealed to His Prophet (peace be upon him). It makes human beings responsible for developing the earth, in farming, building, learning and just social order. The task is part of the trust (<em>amāna</em>) that God gave to humankind. On this view work in the world is a form of obedience when it follows God’s guidance."
   ],
   "misread": "In modern Arabic the word means colonialism, which is the opposite of the Quranic sense of building the earth for the good of its people.",
   "sources": [],
@@ -2087,7 +2151,7 @@
   "tr": "ʿIzza",
   "def": "Might and honour: the high standing that belongs to God, to His Prophet and to the believers.",
   "what": [
-   "<em>ʿIzza</em> means might, honour and a standing that cannot be overcome. The Quran assigns it first to God: “Whoever desires honour, to God belongs all honour” (35:10). It then names those who share in it by His grant: “honour belongs to Allah and His Messenger, and to the Believers; but the Hypocrites know not” (63:8). Faruqi lists it as the high position that belongs to God, to the Prophet Muhammad (peace be upon him) and to the Muslims in their own realms. The same root gives the divine name <em>al-ʿAzīz</em>, the Almighty. Muslims draw on the word to say that the dignity of the community comes from faithfulness to God and does not depend on worldly power."
+   "<em>ʿIzza</em> means might, honour and a standing that cannot be overcome. The Quran assigns it first to God: “Whoever desires honour, to God belongs all honour” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=35&amp;verse=10\">35:10</a>). It then names those who share in it by His grant: “honour belongs to Allah and His Messenger, and to the Believers; but the Hypocrites know not” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=63&amp;verse=8\">63:8</a>). Faruqi lists it as the high position that belongs to God, to the Prophet Muhammad (peace be upon him) and to the Muslims in their own realms. The same root gives the divine name <em>al-ʿAzīz</em>, the Almighty. Muslims draw on the word to say that the dignity of the community comes from faithfulness to God and does not depend on worldly power."
   ],
   "misread": "",
   "sources": [],
@@ -2444,7 +2508,7 @@
   "tr": "iltifāt",
   "def": "A sudden change of grammatical person, from he to you or from we to he, used for effect in Arabic rhetoric and throughout the Quran.",
   "what": [
-   "Surah al-Fatiha speaks of God in the third person, “Praise be to God, Lord of the worlds”, then turns to address Him directly, “You alone we worship” (1:5). Arab rhetoricians, among them al-Zamakhshari in his commentary on this verse, treat the device as a mark of eloquence, and it is found in pre-Islamic poetry."
+   "Surah al-Fatiha speaks of God in the third person, “Praise be to God, Lord of the worlds”, then turns to address Him directly, “You alone we worship” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=5\">1:5</a>). Arab rhetoricians, among them al-Zamakhshari in his commentary on this verse, treat the device as a mark of eloquence, and it is found in pre-Islamic poetry."
   ],
   "misread": "That shifts of person in the Quran are grammatical mistakes.",
   "sources": [

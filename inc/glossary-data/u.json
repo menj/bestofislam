@@ -15,7 +15,8 @@
   "terms": [
    "caliph",
    "abu-bakr",
-   "jerusalem"
+   "jerusalem",
+   "futuhat-al"
   ],
   "articles": [
    "sharia-and-hudud",
@@ -37,17 +38,20 @@
   "tr": "Umma",
   "def": "The community of Muslims, united by faith across nations and cultures.",
   "what": [
-   "The Quran calls the Muslims a “middle” or balanced community (2:143), and says that “this community of yours is one community” (21:92). A hadith in Sahih al-Bukhari compares the believers, in their mutual love and mercy, to one body: if one part suffers, the rest respond with sleeplessness and fever.",
-   "At the same time the Quran affirms diversity: peoples and tribes were made so that they should come to know one another, and the most honoured is the most God-conscious (49:13)."
+   "The Quran calls the Muslims a “middle” or balanced community (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=143\">2:143</a>), and says that “this community of yours is one community” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=92\">21:92</a>). A hadith in Sahih al-Bukhari compares the believers, in their mutual love and mercy, to one body: if one part suffers, the rest respond with sleeplessness and fever.",
+   "At the same time the Quran affirms diversity: peoples and tribes were made so that they should come to know one another, and the most honoured is the most God-conscious (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=13\">49:13</a>)."
   ],
   "misread": "That the ummah is a political bloc seeking to dominate the world.",
   "sources": [
-   "The ummah is a community of faith and ethics. Muslims live in states of every kind and have fought and allied with one another and with non-Muslims for every reason. The word is also used in the Quran for other peoples with their own prophets (10:47), which shows it is not a political claim."
+   "The ummah is a community of faith and ethics. Muslims live in states of every kind and have fought and allied with one another and with non-Muslims for every reason. The word is also used in the Quran for other peoples with their own prophets (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=47\">10:47</a>), which shows it is not a political claim."
   ],
   "terms": [
    "taqwa",
    "dhimmi",
-   "hijra"
+   "hijra",
+   "al-nadir-banu",
+   "borders",
+   "ismail-raji-al-faruqi"
   ],
   "articles": [
    "muslim-societies-backwardness-claim"
@@ -80,7 +84,7 @@
   "tr": "Ummī",
   "def": "The Prophet (peace be upon him) is called <em>ummī</em>, “unlettered”, and the Quran uses <em>ummiyyūn</em> for the unlettered and for gentiles.",
   "what": [
-   "“Those who follow the Messenger, the unlettered prophet” (7:157). The Quran tells the Prophet: “thou wast not (able) to recite a Book before this (Book came), nor art thou (able) to transcribe it with thy right hand: In that case, indeed, would the talkers of vanities have doubted” (29:48). The Prophet said: “We are an unlettered nation; we do not write or calculate” (<a href=\"https://sunnah.com/bukhari:1913\">Sahih al-Bukhari 1913</a>), speaking of the Arabs. In 3:75 some of the People of the Book say “there is no blame on us in regard to the <em>ummiyyīn</em>”, a term for those who are not Jews."
+   "“Those who follow the Messenger, the unlettered prophet” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=157\">7:157</a>). The Quran tells the Prophet: “thou wast not (able) to recite a Book before this (Book came), nor art thou (able) to transcribe it with thy right hand: In that case, indeed, would the talkers of vanities have doubted” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=48\">29:48</a>). The Prophet said: “We are an unlettered nation; we do not write or calculate” (<a href=\"https://sunnah.com/bukhari:1913\">Sahih al-Bukhari 1913</a>), speaking of the Arabs. In <a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=75\">3:75</a> some of the People of the Book say “there is no blame on us in regard to the <em>ummiyyīn</em>”, a term for those who are not Jews."
   ],
   "misread": "That the Prophet could not have known the stories of earlier prophets.",
   "sources": [
@@ -133,7 +137,9 @@
   "terms": [
    "hajj",
    "ihram",
-   "kaaba"
+   "kaaba",
+   "mecca",
+   "tawaf"
   ],
   "articles": [],
   "aliases": [
@@ -158,7 +164,7 @@
   "tr": "al-ʿUrf",
   "def": "The common and approved custom of a people, used in the absence of a contrary ruling as a basis from which law is derived",
   "what": [
-   "<em>ʿUrf</em> means what is known and approved among people. Jurists accept it as a source of rulings where no text or other source decides the matter. The Quran tells the Prophet (peace be upon him) to “enjoin what is customary and good” (7:199), and the word there is <em>ʿurf</em>. Custom helps fix matters the texts leave open, such as what counts as reasonable maintenance in a marriage or the usual meaning of a word in a contract. Its limits are clear: a custom that contradicts the Quran or the Sunnah has no force. The legal maxim <em>al-ʿāda muḥakkama</em>, “custom is made a judge”, holds that custom may serve as a basis for judgement."
+   "<em>ʿUrf</em> means what is known and approved among people. Jurists accept it as a source of rulings where no text or other source decides the matter. The Quran tells the Prophet (peace be upon him) to “enjoin what is customary and good” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=199\">7:199</a>), and the word there is <em>ʿurf</em>. Custom helps fix matters the texts leave open, such as what counts as reasonable maintenance in a marriage or the usual meaning of a word in a contract. Its limits are clear: a custom that contradicts the Quran or the Sunnah has no force. The legal maxim <em>al-ʿāda muḥakkama</em>, “custom is made a judge”, holds that custom may serve as a basis for judgement."
   ],
   "misread": "That custom can override the Quran, when the law accepts custom only where the texts are silent.",
   "sources": [],
@@ -245,7 +251,7 @@
   "tr": "Uswah Ḥasanah",
   "def": "The good and normative example of the Prophet (peace be upon him), whose conduct makes up the sunnah",
   "what": [
-   "<em>Uswah ḥasanah</em> means a good example. The Quran says: “Ye have indeed in the Messenger of Allah a beautiful pattern (of conduct) for any one whose hope is in Allah and the Final Day, and who engages much in the Praise of Allah” (33:21). The same expression is used of Abraham and his followers (60:4). Muslims understand the conduct of Muhammad (peace be upon him) as the model for belief, worship and character, and they learn it from hadith and from his biography. The Quran praises him as “of great moral character” (68:4). His example is that of a human being, and it forms the <em>sunnah</em>, the second source of law after the Quran."
+   "<em>Uswah ḥasanah</em> means a good example. The Quran says: “Ye have indeed in the Messenger of Allah a beautiful pattern (of conduct) for any one whose hope is in Allah and the Final Day, and who engages much in the Praise of Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=21\">33:21</a>). The same expression is used of Abraham and his followers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=60&amp;verse=4\">60:4</a>). Muslims understand the conduct of Muhammad (peace be upon him) as the model for belief, worship and character, and they learn it from hadith and from his biography. The Quran praises him as “of great moral character” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=68&amp;verse=4\">68:4</a>). His example is that of a human being, and it forms the <em>sunnah</em>, the second source of law after the Quran."
   ],
   "misread": "That following the Prophet means treating him as divine, when the Quran presents him as a human being who sets an example.",
   "sources": [],

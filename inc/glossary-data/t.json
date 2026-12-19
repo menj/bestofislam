@@ -16,7 +16,10 @@
   "terms": [
    "quran",
    "asbab-al-nuzul",
-   "naskh"
+   "naskh",
+   "nasikh-al",
+   "tafsir-bil-ray-al",
+   "arabic"
   ],
   "articles": [
    "verses-read-differently"
@@ -55,7 +58,8 @@
   "sources": [],
   "terms": [
    "tafsir",
-   "quran"
+   "quran",
+   "suyuti-al"
   ],
   "articles": [],
   "aliases": [
@@ -80,17 +84,20 @@
   "tr": "Taḥrīf",
   "def": "The Quranic charge that some of the earlier scriptures were altered or misread by their custodians.",
   "what": [
-   "The Quran says that some among the Jews “distort the words from their places” (4:46, 5:13; compare 2:75). Its meaning has long been disputed. Some, citing a saying of Ibn Abbas that al-Bukhari gives in his Book of Tawhid, hold the main distortion was in <em>meaning</em>, by wrong interpretation (<em>taḥrīf al-ma’nā</em>). Others, such as Ibn Hazm, hold there was also change to the wording (<em>taḥrīf al-lafẓ</em>).",
+   "The Quran says that some among the Jews “distort the words from their places” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=46\">4:46</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=13\">5:13</a>; compare <a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=75\">2:75</a>). Its meaning has long been disputed. Some, citing a saying of Ibn Abbas that al-Bukhari gives in his Book of Tawhid, hold the main distortion was in <em>meaning</em>, by wrong interpretation (<em>taḥrīf al-ma’nā</em>). Others, such as Ibn Hazm, hold there was also change to the wording (<em>taḥrīf al-lafẓ</em>).",
    "A statement of Ibn Abbas is quoted in Sahih al-Bukhari: no one can alter a word of God’s books, but they twist them by misinterpretation."
   ],
   "misread": "That Muslims simply say the Bible is corrupt, to avoid reading it.",
   "sources": [
-   "The Quran says that the Torah contains guidance and light (5:44) and that the Gospel does (5:46). It tells the Prophet (peace be upon him), in case of doubt, to ask those who had been reading the Book before him (10:94), which assumes the earlier scriptures were in people’s hands. Muslims who hold that the texts also changed point to differences among surviving manuscripts, a field that Biblical scholars themselves study and debate."
+   "The Quran says that the Torah contains guidance and light (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=44\">5:44</a>) and that the Gospel does (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=46\">5:46</a>). It tells the Prophet (peace be upon him), in case of doubt, to ask those who had been reading the Book before him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=94\">10:94</a>), which assumes the earlier scriptures were in people’s hands. Muslims who hold that the texts also changed point to differences among surviving manuscripts, a field that Biblical scholars themselves study and debate."
   ],
   "terms": [
    "kutub",
    "injil",
-   "ahl-al-kitab"
+   "ahl-al-kitab",
+   "bible",
+   "ahmad",
+   "muhaymin"
   ],
   "articles": [
    "where-is-the-injil",
@@ -131,7 +138,8 @@
   "terms": [
    "kharijites",
    "kufr",
-   "kafir"
+   "kafir",
+   "kafara"
   ],
   "articles": [
    "kharijites-and-takfir"
@@ -158,12 +166,12 @@
   "tr": "Taqiyya",
   "def": "Concealing one’s belief to escape persecution or grave harm; a concession, not a licence to deceive.",
   "what": [
-   "The Quran allows a believer under compulsion to speak words of disbelief while his heart is at peace in faith (16:106), and refers to taking precaution against those who threaten one’s safety (3:28). The best-known case is Ammar ibn Yasir, whom the Meccans tortured until he said what they wished.",
+   "The Quran allows a believer under compulsion to speak words of disbelief while his heart is at peace in faith (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=106\">16:106</a>), and refers to taking precaution against those who threaten one’s safety (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=28\">3:28</a>). The best-known case is Ammar ibn Yasir, whom the Meccans tortured until he said what they wished.",
    "Sunni scholars discuss the same permission under the name <em>ruḵṣa</em>, “a concession”."
   ],
   "misread": "That Muslims may lie to non-Muslims to advance Islam.",
   "sources": [
-   "The permission applies to preserving life under real threat, not to ordinary dealings. The Quran commands keeping covenants and oaths (16:91), and a hadith in Sahih al-Bukhari names lying in speech as one of the marks of a hypocrite. Claims that taqiyya is a general doctrine of deceiving unbelievers come chiefly from outsiders, not from the sources."
+   "The permission applies to preserving life under real threat, not to ordinary dealings. The Quran commands keeping covenants and oaths (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=91\">16:91</a>), and a hadith in Sahih al-Bukhari names lying in speech as one of the marks of a hypocrite. Claims that taqiyya is a general doctrine of deceiving unbelievers come chiefly from outsiders, not from the sources."
   ],
   "terms": [
    "kafir",
@@ -187,15 +195,19 @@
   "tr": "Taqwā",
   "def": "God-consciousness: living mindful of God, as one who guards oneself against wrongdoing.",
   "what": [
-   "From a root meaning “to shield”. It is often translated “fear of God”, but it is closer to awareness and care: acting well because one knows God sees. The Quran opens by calling itself guidance for the <em>muttaqīn</em>, the God-conscious (2:2), and says that the most honoured before God are the most God-conscious (49:13)."
+   "From a root meaning “to shield”. It is often translated “fear of God”, but it is closer to awareness and care: acting well because one knows God sees. The Quran opens by calling itself guidance for the <em>muttaqīn</em>, the God-conscious (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=2\">2:2</a>), and says that the most honoured before God are the most God-conscious (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=13\">49:13</a>)."
   ],
   "misread": "That Islam is a religion of fear.",
   "sources": [
-   "The Quran joins taqwa to hope and love: “those of Faith are overflowing in their love for Allah” (2:165). The Prophet (peace be upon him) taught his companions to fear God wherever they were, to follow a bad deed with a good one so that it wipes it out, and to treat people with good character (<a href=\"https://sunnah.com/tirmidhi:1987\">al-Tirmidhi 1987</a>)."
+   "The Quran joins taqwa to hope and love: “those of Faith are overflowing in their love for Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=165\">2:165</a>). The Prophet (peace be upon him) taught his companions to fear God wherever they were, to follow a bad deed with a good one so that it wipes it out, and to treat people with good character (<a href=\"https://sunnah.com/tirmidhi:1987\">al-Tirmidhi 1987</a>)."
   ],
   "terms": [
    "ihsan",
-   "ummah"
+   "ummah",
+   "adversity",
+   "modesty-and-dress",
+   "backbiting",
+   "abdul-qadir-al-jilani"
   ],
   "articles": [],
   "type": "worship",
@@ -225,21 +237,25 @@
   "tr": "Tawḥīd",
   "def": "The oneness of God: one Creator and Sustainer, to whom worship belongs alone.",
   "what": [
-   "From the root <em>w-ḥ-d</em>, “to make one”. Tawhid is the centre of Islam and the meaning of the first half of the shahada, “there is no god but God”. Scholars often describe three aspects: God’s oneness as Lord and Creator, His oneness in worship, and the oneness of His names and attributes, for “there is nothing like Him” (42:11).",
-   "The Quran argues for it, with evidence from creation and from reason. Had there been gods besides Allah in the heavens and the earth, both would have been ruined (21:22), and each god would have gone off with what he created (23:91)."
+   "From the root <em>w-ḥ-d</em>, “to make one”. Tawhid is the centre of Islam and the meaning of the first half of the shahada, “there is no god but God”. Scholars often describe three aspects: God’s oneness as Lord and Creator, His oneness in worship, and the oneness of His names and attributes, for “there is nothing like Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=11\">42:11</a>).",
+   "The Quran argues for it, with evidence from creation and from reason. Had there been gods besides Allah in the heavens and the earth, both would have been ruined (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=22\">21:22</a>), and each god would have gone off with what he created (<a href=\"https://corpus.quran.com/translation.jsp?chapter=23&amp;verse=91\">23:91</a>)."
   ],
   "misread": "A bare slogan, or a claim made only to oppose the Trinity.",
   "sources": [
-   "A hadith in Sahih al-Bukhari says chapter 112, which states God’s oneness, equals a third of the Quran in weight. Islam’s disagreement with Trinitarian doctrine is a disagreement about God’s nature, which Muslims argue from the Quran and from the words of Jesus as they understand them. It is not a denial of the love and honour Muslims hold for him."
+   "A hadith in <a href=\"https://sunnah.com/bukhari:5013\">Sahih al-Bukhari 5013</a> says chapter 112, which states God’s oneness, equals a third of the Quran in weight. Islam’s disagreement with Trinitarian doctrine is a disagreement about God’s nature, which Muslims argue from the Quran and from the words of Jesus as they understand them. It is not a denial of the love and honour Muslims hold for him."
   ],
   "terms": [
    "allah",
    "shirk",
-   "isa"
+   "isa",
+   "trinity",
+   "begotten",
+   "deification"
   ],
   "articles": [
    "jesus-not-god",
-   "relationship-with-god"
+   "relationship-with-god",
+   "is-islam-political-islam-percentage"
   ],
   "type": "belief",
   "aliases": [],
@@ -263,7 +279,7 @@
   "tr": "Thamūd",
   "def": "The people of the prophet Salih in the north of Arabia, destroyed after they killed the she-camel; their rock-cut tombs are at al-Hijr (Hegra).",
   "what": [
-   "Salih told Thamud: “This she-camel of Allah is a Sign unto you: So leave her to graze in Allah's earth, and let her come to no harm” (7:73). They killed her (7:77, 91:14), and an earthquake seized them (7:78). The Quran says they “carved houses out of the mountains” (15:82, 26:149). The Quran calls them “companions of al-Hijr” (15:80)."
+   "Salih told Thamud: “This she-camel of Allah is a Sign unto you: So leave her to graze in Allah's earth, and let her come to no harm” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=73\">7:73</a>). They killed her (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=77\">7:77</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=91&amp;verse=14\">91:14</a>), and an earthquake seized them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=78\">7:78</a>). The Quran says they “carved houses out of the mountains” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=82\">15:82</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=26&amp;verse=149\">26:149</a>). The Quran calls them “companions of al-Hijr” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=80\">15:80</a>)."
   ],
   "misread": "",
   "sources": [
@@ -272,7 +288,10 @@
   "terms": [
    "aad",
    "archaeology",
-   "kutub"
+   "kutub",
+   "hud",
+   "rass-people-of-the",
+   "alexander-the-great"
   ],
   "articles": [
    "quranic-stories-and-history",
@@ -296,7 +315,7 @@
   "tr": "al-Fīl",
   "def": "Chapter 105 refers to an attack on Mecca by an army with elephants, in the year the Prophet (peace be upon him) was born.",
   "what": [
-   "“Seest thou not how thy Lord dealt with the Companions of the Elephant? Did He not make their treacherous plan go astray? And He sent against them Flights of Birds, Striking them with stones of baked clay. Then did He make them like an empty field of stalks and straw, (of which the corn) has been eaten up” (105:1–5). Muslim tradition says that Abraha, the Christian Abyssinian viceroy of Yemen, marched on Mecca with elephants and that his army was destroyed."
+   "“Seest thou not how thy Lord dealt with the Companions of the Elephant? Did He not make their treacherous plan go astray? And He sent against them Flights of Birds, Striking them with stones of baked clay. Then did He make them like an empty field of stalks and straw, (of which the corn) has been eaten up” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=105&amp;verse=1\">105:1–5</a>). Muslim tradition says that Abraha, the Christian Abyssinian viceroy of Yemen, marched on Mecca with elephants and that his army was destroyed."
   ],
   "misread": "",
   "sources": [
@@ -344,14 +363,17 @@
   "tr": "Tijāra",
   "def": "The Quran requires honest weights, written contracts and fair dealing in trade.",
   "what": [
-   "“O ye who believe! Eat not up your property among yourselves in vanities: But let there be amongst you Traffic and trade by mutual good-will” (4:29). “Woe to the cheaters, who when they take a measure from people take in full, and when they measure for them, give less” (83:1–3). The longest verse of the Quran (2:282) tells believers to write down debts with a date and call witnesses. The Prophet (peace be upon him) said that “the truthful, trustworthy merchant will be with the prophets and the truthful” (<a href=\"https://sunnah.com/tirmidhi:1209\">al-Tirmidhi 1209</a>, graded weak by al-Albani), and he himself was a merchant."
+   "“O ye who believe! Eat not up your property among yourselves in vanities: But let there be amongst you Traffic and trade by mutual good-will” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=29\">4:29</a>). “Woe to the cheaters, who when they take a measure from people take in full, and when they measure for them, give less” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=83&amp;verse=1\">83:1–3</a>). The longest verse of the Quran (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=282\">2:282</a>) tells believers to write down debts with a date and call witnesses. The Prophet (peace be upon him) said that “the truthful, trustworthy merchant will be with the prophets and the truthful” (<a href=\"https://sunnah.com/tirmidhi:1209\">al-Tirmidhi 1209</a>, graded weak by al-Albani), and he himself was a merchant."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "riba",
    "zakat",
-   "amana"
+   "amana",
+   "islamic-finance",
+   "orphans-and-guardians",
+   "allahumma-akfini-bi-halalika"
   ],
   "articles": [
    "prophet-died-poisoning",
@@ -393,14 +415,16 @@
   "tr": "al-Khandaq",
   "def": "The siege of Medina in 627 CE by Quraysh and allied clans, which the Muslims withstood behind a trench.",
   "what": [
-   "About 10,000 men came against Medina, and the Muslims, on the advice of Salman the Persian, dug a trench across the open side of the city. The siege lasted weeks, and a storm and divisions among the allies led to the withdrawal. The Quran recalls it in chapter 33, “the Clans” (33:9–11)."
+   "About 10,000 men came against Medina, and the Muslims, on the advice of Salman the Persian, dug a trench across the open side of the city. The siege lasted weeks, and a storm and divisions among the allies led to the withdrawal. The Quran recalls it in chapter 33, “the Clans” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=9\">33:9–11</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "salman-al-farisi",
    "qurayza",
-   "sira"
+   "sira",
+   "khaybar",
+   "abu-sufyan"
   ],
   "articles": [],
   "aliases": [
@@ -416,17 +440,18 @@
   "tr": "Taʿālā",
   "def": "To be exalted above all things, which only God can be; used after His name to affirm His transcendence.",
   "what": [
-   "<em>Taʿālā</em> is a verb from the root <em>ʿ-l-w</em>, meaning to be high. Faruqi explains it as to transcend everything, an act of which only God is capable. When said after His name, as in <em>Allāh taʿālā</em>, it means “may God be affirmed as standing high above all things”. The Quran uses it in this sense: “Exalted is God, the True King” (20:114), and “Allah is exalted high above the partners they ascribe to Him” (7:190). The word expresses the Islamic teaching that God is unlike His creation and is beyond every comparison, which Faruqi called divine transcendence. Muslims use it after the name of God in speech and writing."
+   "<em>Taʿālā</em> is a verb from the root <em>ʿ-l-w</em>, meaning to be high. Faruqi explains it as to transcend everything, an act of which only God is capable. When said after His name, as in <em>Allāh taʿālā</em>, it means “may God be affirmed as standing high above all things”. The Quran uses it in this sense: “Exalted is God, the True King” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=114\">20:114</a>), and “Allah is exalted high above the partners they ascribe to Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=190\">7:190</a>). The word expresses the Islamic teaching that God is unlike His creation and is beyond every comparison, which Faruqi called divine transcendence. Muslims use it after the name of God in speech and writing."
   ],
   "misread": "English “Most High” or “Exalted” is a fair gloss, but a simple adjective hides that the Arabic is a verb stating what God is above.",
   "sources": [
-   "The Quran says there is nothing like Him (42:11), and it joins the verb with the denial that He has partners or offspring (23:91–92). Scholars of creed cite these verses to teach that God’s attributes are not to be compared with those of creatures."
+   "The Quran says there is nothing like Him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=11\">42:11</a>), and it joins the verb with the denial that He has partners or offspring (<a href=\"https://corpus.quran.com/translation.jsp?chapter=23&amp;verse=91\">23:91–92</a>). Scholars of creed cite these verses to teach that God’s attributes are not to be compared with those of creatures."
   ],
   "terms": [
    "subhanahu-wa-taala",
    "tawhid",
    "divine-attributes",
-   "allah"
+   "allah",
+   "subhanahu"
   ],
   "articles": [],
   "type": "term",
@@ -490,7 +515,7 @@
   "tr": "Tāba",
   "def": "To repent to God for sins and resolve not to repeat them; the verbal noun is tawba.",
   "what": [
-   "<em>Tāba</em> means to turn back, and in religion it means to turn back to God from sin. The noun is <em>tawba</em>. Faruqi describes it as repenting to God for one's sins and committing oneself never to repeat them. Scholars name three conditions: to stop the sin, to feel regret, and to resolve not to return to it. If the sin wronged another person, the wrong must also be put right. The Quran invites everyone: “O you who believe, turn to God in sincere repentance” (66:8), and “Do not despair of God’s mercy; God forgives all sins” (39:53). God is called <em>al-Tawwāb</em>, the Ever-Returning, because He turns to the repentant in mercy."
+   "<em>Tāba</em> means to turn back, and in religion it means to turn back to God from sin. The noun is <em>tawba</em>. Faruqi describes it as repenting to God for one's sins and committing oneself never to repeat them. Scholars name three conditions: to stop the sin, to feel regret, and to resolve not to return to it. If the sin wronged another person, the wrong must also be put right. The Quran invites everyone: “O you who believe, turn to God in sincere repentance” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=66&amp;verse=8\">66:8</a>), and “Do not despair of God’s mercy; God forgives all sins” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=53\">39:53</a>). God is called <em>al-Tawwāb</em>, the Ever-Returning, because He turns to the repentant in mercy."
   ],
   "misread": "The English “repent” can suggest guilt and penance, while the Arabic stresses turning back to God and His readiness to accept the return.",
   "sources": [
@@ -534,9 +559,9 @@
   "tr": "Tabāraka ismu rabbika dhī al-jalāli wa al-ikrām",
   "def": "Blessed be the name of your Lord, Lord of majesty and honour: said whenever the name of God is mentioned.",
   "what": [
-   "This sentence is the last verse of Surah al-Rahman: “Blessed be the name of thy Lord, full of Majesty, Bounty and Honour” (55:78). The verb <em>tabāraka</em> means to be blessed and exalted, abounding in good. The phrase <em>dhū al-jalāl wa al-ikrām</em>, Possessor of majesty and honour, is a title of God. Muslims say these words, or part of them, when the name of God is mentioned, to show reverence. It is one of several expressions, among them <em>subḥānahu wa taʿālā</em> and <em>jalla jalāluhu</em>, with which the believer marks the divine name. The Quran also uses the same title earlier in the surah (55:27), where it says that the Face of the Lord will remain."
+   "This sentence is the last verse of Surah al-Rahman: “Blessed be the name of thy Lord, full of Majesty, Bounty and Honour” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=78\">55:78</a>). The verb <em>tabāraka</em> means to be blessed and exalted, abounding in good. The phrase <em>dhū al-jalāl wa al-ikrām</em>, Possessor of majesty and honour, is a title of God. Muslims say these words, or part of them, when the name of God is mentioned, to show reverence. It is one of several expressions, among them <em>subḥānahu wa taʿālā</em> and <em>jalla jalāluhu</em>, with which the believer marks the divine name. The Quran also uses the same title earlier in the surah (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=27\">55:27</a>), where it says that the Face of the Lord will remain."
   ],
-  "misread": "People sometimes take the phrase for a name of God. It is a verse of the Quran (55:78) used as a sign of respect.",
+  "misread": "People sometimes take the phrase for a name of God. It is a verse of the Quran (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=78\">55:78</a>) used as a sign of respect.",
   "sources": [
    "A report says that after the final greeting of the prayer the Prophet Muhammad (peace be upon him) would say, “O God, You are Peace and from You comes peace; blessed are You, O Possessor of majesty and honour” (<a href=\"https://sunnah.com/muslim:591\">Sahih Muslim 591</a>). It joins the same title to the prayer’s close."
   ],
@@ -565,11 +590,11 @@
   "tr": "Tabarraja",
   "def": "To display oneself, one’s beauty or one’s wealth out of vanity; the verbal noun is tabarruj.",
   "what": [
-   "The verb <em>tabarraja</em> means to show off, to expose oneself or one’s adornment so as to be noticed. Faruqi gives it as to expose oneself, one's beauty or one's property in vanity. The point lies in the motive: display for the sake of pride or attention. The Quran forbids it to the wives of the Prophet Muhammad (peace be upon him): “make not a dazzling display, like that of the former Times of Ignorance” (33:33). It also exempts older women who no longer expect marriage from some outer requirements, provided they do not display adornment (24:60). Scholars apply the word to both sexes and to wealth, speech and manners as well as dress."
+   "The verb <em>tabarraja</em> means to show off, to expose oneself or one’s adornment so as to be noticed. Faruqi gives it as to expose oneself, one's beauty or one's property in vanity. The point lies in the motive: display for the sake of pride or attention. The Quran forbids it to the wives of the Prophet Muhammad (peace be upon him): “make not a dazzling display, like that of the former Times of Ignorance” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=33\">33:33</a>). It also exempts older women who no longer expect marriage from some outer requirements, provided they do not display adornment (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=60\">24:60</a>). Scholars apply the word to both sexes and to wealth, speech and manners as well as dress."
   ],
   "misread": "Tabarruj is commonly narrowed to a rule about women’s clothing, when the Quran uses it for vain display in general.",
   "sources": [
-   "Commentators on 33:33 connect the phrase “former times of ignorance” with the pre-Islamic habit of women walking before men with exposed adornment to attract them. Jurists derived from the verse and from 24:31 the guidance that modesty applies in dress, manner and speech."
+   "Commentators on <a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=33\">33:33</a> connect the phrase “former times of ignorance” with the pre-Islamic habit of women walking before men with exposed adornment to attract them. Jurists derived from the verse and from <a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=31\">24:31</a> the guidance that modesty applies in dress, manner and speech."
   ],
   "terms": [
    "hijab",
@@ -607,8 +632,8 @@
   "tr": "Tabattala",
   "def": "To devote oneself wholly to God, in purity and single-minded worship; the noun is tabtil.",
   "what": [
-   "The verb <em>tabattala</em> comes from a root meaning to cut off or separate. In religion it means to detach oneself from distractions and to give oneself fully to God. Faruqi describes it as to pursue a life of total purity and devotion to God. The Quran says to the Prophet, “Remember the name of your Lord and devote yourself to Him with complete devotion (<em>tabtīlan</em>)” (73:8).",
-   "The devotion it asks is inward and does not require leaving society. The Quran criticises the monasticism that people invented without a command from God (57:27). The Prophet Muhammad (peace be upon him) refused when a Companion wished to give up marriage, and said that he himself prayed and slept, fasted and broke the fast, and married (<a href=\"https://sunnah.com/bukhari:5063\">Sahih al-Bukhari 5063</a>; <a href=\"https://sunnah.com/muslim:1401\">Sahih Muslim 1401</a>)."
+   "The verb <em>tabattala</em> comes from a root meaning to cut off or separate. In religion it means to detach oneself from distractions and to give oneself fully to God. Faruqi describes it as to pursue a life of total purity and devotion to God. The Quran says to the Prophet, “Remember the name of your Lord and devote yourself to Him with complete devotion (<em>tabtīlan</em>)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=73&amp;verse=8\">73:8</a>).",
+   "The devotion it asks is inward and does not require leaving society. The Quran criticises the monasticism that people invented without a command from God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=27\">57:27</a>). The Prophet Muhammad (peace be upon him) refused when a Companion wished to give up marriage, and said that he himself prayed and slept, fasted and broke the fast, and married (<a href=\"https://sunnah.com/bukhari:5063\">Sahih al-Bukhari 5063</a>; <a href=\"https://sunnah.com/muslim:1401\">Sahih Muslim 1401</a>)."
   ],
   "misread": "Tabattul is sometimes read as a call to celibacy and withdrawal, though the Prophet explicitly rejected giving up marriage and ordinary life.",
   "sources": [
@@ -656,7 +681,7 @@
   "tr": "al-Tābiʿ",
   "def": "A follower: a Muslim of the generation after the Companions who met and learned from them; the plural is al-tabiun.",
   "what": [
-   "<em>Al-tābiʿ</em> means “the follower”. The term names a Muslim of the generation after the Companions who met one or more of them, without meeting the Prophet Muhammad (peace be upon him) himself. The plural is <em>al-tābiʿūn</em>. They were the first to receive the Quran and the sunna from the Companions, and so they form the second link in the chain of transmission. The Quran praises “those who followed them in excellence” (9:100). The Prophet is reported to have said that the best generation is his own, then those who follow them, then those who follow the latter (<a href=\"https://sunnah.com/bukhari:2652\">Sahih al-Bukhari 2652</a>; <a href=\"https://sunnah.com/muslim:2533a\">Sahih Muslim 2533</a>). Well-known followers include Sa‘id ibn al-Musayyib and al-Hasan al-Basri. Many early commentators and jurists belonged to this generation."
+   "<em>Al-tābiʿ</em> means “the follower”. The term names a Muslim of the generation after the Companions who met one or more of them, without meeting the Prophet Muhammad (peace be upon him) himself. The plural is <em>al-tābiʿūn</em>. They were the first to receive the Quran and the sunna from the Companions, and so they form the second link in the chain of transmission. The Quran praises “those who followed them in excellence” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=100\">9:100</a>). The Prophet is reported to have said that the best generation is his own, then those who follow them, then those who follow the latter (<a href=\"https://sunnah.com/bukhari:2652\">Sahih al-Bukhari 2652</a>; <a href=\"https://sunnah.com/muslim:2533a\">Sahih Muslim 2533</a>). Well-known followers include Sa‘id ibn al-Musayyib and al-Hasan al-Basri. Many early commentators and jurists belonged to this generation."
   ],
   "misread": "The word is sometimes rendered “successors”, which suggests rulers, when it names scholars and pious Muslims who learned directly from the Companions.",
   "sources": [
@@ -666,7 +691,8 @@
    "companions-of-the-prophet",
    "hadith",
    "isnad",
-   "tafsir"
+   "tafsir",
+   "tafsir-bil-mathur-al"
   ],
   "articles": [],
   "type": "group",
@@ -785,7 +811,7 @@
   "tr": "Ṭaghā",
   "def": "To exceed all limits by seizing illegitimate power or by enforcing rules that violate the Shariah",
   "what": [
-   "The verb <em>ṭaghā</em> carries the sense of overflowing a boundary. The Quran uses it of water that rose beyond its bounds (69:11) and of Pharaoh, who is told to go to the one who “has transgressed” (20:24). It also warns that a person becomes <em>yaṭghā</em> when he sees himself as self-sufficient (96:6). In the sense given by Ismail al Faruqi, the word names the abuse of power: a ruler or authority assumes a right that belongs to Allah alone, or imposes prescriptions that contradict the divine law. Related words are <em>ṭāghiyah</em>, a tyrant, and its plural <em>ṭughāh</em>."
+   "The verb <em>ṭaghā</em> carries the sense of overflowing a boundary. The Quran uses it of water that rose beyond its bounds (<a href=\"https://corpus.quran.com/translation.jsp?chapter=69&amp;verse=11\">69:11</a>) and of Pharaoh, who is told to go to the one who “has transgressed” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=24\">20:24</a>). It also warns that a person becomes <em>yaṭghā</em> when he sees himself as self-sufficient (<a href=\"https://corpus.quran.com/translation.jsp?chapter=96&amp;verse=6\">96:6</a>). In the sense given by Ismail al Faruqi, the word names the abuse of power: a ruler or authority assumes a right that belongs to Allah alone, or imposes prescriptions that contradict the divine law. Related words are <em>ṭāghiyah</em>, a tyrant, and its plural <em>ṭughāh</em>."
   ],
   "misread": "That it is a general word for any wrongdoing, when it names the overstepping of limits by someone who holds power.",
   "sources": [],
@@ -793,7 +819,8 @@
    "taghiyah",
    "zulm",
    "sharia",
-   "pharaoh"
+   "pharaoh",
+   "zalim"
   ],
   "articles": [],
   "type": "term",
@@ -822,7 +849,7 @@
   "def": "A condolence to the bereaved: may Allah cover the departed with His mercy, house him in Paradise, and grant you patience and consolation",
   "what": [
    "This is a customary prayer said to a family that has lost a member, at the house of mourning or at the funeral. Literally it means: “May Allah envelop the departed in His mercy, settle him in His garden, and inspire you with patience and consolation.” The verb <em>taghammada</em> means to cover or wrap, and <em>al-faqīd</em> is the one who has been lost, that is, the deceased. The words are spoken softly and briefly, as a gesture of sharing in the family’s loss.",
-   "It combines a prayer for the dead with a prayer for the living. Muslims turn to patience at a death in the spirit of the Quranic words “To Allah We belong, and to Him is our return” (2:156). The wording is a long-established courtesy, and people also use shorter words of comfort in their own language. Visitors usually say it on first meeting the family and may repeat it when they leave."
+   "It combines a prayer for the dead with a prayer for the living. Muslims turn to patience at a death in the spirit of the Quranic words “To Allah We belong, and to Him is our return” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=156\">2:156</a>). The wording is a long-established courtesy, and people also use shorter words of comfort in their own language. Visitors usually say it on first meeting the family and may repeat it when they leave."
   ],
   "misread": "That a condolence in English, such as “my condolences”, carries the same meaning, when the Arabic is a prayer for the dead and for the family.",
   "sources": [],
@@ -847,7 +874,7 @@
   "tr": "Ṭāghiyah",
   "def": "Noun from the verb tagha, naming the overstepping of all limits and used for a tyrant; the plural is tughah",
   "what": [
-   "<em>Ṭāghiyah</em> is formed from the verb <em>ṭaghā</em>, to exceed every limit. Ismail al Faruqi lists it as a verbal noun, with the plural <em>ṭughāh</em>. In Arabic it can name the act of transgression and also the person who commits it, a tyrant who rules without regard for any bound. The Quran uses the word in the account of Thamud, who were destroyed by the <em>ṭāghiyah</em> (69:5), a term Mujahid explained as their sins and Ibn Zayd as their transgression (<em>Jāmiʿ al-bayān</em>, vol. 23, p. 571). Because the word concerns power used without limit, it is closely linked with <em>zulm</em>, injustice."
+   "<em>Ṭāghiyah</em> is formed from the verb <em>ṭaghā</em>, to exceed every limit. Ismail al Faruqi lists it as a verbal noun, with the plural <em>ṭughāh</em>. In Arabic it can name the act of transgression and also the person who commits it, a tyrant who rules without regard for any bound. The Quran uses the word in the account of Thamud, who were destroyed by the <em>ṭāghiyah</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=69&amp;verse=5\">69:5</a>), a term Mujahid explained as their sins and Ibn Zayd as their transgression (<em>Jāmiʿ al-bayān</em>, vol. 23, p. 571). Because the word concerns power used without limit, it is closely linked with <em>zulm</em>, injustice."
   ],
   "misread": "That it is a purely political word for a dictator, when the root describes any exceeding of the bounds set by Allah.",
   "sources": [],
@@ -883,7 +910,7 @@
   "tr": "Ṭahārah",
   "def": "The state of purity, and the body of law on ritual and physical cleanliness and the means of attaining it",
   "what": [
-   "<em>Ṭahārah</em> means purity. It covers the removal of impurity from the body, clothes and place of prayer, and the ritual states reached by <em>wuḍūʾ</em> (the minor ablution), <em>ghusl</em> (the full washing) and <em>tayammum</em> (dry ablution with clean earth when water is unavailable, 5:6). Purity is a condition for the validity of the <em>ṣalāh</em>. Books of <em>fiqh</em> usually open with a chapter on purity, because worship depends on it. The Quran says that Allah loves those who purify themselves (2:222), and the Prophet (peace be upon him) is reported in Sahih Muslim to have said that purity is half of faith. The word also names the whole subject of these rules as a branch of the law."
+   "<em>Ṭahārah</em> means purity. It covers the removal of impurity from the body, clothes and place of prayer, and the ritual states reached by <em>wuḍūʾ</em> (the minor ablution), <em>ghusl</em> (the full washing) and <em>tayammum</em> (dry ablution with clean earth when water is unavailable, <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=6\">5:6</a>). Purity is a condition for the validity of the <em>ṣalāh</em>. Books of <em>fiqh</em> usually open with a chapter on purity, because worship depends on it. The Quran says that Allah loves those who purify themselves (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=222\">2:222</a>), and the Prophet (peace be upon him) is reported in Sahih Muslim to have said that purity is half of faith. The word also names the whole subject of these rules as a branch of the law."
   ],
   "misread": "That it means cleanliness, a rendering that leaves out its place as a legal condition of worship.",
   "sources": [],
@@ -919,7 +946,7 @@
   "tr": "Talā",
   "def": "To recite the Quran; the verbal noun is tilawah",
   "what": [
-   "<em>Talā</em> means to recite the Quran, and its verbal noun is <em>tilāwah</em>. The root also carries the sense of following, since the reciter follows the words of the text one after another. The Quran speaks of those who recite the Book as it should be recited (2:121) and commands the believer to recite what has been revealed of the Book (29:45). In practice <em>tilāwah</em> means reciting aloud or quietly with attention to the words and their sound, at prayer and in private devotion. The manner of reciting is set out in the rules of <em>tajwīd</em>, and a person who recites is called a <em>tālī</em> or, more often, a <em>qāriʾ</em>."
+   "<em>Talā</em> means to recite the Quran, and its verbal noun is <em>tilāwah</em>. The root also carries the sense of following, since the reciter follows the words of the text one after another. The Quran speaks of those who recite the Book as it should be recited (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=121\">2:121</a>) and commands the believer to recite what has been revealed of the Book (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=45\">29:45</a>). In practice <em>tilāwah</em> means reciting aloud or quietly with attention to the words and their sound, at prayer and in private devotion. The manner of reciting is set out in the rules of <em>tajwīd</em>, and a person who recites is called a <em>tālī</em> or, more often, a <em>qāriʾ</em>."
   ],
   "misread": "That it can be rendered simply as “read”, which loses the sense of devotional recitation and of following the text.",
   "sources": [],
@@ -963,7 +990,7 @@
   "tr": "Tanzīl",
   "def": "Any message that God has sent down to humanity through the prophets; the verbal noun of nazzala, to send down",
   "what": [
-   "<em>Tanzīl</em> is the verbal noun of <em>nazzala</em>, to send down in stages. Ismail al Faruqi uses it for any message that Allah has sent to humanity through the prophets. The Quran applies the idea to the Quran itself, calling it a <em>tanzīl</em> from the Lord of the worlds (26:192), and says also that Allah sent down the Torah and the Gospel before it (3:3). The word fixes the direction of revelation: the message comes from Allah and descends to the prophet, who receives and conveys it. Because the sending is in stages, the Quran came to Muhammad (peace be upon him) over about twenty-three years, according to the tradition."
+   "<em>Tanzīl</em> is the verbal noun of <em>nazzala</em>, to send down in stages. Ismail al Faruqi uses it for any message that Allah has sent to humanity through the prophets. The Quran applies the idea to the Quran itself, calling it a <em>tanzīl</em> from the Lord of the worlds (<a href=\"https://corpus.quran.com/translation.jsp?chapter=26&amp;verse=192\">26:192</a>), and says also that Allah sent down the Torah and the Gospel before it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=3\">3:3</a>). The word fixes the direction of revelation: the message comes from Allah and descends to the prophet, who receives and conveys it. Because the sending is in stages, the Quran came to Muhammad (peace be upon him) over about twenty-three years, according to the tradition."
   ],
   "misread": "That it is the same as “revelation” in the sense of inspiration or insight, when it names a message sent down from Allah.",
   "sources": [],
@@ -971,7 +998,8 @@
    "wahy",
    "quran",
    "injil",
-   "gabriel"
+   "gabriel",
+   "tala"
   ],
   "articles": [],
   "type": "scripture",
@@ -1008,7 +1036,7 @@
   "tr": "Tartīl, Tajwīd",
   "def": "Measured, melodious recitation of the Quran, carried out according to the rules of pronunciation known as tajwid",
   "what": [
-   "<em>Tartīl</em> is slow, measured and clear recitation. The Quran commands the Prophet to recite it “in slow, rhythmic tones” (73:4). <em>Tajwīd</em> is the science that sets out how each letter is to be pronounced, which sounds are lengthened, and where the reciter pauses. Recitation is learned by listening to a qualified teacher and repeating, and many reciters hold a chain of instruction that reaches back to the Prophet (peace be upon him). The aim is to preserve the sound of the text exactly and to recite it with reverence. Reciters are trained in different recognised readings, the <em>qirāʾāt</em>."
+   "<em>Tartīl</em> is slow, measured and clear recitation. The Quran commands the Prophet to recite it “in slow, rhythmic tones” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=73&amp;verse=4\">73:4</a>). <em>Tajwīd</em> is the science that sets out how each letter is to be pronounced, which sounds are lengthened, and where the reciter pauses. Recitation is learned by listening to a qualified teacher and repeating, and many reciters hold a chain of instruction that reaches back to the Prophet (peace be upon him). The aim is to preserve the sound of the text exactly and to recite it with reverence. Reciters are trained in different recognised readings, the <em>qirāʾāt</em>."
   ],
   "misread": "That chanting the Quran is singing, when it is a regulated devotional act with its own rules.",
   "sources": [],
@@ -1048,7 +1076,7 @@
   "tr": "Taskhīr",
   "def": "The act of subjecting or subduing; the verbal noun of sakhkhara, used of Allah making nature serviceable to human beings",
   "what": [
-   "<em>Taskhīr</em> is the verbal noun of <em>sakhkhara</em>, to subject or press into service. In the Quran Allah is the one who subjects things: He has made what is in the heavens and on the earth subject to humanity (45:13), and the sun, the moon, the night and the day (14:32-33). The verses present the natural world as open to human understanding and use, and so as a basis for the study of nature. The same verses present the subjection as a favour from Allah, and they call for gratitude and responsibility from those who benefit from it."
+   "<em>Taskhīr</em> is the verbal noun of <em>sakhkhara</em>, to subject or press into service. In the Quran Allah is the one who subjects things: He has made what is in the heavens and on the earth subject to humanity (<a href=\"https://corpus.quran.com/translation.jsp?chapter=45&amp;verse=13\">45:13</a>), and the sun, the moon, the night and the day (<a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=32\">14:32-33</a>). The verses present the natural world as open to human understanding and use, and so as a basis for the study of nature. The same verses present the subjection as a favour from Allah, and they call for gratitude and responsibility from those who benefit from it."
   ],
   "misread": "That the subjection of nature is a licence for unlimited exploitation, when the verses present it as a favour that carries responsibility.",
   "sources": [],
@@ -1124,7 +1152,7 @@
   "tr": "Ṭawāf",
   "def": "The rite of circling the Kaaba seven times, anticlockwise, performed in the Hajj and the Umrah",
   "what": [
-   "<em>Ṭawāf</em> is the rite of walking around the Kaaba with the building on the left, seven times, anticlockwise. It begins and ends at the line of the Black Stone. The Quran refers to it when it says “and let them circle the Ancient House” (22:29). It forms part of the Hajj and the Umrah. There are several kinds, including the <em>ṭawāf</em> of arrival, the essential <em>ṭawāf al-ifāḍah</em> of the Hajj, and the farewell <em>ṭawāf</em>. Pilgrims remember Allah and pray as they walk. The rite is addressed to Allah alone, and the Kaaba is the focus of direction."
+   "<em>Ṭawāf</em> is the rite of walking around the Kaaba with the building on the left, seven times, anticlockwise. It begins and ends at the line of the Black Stone. The Quran refers to it when it says “and let them circle the Ancient House” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=29\">22:29</a>). It forms part of the Hajj and the Umrah. There are several kinds, including the <em>ṭawāf</em> of arrival, the essential <em>ṭawāf al-ifāḍah</em> of the Hajj, and the farewell <em>ṭawāf</em>. Pilgrims remember Allah and pray as they walk. The rite is addressed to Allah alone, and the Kaaba is the focus of direction."
   ],
   "misread": "That pilgrims worship the Kaaba or the Black Stone, when the rite is directed to Allah alone.",
   "sources": [
@@ -1164,7 +1192,7 @@
   "tr": "Tawakkul",
   "def": "Absolute confidence that Allah is the cause of all that is or will be, together with reliance upon Him as such",
   "what": [
-   "<em>Tawakkul</em> is reliance on Allah. It rests on the belief that He is the cause of everything that exists or will exist, and it leads the believer to place the outcome of his effort in His hands. The Quran says “when you have decided, put your trust in Allah” (3:159) and “if any one puts his trust in Allah, sufficient is (Allah) for him” (65:3). Scholars teach that <em>tawakkul</em> follows effort and does not replace it: a person plans and acts, and then entrusts the result to Allah. A saying attributed to the Prophet (peace be upon him) and recorded in al-Tirmidhi tells a man to tie his camel and then trust in Allah."
+   "<em>Tawakkul</em> is reliance on Allah. It rests on the belief that He is the cause of everything that exists or will exist, and it leads the believer to place the outcome of his effort in His hands. The Quran says “when you have decided, put your trust in Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=159\">3:159</a>) and “if any one puts his trust in Allah, sufficient is (Allah) for him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=65&amp;verse=3\">65:3</a>). Scholars teach that <em>tawakkul</em> follows effort and does not replace it: a person plans and acts, and then entrusts the result to Allah. A saying attributed to the Prophet (peace be upon him) and recorded in al-Tirmidhi tells a man to tie his camel and then trust in Allah."
   ],
   "misread": "That it means fatalism or passivity, when the sources join reliance on Allah to effort.",
   "sources": [],
@@ -1202,7 +1230,7 @@
   "tr": "al-Tawwāb",
   "def": "A divine name: He Who accepts repentance again and again, and Himself turns to His servants in mercy",
   "what": [
-   "<em>Al-Tawwāb</em> is one of the beautiful names of Allah. It comes from the root <em>t-w-b</em>, to return, and is an intensive form: Allah turns again and again to those who return to Him. The Quran has it at the moment Adam was forgiven (2:37) and in the prayer of Abraham and Ishmael, “accept our repentance, for You are the Acceptor of repentance, the Merciful” (2:128). The name is often joined with <em>al-Raḥīm</em>, the Merciful. The Quran also uses the plural of the human side of the relation, saying that Allah loves <em>al-tawwābīn</em>, those who repent often (2:222). Muslims turn to Allah directly in repentance."
+   "<em>Al-Tawwāb</em> is one of the beautiful names of Allah. It comes from the root <em>t-w-b</em>, to return, and is an intensive form: Allah turns again and again to those who return to Him. The Quran has it at the moment Adam was forgiven (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=37\">2:37</a>) and in the prayer of Abraham and Ishmael, “accept our repentance, for You are the Acceptor of repentance, the Merciful” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=128\">2:128</a>). The name is often joined with <em>al-Raḥīm</em>, the Merciful. The Quran also uses the plural of the human side of the relation, saying that Allah loves <em>al-tawwābīn</em>, those who repent often (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=222\">2:222</a>). Muslims turn to Allah directly in repentance."
   ],
   "misread": "That forgiveness in Islam needs a mediator or a sacrifice, when the name states that Allah accepts repentance directly.",
   "sources": [],
@@ -1283,7 +1311,7 @@
   "tr": "Thawāb",
   "def": "The reward that Allah grants for good deeds, above all on the Day of Judgement",
   "what": [
-   "<em>Thawāb</em> is the reward that Allah gives for good deeds. The root means to return, and the sense is what comes back to the person who has done good. The Quran speaks of the reward of this world and the reward of the Hereafter (3:145), and says that whoever brings a good deed will receive ten times the like (6:160). Muslims hope for <em>thawāb</em> when they pray, fast, give and help others, and they say that a deed done sincerely for the sake of Allah is recorded. The final reward is Paradise. The sources present it as bounty from Allah, who multiplies what a person does."
+   "<em>Thawāb</em> is the reward that Allah gives for good deeds. The root means to return, and the sense is what comes back to the person who has done good. The Quran speaks of the reward of this world and the reward of the Hereafter (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=145\">3:145</a>), and says that whoever brings a good deed will receive ten times the like (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=160\">6:160</a>). Muslims hope for <em>thawāb</em> when they pray, fast, give and help others, and they say that a deed done sincerely for the sake of Allah is recorded. The final reward is Paradise. The sources present it as bounty from Allah, who multiplies what a person does."
   ],
   "misread": "That it is a payment earned by works, when the sources describe it as generosity from Allah.",
   "sources": [],
@@ -1291,7 +1319,8 @@
    "judgement",
    "deeds",
    "akhira",
-   "paradise"
+   "paradise",
+   "wad-al"
   ],
   "articles": [],
   "type": "belief",
@@ -1388,8 +1417,8 @@
   "tr": "al-Tawrāh",
   "def": "The scripture God gave to Moses, which the Quran calls guidance and light.",
   "what": [
-   "The Quran says that God sent down the Torah, “in which is guidance and light” (5:44), that the prophets judged by it, and that the Quran confirms what came before it (3:3). Muslims believe in the Torah as revealed to Moses.",
-   "The five books Jews and Christians now call the Torah contain more than Moses received. <a href=\"https://thebible.exposed/bible/deuteronomy/34/#v5\">Deuteronomy 34:5</a> records his death and burial, and the Quran speaks of those who “write the scripture with their own hands, then say, ‘This is from God’” (2:79)."
+   "The Quran says that God sent down the Torah, “in which is guidance and light” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=44\">5:44</a>), that the prophets judged by it, and that the Quran confirms what came before it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=3\">3:3</a>). Muslims believe in the Torah as revealed to Moses.",
+   "The five books Jews and Christians now call the Torah contain more than Moses received. <a href=\"https://thebible.exposed/bible/deuteronomy/34/#v5\">Deuteronomy 34:5</a> records his death and burial, and the Quran speaks of those who “write the scripture with their own hands, then say, ‘This is from God’” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=79\">2:79</a>)."
   ],
   "misread": "That honouring the Torah means accepting every line of the present text.",
   "sources": [
@@ -1398,7 +1427,9 @@
   "terms": [
    "kutub",
    "moses",
-   "tahrif"
+   "tahrif",
+   "zabur",
+   "talmud"
   ],
   "articles": [
    "torah-on-the-cushion-hadith",
@@ -1455,12 +1486,15 @@
   ],
   "misread": "That the Quran takes the Trinity to be Father, Mother and Son.",
   "sources": [
-   "The Quran says “do not say three” (4:171) and condemns the claim that God is “the third of three” (5:73), without listing the three. In 5:116 it condemns taking Jesus and his mother as gods besides God, and Christian prayer to Mary is a matter of record. The critic supplies a list the verses never give."
+   "The Quran says “do not say three” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>) and condemns the claim that God is “the third of three” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=73\">5:73</a>), without listing the three. In <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=116\">5:116</a> it condemns taking Jesus and his mother as gods besides God, and Christian prayer to Mary is a matter of record. The critic supplies a list the verses never give."
   ],
   "terms": [
    "tawhid",
    "shirk",
-   "isa"
+   "isa",
+   "justin-martyr",
+   "tertullian",
+   "augustine"
   ],
   "articles": [
    "comma-johanneum",
@@ -1486,7 +1520,7 @@
   ],
   "misread": "That parallels between the Talmud and the Quran show that the Quran copied it.",
   "sources": [
-   "The Quran names its own context. When it says “We decreed for the Children of Israel that whoever kills a soul ... it is as if he had killed all mankind” (5:32), it states that this was decreed for Israel, and a parallel in the Mishnah (Sanhedrin 4:5) confirms what the verse itself says."
+   "The Quran names its own context. When it says “We decreed for the Children of Israel that whoever kills a soul ... it is as if he had killed all mankind” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=32\">5:32</a>), it states that this was decreed for Israel, and a parallel in the Mishnah (Sanhedrin 4:5) confirms what the verse itself says."
   ],
   "terms": [
    "jews",

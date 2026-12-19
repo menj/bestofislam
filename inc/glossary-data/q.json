@@ -7,7 +7,7 @@
   "tr": "qadar",
   "def": "God’s knowledge and decree of all things, held together with human responsibility for choices.",
   "what": [
-   "“Indeed, We created all things by measure” (54:49). The Prophet (peace be upon him) taught that belief in qadar, its good and its bad, is a pillar of faith (<a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8</a>). Yet the Quran holds each soul responsible: “Then shall anyone who has done an atom's weight of good, see it” (99:7). Scholars teach that God’s knowledge does not force anyone’s choices."
+   "“Indeed, We created all things by measure” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=54&amp;verse=49\">54:49</a>). The Prophet (peace be upon him) taught that belief in qadar, its good and its bad, is a pillar of faith (<a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8</a>). Yet the Quran holds each soul responsible: “Then shall anyone who has done an atom's weight of good, see it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=99&amp;verse=7\">99:7</a>). Scholars teach that God’s knowledge does not force anyone’s choices."
   ],
   "misread": "",
   "sources": [
@@ -15,7 +15,11 @@
   ],
   "terms": [
    "iman",
-   "akhira"
+   "akhira",
+   "ajal",
+   "tawakkul",
+   "ashari",
+   "evil"
   ],
   "articles": [
    "six-articles-of-faith",
@@ -58,7 +62,7 @@
   "tr": "Qārūn",
   "def": "A man of Moses’ people whom the Quran gives as the example of wealth that leads to arrogance.",
   "what": [
-   "“Qarun was doubtless, of the people of Moses; but he acted insolently towards them: such were the treasures We had bestowed on him that their very keys would have been a burden to a body of strong men” (28:76). His people told him, “Do not exult; God does not love the exultant,” but he claimed his wealth by his own knowledge, and God caused the earth to swallow him (28:78–81)."
+   "“Qarun was doubtless, of the people of Moses; but he acted insolently towards them: such were the treasures We had bestowed on him that their very keys would have been a burden to a body of strong men” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=76\">28:76</a>). His people told him, “Do not exult; God does not love the exultant,” but he claimed his wealth by his own knowledge, and God caused the earth to swallow him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=78\">28:78–81</a>)."
   ],
   "misread": "",
   "sources": [
@@ -66,9 +70,12 @@
   ],
   "terms": [
    "moses",
-   "israel"
+   "israel",
+   "zinah"
   ],
-  "articles": [],
+  "articles": [
+   "haman-anachronism"
+  ],
   "aliases": [
    "Korah",
    "Karun"
@@ -91,7 +98,10 @@
   "terms": [
    "quran",
    "mushaf",
-   "tafsir"
+   "tafsir",
+   "arabic",
+   "arthur-jeffery",
+   "fawatih-al-suwar"
   ],
   "articles": [
    "manuscript-transmission",
@@ -119,7 +129,7 @@
   "tr": "qiṣāṣ",
   "def": "The law of equal retribution for killing and injury, with the strong encouragement to forgive or accept compensation.",
   "what": [
-   "“O you who believe, retaliation is prescribed for you in the case of the killed” (2:178), followed by the words, “but whoever is forgiven by his brother, then let him follow it with fairness.” In the case of killing, the family of the victim may demand retribution, accept blood-money, or forgive for the sake of God (5:45, 42:40). Courts and proof are required."
+   "“O you who believe, retaliation is prescribed for you in the case of the killed” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=178\">2:178</a>), followed by the words, “but whoever is forgiven by his brother, then let him follow it with fairness.” In the case of killing, the family of the victim may demand retribution, accept blood-money, or forgive for the sake of God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=45\">5:45</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=40\">42:40</a>). Courts and proof are required."
   ],
   "misread": "That it is only vengeance, when it limits the response to the harm done and invites forgiveness.",
   "sources": [
@@ -130,7 +140,8 @@
    "justice",
    "diya",
    "hudud",
-   "fiqh"
+   "fiqh",
+   "tazir-al"
   ],
   "articles": [],
   "aliases": [
@@ -171,7 +182,8 @@
    "ijtihad",
    "hukm",
    "fiqh",
-   "sunnah"
+   "sunnah",
+   "usul-fiqh"
   ],
   "articles": [],
   "aliases": [
@@ -202,7 +214,7 @@
   "tr": "al-Qur’ān",
   "def": "The recited scripture of Islam, revealed to Muhammad (peace be upon him) and kept in memory and in writing.",
   "what": [
-   "“Quran” means “recitation”. It has 114 chapters (<em>suras</em>) and is recited in Arabic in prayer. Its first revelation was the command “Read” (96:1). Muslims believe it is God’s word, preserved: “We have sent down the Reminder, and We will guard it” (15:9).",
+   "“Quran” means “recitation”. It has 114 chapters (<em>suras</em>) and is recited in Arabic in prayer. Its first revelation was the command “Read” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=96&amp;verse=1\">96:1</a>). Muslims believe it is God’s word, preserved: “We have sent down the Reminder, and We will guard it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=9\">15:9</a>).",
    "From the beginning it was kept in two ways at once: memorised by the community and written down. Under Abu Bakr the written leaves were gathered in one place, and under Uthman standard copies were prepared and sent to the main cities."
   ],
   "misread": "That the Quran was edited, lost in part or rewritten by Uthman.",
@@ -212,7 +224,10 @@
   "terms": [
    "mushaf",
    "qiraat",
-   "tafsir"
+   "tafsir",
+   "arabic",
+   "arthur-jeffery",
+   "fawatih-al-suwar"
   ],
   "articles": [
    "manuscript-transmission",
@@ -250,14 +265,15 @@
   "tr": "Quraysh",
   "def": "The leading tribe of Mecca, guardians of the Kaaba and the tribe of the Prophet (peace be upon him).",
   "what": [
-   "The Quran has a surah named for them, which reminds them of the security of their trade caravans and bids them “worship the Lord of this House” (106:1–4). The Prophet belonged to the clan of Hashim. Most Quraysh opposed him for years and many entered Islam after the conquest of Mecca in 630 CE."
+   "The Quran has a surah named for them, which reminds them of the security of their trade caravans and bids them “worship the Lord of this House” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=106&amp;verse=1\">106:1–4</a>). The Prophet belonged to the clan of Hashim. Most Quraysh opposed him for years and many entered Islam after the conquest of Mecca in 630 CE."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "mecca",
    "kaaba",
-   "abu-jahl"
+   "abu-jahl",
+   "abu-sufyan"
   ],
   "articles": [
    "companions-who-started-with-nothing",
@@ -279,13 +295,17 @@
   ],
   "misread": "",
   "sources": [
-   "W. N. Arafat questioned the number executed and details of the account (“New Light on the Story of Banū Qurayẓa and the Jews of Medina”, <em>Journal of the Royal Asiatic Society</em> 108, 1976, pp. 100–107). The Quran refers to the event at 33:26–27. It was a judgement on treason in wartime, given by Saʿd ibn Muʿadh, whose arbitration they had accepted."
+   "W. N. Arafat questioned the number executed and details of the account (“New Light on the Story of Banū Qurayẓa and the Jews of Medina”, <em>Journal of the Royal Asiatic Society</em> 108, 1976, pp. 100–107). The Quran refers to the event at <a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=26\">33:26–27</a>. It was a judgement on treason in wartime, given by Saʿd ibn Muʿadh, whose arbitration they had accepted."
   ],
   "terms": [
    "trench-battle-of-the",
-   "jews"
+   "jews",
+   "beheading",
+   "genocide"
   ],
-  "articles": [],
+  "articles": [
+   "medina-jewish-tribes-and-qurayza"
+  ],
   "aliases": [
    "Banu Qurayza"
   ]
@@ -297,7 +317,7 @@
   "tr": "Qaddara",
   "def": "To measure, assign and bring about according to plan; also to be able to make something happen.",
   "what": [
-   "<em>Qaddara</em> means to measure out, to assign a thing its measure and to bring it about according to a plan. It also carries the sense of having the power to make something happen. The Quran uses it of God, who created everything and ordained it in due measure (25:2), and states that He created all things by measure (54:49). From this root come <em>qadar</em>, the measure or decree that God has set, and <em>qudrah</em>, power, together with the divine name <em>al-Qadīr</em>, the All-Powerful. Muslim teaching on <em>qadar</em> holds that nothing happens outside God’s knowledge and ordering, while a person remains responsible for choices and conduct."
+   "<em>Qaddara</em> means to measure out, to assign a thing its measure and to bring it about according to a plan. It also carries the sense of having the power to make something happen. The Quran uses it of God, who created everything and ordained it in due measure (<a href=\"https://corpus.quran.com/translation.jsp?chapter=25&amp;verse=2\">25:2</a>), and states that He created all things by measure (<a href=\"https://corpus.quran.com/translation.jsp?chapter=54&amp;verse=49\">54:49</a>). From this root come <em>qadar</em>, the measure or decree that God has set, and <em>qudrah</em>, power, together with the divine name <em>al-Qadīr</em>, the All-Powerful. Muslim teaching on <em>qadar</em> holds that nothing happens outside God’s knowledge and ordering, while a person remains responsible for choices and conduct."
   ],
   "misread": "That it means blind fate, when it points to a plan made by a knowing and powerful Lord.",
   "sources": [],
@@ -334,7 +354,7 @@
   "tr": "Qaṣaṣ",
   "def": "The reports and narratives of those who relate, as in qaṣṣa; in the Quran, accounts of earlier peoples.",
   "what": [
-   "<em>Qaṣaṣ</em> is the plural noun for accounts that are related, formed from the verb <em>qaṣṣa</em>, to relate. It is the word for the stories and reports narrated, above all those of earlier prophets and peoples that the Quran tells to teach. The Quran speaks of itself as the best of narratives (12:3), and a whole chapter, <em>al-Qaṣaṣ</em> (chapter 28), takes its name from the word. Muslims read these accounts as lessons and warnings, set down with a purpose, and not as entertainment."
+   "<em>Qaṣaṣ</em> is the plural noun for accounts that are related, formed from the verb <em>qaṣṣa</em>, to relate. It is the word for the stories and reports narrated, above all those of earlier prophets and peoples that the Quran tells to teach. The Quran speaks of itself as the best of narratives (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=3\">12:3</a>), and a whole chapter, <em>al-Qaṣaṣ</em> (chapter 28), takes its name from the word. Muslims read these accounts as lessons and warnings, set down with a purpose, and not as entertainment."
   ],
   "misread": "That the Quranic stories are legends or folktales, when the term means true reports told for guidance.",
   "sources": [],
@@ -378,7 +398,7 @@
   "tr": "Qaṣṣa",
   "def": "To relate reports or matters about earlier times, especially about earlier prophets.",
   "what": [
-   "<em>Qaṣṣa</em> is an Arabic verb meaning to relate, to tell a report or a matter, particularly one from earlier times. It is used of the telling of the stories of earlier prophets and peoples, and the Quran uses it of God Himself, who relates the best of narratives to Muhammad (peace be upon him) in the Quran (12:3). The related noun <em>qaṣaṣ</em> names the reports that are related. The root also gives <em>qiṣṣah</em>, a story, and the Quran adds that in the accounts of the earlier prophets there is a lesson for people of understanding (12:111)."
+   "<em>Qaṣṣa</em> is an Arabic verb meaning to relate, to tell a report or a matter, particularly one from earlier times. It is used of the telling of the stories of earlier prophets and peoples, and the Quran uses it of God Himself, who relates the best of narratives to Muhammad (peace be upon him) in the Quran (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=3\">12:3</a>). The related noun <em>qaṣaṣ</em> names the reports that are related. The root also gives <em>qiṣṣah</em>, a story, and the Quran adds that in the accounts of the earlier prophets there is a lesson for people of understanding (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=111\">12:111</a>)."
   ],
   "misread": "That the telling of prophetic history is idle story, when the verb carries a truthful reporting of the past.",
   "sources": [],
@@ -415,7 +435,7 @@
   "tr": "Qiblah",
   "def": "The direction of Makkah al-Mukarramah, which Muslims face in salah.",
   "what": [
-   "The <em>qiblah</em> is the direction of the Kaaba in Makkah al-Mukarramah, which Muslims face when they perform the <em>salah</em>. It is also the direction in which a Muslim is laid in the grave. A mosque is built so that its prayer niche (<em>miḥrāb</em>) marks it. In the first years after the migration to Madinah, the Prophet Muhammad (peace be upon him) and the believers faced Jerusalem. The Quran then directed him to turn his face toward the Sacred Mosque, and the believers with him (2:144). Muslims everywhere, wherever they are on earth, turn toward that one point, which gives the community a shared centre in worship."
+   "The <em>qiblah</em> is the direction of the Kaaba in Makkah al-Mukarramah, which Muslims face when they perform the <em>salah</em>. It is also the direction in which a Muslim is laid in the grave. A mosque is built so that its prayer niche (<em>miḥrāb</em>) marks it. In the first years after the migration to Madinah, the Prophet Muhammad (peace be upon him) and the believers faced Jerusalem. The Quran then directed him to turn his face toward the Sacred Mosque, and the believers with him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=144\">2:144</a>). Muslims everywhere, wherever they are on earth, turn toward that one point, which gives the community a shared centre in worship."
   ],
   "misread": "That Muslims worship the Kaaba, when it is only the direction they face in worshipping God alone.",
   "sources": [],
@@ -454,7 +474,7 @@
   "tr": "Qisṭ",
   "def": "Justice, equity and uprightness in all dealings; the verbal noun of aqsaṭa.",
   "what": [
-   "<em>Qisṭ</em> means justice, equity and uprightness in dealing with all matters. It is the verbal noun of the verb <em>aqsaṭa</em>, to act justly, and the one who acts justly is the <em>muqsiṭ</em>. It stresses even-handed fairness in weight, judgement and treatment of others. The Quran commands believers to stand firmly for justice (<em>qisṭ</em>), as witnesses for God, even against themselves or their kin (4:135; see also 5:8). It says that God loves the just (<em>al-muqsiṭīn</em>) (49:9), and that He sent His messengers with the Book and the balance so that people may uphold justice (57:25)."
+   "<em>Qisṭ</em> means justice, equity and uprightness in dealing with all matters. It is the verbal noun of the verb <em>aqsaṭa</em>, to act justly, and the one who acts justly is the <em>muqsiṭ</em>. It stresses even-handed fairness in weight, judgement and treatment of others. The Quran commands believers to stand firmly for justice (<em>qisṭ</em>), as witnesses for God, even against themselves or their kin (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=135\">4:135</a>; see also <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=8\">5:8</a>). It says that God loves the just (<em>al-muqsiṭīn</em>) (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=9\">49:9</a>), and that He sent His messengers with the Book and the balance so that people may uphold justice (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=25\">57:25</a>)."
   ],
   "misread": "That it is only a legal term, when the Quran treats it as a standing duty in every dealing.",
   "sources": [],
@@ -491,7 +511,7 @@
   "tr": "al-Qurʾān al-Karīm",
   "def": "God’s final revelation to Muhammad (peace be upon him), given in Arabic, memorised and recited from the start, and written in its present form by order of Uthman.",
   "what": [
-   "<em>Al-Qurʾān al-Karīm</em>, the Noble Quran, is the final revelation of God’s will, given in Arabic to the Prophet Muhammad (peace be upon him). His Companions memorised it word for word and recited it publicly and continuously, as their descendants have done to the present day. Its present written form was prepared by order of Uthman ibn Affan (may God be pleased with him), the third of the Rashidun caliphs, in about 24-25 A.H. (646-647 C.E.). The Quran states that God sent down the reminder and will guard it (15:9). Muslims treat the Arabic text as the Quran itself, and a translation as an interpretation of its meanings."
+   "<em>Al-Qurʾān al-Karīm</em>, the Noble Quran, is the final revelation of God’s will, given in Arabic to the Prophet Muhammad (peace be upon him). His Companions memorised it word for word and recited it publicly and continuously, as their descendants have done to the present day. Its present written form was prepared by order of Uthman ibn Affan (may God be pleased with him), the third of the Rashidun caliphs, in about 24-25 A.H. (646-647 C.E.). The Quran states that God sent down the reminder and will guard it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=9\">15:9</a>). Muslims treat the Arabic text as the Quran itself, and a translation as an interpretation of its meanings."
   ],
   "misread": "That the Quran is the Prophet’s own writing or a translated book, when Muslims hold its wording to be from God.",
   "sources": [],
@@ -499,7 +519,8 @@
    "quran",
    "mushaf",
    "wahy",
-   "kitab"
+   "kitab",
+   "rasm-al-qurani-al"
   ],
   "articles": [],
   "type": "book",
@@ -530,7 +551,7 @@
   "tr": "Quʿūd",
   "def": "The act of sitting during the salah.",
   "what": [
-   "<em>Quʿūd</em> is sitting in the <em>salah</em>. It is one of the postures of the prayer, along with standing (<em>qiyām</em>), bowing (<em>rukūʿ</em>) and prostration (<em>sujūd</em>). The worshipper sits after the prostrations, and sits again at the end of the unit of prayer to recite the <em>tashahhud</em> and invoke blessings on the Prophet Muhammad (peace be upon him). The sitting takes the place of standing for a person who cannot stand. The Quran praises those who remember God standing, sitting and lying on their sides (3:191). Sitting is a part of the structure that the Prophet taught and that Muslims follow in every prayer."
+   "<em>Quʿūd</em> is sitting in the <em>salah</em>. It is one of the postures of the prayer, along with standing (<em>qiyām</em>), bowing (<em>rukūʿ</em>) and prostration (<em>sujūd</em>). The worshipper sits after the prostrations, and sits again at the end of the unit of prayer to recite the <em>tashahhud</em> and invoke blessings on the Prophet Muhammad (peace be upon him). The sitting takes the place of standing for a person who cannot stand. The Quran praises those who remember God standing, sitting and lying on their sides (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=191\">3:191</a>). Sitting is a part of the structure that the Prophet taught and that Muslims follow in every prayer."
   ],
   "misread": "That any rest during prayer is optional, when sitting is a set part of the prayer.",
   "sources": [],

@@ -10,7 +10,9 @@
    "In the hadith the Prophet (peace be upon him) writes to Heraclius as “the great one of the Romans”, and Qaysar is used for the emperor of Constantinople. A hadith in Sahih al-Bukhari says the first army to attack “the city of Caesar” would be forgiven."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet’s letter to Heraclius, and Heraclius’s questions to Abu Sufyan about him, open the collection of al-Bukhari (<a href=\"https://sunnah.com/bukhari:7\">Sahih al-Bukhari 7</a>). The report on “Caesar’s City” is <a href=\"https://sunnah.com/bukhari:2924\">Sahih al-Bukhari 2924</a>. The Quran speaks of the Romans in the surah named after them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=30&amp;verse=2\">30:2–4</a>)."
+  ],
   "terms": [
    "byzantines"
   ],
@@ -64,7 +66,10 @@
   "terms": [
    "ummah"
   ],
-  "articles": [],
+  "articles": [
+   "islamisation-of-the-west",
+   "milwaukee-mosque-shooting"
+  ],
   "aliases": [
    "Council On American-Islamic Relations"
   ]
@@ -77,7 +82,7 @@
   "tr": "Khalīfa",
   "def": "A successor to the Prophet (peace be upon him) as leader of the Muslim community; the four rightly guided caliphs were Abu Bakr, Umar, Uthman and Ali.",
   "what": [
-   "After the Prophet’s death in 632 CE the community chose Abu Bakr, then Umar (634), Uthman (644) and Ali (656). The Umayyads ruled from Damascus (661–750), the Abbasids from Baghdad (750–1258), and the Ottomans claimed the title until it was abolished in 1924. The Quran uses <em>khalīfa</em> of Adam as “a successor on earth” (2:30), and of David (38:26)."
+   "After the Prophet’s death in 632 CE the community chose Abu Bakr, then Umar (634), Uthman (644) and Ali (656). The Umayyads ruled from Damascus (661–750), the Abbasids from Baghdad (750–1258), and the Ottomans claimed the title until it was abolished in 1924. The Quran uses <em>khalīfa</em> of Adam as “a successor on earth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=30\">2:30</a>), and of David (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=26\">38:26</a>)."
   ],
   "misread": "",
   "sources": [
@@ -86,7 +91,10 @@
   "terms": [
    "abu-bakr",
    "ali-ibn-abi-talib",
-   "abbasid-caliphate"
+   "abbasid-caliphate",
+   "umar-ibn-al-khattab",
+   "kharijites",
+   "ibn-khaldun"
   ],
   "articles": [
    "dome-inscriptions",
@@ -119,7 +127,7 @@
   "tr": "",
   "def": "The land between the Mediterranean and the Jordan; the Quran speaks of “the Holy Land” promised to the Israelites.",
   "what": [
-   "The Quran does not use the name Canaan for the land. It tells how Moses told his people to enter “the Holy Land that God has assigned to you”, and they refused because it was held by a mighty people (5:20–26). The Bible’s commands to destroy the Canaanites (<a href=\"https://thebible.exposed/bible/deuteronomy/7/\">Deuteronomy 7</a>, <a href=\"https://thebible.exposed/bible/deuteronomy/20/\">20</a>) are not part of the Quran, whose rules of war forbid killing non-combatants."
+   "The Quran does not use the name Canaan for the land. It tells how Moses told his people to enter “the Holy Land that God has assigned to you”, and they refused because it was held by a mighty people (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=20\">5:20–26</a>). The Bible’s commands to destroy the Canaanites (<a href=\"https://thebible.exposed/bible/deuteronomy/7/\">Deuteronomy 7</a>, <a href=\"https://thebible.exposed/bible/deuteronomy/20/\">20</a>) are not part of the Quran, whose rules of war forbid killing non-combatants."
   ],
   "misread": "",
   "sources": [],
@@ -127,7 +135,10 @@
    "jihad",
    "moses"
   ],
-  "articles": [],
+  "articles": [
+   "holy-war-in-the-bible",
+   "who-was-yahweh-archaeological-origins"
+  ],
   "aliases": [
    "Canaanites"
   ],
@@ -149,7 +160,7 @@
   "tr": "Ḥirāʾ",
   "def": "The cave on the mountain outside Mecca where the Prophet (peace be upon him) used to retire and where the first revelation came.",
   "what": [
-   "Aisha relates in Sahih al-Bukhari that the Prophet used to spend nights in worship in the cave of Hira, and that the angel came to him there and said “Read!” He answered “I cannot read”, and was pressed three times, then the words of 96:1–5 came: “Proclaim! (or read!) in the name of thy Lord and Cherisher, Who created” He returned trembling to Khadija, who comforted him and took him to her cousin Waraqa."
+   "Aisha relates in Sahih al-Bukhari that the Prophet used to spend nights in worship in the cave of Hira, and that the angel came to him there and said “Read!” He answered “I cannot read”, and was pressed three times, then the words of <a href=\"https://corpus.quran.com/translation.jsp?chapter=96&amp;verse=1\">96:1–5</a> came: “Proclaim! (or read!) in the name of thy Lord and Cherisher, Who created” He returned trembling to Khadija, who comforted him and took him to her cousin Waraqa."
   ],
   "misread": "",
   "sources": [
@@ -158,7 +169,8 @@
   "terms": [
    "wahy",
    "khadija",
-   "gabriel"
+   "gabriel",
+   "muddaththir"
   ],
   "articles": [
    "who-saw-gabriel",
@@ -224,7 +236,7 @@
   "tr": "",
   "def": "The Quran sets no minimum age of marriage but requires maturity (4:6); modern Muslim-majority countries have set minimum ages in law.",
   "what": [
-   "The Quran speaks of orphans “reaching marriageable age” and of testing their sound judgement before returning their property (4:6). Ibn Hajar quotes al-Muhallab that the jurists agreed a father may marry his young daughter, and records that Ibn Shubruma held he may not marry her until she comes of age and consents (<em>Fatḥ al-Bārī</em>, vol. 9, p. 190). Reports on Aisha’s age are discussed in her entry."
+   "The Quran speaks of orphans “reaching marriageable age” and of testing their sound judgement before returning their property (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=6\">4:6</a>). Ibn Hajar quotes al-Muhallab that the jurists agreed a father may marry his young daughter, and records that Ibn Shubruma held he may not marry her until she comes of age and consents (<em>Fatḥ al-Bārī</em>, vol. 9, p. 190). Reports on Aisha’s age are discussed in her entry."
   ],
   "misread": "",
   "sources": [
@@ -250,14 +262,15 @@
   "tr": "Awlād",
   "def": "The Quran forbids infanticide, honours daughters, and asks that children be nursed and provided for.",
   "what": [
-   "The Quran condemns the pre-Islamic practice of burying baby girls alive: “when the girl buried alive is asked for what sin she was killed” (81:8–9). It says “Kill not your children for fear of want: We shall provide sustenance for them as well as for you” (17:31). Mothers may nurse for two years (2:233). The Prophet (peace be upon him) said that whoever raises two girls until they reach adulthood will come on the Day of Resurrection beside him, and he held two fingers together (<a href=\"https://sunnah.com/muslim:2631\">Sahih Muslim 2631</a>)."
+   "The Quran condemns the pre-Islamic practice of burying baby girls alive: “when the girl buried alive is asked for what sin she was killed” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=81&amp;verse=8\">81:8–9</a>). It says “Kill not your children for fear of want: We shall provide sustenance for them as well as for you” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=31\">17:31</a>). Mothers may nurse for two years (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=233\">2:233</a>). The Prophet (peace be upon him) said that whoever raises two girls until they reach adulthood will come on the Day of Resurrection beside him, and he held two fingers together (<a href=\"https://sunnah.com/muslim:2631\">Sahih Muslim 2631</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "adoption",
    "mothers-and-childbirth",
-   "zakat"
+   "zakat",
+   "family"
   ],
   "articles": [],
   "aliases": [
@@ -293,7 +306,9 @@
   ],
   "terms": [
    "ummah",
-   "abbasid-caliphate"
+   "abbasid-caliphate",
+   "du-wenxiu",
+   "hui"
   ],
   "articles": [
    "islam-in-china"
@@ -317,7 +332,7 @@
   "tr": "Naṣārā",
   "def": "The Quran’s name for Christians; it praises their piety and disagrees with their doctrine.",
   "what": [
-   "The Quran uses <em>Naṣārā</em> (“Nazarenes”) and also “People of the Gospel” (5:47). It says that “nearest among them in love to the believers wilt thou find those who say, 'We are Christians': because amongst these are men devoted to learning and men who have renounced the world, and they are not arrogant” (5:82). It also says that those who say “Allah is one of three in a Trinity” have disbelieved (5:73), and calls them to “a word common between us” (3:64)."
+   "The Quran uses <em>Naṣārā</em> (“Nazarenes”) and also “People of the Gospel” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=47\">5:47</a>). It says that “nearest among them in love to the believers wilt thou find those who say, 'We are Christians': because amongst these are men devoted to learning and men who have renounced the world, and they are not arrogant” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=82\">5:82</a>). It also says that those who say “Allah is one of three in a Trinity” have disbelieved (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=73\">5:73</a>), and calls them to “a word common between us” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=64\">3:64</a>)."
   ],
   "misread": "",
   "sources": [
@@ -326,7 +341,10 @@
   "terms": [
    "ahl-al-kitab",
    "isa",
-   "injil"
+   "injil",
+   "christmas",
+   "ibn-al-qayyim",
+   "ibn-taymiyya"
   ],
   "articles": [
    "jesus-not-god",
@@ -359,18 +377,23 @@
   "tr": "",
   "def": "Muslims honour Jesus’ birth, which the Quran tells in detail, but do not celebrate Christmas as a religious feast; Ibn al-Qayyim forbade congratulating others on their religious feasts, and Egypt’s Dar al-Iftaʾ permits the greeting.",
   "what": [
-   "Chapter 19 tells of Mary’s retreat, her labour under a palm tree and the child’s speech in the cradle (19:16–33), and chapter 3 of the annunciation (3:45–47). Muslims do not hold that Jesus was born on 25 December, a date the early Church adopted later, and the Quran does not give a date."
+   "Chapter 19 tells of Mary’s retreat, her labour under a palm tree and the child’s speech in the cradle (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=16\">19:16–33</a>), and chapter 3 of the annunciation (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=45\">3:45–47</a>). Muslims do not hold that Jesus was born on 25 December, a date the early Church adopted later, and the Quran does not give a date."
   ],
   "misread": "",
   "sources": [
-   "Ibn Taymiyya discouraged taking part in other religions’ festivals, while Yusuf al-Qaradawi permitted kind greetings to Christian neighbours, citing 60:8. The Quran’s injunction to “be kind and just” to those who do not fight Muslims is quoted in support."
+   "Ibn Taymiyya discouraged taking part in other religions’ festivals, while Yusuf al-Qaradawi permitted kind greetings to Christian neighbours, citing <a href=\"https://corpus.quran.com/translation.jsp?chapter=60&amp;verse=8\">60:8</a>. The Quran’s injunction to “be kind and just” to those who do not fight Muslims is quoted in support."
   ],
   "terms": [
    "isa",
    "maryam",
    "christians"
   ],
-  "articles": [],
+  "articles": [
+   "christmas-traditions-historical-origins",
+   "can-muslims-say-merry-christmas",
+   "was-jesus-born-on-christmas-day",
+   "christmas-quran-jesus-birth"
+  ],
   "aliases": []
  },
  {
@@ -381,11 +404,11 @@
   "tr": "",
   "def": "The Quran lists churches, synagogues and monasteries with mosques as places in which God’s name is much remembered, and which fighting is meant to protect (22:40).",
   "what": [
-   "“Did not Allah check one set of people by means of another, there would surely have been pulled down monasteries, churches, synagogues, and mosques, in which the name of Allah is commemorated in abundant measure” (22:40). When Umar entered Jerusalem in 637 CE, the treaty he gave its Christians promised that their churches would not be seized or damaged (as reported by al-Tabari)."
+   "“Did not Allah check one set of people by means of another, there would surely have been pulled down monasteries, churches, synagogues, and mosques, in which the name of Allah is commemorated in abundant measure” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=40\">22:40</a>). When Umar entered Jerusalem in 637 CE, the treaty he gave its Christians promised that their churches would not be seized or damaged (as reported by al-Tabari)."
   ],
   "misread": "",
   "sources": [
-   "The classical law restricted the building of new churches in some conditions, and Muslim rulers did not always keep to the ideal. Muslims today often cite 22:40 in calls to protect Christian minorities."
+   "The classical law restricted the building of new churches in some conditions, and Muslim rulers did not always keep to the ideal. Muslims today often cite <a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=40\">22:40</a> in calls to protect Christian minorities."
   ],
   "terms": [
    "dhimmi",
@@ -420,7 +443,8 @@
   "terms": [
    "fiqh",
    "hadith",
-   "sharia"
+   "sharia",
+   "fitra"
   ],
   "articles": [],
   "aliases": [
@@ -448,15 +472,16 @@
   "tr": "",
   "def": "Quran 6:151–153 and 17:22–39 give moral commandments close to the Ten Commandments.",
   "what": [
-   "The Quran’s list in 6:151–153 begins “Join not anything as equal with Him; be good to your parents; kill not your children on a plea of want;- We provide sustenance for you and for them;- come not nigh to shameful deeds. Whether open or secret; take not life, which Allah hath made sacred, except by way of justice and law”, and goes on with honesty in weights, justice in speech and keeping covenants. The list in 17:22–39 adds not to say “uff” to parents, not to be wasteful, and not to walk the earth arrogantly."
+   "The Quran’s list in <a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=151\">6:151–153</a> begins “Join not anything as equal with Him; be good to your parents; kill not your children on a plea of want;- We provide sustenance for you and for them;- come not nigh to shameful deeds. Whether open or secret; take not life, which Allah hath made sacred, except by way of justice and law”, and goes on with honesty in weights, justice in speech and keeping covenants. The list in <a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=22\">17:22–39</a> adds not to say “uff” to parents, not to be wasteful, and not to walk the earth arrogantly."
   ],
   "misread": "",
   "sources": [
-   "The Quran says Moses received tablets containing “guidance and mercy” (7:145, 7:154), and Muslims believe that the Torah’s commandments, in the form God revealed them, correspond to these."
+   "The Quran says Moses received tablets containing “guidance and mercy” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=145\">7:145</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=154\">7:154</a>), and Muslims believe that the Torah’s commandments, in the form God revealed them, correspond to these."
   ],
   "terms": [
    "kutub",
-   "ihsan"
+   "ihsan",
+   "khaza"
   ],
   "articles": [
    "paul-and-the-law"
@@ -482,7 +507,9 @@
   "terms": [
    "embryology",
    "astronomy",
-   "bucaille-maurice"
+   "bucaille-maurice",
+   "fingerprints",
+   "iron"
   ],
   "articles": [],
   "aliases": [
@@ -498,16 +525,19 @@
   "tr": "",
   "def": "The short phrases Muslims say daily: “peace be upon you”, “praise be to God”, “God willing”, “in the name of God”.",
   "what": [
-   "<em>As-salāmu ʿalaykum</em>, “peace be upon you”, is the greeting, to which one replies “and upon you peace and God’s mercy”. The Quran tells believers to return a greeting with a better one or the same (4:86). <em>Al-ḥamdu li-llāh</em> is “praise be to God”, and <em>astaghfir Allāh</em> “I seek God’s forgiveness”. <em>Jazāk Allāhu khayran</em> is “may God reward you well”. <em>Bi-smi llāh</em>, “in the name of God”, opens each action and all but one chapter of the Quran."
+   "<em>As-salāmu ʿalaykum</em>, “peace be upon you”, is the greeting, to which one replies “and upon you peace and God’s mercy”. The Quran tells believers to return a greeting with a better one or the same (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=86\">4:86</a>). <em>Al-ḥamdu li-llāh</em> is “praise be to God”, and <em>astaghfir Allāh</em> “I seek God’s forgiveness”. <em>Jazāk Allāhu khayran</em> is “may God reward you well”. <em>Bi-smi llāh</em>, “in the name of God”, opens each action and all but one chapter of the Quran."
   ],
   "misread": "",
   "sources": [
-   "<em>In shāʾ Allāh</em>, “if God wills”, follows the Quran’s instruction not to say “I will do this tomorrow” without adding “if God wills” (18:23–24). The Prophet (peace be upon him) taught his Companions to spread the greeting of peace (<a href=\"https://sunnah.com/muslim:54a\">Sahih Muslim 54</a>)."
+   "<em>In shāʾ Allāh</em>, “if God wills”, follows the Quran’s instruction not to say “I will do this tomorrow” without adding “if God wills” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=23\">18:23–24</a>). The Prophet (peace be upon him) taught his Companions to spread the greeting of peace (<a href=\"https://sunnah.com/muslim:54a\">Sahih Muslim 54</a>)."
   ],
   "terms": [
    "dhikr",
    "salah",
-   "istighfar"
+   "istighfar",
+   "al-hamdu-lillah",
+   "bismi-allah-al-rahman-al-rahim",
+   "honorifics"
   ],
   "articles": [],
   "aliases": [
@@ -529,7 +559,7 @@
   "tr": "Aṣḥāb al-Kahf",
   "def": "Young believers who fled persecution and slept in a cave for centuries, in Quran 18:9–26.",
   "what": [
-   "The Quran tells of youths who took refuge in a cave, saying “our Lord, grant us mercy from Yourself and prepare right guidance for us”. God made them sleep for 309 years (18:25), and on waking they supposed they had slept a day or part of one. The Quran says the number of them is known to few, and that debating it is of no use (18:22)."
+   "The Quran tells of youths who took refuge in a cave, saying “our Lord, grant us mercy from Yourself and prepare right guidance for us”. God made them sleep for 309 years (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=25\">18:25</a>), and on waking they supposed they had slept a day or part of one. The Quran says the number of them is known to few, and that debating it is of no use (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=22\">18:22</a>)."
   ],
   "misread": "",
   "sources": [
@@ -567,7 +597,7 @@
   "tr": "Ṣaḥāba",
   "def": "Those who met the Prophet (peace be upon him), believed in him, and died as Muslims; the first generation of the community.",
   "what": [
-   "The Quran says: “The vanguard (of Islam)- the first of those who forsook (their homes) and of those who gave them aid, and (also) those who follow them in (all) good deeds,- well-pleased is Allah with them” (9:100), and also with those who pledged allegiance under the tree (48:18). The Prophet said “do not curse my Companions” (<a href=\"https://sunnah.com/bukhari:3673\">Sahih al-Bukhari 3673</a>). Sunnis hold that all were upright as transmitters, and the science of hadith still examines each narrator in detail."
+   "The Quran says: “The vanguard (of Islam)- the first of those who forsook (their homes) and of those who gave them aid, and (also) those who follow them in (all) good deeds,- well-pleased is Allah with them” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=100\">9:100</a>), and also with those who pledged allegiance under the tree (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=18\">48:18</a>). The Prophet said “do not curse my Companions” (<a href=\"https://sunnah.com/bukhari:3673\">Sahih al-Bukhari 3673</a>). Sunnis hold that all were upright as transmitters, and the science of hadith still examines each narrator in detail."
   ],
   "misread": "",
   "sources": [
@@ -576,7 +606,10 @@
   "terms": [
    "ansar",
    "hadith",
-   "isnad"
+   "isnad",
+   "abu-hurayra",
+   "tabi-al",
+   "ibn-abbas"
   ],
   "articles": [
    "quran-preservation-reddit",
@@ -609,7 +642,7 @@
   "tr": "",
   "def": "The sayings of the Prophet (peace be upon him) describe the child in the womb as written down by an angel, and the Quran affirms that God shapes it.",
   "what": [
-   "A hadith in Sahih al-Bukhari says that an angel is put in charge of each womb, and asks God if the drop will be male or female, and of the provision and term. The Quran says God forms people “in the wombs as He wills” (3:6)."
+   "A hadith in Sahih al-Bukhari says that an angel is put in charge of each womb, and asks God if the drop will be male or female, and of the provision and term. The Quran says God forms people “in the wombs as He wills” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=6\">3:6</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -628,7 +661,7 @@
   "tr": "Fasād",
   "def": "The Quran uses <em>fasād</em> for corruption of the earth and of society, and warns that wrongdoing brings its own harm (30:41).",
   "what": [
-   "“Corruption has appeared on land and sea because of what people’s hands have earned, so that He may let them taste some of what they did, that they may return” (30:41). The Quran says that whoever kills a person “not for murder or for corruption in the land” is as one who kills all mankind (5:32). It condemns the powerful who spread corruption (28:4)."
+   "“Corruption has appeared on land and sea because of what people’s hands have earned, so that He may let them taste some of what they did, that they may return” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=30&amp;verse=41\">30:41</a>). The Quran says that whoever kills a person “not for murder or for corruption in the land” is as one who kills all mankind (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=32\">5:32</a>). It condemns the powerful who spread corruption (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=4\">28:4</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -663,13 +696,17 @@
   "tr": "ʿAhd",
   "def": "The Quran commands keeping covenants and treaties, and tells of the covenant God took from the prophets and the Children of Israel.",
   "what": [
-   "“O you who believe, fulfil your covenants” (5:1). “Fulfil the Covenant of Allah when ye have entered into it, and break not your oaths after ye have confirmed them” (16:91). “Fulfil the covenant; the covenant will be asked about” (17:34). God took a covenant from the prophets (3:81) and from the Children of Israel (2:83, 5:12). Treaties with unbelievers are to be kept to their term (9:4)."
+   "“O you who believe, fulfil your covenants” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=1\">5:1</a>). “Fulfil the Covenant of Allah when ye have entered into it, and break not your oaths after ye have confirmed them” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=91\">16:91</a>). “Fulfil the covenant; the covenant will be asked about” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=34\">17:34</a>). God took a covenant from the prophets (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=81\">3:81</a>) and from the Children of Israel (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=83\">2:83</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=12\">5:12</a>). Treaties with unbelievers are to be kept to their term (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=4\">9:4</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "ummah",
-   "jihad"
+   "jihad",
+   "dar-al-islam-and-dar-al-harb",
+   "hudaybiyya",
+   "ahd-al",
+   "wad-al"
   ],
   "articles": [
    "paul-and-the-law",
@@ -702,7 +739,7 @@
   "tr": "al-Baqara",
   "def": "Chapter 2, the longest, named for the story of the yellow cow (2:67–73).",
   "what": [
-   "Chapter 2 has 286 verses. It contains the Throne Verse (2:255), the verse of no compulsion (2:256), rules on fasting, pilgrimage and debts, and the story of the cow: Moses tells the Israelites to slaughter a cow, and after asking repeatedly about its colour and age they are told it is yellow (2:69). The meat is then used to reveal the identity of a murderer."
+   "Chapter 2 has 286 verses. It contains the Throne Verse (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=255\">2:255</a>), the verse of no compulsion (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=256\">2:256</a>), rules on fasting, pilgrimage and debts, and the story of the cow: Moses tells the Israelites to slaughter a cow, and after asking repeatedly about its colour and age they are told it is yellow (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=69\">2:69</a>). The meat is then used to reveal the identity of a murderer."
   ],
   "misread": "",
   "sources": [
@@ -740,16 +777,19 @@
   "tr": "Khalq",
   "def": "The Quran says God created the heavens and the earth in six “days”, and gives “day” a wider sense than twenty-four hours.",
   "what": [
-   "“He created the heavens and the earth in six days” (7:54, 10:3, 11:7). The Quran says that a day with God may be a thousand years of ours (22:47) or fifty thousand (70:4), so the “days” of creation can be read as periods. It says the heavens and the earth were “joined together, and We split them apart” (21:30), which Ikrima explained as the opening of the sky with rain and the earth with plants (<em>Jāmiʿ al-bayān</em>, vol. 18, p. 432), and some modern writers as a sign of a beginning of the cosmos."
+   "“He created the heavens and the earth in six days” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=54\">7:54</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=3\">10:3</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=7\">11:7</a>). The Quran says that a day with God may be a thousand years of ours (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=47\">22:47</a>) or fifty thousand (<a href=\"https://corpus.quran.com/translation.jsp?chapter=70&amp;verse=4\">70:4</a>), so the “days” of creation can be read as periods. It says the heavens and the earth were “joined together, and We split them apart” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=30\">21:30</a>), which Ikrima explained as the opening of the sky with rain and the earth with plants (<em>Jāmiʿ al-bayān</em>, vol. 18, p. 432), and some modern writers as a sign of a beginning of the cosmos."
   ],
   "misread": "",
   "sources": [
-   "The Quran’s account does not set out the mechanics, and science is free to study how creation unfolded: the Quran itself tells people to “travel through the earth and see how He began creation” (29:20)."
+   "The Quran’s account does not set out the mechanics, and science is free to study how creation unfolded: the Quran itself tells people to “travel through the earth and see how He began creation” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=20\">29:20</a>)."
   ],
   "terms": [
    "astronomy",
    "biology",
-   "quran"
+   "quran",
+   "earth",
+   "evolution",
+   "water-cycle"
   ],
   "articles": [
    "universe-demands-creator",
@@ -783,16 +823,17 @@
   "tr": "Hilāl",
   "def": "The crescent is a late symbol, not found in the Quran or the first centuries of Islam; Ramadan is begun by sighting the new moon.",
   "what": [
-   "The Quran says that the new moons are “markers of time for people and for the pilgrimage” (2:189). The early Muslims had plain flags, and the crescent was adopted widely only under the Ottomans, who took it from the city of Constantinople, where it was an emblem of the Byzantines. It appears today on flags and in the name of the Red Crescent."
+   "The Quran says that the new moons are “markers of time for people and for the pilgrimage” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=189\">2:189</a>). The early Muslims had plain flags, and the crescent was adopted widely only under the Ottomans, who took it from the city of Constantinople, where it was an emblem of the Byzantines. It appears today on flags and in the name of the Red Crescent."
   ],
   "misread": "That the crescent shows Islam worships a moon god.",
   "sources": [
-   "Muslim worship is directed to God alone, as the Quran says: “do not prostrate to the sun or the moon, but prostrate to God who created them” (41:37). A symbol on a flag adds no doctrine, and the crescent was as much a Christian-Byzantine emblem as a Muslim one."
+   "Muslim worship is directed to God alone, as the Quran says: “do not prostrate to the sun or the moon, but prostrate to God who created them” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=41&amp;verse=37\">41:37</a>). A symbol on a flag adds no doctrine, and the crescent was as much a Christian-Byzantine emblem as a Muslim one."
   ],
   "terms": [
    "allah",
    "hijri-calendar",
-   "adoration"
+   "adoration",
+   "allahumma-ahillahu-alayna-bil-yumni"
   ],
   "articles": [
    "who-is-allah"
@@ -829,7 +870,7 @@
   "tr": "Ṣalb",
   "def": "The Quran says Jesus was not killed or crucified, “but it was made to appear so to them” (4:157).",
   "what": [
-   "The Quran says of the Jews of the time: “they killed him not, nor crucified him, but so it was made to appear to them… Nay, Allah raised him up unto Himself” (4:157–158). Commentators differ on how: many say God made another man resemble Jesus, as al-Tabari relates, and others that it was an appearance. The Quran also says that God told Jesus “I will take thee and raise thee to Myself” (3:55)."
+   "The Quran says of the Jews of the time: “they killed him not, nor crucified him, but so it was made to appear to them… Nay, Allah raised him up unto Himself” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=157\">4:157–158</a>). Commentators differ on how: many say God made another man resemble Jesus, as al-Tabari relates, and others that it was an appearance. The Quran also says that God told Jesus “I will take thee and raise thee to Myself” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=55\">3:55</a>)."
   ],
   "misread": "",
   "sources": [
@@ -903,13 +944,14 @@
   "tr": "Laʿn",
   "def": "The Prophet (peace be upon him) forbade cursing people, saying he was sent as a mercy and not a curser.",
   "what": [
-   "The Quran does speak of God’s curse on the liars and wrongdoers (2:161, 11:18). The Prophet said that a believer is not one who curses much (<a href=\"https://sunnah.com/tirmidhi:2019\">al-Tirmidhi 2019</a>). When he was asked to curse the idolaters, he said: “I was not sent to curse; I was sent only as a mercy” (<a href=\"https://sunnah.com/muslim:2599\">Sahih Muslim 2599</a>). The Quran also tells believers to repel evil with what is better (41:34)."
+   "The Quran does speak of God’s curse on the liars and wrongdoers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=161\">2:161</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=18\">11:18</a>). The Prophet said that a believer is not one who curses much (<a href=\"https://sunnah.com/tirmidhi:2019\">al-Tirmidhi 2019</a>). When he was asked to curse the idolaters, he said: “I was not sent to curse; I was sent only as a mercy” (<a href=\"https://sunnah.com/muslim:2599\">Sahih Muslim 2599</a>). The Quran also tells believers to repel evil with what is better (<a href=\"https://corpus.quran.com/translation.jsp?chapter=41&amp;verse=34\">41:34</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "ihsan",
-   "aggression"
+   "aggression",
+   "enemies"
   ],
   "articles": [],
   "aliases": [
@@ -935,14 +977,15 @@
   "tr": "ʿUrf",
   "def": "Local custom is respected where it agrees with the faith, but the Quran condemns following forefathers blindly.",
   "what": [
-   "The Quran criticises people who say “we follow what we found our fathers following” (2:170, 5:104) and condemns pagan customs (6:138). It also tells the Prophet (peace be upon him) to “command what is customary and good” (7:199). The Hanafi and Maliki schools recognise <em>ʿurf</em> as a basis for rulings when it does not conflict with a text."
+   "The Quran criticises people who say “we follow what we found our fathers following” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=170\">2:170</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=104\">5:104</a>) and condemns pagan customs (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=138\">6:138</a>). It also tells the Prophet (peace be upon him) to “command what is customary and good” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=199\">7:199</a>). The Hanafi and Maliki schools recognise <em>ʿurf</em> as a basis for rulings when it does not conflict with a text."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "fiqh",
    "sharia",
-   "ijma"
+   "ijma",
+   "urf-al"
   ],
   "articles": [
    "child-marriage-in-islam",
@@ -976,12 +1019,15 @@
   ],
   "misread": "That the council chose the books of the Bible.",
   "sources": [
-   "The council settled who Jesus is, by the vote of bishops under an emperor, three centuries after Jesus. Its creed is the work of that meeting, and the Quran’s account of Jesus as servant and messenger of God (4:171) owes nothing to it."
+   "The council settled who Jesus is, by the vote of bishops under an emperor, three centuries after Jesus. Its creed is the work of that meeting, and the Quran’s account of Jesus as servant and messenger of God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>) owes nothing to it."
   ],
   "terms": [
    "arius",
    "trinity",
-   "eusebius"
+   "eusebius",
+   "athanasius",
+   "justin-martyr",
+   "origen"
   ],
   "articles": [
    "islam-arian-heresy-claim",
@@ -1004,7 +1050,7 @@
   "tr": "",
   "def": "A Greek Bible of the fourth century CE, the oldest complete manuscript of the New Testament.",
   "what": [
-   "Constantin von Tischendorf found it at St Catherine’s Monastery in Sinai in 1844 and 1859; most of it is now in the British Library. It ends Mark at 16:8, lacks the story of the woman taken in adultery in <a href=\"https://thebible.exposed/bible/john/8/\">John 8</a>, and includes the Epistle of Barnabas and the Shepherd of Hermas."
+   "Constantin von Tischendorf found it at St Catherine’s Monastery in Sinai in 1844 and 1859; most of it is now in the British Library. It ends Mark at <a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=8\">16:8</a>, lacks the story of the woman taken in adultery in <a href=\"https://thebible.exposed/bible/john/8/\">John 8</a>, and includes the Epistle of Barnabas and the Shepherd of Hermas."
   ],
   "misread": "",
   "sources": [

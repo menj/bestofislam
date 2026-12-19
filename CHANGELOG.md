@@ -4,6 +4,19 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.219.0] - 2026-12-19
+
+### Added
+
+- Four listicles answering the "Charlie Kirk Sent Me" page of the Transformation Michigan ministry, each with an abstract, a reading-order place and three CC0 images from the Cleveland Museum of Art: `jihad-killed-millions-claim` (the 270 million figure, traced to one unsigned page of 2008), `is-islam-political-islam-percentage` (the 84 percent claim, against Bill Warner's own figures and Bukhari's chapters), `sharia-and-the-us-constitution` (the Beth Din of America, *Awad v. Ziriax* and Pew's 2017 survey) and `former-terrorist-testimonies` (Kamal Saleem, Walid Shoebat and Ergun Caner against the record).
+- `bin/check-content.py` fails a capitalised tag (D87).
+
+### Changed
+
+- Tag names are lowercase in the tag list and on every article; `inc/setup.php` renames a seeded tag whose name differs only in capitals, and `BOI_TERMS_VERSION` is 4 so the term migration runs once more (D87).
+- Glossary: 1,599 Quran references in the entries' text, misreadings and sources now link to the verse on corpus.quran.com, each checked against the verse count of its sura; the definitions, which become the excerpt, stay plain. 14 hadith citations link to sunnah.com, each matched against the text of the report. 716 related-term links now run both ways, filling each entry up to six terms with the entries that already point to it. 44 related-article links added to 30 entries. 24 entries under 60 words are filled out, and 7 people gain dates.
+- `BOI_GLOSSARY_VERSION` 35.
+
 ## [1.218.0] - 2026-12-19
 
 ### Added

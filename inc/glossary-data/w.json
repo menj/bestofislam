@@ -6,19 +6,20 @@
   "tr": "Waḥy",
   "def": "Revelation: God’s communication to His prophets.",
   "what": [
-   "The Quran names three ways God speaks to a human being: by inspiration, from behind a veil, or by sending a messenger who conveys by His leave what He wills (42:51). Muslims hold that the Quran reached Muhammad (peace be upon him) through the angel Gabriel (26:192–195), in portions over about twenty-three years (17:106).",
+   "The Quran names three ways God speaks to a human being: by inspiration, from behind a veil, or by sending a messenger who conveys by His leave what He wills (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=51\">42:51</a>). Muslims hold that the Quran reached Muhammad (peace be upon him) through the angel Gabriel (<a href=\"https://corpus.quran.com/translation.jsp?chapter=26&amp;verse=192\">26:192–195</a>), in portions over about twenty-three years (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=106\">17:106</a>).",
    "The first revelation came in the cave of Hira, as Aisha related (Sahih al-Bukhari, the first hadith in the collection)."
   ],
   "misread": "That Muhammad composed the Quran himself, perhaps from what a teacher told him.",
   "sources": [
-   "The accusation is old, and the Quran records it: “It is a man that teaches him” (16:103). The reply is in the same verse: the language of the man they point to is foreign, while this is clear Arabic. The Quran also says Muhammad had not been reciting any book before it, nor writing one with his own hand (29:48)."
+   "The accusation is old, and the Quran records it: “It is a man that teaches him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=103\">16:103</a>). The reply is in the same verse: the language of the man they point to is foreign, while this is clear Arabic. The Quran also says Muhammad had not been reciting any book before it, nor writing one with his own hand (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=48\">29:48</a>)."
   ],
   "terms": [
    "quran",
    "sunnah",
    "kutub",
    "tanzil",
-   "gabriel"
+   "gabriel",
+   "cave-of-hira"
   ],
   "articles": [
    "who-saw-gabriel",
@@ -63,14 +64,16 @@
   "tr": "walī",
   "def": "A “friend” or protector; and the title of a righteous person close to God.",
   "what": [
-   "“God is the wali of those who believe” (2:257). “Indeed, the friends of God have no fear, nor will they grieve” (10:62). In the hadith qudsi God says that He loves the servant who draws near with obligatory acts and then with voluntary ones (<a href=\"https://sunnah.com/bukhari:6502\">Sahih al-Bukhari 6502</a>). In law, a wali is also the guardian who acts for a bride."
+   "“God is the wali of those who believe” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=257\">2:257</a>). “Indeed, the friends of God have no fear, nor will they grieve” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=62\">10:62</a>). In the hadith qudsi God says that He loves the servant who draws near with obligatory acts and then with voluntary ones (<a href=\"https://sunnah.com/bukhari:6502\">Sahih al-Bukhari 6502</a>). In law, a wali is also the guardian who acts for a bride."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "sufism",
    "shirk",
-   "intercession"
+   "intercession",
+   "baba-rode-shah",
+   "waliyy"
   ],
   "articles": [],
   "aliases": [
@@ -98,7 +101,7 @@
   "tr": "Māʾ",
   "def": "The Quran speaks of rain as God’s sign, which gives life to dead land.",
   "what": [
-   "“It is He Who sendeth down rain from the skies: with it We produce vegetation of all kinds” (6:99). “Have you not seen that God sent down water from the sky and led it as springs in the earth?” (39:21). The Quran also compares truth and falsehood to the foam that rises with water (13:17), and says that “We made from water every living thing” (21:30)."
+   "“It is He Who sendeth down rain from the skies: with it We produce vegetation of all kinds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=99\">6:99</a>). “Have you not seen that God sent down water from the sky and led it as springs in the earth?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=21\">39:21</a>). The Quran also compares truth and falsehood to the foam that rises with water (<a href=\"https://corpus.quran.com/translation.jsp?chapter=13&amp;verse=17\">13:17</a>), and says that “We made from water every living thing” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=30\">21:30</a>)."
   ],
   "misread": "",
   "sources": [
@@ -132,7 +135,7 @@
   "tr": "Wa Ākhiru Daʿwānā anna al-Ḥamda li-Llāhi Rabbi’l-ʿĀlamīn",
   "def": "Our final word is that all praise belongs to Allah, Lord of the worlds; said at the end of a speech, a meeting or any undertaking",
   "what": [
-   "Muslims say these words to close a talk, a gathering, a meal or a piece of work. They mean: “the close of our cry will be: Praise be to Allah, the Cherisher and Sustainer of the worlds.” The wording comes from the Quran, which describes the people of Paradise greeting one another with peace, and says that “the close of their cry will be: Praise be to Allah, the Cherisher and Sustainer of the worlds” (10:10). In this way every undertaking ends with thanks, as it began with the name of Allah. The usual Quranic form has “their call”, and speakers who use it of themselves change the pronoun to “our”."
+   "Muslims say these words to close a talk, a gathering, a meal or a piece of work. They mean: “the close of our cry will be: Praise be to Allah, the Cherisher and Sustainer of the worlds.” The wording comes from the Quran, which describes the people of Paradise greeting one another with peace, and says that “the close of their cry will be: Praise be to Allah, the Cherisher and Sustainer of the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=10\">10:10</a>). In this way every undertaking ends with thanks, as it began with the name of Allah. The usual Quranic form has “their call”, and speakers who use it of themselves change the pronoun to “our”."
   ],
   "misread": "That it is an empty closing formula, when it turns the end of any activity into thanks to Allah.",
   "sources": [],
@@ -158,7 +161,7 @@
   "tr": "Wa ʿAlaykum al-Salām wa Raḥmatu’llāhi wa Barakātuh",
   "def": "And upon you be peace, and the mercy of Allah and His blessings; the full reply to the greeting of peace",
   "what": [
-   "This is the full reply to <em>al-salāmu ʿalaykum</em>, “peace be upon you”. It means: “And upon you be peace, and the mercy of Allah and His blessings.” The shortest reply is <em>wa ʿalaykum al-salām</em>, and the longer form adds a prayer for mercy and for blessing. The Quran tells the believer: “When a (courteous) greeting is offered you, meet it with a greeting still more courteous, or (at least) of equal courtesy” (4:86). Jurists therefore treat the return of a greeting as a duty. The exchange of greeting is a mark of Muslim fellowship, and it is the first words spoken when two Muslims meet."
+   "This is the full reply to <em>al-salāmu ʿalaykum</em>, “peace be upon you”. It means: “And upon you be peace, and the mercy of Allah and His blessings.” The shortest reply is <em>wa ʿalaykum al-salām</em>, and the longer form adds a prayer for mercy and for blessing. The Quran tells the believer: “When a (courteous) greeting is offered you, meet it with a greeting still more courteous, or (at least) of equal courtesy” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=86\">4:86</a>). Jurists therefore treat the return of a greeting as a duty. The exchange of greeting is a mark of Muslim fellowship, and it is the first words spoken when two Muslims meet."
   ],
   "misread": "That it is a casual “hello” in Arabic, when it is a prayer for peace and mercy returned in kind.",
   "sources": [],
@@ -183,7 +186,7 @@
   "tr": "Wa-ʿtaṣimū bi-Ḥabli’llāhi Jamīʿan wa lā Tafarraqū",
   "def": "Hold fast, all together, by the rope which Allah (stretches out for you), and be not divided (Quran 3:103); a call to Muslim unity",
   "what": [
-   "These words are from the Quran: “And hold fast, all together, by the rope which Allah (stretches out for you), and be not divided among yourselves” (3:103). The verse goes on to remind the believers that they had been enemies and that Allah joined their hearts, so that they became brothers. Commentators have understood the rope of Allah as the Quran, as the religion of Islam, or as the covenant with Allah. The verse is often quoted in appeals for unity among Muslims. It calls for common attachment to the shared source."
+   "These words are from the Quran: “And hold fast, all together, by the rope which Allah (stretches out for you), and be not divided among yourselves” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=103\">3:103</a>). The verse goes on to remind the believers that they had been enemies and that Allah joined their hearts, so that they became brothers. Commentators have understood the rope of Allah as the Quran, as the religion of Islam, or as the covenant with Allah. The verse is often quoted in appeals for unity among Muslims. It calls for common attachment to the shared source."
   ],
   "misread": "That it demands identical opinions, when it calls for unity around the Quran while the law recognises scholarly difference.",
   "sources": [],
@@ -220,7 +223,7 @@
   "tr": "al-Waʿd",
   "def": "The divine promise of reward for good deeds; it is Allah’s part of the covenant (ʿahd, mithaq) between Him and humanity",
   "what": [
-   "<em>Al-Waʿd</em> is the promise of Allah to reward good deeds. Ismail al Faruqi presents it as His part of the <em>ʿahd</em> or <em>mīthāq</em>, the covenant between Allah and human beings, in which humans in turn take on obligations. The Quran affirms that “the promise of Allah is true” (10:4). The promise gives believers hope and balances the fear of punishment. It is matched by <em>al-waʿīd</em>, the warning of punishment for evil, so that the two together form the divine side of the covenant. Muslims rely on the promise because they hold that Allah does not break His word."
+   "<em>Al-Waʿd</em> is the promise of Allah to reward good deeds. Ismail al Faruqi presents it as His part of the <em>ʿahd</em> or <em>mīthāq</em>, the covenant between Allah and human beings, in which humans in turn take on obligations. The Quran affirms that “the promise of Allah is true” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=4\">10:4</a>). The promise gives believers hope and balances the fear of punishment. It is matched by <em>al-waʿīd</em>, the warning of punishment for evil, so that the two together form the divine side of the covenant. Muslims rely on the promise because they hold that Allah does not break His word."
   ],
   "misread": "That it is a mere promise in the human sense, when it is part of a covenant in which humans also have obligations.",
   "sources": [],
@@ -259,7 +262,7 @@
   "tr": "al-Waʿīd",
   "def": "The divine promise of punishment for evil deeds; it is part of Allah’s covenant (ʿahd, mithaq) with humanity",
   "what": [
-   "<em>Al-Waʿīd</em> is the divine warning of punishment for evil deeds. Ismail al Faruqi places it beside <em>al-waʿd</em>, the promise of reward, as the second part of the covenant between Allah and human beings. The Quran speaks of it as something already sent in warning: “I sent the warning (<em>al-waʿīd</em>) to you beforehand” (50:28). The word is used for the punishment promised in the Hereafter. The Quran also says that Allah may forgive anything short of associating partners with Him (4:48), and the theologians discussed whether Allah must carry out His warning in every case. The Ashʿarites held that He may pardon, while the Muʿtazilites argued the opposite."
+   "<em>Al-Waʿīd</em> is the divine warning of punishment for evil deeds. Ismail al Faruqi places it beside <em>al-waʿd</em>, the promise of reward, as the second part of the covenant between Allah and human beings. The Quran speaks of it as something already sent in warning: “I sent the warning (<em>al-waʿīd</em>) to you beforehand” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=50&amp;verse=28\">50:28</a>). The word is used for the punishment promised in the Hereafter. The Quran also says that Allah may forgive anything short of associating partners with Him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=48\">4:48</a>), and the theologians discussed whether Allah must carry out His warning in every case. The Ashʿarites held that He may pardon, while the Muʿtazilites argued the opposite."
   ],
   "misread": "That it is the threat of arbitrary vengeance, when the Quran joins the warning to the offer of repentance and forgiveness.",
   "sources": [],
@@ -298,8 +301,8 @@
   "tr": "Wajh",
   "def": "Face, or by extension direction, aspect or path; said of Allah it means His Face, or His sake",
   "what": [
-   "<em>Wajh</em> means face, and by extension a side, aspect, record or way. When the word is used of Allah it has two main senses. One is His Face, as in the verse “everything will perish except His Face” (28:88; see also 55:27). The other is His sake: the Quran speaks of giving food “only for the sake of Allah” (76:9), which in Arabic uses <em>wajh</em>. Here the word means the intention to please Him.",
-   "The Quran also tells the believer that wherever he turns, there is the <em>wajh</em> of Allah (2:115). The early Athari position affirms the attribute as stated without asking how, and later Ashʿaris interpret it figuratively. In the Muslim use, doing a deed for the <em>wajh</em> of Allah means doing it solely for Him, with no thought of praise or gain from people."
+   "<em>Wajh</em> means face, and by extension a side, aspect, record or way. When the word is used of Allah it has two main senses. One is His Face, as in the verse “everything will perish except His Face” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=88\">28:88</a>; see also <a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=27\">55:27</a>). The other is His sake: the Quran speaks of giving food “only for the sake of Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=76&amp;verse=9\">76:9</a>), which in Arabic uses <em>wajh</em>. Here the word means the intention to please Him.",
+   "The Quran also tells the believer that wherever he turns, there is the <em>wajh</em> of Allah (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=115\">2:115</a>). The early Athari position affirms the attribute as stated without asking how, and later Ashʿaris interpret it figuratively. In the Muslim use, doing a deed for the <em>wajh</em> of Allah means doing it solely for Him, with no thought of praise or gain from people."
   ],
   "misread": "That a human face is attributed to Allah, when the Face of Allah is affirmed without likening Him to creation.",
   "sources": [],
@@ -377,7 +380,7 @@
   "tr": "Waliyy",
   "def": "Friend, ally or protector; used of one close to Allah and often rendered saint, with the plural awliya",
   "what": [
-   "<em>Waliyy</em> comes from a root meaning to be near. It means a friend, ally, patron or protector. The Quran says that Allah is the <em>waliyy</em> of the believers (2:257) and speaks of the <em>awliyāʾ</em> of Allah, on whom there is no fear and who do not grieve (10:62). The next verse describes them as those who believe and fear Allah (10:63). In English the word is often rendered “saint”, and Muslims use it of pious people believed to be close to Allah. Islam has no process of canonisation and no clergy, and every believer who has faith and <em>taqwā</em> belongs to the <em>awliyāʾ</em>. The word <em>walī</em> is also used for a guardian, as in marriage."
+   "<em>Waliyy</em> comes from a root meaning to be near. It means a friend, ally, patron or protector. The Quran says that Allah is the <em>waliyy</em> of the believers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=257\">2:257</a>) and speaks of the <em>awliyāʾ</em> of Allah, on whom there is no fear and who do not grieve (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=62\">10:62</a>). The next verse describes them as those who believe and fear Allah (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=63\">10:63</a>). In English the word is often rendered “saint”, and Muslims use it of pious people believed to be close to Allah. Islam has no process of canonisation and no clergy, and every believer who has faith and <em>taqwā</em> belongs to the <em>awliyāʾ</em>. The word <em>walī</em> is also used for a guardian, as in marriage."
   ],
   "misread": "That it means saint in the Christian sense of a canonised person, when Islam has no canonisation.",
   "sources": [],
@@ -416,7 +419,7 @@
   "tr": "Wuqūf",
   "def": "Standing upright in the salah; the same word names the standing at Arafat in the Hajj",
   "what": [
-   "<em>Wuqūf</em> means standing. In the account given by Ismail al Faruqi it is the standing in <em>ṣalāh</em>, an act that stands among the postures of the prayer. More usually this posture is called <em>qiyām</em>, and the Quran commands the believers to stand before Allah in devotion (2:238). A worshipper who cannot stand may pray sitting, and one who cannot sit may pray lying on his side, as reported in Sahih al-Bukhari. The same word <em>wuqūf</em> is used for the standing at Arafat on the ninth day of Dhu’l-Hijjah, which is the central rite of the Hajj. The context shows which sense is meant."
+   "<em>Wuqūf</em> means standing. In the account given by Ismail al Faruqi it is the standing in <em>ṣalāh</em>, an act that stands among the postures of the prayer. More usually this posture is called <em>qiyām</em>, and the Quran commands the believers to stand before Allah in devotion (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=238\">2:238</a>). A worshipper who cannot stand may pray sitting, and one who cannot sit may pray lying on his side, as reported in Sahih al-Bukhari. The same word <em>wuqūf</em> is used for the standing at Arafat on the ninth day of Dhu’l-Hijjah, which is the central rite of the Hajj. The context shows which sense is meant."
   ],
   "misread": "That it is a bodily posture alone, when standing in the salah is an act of worship before Allah.",
   "sources": [],

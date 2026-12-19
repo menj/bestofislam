@@ -16,7 +16,10 @@
   "terms": [
    "tafsir",
    "hadith",
-   "ant"
+   "ant",
+   "ibn-kathir",
+   "talmud",
+   "qasas"
   ],
   "articles": [],
   "aliases": [
@@ -33,16 +36,19 @@
   "tr": "fāḥisha",
   "def": "Shameful and indecent conduct, and especially unlawful sexual relations, which the Quran forbids.",
   "what": [
-   "God forbids “shameful deeds, whether open or hidden” (7:33), and prayer “prevents shameful and wrong deeds” (29:45). For adultery the Quran requires proof by four eyewitnesses (4:15, 24:4) and punishes the one who accuses without proof with eighty lashes (24:4). Repentance and amendment are accepted (24:5, 4:16)."
+   "God forbids “shameful deeds, whether open or hidden” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=33\">7:33</a>), and prayer “prevents shameful and wrong deeds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=45\">29:45</a>). For adultery the Quran requires proof by four eyewitnesses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=15\">4:15</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>) and punishes the one who accuses without proof with eighty lashes (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>). Repentance and amendment are accepted (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=5\">24:5</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=16\">4:16</a>)."
   ],
   "misread": "",
   "sources": [
-   "The verses on punishment in 4:15–16 and 24:2 are read by jurists as stages of the law, and the very high standard of proof means that in practice conviction on witnesses alone is rare. The Prophet (peace be upon him) told people to conceal what they could, and to avoid suspicion."
+   "The verses on punishment in <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=15\">4:15–16</a> and <a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=2\">24:2</a> are read by jurists as stages of the law, and the very high standard of proof means that in practice conviction on witnesses alone is rare. The Prophet (peace be upon him) told people to conceal what they could, and to avoid suspicion."
   ],
   "terms": [
    "adultery",
    "atonement-and-repentance",
-   "hudud"
+   "hudud",
+   "baghy-al",
+   "fasaqa",
+   "khabith-al"
   ],
   "articles": [
    "homosexuality-in-islam"
@@ -110,14 +116,17 @@
   "tr": "Usra",
   "def": "The Quran stresses ties of kinship, obedience to parents and mercy to children, and speaks of families reunited in Paradise (13:23).",
   "what": [
-   "“reverence Allah, through whom ye demand your mutual (rights), and (reverence) the wombs (That bore you)” (4:1). The Quran says that the righteous will enter gardens of Eden “and to the righteous among their fathers, their wives, and their posterity” (13:23, 40:8). The Prophet (peace be upon him) said that the one who cuts the ties of kinship will not enter Paradise (Sahih al-Bukhari, Sahih Muslim)."
+   "“reverence Allah, through whom ye demand your mutual (rights), and (reverence) the wombs (That bore you)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=1\">4:1</a>). The Quran says that the righteous will enter gardens of Eden “and to the righteous among their fathers, their wives, and their posterity” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=13&amp;verse=23\">13:23</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=40&amp;verse=8\">40:8</a>). The Prophet (peace be upon him) said that the one who cuts the ties of kinship will not enter Paradise (Sahih al-Bukhari, Sahih Muslim)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "ihsan",
    "children",
-   "marriage"
+   "marriage",
+   "houses-and-homes",
+   "kindness",
+   "muminah"
   ],
   "articles": [],
   "aliases": [
@@ -144,7 +153,7 @@
   "tr": "Faqīr",
   "def": "A poor person; the Quran uses it for those in need (9:60), and the term is also used of Sufi ascetics.",
   "what": [
-   "The Quran lists the poor (<em>fuqarāʾ</em>) first among those who may receive zakat (9:60), and says that “you are the ones in need of God, and God is the Rich” (35:15). In Sufi usage <em>faqīr</em> means one who owns nothing before God."
+   "The Quran lists the poor (<em>fuqarāʾ</em>) first among those who may receive zakat (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=60\">9:60</a>), and says that “you are the ones in need of God, and God is the Rich” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=35&amp;verse=15\">35:15</a>). In Sufi usage <em>faqīr</em> means one who owns nothing before God."
   ],
   "misread": "",
   "sources": [],
@@ -174,7 +183,7 @@
   "tr": "al-Fātiḥa",
   "def": "The opening chapter of the Quran, recited in every unit of the prayer.",
   "what": [
-   "Its seven verses begin “In the name of God, the Merciful, the Compassionate. Praise be to God, Lord of the worlds” and end with the prayer “guide us to the straight path, the path of those You have favoured, not of those who earn Your anger, nor of those who go astray” (1:1–7). The Prophet (peace be upon him) said that there is no prayer for one who does not recite it (<a href=\"https://sunnah.com/bukhari:756\">Sahih al-Bukhari 756</a>)."
+   "Its seven verses begin “In the name of God, the Merciful, the Compassionate. Praise be to God, Lord of the worlds” and end with the prayer “guide us to the straight path, the path of those You have favoured, not of those who earn Your anger, nor of those who go astray” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=1\">1:1–7</a>). The Prophet (peace be upon him) said that there is no prayer for one who does not recite it (<a href=\"https://sunnah.com/bukhari:756\">Sahih al-Bukhari 756</a>)."
   ],
   "misread": "",
   "sources": [
@@ -183,7 +192,10 @@
   "terms": [
    "salah",
    "quran",
-   "amen"
+   "amen",
+   "fatihah-al",
+   "audhu-billahi-min-al-shaytan-al-rajim",
+   "bismi-allah-al-rahman-al-rahim"
   ],
   "articles": [
    "islam-religion-of-peace",
@@ -222,7 +234,9 @@
   "sources": [],
   "terms": [
    "ali-ibn-abi-talib",
-   "ahl-al-bayt"
+   "ahl-al-bayt",
+   "hasan-ibn-ali",
+   "al-bayt-al"
   ],
   "articles": [
    "women-in-the-prophets-life"
@@ -296,7 +310,9 @@
   "terms": [
    "fiqh",
    "ijtihad",
-   "blasphemy"
+   "blasphemy",
+   "bin-baz-abd-al-aziz",
+   "faqih"
   ],
   "articles": [
    "apostasy-in-islam"
@@ -328,7 +344,7 @@
   "tr": "Fidya",
   "def": "A compensation, such as feeding the poor, in place of a fast or for a failure in the pilgrimage.",
   "what": [
-   "The Quran says that those who cannot fast owe “a ransom: the feeding of a poor person” (2:184), and sets compensation for certain violations of the state of pilgrimage: fasting, almsgiving or a sacrifice (2:196). Compensation of this kind is also required for broken oaths (5:89)."
+   "The Quran says that those who cannot fast owe “a ransom: the feeding of a poor person” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=184\">2:184</a>), and sets compensation for certain violations of the state of pilgrimage: fasting, almsgiving or a sacrifice (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=196\">2:196</a>). Compensation of this kind is also required for broken oaths (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=89\">5:89</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -364,7 +380,7 @@
   "tr": "Tīn",
   "def": "Chapter 95, “The Fig”, swears by the fig and the olive, and by Mount Sinai and the safe city of Mecca.",
   "what": [
-   "“By the fig and the olive, and Mount Sinai, and this secure city” (95:1–3). The oaths are by places of prophets: the fig and olive lands of Syria-Palestine, where Jesus lived, Sinai, where Moses spoke with God, and Mecca. The chapter goes on to say that humanity was created in “the best form” (95:4)."
+   "“By the fig and the olive, and Mount Sinai, and this secure city” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=95&amp;verse=1\">95:1–3</a>). The oaths are by places of prophets: the fig and olive lands of Syria-Palestine, where Jesus lived, Sinai, where Moses spoke with God, and Mecca. The chapter goes on to say that humanity was created in “the best form” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=95&amp;verse=4\">95:4</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -400,7 +416,7 @@
   "tr": "Qitāl",
   "def": "The Quran’s rules on fighting are limited: against those who attack, in defence, with justice, and ending when they stop.",
   "what": [
-   "Permission to fight was given after years of persecution, to those who are fought, because they were wronged (22:39), and it is limited: “Fight in the cause of Allah those who fight you, but do not transgress limits” (2:190). If the enemy inclines to peace, make peace (8:61). “if they withdraw from you but fight you not, and (instead) send you (Guarantees of) peace, then Allah Hath opened no way for you (to war against them)” (4:90). The “sword verse” (9:5) is about those who broke a treaty, and it is followed by 9:6, which says that if a polytheist asks for protection, he must be given it."
+   "Permission to fight was given after years of persecution, to those who are fought, because they were wronged (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=39\">22:39</a>), and it is limited: “Fight in the cause of Allah those who fight you, but do not transgress limits” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=190\">2:190</a>). If the enemy inclines to peace, make peace (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=61\">8:61</a>). “if they withdraw from you but fight you not, and (instead) send you (Guarantees of) peace, then Allah Hath opened no way for you (to war against them)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=90\">4:90</a>). The “sword verse” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=5\">9:5</a>) is about those who broke a treaty, and it is followed by <a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=6\">9:6</a>, which says that if a polytheist asks for protection, he must be given it."
   ],
   "misread": "That the hadith “I was ordered to fight the people until they say there is no god but God” orders the killing of all non-Muslims.",
   "sources": [
@@ -409,7 +425,10 @@
   "terms": [
    "jihad",
    "asbab-al-nuzul",
-   "fitna"
+   "fitna",
+   "genocide",
+   "mujahid",
+   "mustadafun-al"
   ],
   "articles": [
    "islam-religion-of-peace",
@@ -441,7 +460,7 @@
   "tr": "Banān",
   "def": "Verse 75:4 says God can restore the very fingertips of a person on the Day of Judgement.",
   "what": [
-   "“Does man think that We will not assemble his bones? Yes, We are able to restore in perfect order even his fingertips (<em>banān</em>)” (75:3–4). The translations say “fingertips”. Some modern Muslim writers have read it as a reference to fingerprints, which were not used in identification until the nineteenth century."
+   "“Does man think that We will not assemble his bones? Yes, We are able to restore in perfect order even his fingertips (<em>banān</em>)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=75&amp;verse=3\">75:3–4</a>). The translations say “fingertips”. Some modern Muslim writers have read it as a reference to fingerprints, which were not used in identification until the nineteenth century."
   ],
   "misread": "",
   "sources": [
@@ -483,7 +502,7 @@
   "tr": "Fiqh",
   "def": "Islamic jurisprudence: the scholars’ work of understanding and applying the sharia.",
   "what": [
-   "Fiqh means “understanding”, and the Quran uses the idea of seeking understanding in the religion (9:122). The four main Sunni schools, Hanafi, Maliki, Shafi’i and Hanbali, and other schools such as the Ja’fari and Ibadi, each reached rulings by a method of reading the sources, and they often disagree."
+   "Fiqh means “understanding”, and the Quran uses the idea of seeking understanding in the religion (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=122\">9:122</a>). The four main Sunni schools, Hanafi, Maliki, Shafi’i and Hanbali, and other schools such as the Ja’fari and Ibadi, each reached rulings by a method of reading the sources, and they often disagree."
   ],
   "misread": "That Islamic law is one rulebook with one answer on each question.",
   "sources": [
@@ -492,7 +511,10 @@
   "terms": [
    "sharia",
    "sunnah",
-   "tafsir"
+   "tafsir",
+   "ahkam-al-quran",
+   "bidah",
+   "shariah-al"
   ],
   "articles": [
    "sharia-and-hudud",
@@ -532,7 +554,7 @@
   "tr": "Nār",
   "def": "The Quran uses fire as a sign of God’s provision (56:71) and as the image of Hell.",
   "what": [
-   "“See ye the Fire which ye kindle? Is it ye who grow the tree which feeds the fire, or do We grow it? We have made it a memorial (of Our handiwork), and an article of comfort and convenience for the denizens of deserts” (56:71–73). The Quran also says that the Fire is fuelled with “people and stones” (2:24), and calls Hell “the Fire”."
+   "“See ye the Fire which ye kindle? Is it ye who grow the tree which feeds the fire, or do We grow it? We have made it a memorial (of Our handiwork), and an article of comfort and convenience for the denizens of deserts” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=56&amp;verse=71\">56:71–73</a>). The Quran also says that the Fire is fuelled with “people and stones” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=24\">2:24</a>), and calls Hell “the Fire”."
   ],
   "misread": "",
   "sources": [],
@@ -575,15 +597,19 @@
   "tr": "Fitna",
   "def": "Trial, persecution or turmoil; in the Quran, mainly the persecution of believers for their faith.",
   "what": [
-   "The root means to test, as gold is tried in fire. The Quran says God tests people with good and evil as a trial (21:35). In the verses on fighting it means persecution: “fitna is worse than killing” (2:191, also 2:217)."
+   "The root means to test, as gold is tried in fire. The Quran says God tests people with good and evil as a trial (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=35\">21:35</a>). In the verses on fighting it means persecution: “fitna is worse than killing” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=191\">2:191</a>, also <a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=217\">2:217</a>)."
   ],
-  "misread": "That “fight them on until there is no more Tumult or oppression” (2:193) means fighting until everyone converts.",
+  "misread": "That “fight them on until there is no more Tumult or oppression” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=193\">2:193</a>) means fighting until everyone converts.",
   "sources": [
-   "The verse continues: “if they cease, there is no hostility except against the wrongdoers” (2:193). The fighting is to stop persecution, and the Muslims in Mecca had been tortured and driven out for their belief. It sits in the same chapter that says there is “no compulsion in religion” (2:256) and is read together with it."
+   "The verse continues: “if they cease, there is no hostility except against the wrongdoers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=193\">2:193</a>). The fighting is to stop persecution, and the Muslims in Mecca had been tortured and driven out for their belief. It sits in the same chapter that says there is “no compulsion in religion” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=256\">2:256</a>) and is read together with it."
   ],
   "terms": [
    "jihad",
-   "asbab-al-nuzul"
+   "asbab-al-nuzul",
+   "fighting",
+   "aggression",
+   "extremism",
+   "beheading"
   ],
   "articles": [
    "islam-religion-of-peace",
@@ -619,7 +645,7 @@
   "tr": "Fiṭra",
   "def": "The innate disposition with which every person is born, inclined to recognise God.",
   "what": [
-   "“So set your face to the religion, upright; the <em>fiṭra</em> of God upon which He created people” (30:30). The Prophet (peace be upon him) said: “Every child is born in a state of fiṭra; then his parents make him a Jew, a Christian or a Magian” (<a href=\"https://sunnah.com/bukhari:1385\">Sahih al-Bukhari 1385</a>). A list of acts of fitra includes clipping nails, trimming the moustache, circumcision, and shaving the pubic hair (<a href=\"https://sunnah.com/bukhari:5891\">Sahih al-Bukhari 5891</a>)."
+   "“So set your face to the religion, upright; the <em>fiṭra</em> of God upon which He created people” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=30&amp;verse=30\">30:30</a>). The Prophet (peace be upon him) said: “Every child is born in a state of fiṭra; then his parents make him a Jew, a Christian or a Magian” (<a href=\"https://sunnah.com/bukhari:1385\">Sahih al-Bukhari 1385</a>). A list of acts of fitra includes clipping nails, trimming the moustache, circumcision, and shaving the pubic hair (<a href=\"https://sunnah.com/bukhari:5891\">Sahih al-Bukhari 5891</a>)."
   ],
   "misread": "",
   "sources": [
@@ -665,7 +691,9 @@
    "salah",
    "zakat",
    "sawm",
-   "hajj"
+   "hajj",
+   "salah-al-fard",
+   "salla"
   ],
   "articles": [],
   "aliases": [
@@ -692,11 +720,11 @@
   "tr": "Nisyān",
   "def": "The Quran says that God will make the Prophet (peace be upon him) recite so that he does not forget except what God wills (87:6–7), and some verses were caused to be forgotten.",
   "what": [
-   "“By degrees shall We teach thee to declare (the Message), so thou shalt not forget, Except as Allah wills” (87:6–7). The Quran also says that whatever verse God abrogates or causes to be forgotten, He replaces by a better one (2:106). A report in Sahih al-Bukhari records the Prophet’s saying, on hearing a man recite, “May God have mercy on him: he reminded me of verses I had been caused to forget.”"
+   "“By degrees shall We teach thee to declare (the Message), so thou shalt not forget, Except as Allah wills” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=87&amp;verse=6\">87:6–7</a>). The Quran also says that whatever verse God abrogates or causes to be forgotten, He replaces by a better one (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=106\">2:106</a>). A report in Sahih al-Bukhari records the Prophet’s saying, on hearing a man recite, “May God have mercy on him: he reminded me of verses I had been caused to forget.”"
   ],
   "misread": "That Muhammad’s forgetting of verses shows the Quran was not preserved.",
   "sources": [
-   "Muslims hold that these cases are what the Quran itself describes: verses lifted by God’s will, as part of naskh, and a human being’s forgetting of what he had not been commanded to keep. The Quran as it is was preserved by recitation and in writing, and Muslims believe God’s promise to guard it (15:9)."
+   "Muslims hold that these cases are what the Quran itself describes: verses lifted by God’s will, as part of naskh, and a human being’s forgetting of what he had not been commanded to keep. The Quran as it is was preserved by recitation and in writing, and Muslims believe God’s promise to guard it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=9\">15:9</a>)."
   ],
   "terms": [
    "naskh",
@@ -731,14 +759,17 @@
   "tr": "Maghfira",
   "def": "God forgives all sins for those who repent; the Quran also urges forgiveness between people.",
   "what": [
-   "“Say: O my Servants who have transgressed against their souls! Despair not of the Mercy of Allah: for Allah forgives all sins: for He is Oft-Forgiving, Most Merciful” (39:53). Only associating partners with Him is not forgiven unless repented of (4:48). The Quran says: “let them pardon and overlook; do you not love that God should forgive you?” (24:22), a verse about Abu Bakr, who had cut off support to a relative who spread slander about his daughter Aisha, and then resumed it."
+   "“Say: O my Servants who have transgressed against their souls! Despair not of the Mercy of Allah: for Allah forgives all sins: for He is Oft-Forgiving, Most Merciful” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=53\">39:53</a>). Only associating partners with Him is not forgiven unless repented of (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=48\">4:48</a>). The Quran says: “let them pardon and overlook; do you not love that God should forgive you?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=22\">24:22</a>), a verse about Abu Bakr, who had cut off support to a relative who spread slander about his daughter Aisha, and then resumed it."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "istighfar",
    "atonement-and-repentance",
-   "ihsan"
+   "ihsan",
+   "astaghfir-allah-alladhi-la-ilaha-illa-huwa",
+   "awwab",
+   "ghafara"
   ],
   "articles": [
    "who-is-allah",
@@ -776,7 +807,7 @@
   "tr": "Ḥurriyya",
   "def": "Islam teaches freedom of belief and liberation from servitude to anything but God; the Quran also retells the exodus from Egypt.",
   "what": [
-   "“Let him who will believe, and let him who will, reject (it)” (18:29). The Quran tells how Moses led the Israelites out of Egypt (20:77, 2:49–50). Muslims also say that submission to God sets a person free of submission to other human beings. A saying attributed to Caliph Umar asks: “Since when have you enslaved people, when their mothers bore them free?”"
+   "“Let him who will believe, and let him who will, reject (it)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=29\">18:29</a>). The Quran tells how Moses led the Israelites out of Egypt (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=77\">20:77</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=49\">2:49–50</a>). Muslims also say that submission to God sets a person free of submission to other human beings. A saying attributed to Caliph Umar asks: “Since when have you enslaved people, when their mothers bore them free?”"
   ],
   "misread": "",
   "sources": [],
@@ -814,7 +845,7 @@
   "tr": "Jumʿa",
   "def": "The day of congregational prayer, which the Quran says should interrupt trade for a time and then allow people to disperse for their work (62:9–10).",
   "what": [
-   "“O ye who believe! When the call is proclaimed to prayer on Friday (the Day of Assembly), hasten earnestly to the Remembrance of Allah, and leave off business (and traffic): That is best for you… And when the Prayer is finished, then may ye disperse through the land, and seek of the Bounty of Allah: and celebrate the Praises of Allah often” (62:9–10). The Friday prayer has a sermon and two units. The Prophet (peace be upon him) said that Friday is the best day on which the sun rises (<a href=\"https://sunnah.com/muslim:854a\">Sahih Muslim 854</a>)."
+   "“O ye who believe! When the call is proclaimed to prayer on Friday (the Day of Assembly), hasten earnestly to the Remembrance of Allah, and leave off business (and traffic): That is best for you… And when the Prayer is finished, then may ye disperse through the land, and seek of the Bounty of Allah: and celebrate the Praises of Allah often” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=62&amp;verse=9\">62:9–10</a>). The Friday prayer has a sermon and two units. The Prophet (peace be upon him) said that Friday is the best day on which the sun rises (<a href=\"https://sunnah.com/muslim:854a\">Sahih Muslim 854</a>)."
   ],
   "misread": "",
   "sources": [
@@ -822,9 +853,15 @@
   ],
   "terms": [
    "salah",
-   "adhan"
+   "adhan",
+   "iqamah",
+   "mosque",
+   "inni-dain-fa-amminu",
+   "istawu-yarhamukum-allah"
   ],
-  "articles": [],
+  "articles": [
+   "before-your-first-friday-prayer"
+  ],
   "aliases": [
    "Jumah",
    "Juma'Ah",
@@ -850,13 +887,17 @@
   "tr": "Janāza",
   "def": "The Muslim rites for the dead: washing, shrouding, a funeral prayer, and prompt burial in a simple grave.",
   "what": [
-   "The body is washed, wrapped in plain white cloth, prayed over by the community in a prayer without bowing or prostration, and buried quickly, facing the Kaaba. The Prophet (peace be upon him) said “hasten with the funeral” (<a href=\"https://sunnah.com/bukhari:1315\">Sahih al-Bukhari 1315</a>), and discouraged mourning beyond three days, other than for a widow (four months and ten days). The Quran’s story of the raven that showed Cain how to bury his brother (5:31) is the earliest mention of burial."
+   "The body is washed, wrapped in plain white cloth, prayed over by the community in a prayer without bowing or prostration, and buried quickly, facing the Kaaba. The Prophet (peace be upon him) said “hasten with the funeral” (<a href=\"https://sunnah.com/bukhari:1315\">Sahih al-Bukhari 1315</a>), and discouraged mourning beyond three days, other than for a widow (four months and ten days). The Quran’s story of the raven that showed Cain how to bury his brother (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=31\">5:31</a>) is the earliest mention of burial."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "akhira",
-   "abel"
+   "abel",
+   "grave",
+   "inna-lillahi-wa-inna-ilayhi-rajiun",
+   "rahmah-allah-alayh",
+   "taghammada-allah-al-faqid-bi-rahmatih"
   ],
   "articles": [
    "funeral-dhikr-dua"
@@ -886,14 +927,17 @@
   "tr": "Furqān",
   "def": "“The criterion”: the Quran’s name for itself and for the Torah, and the day of Badr.",
   "what": [
-   "“Blessed is He who sent down the criterion to His servant, that it may be an admonition to all creatures” (25:1). “Ramadhan is the (month) in which was sent down the Qur'an, as a guide to mankind, also clear (Signs) for guidance and judgment (Between right and wrong)” (2:185). God also gave Moses and Aaron the Criterion (21:48), and the day of Badr is “the Day of the Criterion” (8:41). The word means that which separates truth from falsehood, and Arthur Jeffery took it as a loanword from Aramaic <em>purqānā</em>, “salvation” (<em>The Foreign Vocabulary of the Qurʾān</em> (1938), pp. 225–229)."
+   "“Blessed is He who sent down the criterion to His servant, that it may be an admonition to all creatures” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=25&amp;verse=1\">25:1</a>). “Ramadhan is the (month) in which was sent down the Qur'an, as a guide to mankind, also clear (Signs) for guidance and judgment (Between right and wrong)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=185\">2:185</a>). God also gave Moses and Aaron the Criterion (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=48\">21:48</a>), and the day of Badr is “the Day of the Criterion” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=41\">8:41</a>). The word means that which separates truth from falsehood, and Arthur Jeffery took it as a loanword from Aramaic <em>purqānā</em>, “salvation” (<em>The Foreign Vocabulary of the Qurʾān</em> (1938), pp. 225–229)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "quran",
    "badr",
-   "kutub"
+   "kutub",
+   "kitab",
+   "bayan-al",
+   "bayyinah-al"
   ],
   "articles": [
    "islamic-dilemma"
@@ -921,8 +965,8 @@
   "tr": "al-Fāḥisha, al-Faḥshāʾ",
   "def": "A grave and shameful sin, such as adultery.",
   "what": [
-   "<em>Al-fāḥisha</em> and <em>al-faḥshāʾ</em> name an act so gross that it offends both revelation and decency. The Quran uses the word for adultery: “Do not approach adultery; it is an indecency and an evil way” (17:32). It also says that God has forbidden “shameful deeds, whether open or hidden” (7:33), which shows that the term covers private wrongs as well as public ones.",
-   "Scholars read it as a class of major sins with a fixed penalty or a strong moral censure, and adultery is the clearest case. The Quran links prayer with the restraint of such conduct: “Prayer keeps one away from indecency and what is wrong” (29:45). The plural <em>fawāḥish</em> is used for these deeds in general. The word is therefore a standing warning against the gravest moral failings."
+   "<em>Al-fāḥisha</em> and <em>al-faḥshāʾ</em> name an act so gross that it offends both revelation and decency. The Quran uses the word for adultery: “Do not approach adultery; it is an indecency and an evil way” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=32\">17:32</a>). It also says that God has forbidden “shameful deeds, whether open or hidden” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=33\">7:33</a>), which shows that the term covers private wrongs as well as public ones.",
+   "Scholars read it as a class of major sins with a fixed penalty or a strong moral censure, and adultery is the clearest case. The Quran links prayer with the restraint of such conduct: “Prayer keeps one away from indecency and what is wrong” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=45\">29:45</a>). The plural <em>fawāḥish</em> is used for these deeds in general. The word is therefore a standing warning against the gravest moral failings."
   ],
   "misread": "Translated as “immorality” or “lewdness”, which can suggest a matter of taste; the Arabic names an act of grave sin that God has forbidden.",
   "sources": [],
@@ -962,7 +1006,7 @@
   "tr": "fakkara",
   "def": "To think and ponder, and in the end to perceive and know the patterns and will of God.",
   "what": [
-   "<em>Fakkara</em> means to reflect with effort, turning a matter over until its meaning is clear. In the Quran this reflection has a direction: it moves from the signs of creation to their Maker. After naming rain, crops, night and day, sun and moon, the Quran says: “In that are signs for people who reflect” (16:11–12). Believers are described as those who “contemplate the (wonders of) creation in the heavens and the earth” (3:191). The verb is one of the Quran’s favoured ways to invite the reader to think.",
+   "<em>Fakkara</em> means to reflect with effort, turning a matter over until its meaning is clear. In the Quran this reflection has a direction: it moves from the signs of creation to their Maker. After naming rain, crops, night and day, sun and moon, the Quran says: “In that are signs for people who reflect” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=11\">16:11–12</a>). Believers are described as those who “contemplate the (wonders of) creation in the heavens and the earth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=191\">3:191</a>). The verb is one of the Quran’s favoured ways to invite the reader to think.",
    "The same word underlies <em>tafakkur</em>, the practice of contemplating the world as evidence of God’s power and care. Faruqi treats it as the thinking that ends in knowledge of the divine patterns and will, so that thought is an act of worship as well as an exercise of the mind. For this reason, the Muslim tradition has never treated serious thought as opposed to faith."
   ],
   "misread": "Thought is sometimes taken to be a secular activity apart from faith; the Quran presents reflection on creation as a path to knowing God.",
@@ -1000,7 +1044,7 @@
   "tr": "falāḥ",
   "def": "Success in reaching full conviction and realisation of the divine will; the lasting success promised to those who obey God.",
   "what": [
-   "<em>Falāḥ</em> is the success that endures, and the Quran reserves it for those who live by God’s guidance. Surah 23 opens: “Successful indeed are the believers” (23:1), and describes them by their humble prayer, their trustworthiness and their care for charity. Another verse says: “He who purifies himself has succeeded” (87:14). The Quran uses the verb form <em>aflaḥa</em>, “has succeeded”, for such people.",
+   "<em>Falāḥ</em> is the success that endures, and the Quran reserves it for those who live by God’s guidance. Surah 23 opens: “Successful indeed are the believers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=23&amp;verse=1\">23:1</a>), and describes them by their humble prayer, their trustworthiness and their care for charity. Another verse says: “He who purifies himself has succeeded” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=87&amp;verse=14\">87:14</a>). The Quran uses the verb form <em>aflaḥa</em>, “has succeeded”, for such people.",
    "The word is heard five times a day in the call to prayer, in the phrase <em>ḥayya ʿalā al-falāḥ</em>, “come to success”. Placed beside “come to prayer”, it tells the listener where real success lies. Faruqi defines it as full conviction and realisation of God’s will, which is a larger idea than prosperity or winning. Its opposite is <em>khusrān</em>, loss. Success in this sense is measured by the verdict of God and not by the world."
   ],
   "misread": "Usually translated “prosperity” or “success”, which suggests worldly gain; the Quranic term means success before God, in this life and the next.",
@@ -1039,7 +1083,7 @@
   "tr": "faqaha",
   "def": "To understand the ordinances of God, His revelation and His patterns in creation, which makes it a synonym of ʿilm; also to know Islamic law and apply it properly.",
   "what": [
-   "<em>Faqaha</em> means to grasp a matter with understanding, and it is the verb from which <em>fiqh</em> comes. The Quran calls on a party from every group to go out “to gain deep understanding in religion” and to warn their people on return (9:122). It also speaks of those who have hearts with which they “do not understand” (7:179), and the word there is the same root.",
+   "<em>Faqaha</em> means to grasp a matter with understanding, and it is the verb from which <em>fiqh</em> comes. The Quran calls on a party from every group to go out “to gain deep understanding in religion” and to warn their people on return (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=122\">9:122</a>). It also speaks of those who have hearts with which they “do not understand” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=179\">7:179</a>), and the word there is the same root.",
    "In its wide sense the verb is close to <em>ʿilm</em>, knowledge of what God has revealed and of how He has ordered creation. In its narrower sense it names knowledge of the rules of Islamic law and the skill to apply them. The Prophet (peace be upon him) said: “If God wants good for a person, He gives him understanding in religion” (<a href=\"https://sunnah.com/bukhari:71\">Sahih al-Bukhari 71</a>; <a href=\"https://sunnah.com/muslim:1037a\">Sahih Muslim 1037</a>)."
   ],
   "misread": "Reduced to “jurisprudence”, which drops the first and wider sense of understanding God’s revelation and His order in creation.",
@@ -1078,7 +1122,7 @@
   "def": "A person of deep understanding of religion, used for a jurist and as a synonym of ʿālim; the plural is fuqahāʾ.",
   "what": [
    "A <em>faqīh</em> is one who has <em>fiqh</em>, a thorough understanding of the religion. The plural is <em>fuqahāʾ</em>. In the sense Faruqi gives, it is a synonym of <em>ʿālim</em>, a person of knowledge. In common use it names a jurist who can draw out legal rulings from the Quran and the <em>sunna</em> and give an answer to a question of practice.",
-   "The Quran’s call for people to gain understanding in religion and to teach it (9:122) is the basis for the standing of such scholars. The great jurists, among them Abu Hanifa, Malik, al-Shafiʿi and Ahmad ibn Hanbal, are called <em>fuqahāʾ</em>. The title does not require a state office; it rests on learning and character, and the community looks to the <em>faqīh</em> for guidance."
+   "The Quran’s call for people to gain understanding in religion and to teach it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=122\">9:122</a>) is the basis for the standing of such scholars. The great jurists, among them Abu Hanifa, Malik, al-Shafiʿi and Ahmad ibn Hanbal, are called <em>fuqahāʾ</em>. The title does not require a state office; it rests on learning and character, and the community looks to the <em>faqīh</em> for guidance."
   ],
   "misread": "Rendered “jurist” alone, which omits the older sense in which the <em>faqīh</em> is simply a scholar who understands the religion.",
   "sources": [],
@@ -1117,15 +1161,16 @@
   "tr": "fasaqa",
   "def": "To commit sin, or to follow a course of sinfulness and evil that stops short of apostasy or blasphemy.",
   "what": [
-   "<em>Fasaqa</em> means to depart from obedience to God by sinning, while remaining within the faith. The one who does so is a <em>fāsiq</em>, and the state is <em>fisq</em> or <em>fusūq</em>. The Quran lists three things that God has made hateful to the believer: disbelief, <em>fusūq</em> and disobedience (49:7). The word thus names a lesser rank than disbelief but a serious one.",
-   "Jurists apply the title <em>fāsiq</em> to a Muslim who persists in major sins or openly disregards the law. The Quran tells believers: “If a <em>fāsiq</em> brings you news, verify it” (49:6), and the jurists take from this that the testimony of such a person is to be examined with care. The term does not strip a person of Islam. The term thus names a grave failing within the community of the faithful."
+   "<em>Fasaqa</em> means to depart from obedience to God by sinning, while remaining within the faith. The one who does so is a <em>fāsiq</em>, and the state is <em>fisq</em> or <em>fusūq</em>. The Quran lists three things that God has made hateful to the believer: disbelief, <em>fusūq</em> and disobedience (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=7\">49:7</a>). The word thus names a lesser rank than disbelief but a serious one.",
+   "Jurists apply the title <em>fāsiq</em> to a Muslim who persists in major sins or openly disregards the law. The Quran tells believers: “If a <em>fāsiq</em> brings you news, verify it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=6\">49:6</a>), and the jurists take from this that the testimony of such a person is to be examined with care. The term does not strip a person of Islam. The term thus names a grave failing within the community of the faithful."
   ],
   "misread": "Translated “wickedness” or “evil”, which can read as unbelief; the term names sinful conduct that falls short of apostasy or blasphemy.",
   "sources": [],
   "terms": [
    "kufr",
    "fahisha",
-   "kafir"
+   "kafir",
+   "fahishah-al"
   ],
   "articles": [],
   "type": "ethics",
@@ -1163,8 +1208,8 @@
   "tr": "fataha",
   "def": "Said of God: to grant His servants victory over their enemies, or to open a way out of their difficulties, moral or material.",
   "what": [
-   "<em>Fataha</em> means to open. When God is the subject, it means He opens a path for His servants, whether by giving them victory over an enemy or by releasing them from a hardship. “Whatever mercy God opens for people, none can withhold it” (35:2). Surah 48 begins: “Truly We have granted you a clear victory” (48:1), using the same root.",
-   "The Quran also uses the verb for blessings opened to those of faith: “If the people of the towns had but believed and feared Allah, We should indeed have opened out to them (All kinds of) blessings from heaven and earth” (7:96). In this sense the verb joins the moral and the material. An opening in the heart, such as guidance or relief from despair, is as much a gift of God as success in battle."
+   "<em>Fataha</em> means to open. When God is the subject, it means He opens a path for His servants, whether by giving them victory over an enemy or by releasing them from a hardship. “Whatever mercy God opens for people, none can withhold it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=35&amp;verse=2\">35:2</a>). Surah 48 begins: “Truly We have granted you a clear victory” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=1\">48:1</a>), using the same root.",
+   "The Quran also uses the verb for blessings opened to those of faith: “If the people of the towns had but believed and feared Allah, We should indeed have opened out to them (All kinds of) blessings from heaven and earth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=96\">7:96</a>). In this sense the verb joins the moral and the material. An opening in the heart, such as guidance or relief from despair, is as much a gift of God as success in battle."
   ],
   "misread": "Rendered “to conquer”, which narrows an act of divine opening that may be moral as well as military.",
   "sources": [],
@@ -1199,7 +1244,7 @@
   "tr": "fatana",
   "def": "To beguile, mislead or draw someone away from the straight path, al-ṣirāṭ al-mustaqīm.",
   "what": [
-   "<em>Fatana</em> means to put to trial, and by extension to lure a person off course. The Quran uses it of efforts to turn the Prophet (peace be upon him) from his message: “their purpose was to tempt thee away from that which We had revealed unto thee” (17:73). Another verse warns him to “beware of them lest they beguile thee from any of that (teaching) which Allah hath sent down to thee” (5:49). In each case the verb describes an attempt to separate a person from what God has revealed.",
+   "<em>Fatana</em> means to put to trial, and by extension to lure a person off course. The Quran uses it of efforts to turn the Prophet (peace be upon him) from his message: “their purpose was to tempt thee away from that which We had revealed unto thee” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=73\">17:73</a>). Another verse warns him to “beware of them lest they beguile thee from any of that (teaching) which Allah hath sent down to thee” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=49\">5:49</a>). In each case the verb describes an attempt to separate a person from what God has revealed.",
    "The same root gives <em>fitna</em>, a trial or a cause of temptation, and <em>maftūn</em>, one who has been led astray. Faruqi’s gloss stresses the direction: the person is drawn away from <em>al-ṣirāṭ al-mustaqīm</em>, the path of guidance that Muslims ask for in every <em>rakʿa</em> of prayer. The verb can describe the work of a human tempter or of Satan. It is therefore a word of warning for every believer."
   ],
   "misread": "Often rendered “to tempt” alone, which does not show that the temptation leads away from the straight path.",
@@ -1243,7 +1288,7 @@
   "tr": "fatḥ",
   "def": "The act of opening or granting, as in fataha, and the victory or opening that is granted; the plural is al-futūḥāt.",
   "what": [
-   "<em>Fatḥ</em> is the noun of <em>fataha</em>: the opening that God grants and the victory that results. Surah 48 is called <em>al-Fatḥ</em>, and its first verse reads: “We have granted you a clear victory” (48:1). Surah 110 opens: “When the help of God and the victory (<em>al-fatḥ</em>) come” (110:1). The word is thus linked to the greatest events in the life of the Prophet (peace be upon him).",
+   "<em>Fatḥ</em> is the noun of <em>fataha</em>: the opening that God grants and the victory that results. Surah 48 is called <em>al-Fatḥ</em>, and its first verse reads: “We have granted you a clear victory” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=1\">48:1</a>). Surah 110 opens: “When the help of God and the victory (<em>al-fatḥ</em>) come” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=110&amp;verse=1\">110:1</a>). The word is thus linked to the greatest events in the life of the Prophet (peace be upon him).",
    "Muslim writers have often used <em>fatḥ</em> for the peaceful entry of the Prophet into Mecca in the eighth year after the <em>hijra</em>, where the term implies the opening of a city and of hearts to the faith. Its plural, <em>al-futūḥāt</em>, names the successive victories of the early community. Faruqi asks that the Arabic term be kept, because “conquest” shows only the material side. It also conveys that the result belongs to God, who grants it."
   ],
   "misread": "Translated “conquest”, which reads as military seizure; the Arabic term stresses an opening granted by God.",
@@ -1281,8 +1326,8 @@
   "tr": "al-Fātiḥ, al-Fattāḥ",
   "def": "Divine names meaning He Who grants fatḥ, and He Who always grants it: the Opener, the One Who opens the way to victory and relief.",
   "what": [
-   "<em>Al-Fattāḥ</em> is among the traditional ninety-nine names of God, and it occurs in the Quran: “He is the All-Knowing <em>Fattāḥ</em>” (34:26), a phrase usually rendered “the All-Knowing Judge”, because the word also means one who decides a matter. <em>Al-Fātiḥ</em> is the plain agent form, God as the one who opens. Both forms are drawn from <em>fataha</em>, which means to open.",
-   "The intensive <em>fattāḥ</em> says that God opens again and again. He opens the way to victory, as in 48:1, and the doors of mercy and provision (35:2). Believers invoke the name when they ask for relief from a hardship, and for the opening of understanding. Faruqi’s gloss ties both names to <em>fatḥ</em>, the opening that God alone grants. The believer may therefore ask Him to open a door that seems closed."
+   "<em>Al-Fattāḥ</em> is among the traditional ninety-nine names of God, and it occurs in the Quran: “He is the All-Knowing <em>Fattāḥ</em>” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=34&amp;verse=26\">34:26</a>), a phrase usually rendered “the All-Knowing Judge”, because the word also means one who decides a matter. <em>Al-Fātiḥ</em> is the plain agent form, God as the one who opens. Both forms are drawn from <em>fataha</em>, which means to open.",
+   "The intensive <em>fattāḥ</em> says that God opens again and again. He opens the way to victory, as in <a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=1\">48:1</a>, and the doors of mercy and provision (<a href=\"https://corpus.quran.com/translation.jsp?chapter=35&amp;verse=2\">35:2</a>). Believers invoke the name when they ask for relief from a hardship, and for the opening of understanding. Faruqi’s gloss ties both names to <em>fatḥ</em>, the opening that God alone grants. The believer may therefore ask Him to open a door that seems closed."
   ],
   "misread": "Rendered “the Judge” or “the Opener” as though one meaning exhausted it; the Quranic usage joins opening a way with deciding a matter.",
   "sources": [],
@@ -1322,7 +1367,7 @@
   "tr": "al-Fātiḥa",
   "def": "The opening surah of the Noble Quran.",
   "what": [
-   "<em>Al-Fātiḥa</em> is the first surah of the Quran, of seven verses. Its name means “the Opening”. It begins with praise of God, Lord of the worlds, and states the pledge “You alone we worship, and from You alone we seek help” (1:5). It closes with the prayer to be guided on the straight path (1:6–7). The Quran refers to “the seven oft-repeated verses” (15:87), which the Prophet (peace be upon him) identified with it (Sahih al-Bukhari 4474).",
+   "<em>Al-Fātiḥa</em> is the first surah of the Quran, of seven verses. Its name means “the Opening”. It begins with praise of God, Lord of the worlds, and states the pledge “You alone we worship, and from You alone we seek help” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=5\">1:5</a>). It closes with the prayer to be guided on the straight path (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=6\">1:6–7</a>). The Quran refers to “the seven oft-repeated verses” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=87\">15:87</a>), which the Prophet (peace be upon him) identified with it (<a href=\"https://sunnah.com/bukhari:4474\">Sahih al-Bukhari 4474</a>).",
    "Muslims recite <em>al-Fātiḥa</em> in every <em>rakʿa</em> of the prayer. The Prophet said that there is no prayer for one who does not recite the Opening of the Book (<a href=\"https://sunnah.com/bukhari:756\">Sahih al-Bukhari 756</a>; <a href=\"https://sunnah.com/muslim:394a\">Sahih Muslim 394</a>). It is also recited at many other moments, including the opening of gatherings, and over the sick in supplication. It holds in brief the aims of the whole Quran."
   ],
   "misread": "Sometimes called “the Lord’s Prayer of Islam”, which borrows a Christian category; the Muslim term is the Opening of the Book, recited within each prayer.",
@@ -1363,8 +1408,8 @@
   "tr": "fawātiḥ al-suwar",
   "def": "The letters of the Arabic alphabet that stand at the head of a number of surahs.",
   "what": [
-   "Twenty-nine surahs of the Quran open with one or more letters of the Arabic alphabet, read out by their names and not as words. The first is surah 2, which begins <em>Alif Lām Mīm</em> (2:1). Others include <em>Yā Sīn</em> (36:1), <em>Qāf</em> (50:1) and <em>Nūn</em> (68:1). In all, fourteen different letters are used, alone or in combination. The Quran’s reciters pronounce them letter by letter.",
-   "Their meaning is not settled. Al-Tabari counts them among the ambiguous verses whose <em>taʾwīl</em> only God knows (<em>Jāmiʿ al-bayān</em>, vol. 6, p. 181). Others propose that they point to the fact that the Quran is built of the very letters the Arabs used, and yet cannot be matched (compare 2:23). Many of these surahs go on at once to speak of the Book’s revelation. The term is also given as <em>al-ḥurūf al-muqaṭṭaʿa</em>, the disjoined letters."
+   "Twenty-nine surahs of the Quran open with one or more letters of the Arabic alphabet, read out by their names and not as words. The first is surah 2, which begins <em>Alif Lām Mīm</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=1\">2:1</a>). Others include <em>Yā Sīn</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=36&amp;verse=1\">36:1</a>), <em>Qāf</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=50&amp;verse=1\">50:1</a>) and <em>Nūn</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=68&amp;verse=1\">68:1</a>). In all, fourteen different letters are used, alone or in combination. The Quran’s reciters pronounce them letter by letter.",
+   "Their meaning is not settled. Al-Tabari counts them among the ambiguous verses whose <em>taʾwīl</em> only God knows (<em>Jāmiʿ al-bayān</em>, vol. 6, p. 181). Others propose that they point to the fact that the Quran is built of the very letters the Arabs used, and yet cannot be matched (compare <a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=23\">2:23</a>). Many of these surahs go on at once to speak of the Book’s revelation. The term is also given as <em>al-ḥurūf al-muqaṭṭaʿa</em>, the disjoined letters."
   ],
   "misread": "Called “mysterious letters” as if a hidden code; they are an opening feature of the revelation whose sense is disputed or known to God.",
   "sources": [],
@@ -1404,7 +1449,7 @@
   "def": "Thought and intellection in their general sense.",
   "what": [
    "<em>Fikr</em> is the general word for thought: the act of the mind in considering a matter, together with its product. It is the noun related to the verb <em>fakkara</em>, to ponder. Where <em>fakkara</em> in the Quran leads to the signs of God in creation, <em>fikr</em> is used in later Arabic writing for thought of every kind, including philosophy and the thinking of a school or a movement.",
-   "Muslim authors have produced a long literature on <em>fikr</em>. The phrase <em>al-fikr al-islāmī</em>, Islamic thought, refers to the body of thinking developed by scholars in theology, law, ethics and the sciences. In the Quran the related verbal forms are always positive, and the book urges people to reflect (6:50, 16:44). The noun itself is not found in the Quran, which uses verb forms."
+   "Muslim authors have produced a long literature on <em>fikr</em>. The phrase <em>al-fikr al-islāmī</em>, Islamic thought, refers to the body of thinking developed by scholars in theology, law, ethics and the sciences. In the Quran the related verbal forms are always positive, and the book urges people to reflect (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=50\">6:50</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=44\">16:44</a>). The noun itself is not found in the Quran, which uses verb forms."
   ],
   "misread": "Treated as a neutral word for any thinking; in Muslim usage it is tied to the call to reflect on God’s signs.",
   "sources": [],
@@ -1443,7 +1488,7 @@
   "def": "The moral and material victories granted to Muhammad (peace be upon him) and his early followers, and so the conversion of whole populations to Islam.",
   "what": [
    "<em>Al-futūḥāt</em> is the plural of <em>fatḥ</em>, an opening or victory granted by God. It names the series of victories that came to Muhammad (peace be upon him) and the early community, beginning with the opening of Mecca and extending to Syria, Iraq, Egypt, Persia and further. The word covers both the military outcome and the spread of the faith. The unit of meaning is thus the victory as God’s gift, whatever its field.",
-   "Faruqi’s definition goes further than the common sense of “the conquests”. He includes the moral victories, and the entry of whole populations into Islam, as part of what the term means. The Quran gives the pattern: “When the help of God and the victory come, and you see people entering the religion of God in crowds” (110:1–2). The book of Ibn ʿArabī called <em>al-Futūḥāt al-Makkiyya</em> uses the same word for another kind of opening, the spiritual. The meaning is therefore wider than the English word “conquests” allows."
+   "Faruqi’s definition goes further than the common sense of “the conquests”. He includes the moral victories, and the entry of whole populations into Islam, as part of what the term means. The Quran gives the pattern: “When the help of God and the victory come, and you see people entering the religion of God in crowds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=110&amp;verse=1\">110:1–2</a>). The book of Ibn ʿArabī called <em>al-Futūḥāt al-Makkiyya</em> uses the same word for another kind of opening, the spiritual. The meaning is therefore wider than the English word “conquests” allows."
   ],
   "misread": "Rendered “the Islamic conquests”, which reduces the term to military expansion; it also covers the moral victories and the entry of peoples into Islam.",
   "sources": [],

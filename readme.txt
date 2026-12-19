@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.218.0
+Stable tag: 1.219.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.219.0 =
+* Four listicles answer a ministry page that tells readers Islam has killed 270 million people, is 84 percent politics, threatens the US Constitution through sharia, and is exposed by former terrorists: each claim is traced to its source and checked. Tag names are now lowercase. In the Glossary, 1,599 Quran references and 14 hadith citations now link to the text, 716 related-term links run both ways, 44 entries list related articles, and 24 short entries and 7 people without dates are filled in.
 
 = 1.218.0 =
 * Every Bible reference in the articles and the Glossary now links to its verse or chapter. References that followed a linked one ("Genesis 6:5; 6:6") and chapter references such as "Acts 9" were plain text; 355 now link. Each link was checked against the source of the Bible site, and three that pointed to the wrong place were corrected.
@@ -762,6 +765,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.219.0 =
+Replace the theme files, then publish the four new articles under Theme Options, Content. Tags take their lowercase names and the Glossary pages update on the first admin visit.
 
 = 1.218.0 =
 Replace the theme files, then update the changed articles under Theme Options, Content. The Glossary pages update on the first admin visit.

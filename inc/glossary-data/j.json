@@ -7,11 +7,11 @@
   "tr": "Jabr",
   "def": "A Christian craftsman of Mecca whom opponents claimed taught the Prophet (peace be upon him), a charge the Quran answers.",
   "what": [
-   "Some Meccans said, “It is a man that teaches him.” The Quran replied: “The tongue of him they wickedly point to is notably foreign, while this is Arabic, pure and clear” (16:103). The man named in reports, such as Jabr or Yasar, was a non-Arab who knew little Arabic, and could not have composed the Quran’s eloquence."
+   "Some Meccans said, “It is a man that teaches him.” The Quran replied: “The tongue of him they wickedly point to is notably foreign, while this is Arabic, pure and clear” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=103\">16:103</a>). The man named in reports, such as Jabr or Yasar, was a non-Arab who knew little Arabic, and could not have composed the Quran’s eloquence."
   ],
   "misread": "",
   "sources": [
-   "Commentators gave several names for the man, and none is certain. The point stands: the Quran’s challenge for a surah like it (2:23) was met with silence, not a claim of a tutor."
+   "Commentators gave several names for the man, and none is certain. The point stands: the Quran’s challenge for a surah like it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=23\">2:23</a>) was met with silence, not a claim of a tutor."
   ],
   "terms": [
    "quran",
@@ -35,14 +35,15 @@
   "epithet": "عليه السلام",
   "def": "Son of Isaac and father of Joseph, a prophet whose patience in grief the Quran praises.",
   "what": [
-   "His birth was foretold with that of Isaac (11:71). “We gave him Isaac and Jacob, each of whom We guided” (6:84). He urged his sons to die as Muslims (2:132–133), and when Joseph was lost he said: “Beautiful patience!” (12:18). His other name was Israel (3:93)."
+   "His birth was foretold with that of Isaac (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=71\">11:71</a>). “We gave him Isaac and Jacob, each of whom We guided” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=84\">6:84</a>). He urged his sons to die as Muslims (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=132\">2:132–133</a>), and when Joseph was lost he said: “Beautiful patience!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=18\">12:18</a>). His other name was Israel (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=93\">3:93</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "isaac",
    "joseph",
-   "israel"
+   "israel",
+   "sabir"
   ],
   "articles": [
    "scholars-who-shaped-islamic-study",
@@ -61,10 +62,13 @@
   "tr": "Jadīdiyya",
   "def": "A reform movement among Muslims of the Russian Empire in the late nineteenth century.",
   "what": [
-   "The Jadids, led by figures such as Ismail Gasprinski (1851–1914), set up “new method” schools that taught reading by sound, along with science, geography and languages, in place of rote learning only. They also printed newspapers and argued that Islam, rightly understood, calls for learning."
+   "The Jadids, led by figures such as Ismail Gasprinski (1851–1914), set up “new method” schools that taught reading by sound, along with science, geography and languages, in place of rote learning only. They also printed newspapers and argued that Islam, rightly understood, calls for learning.",
+   "The name comes from <em>uṣūl-i jadīd</em>, the “new method” of teaching in the Qur’an schools. Its supporters called themselves progressives, intellectuals or simply the youth, and spread their ideas through newspapers and journals."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Jadids held that the Muslims of the empire had fallen into decline and that a return to the sources of Islam, joined to modern learning, would restore them. Under Soviet rule they were denounced as the voice of the bourgeoisie and fell in the same purges as the religious scholars they had argued with."
+  ],
   "terms": [
    "ijtihad",
    "education"
@@ -115,14 +119,17 @@
   "tr": "jāhiliyya",
   "def": "The “age of ignorance”: the Arabia before the Prophet (peace be upon him), marked by idol worship, tribal feud and the burying of daughters.",
   "what": [
-   "The Quran uses the word for the pride and rage of the unbelievers (48:26) and warns women against “a dazzling display, like that of the former Times of Ignorance” (33:33). Ja‘far ibn Abi Talib told the king of Abyssinia that before Islam “we were people of jahiliyya, worshipping idols, eating carrion, committing shameful acts, and the strong among us devoured the weak”, and that the Prophet called them to truth, honesty and kindness to kin (Musnad Ahmad). Poetry, hospitality and courage did exist then, and Islam kept the good."
+   "The Quran uses the word for the pride and rage of the unbelievers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=26\">48:26</a>) and warns women against “a dazzling display, like that of the former Times of Ignorance” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=33\">33:33</a>). Ja‘far ibn Abi Talib told the king of Abyssinia that before Islam “we were people of jahiliyya, worshipping idols, eating carrion, committing shameful acts, and the strong among us devoured the weak”, and that the Prophet called them to truth, honesty and kindness to kin (Musnad Ahmad). Poetry, hospitality and courage did exist then, and Islam kept the good."
   ],
   "misread": "The word means a state of moral unawareness, not low intelligence, and some modern writers use it for any society that rejects divine guidance. It is a judgement on behaviour and not on a people.",
   "sources": [],
   "terms": [
    "pre-islamic-arab-deities",
    "imru-al-qais",
-   "abu-jahl"
+   "abu-jahl",
+   "al-kalbi",
+   "jahiliyyah-al",
+   "arabia"
   ],
   "articles": [
    "who-is-allah",
@@ -160,7 +167,11 @@
   "sources": [],
   "terms": [
    "salah",
-   "ummah"
+   "ummah",
+   "ahl-al-sunnah-wal-jamaah",
+   "istawu-yarhamukum-allah",
+   "jumuah-al",
+   "wa-itasimu-bi-habl-allahi-jamian"
   ],
   "articles": [],
   "aliases": [
@@ -187,14 +198,17 @@
   "tr": "al-Quds",
   "def": "The holy city of Jews, Christians and Muslims, whose Al-Aqsa Mosque was the first direction of Muslim prayer.",
   "what": [
-   "The Quran begins the Night Journey “from the Sacred Mosque to the Farthest Mosque, around which We have blessed” (17:1). The Prophet (peace be upon him) and the early Muslims prayed toward Jerusalem for about sixteen or seventeen months before the direction was changed to the Kaaba (2:142–144). He said that one prayer in Mecca’s mosque is worth more than in any other, and that travelling to pray is advised for three mosques only: Mecca, Medina and al-Aqsa (<a href=\"https://sunnah.com/bukhari:1189\">Sahih al-Bukhari 1189</a>). Umar entered Jerusalem in 637 CE and guaranteed its Christians safety for their churches."
+   "The Quran begins the Night Journey “from the Sacred Mosque to the Farthest Mosque, around which We have blessed” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=1\">17:1</a>). The Prophet (peace be upon him) and the early Muslims prayed toward Jerusalem for about sixteen or seventeen months before the direction was changed to the Kaaba (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=142\">2:142–144</a>). He said that one prayer in Mecca’s mosque is worth more than in any other, and that travelling to pray is advised for three mosques only: Mecca, Medina and al-Aqsa (<a href=\"https://sunnah.com/bukhari:1189\">Sahih al-Bukhari 1189</a>). Umar entered Jerusalem in 637 CE and guaranteed its Christians safety for their churches."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "isra-and-miraj",
    "kaaba",
-   "umar-ibn-al-khattab"
+   "umar-ibn-al-khattab",
+   "isra-al",
+   "dome-of-the-rock",
+   "miraj-al"
   ],
   "articles": [
    "qibla-change",
@@ -233,14 +247,17 @@
   "tr": "Yahūd",
   "def": "The Quran honours Jews as People of the Book and descendants of the prophets, and it speaks of them in praise and in criticism.",
   "what": [
-   "“Those who believe, the Jews, the Christians and the Sabians, whoever believes in God and the Last Day and does good, shall have their reward with their Lord” (2:62; also 5:69). “Among the People of the Book are some who, if you trust them with a heap of gold, return it” (3:75). The Prophet (peace be upon him) stood up for the funeral procession of a Jew and said, “Is it not a soul?” (<a href=\"https://sunnah.com/bukhari:1312\">Sahih al-Bukhari 1312</a>). Jewish scholars flourished under Muslim rule, as Maimonides did in Cairo."
+   "“Those who believe, the Jews, the Christians and the Sabians, whoever believes in God and the Last Day and does good, shall have their reward with their Lord” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=62\">2:62</a>; also <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=69\">5:69</a>). “Among the People of the Book are some who, if you trust them with a heap of gold, return it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=75\">3:75</a>). The Prophet (peace be upon him) stood up for the funeral procession of a Jew and said, “Is it not a soul?” (<a href=\"https://sunnah.com/bukhari:1312\">Sahih al-Bukhari 1312</a>). Jewish scholars flourished under Muslim rule, as Maimonides did in Cairo."
   ],
-  "misread": "The Quran’s criticisms address specific acts of some groups at the time of the revelation, and are paralleled by criticisms of Muslims; the Quran also speaks of the faithful among them (3:113–115). Hatred of Jews as a people has no basis in the Quran, which says of the People of the Book: “Not all of them are alike” (3:113).",
+  "misread": "The Quran’s criticisms address specific acts of some groups at the time of the revelation, and are paralleled by criticisms of Muslims; the Quran also speaks of the faithful among them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=113\">3:113–115</a>). Hatred of Jews as a people has no basis in the Quran, which says of the People of the Book: “Not all of them are alike” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=113\">3:113</a>).",
   "sources": [],
   "terms": [
    "israel",
    "ahl-al-kitab",
-   "moses"
+   "moses",
+   "ibn-al-qayyim",
+   "josephus",
+   "talmud"
   ],
   "articles": [
    "ezra-and-mary",
@@ -281,21 +298,25 @@
   "tr": "Jihād",
   "def": "Striving in the cause of God, which includes the moral struggle, and, under strict rules, defensive fighting.",
   "what": [
-   "The word means “striving”. The Quran commands Muslims to “strive for God as He deserves” (22:78) and, in an early Meccan verse, to strive against the unbelievers with the Quran itself (25:52). The word for armed fighting is a separate one, <em>qitāl</em>.",
-   "Permission to fight came after years of persecution, to “those against whom war is made, permission is given (to fight), because they are wronged” (22:39). The same passage names monasteries, churches, synagogues and mosques as places that fighting is meant to protect (22:40)."
+   "The word means “striving”. The Quran commands Muslims to “strive for God as He deserves” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=78\">22:78</a>) and, in an early Meccan verse, to strive against the unbelievers with the Quran itself (<a href=\"https://corpus.quran.com/translation.jsp?chapter=25&amp;verse=52\">25:52</a>). The word for armed fighting is a separate one, <em>qitāl</em>.",
+   "Permission to fight came after years of persecution, to “those against whom war is made, permission is given (to fight), because they are wronged” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=39\">22:39</a>). The same passage names monasteries, churches, synagogues and mosques as places that fighting is meant to protect (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=40\">22:40</a>)."
   ],
   "misread": "That jihad is holy war to convert or kill non-Muslims everywhere.",
   "sources": [
-   "The Quran limits fighting to those who fight, and forbids exceeding the limit (2:190). The Prophet (peace be upon him) is reported to have forbidden killing women and children (<a href=\"https://sunnah.com/bukhari:3015\">Sahih al-Bukhari 3015</a>), and Abu Bakr’s instructions to an army, recorded in the Muwatta of Malik, forbid killing the elderly, monks and non-combatants and cutting down fruit trees. A saying reported in Abu Dawud and al-Tirmidhi calls the best jihad “a word of truth before an unjust ruler”."
+   "The Quran limits fighting to those who fight, and forbids exceeding the limit (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=190\">2:190</a>). The Prophet (peace be upon him) is reported to have forbidden killing women and children (<a href=\"https://sunnah.com/bukhari:3015\">Sahih al-Bukhari 3015</a>), and Abu Bakr’s instructions to an army, recorded in the Muwatta of Malik, forbid killing the elderly, monks and non-combatants and cutting down fruit trees. A saying reported in Abu Dawud and al-Tirmidhi calls the best jihad “a word of truth before an unjust ruler”."
   ],
   "terms": [
    "fitna",
    "asbab-al-nuzul",
-   "naskh"
+   "naskh",
+   "fighting",
+   "aggression",
+   "extremism"
   ],
   "articles": [
    "islam-religion-of-peace",
-   "war-and-killing-in-islam"
+   "war-and-killing-in-islam",
+   "jihad-killed-millions-claim"
   ],
   "type": "law",
   "aliases": [
@@ -327,16 +348,19 @@
   "tr": "jinn",
   "def": "Unseen beings made from smokeless fire, who like humans have free will and can believe or disbelieve.",
   "what": [
-   "“He created Jinns from fire free of smoke” (55:15). Surah 72 is named for them: a group heard the Quran and said, “We have heard a wondrous recitation that guides to right conduct, and we believe in it” (72:1–2); some are righteous and some are not (72:11). Iblis was one of them (18:50). The Quran says that they and humans were created to worship God (51:56)."
+   "“He created Jinns from fire free of smoke” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=15\">55:15</a>). Surah 72 is named for them: a group heard the Quran and said, “We have heard a wondrous recitation that guides to right conduct, and we believe in it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=72&amp;verse=1\">72:1–2</a>); some are righteous and some are not (<a href=\"https://corpus.quran.com/translation.jsp?chapter=72&amp;verse=11\">72:11</a>). Iblis was one of them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=50\">18:50</a>). The Quran says that they and humans were created to worship God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=51&amp;verse=56\">51:56</a>)."
   ],
   "misread": "",
   "sources": [
-   "Humans cannot see jinn, and only God knows the unseen (27:65). Scholars warn against fortune-telling and dealings with them (72:6), and affirm that no one is harmed except by God’s permission. The tales of genies in lamps are folklore."
+   "Humans cannot see jinn, and only God knows the unseen (<a href=\"https://corpus.quran.com/translation.jsp?chapter=27&amp;verse=65\">27:65</a>). Scholars warn against fortune-telling and dealings with them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=72&amp;verse=6\">72:6</a>), and affirm that no one is harmed except by God’s permission. The tales of genies in lamps are folklore."
   ],
   "terms": [
    "iblis",
    "angels",
-   "quran"
+   "quran",
+   "ruh",
+   "shooting-stars-and-the-jinn",
+   "solomon"
   ],
   "articles": [
    "al-zutt-allegation",
@@ -373,7 +397,7 @@
   "tr": "Jizya",
   "def": "A tax paid by non-Muslim adult men under Muslim rule, in return for protection and exemption from military service.",
   "what": [
-   "The Quran mentions it once (9:29). In the classical law, women, children, the elderly, the poor and monks were exempt, and the tax was a due in place of the military service and the zakat that Muslims owed. In return the state owed protection of life, property and worship.",
+   "The Quran mentions it once (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=29\">9:29</a>). In the classical law, women, children, the elderly, the poor and monks were exempt, and the tax was a due in place of the military service and the zakat that Muslims owed. In return the state owed protection of life, property and worship.",
    "Abu Yusuf’s <em>Kitab al-Kharaj</em> reports that when Muslim forces in Syria could not protect a town, Abu Ubayda returned the tax they had collected, saying that without protection it was not owed."
   ],
   "misread": "That it was a ransom or extortion, “convert or pay”.",
@@ -383,7 +407,8 @@
   "terms": [
    "dhimmi",
    "ahl-al-kitab",
-   "zakat"
+   "zakat",
+   "jizyah"
   ],
   "articles": [
    "jizya"
@@ -411,13 +436,14 @@
   "epithet": "عليه السلام",
   "def": "A prophet who is held up as the model of patience in affliction.",
   "what": [
-   "“And (remember) Job, when He cried to his Lord, 'Truly distress has seized me, but Thou art the Most Merciful of those that are merciful.' So We listened to him: We removed the distress that was on him” (21:83–84). God calls him “an excellent servant, ever turning to Him” (38:44). The Quran gives no detail of the illness or of the loss; his story is the answer to hardship by patience and prayer."
+   "“And (remember) Job, when He cried to his Lord, 'Truly distress has seized me, but Thou art the Most Merciful of those that are merciful.' So We listened to him: We removed the distress that was on him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=83\">21:83–84</a>). God calls him “an excellent servant, ever turning to Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=44\">38:44</a>). The Quran gives no detail of the illness or of the loss; his story is the answer to hardship by patience and prayer."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "prophets",
-   "adversity"
+   "adversity",
+   "sabir"
   ],
   "articles": [],
   "aliases": [
@@ -437,13 +463,16 @@
   ],
   "misread": "",
   "sources": [
-   "Muslims answer that the Quran presents itself as a confirmation of the earlier prophets’ message and a correction of what was changed (5:48), not as a Christian sect. John’s picture of the Quran contains errors about its content."
+   "Muslims answer that the Quran presents itself as a confirmation of the earlier prophets’ message and a correction of what was changed (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=48\">5:48</a>), not as a Christian sect. John’s picture of the Quran contains errors about its content."
   ],
   "terms": [
    "isa",
    "ahl-al-kitab"
   ],
-  "articles": [],
+  "articles": [
+   "islam-arian-heresy-claim",
+   "uncreated-quran-and-the-logos"
+  ],
   "aliases": [
    "Yuhanna Al-Dimashqi"
   ]
@@ -457,11 +486,11 @@
   "epithet": "عليه السلام",
   "def": "The prophet swallowed by a fish, who called out in the darkness and was saved; the tenth surah is named for him.",
   "what": [
-   "“And remember Zun-nun, when he departed in wrath: He imagined that We had no power over him! But he cried through the depths of darkness, 'There is no god but thou: glory to thee: I was indeed wrong!' So We listened to him: and delivered him from distress” (21:87–88). He was sent to a hundred thousand or more (37:147), and they believed and were spared (10:98). The Prophet (peace be upon him) said not to prefer him over Jonah (<a href=\"https://sunnah.com/bukhari:3395\">Sahih al-Bukhari 3395</a>), a lesson of humility among prophets."
+   "“And remember Zun-nun, when he departed in wrath: He imagined that We had no power over him! But he cried through the depths of darkness, 'There is no god but thou: glory to thee: I was indeed wrong!' So We listened to him: and delivered him from distress” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=87\">21:87–88</a>). He was sent to a hundred thousand or more (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=147\">37:147</a>), and they believed and were spared (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=98\">10:98</a>). The Prophet (peace be upon him) said not to prefer him over Jonah (<a href=\"https://sunnah.com/bukhari:3395\">Sahih al-Bukhari 3395</a>), a lesson of humility among prophets."
   ],
   "misread": "",
   "sources": [
-   "The Quran says Jonah was cast on a bare shore while ill (37145), and God made a gourd tree grow over him; the supplication of 21:87 is a favourite of Muslims in distress."
+   "The Quran says Jonah was cast on a bare shore while ill (37145), and God made a gourd tree grow over him; the supplication of <a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=87\">21:87</a> is a favourite of Muslims in distress."
   ],
   "terms": [
    "prophets",
@@ -487,14 +516,17 @@
   "epithet": "عليه السلام",
   "def": "Son of Jacob, whose story, told in surah 12, the Quran calls “the best of stories”.",
   "what": [
-   "Surah 12 tells of his dream, the jealousy of his brothers, the well, slavery in Egypt, the false accusation, prison and rise to authority, and the reunion. It shows his patience, his chastity, and his forgiveness: “No blame on you today; may God forgive you” (12:92). Jacob’s answer to his grief is “beautiful patience” (12:18, 12:83)."
+   "Surah 12 tells of his dream, the jealousy of his brothers, the well, slavery in Egypt, the false accusation, prison and rise to authority, and the reunion. It shows his patience, his chastity, and his forgiveness: “No blame on you today; may God forgive you” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=92\">12:92</a>). Jacob’s answer to his grief is “beautiful patience” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=18\">12:18</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=83\">12:83</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "jacob",
    "prophets",
-   "adversity"
+   "adversity",
+   "egypt",
+   "al-aziz",
+   "dirham"
   ],
   "articles": [
    "haman-anachronism",
@@ -512,14 +544,17 @@
   "tr": "ḥukm",
   "def": "Judgement in the Quran: God’s judgement on the Last Day, and the duty to judge with justice among people.",
   "what": [
-   "“Allah doth command you to render back your Trusts to those to whom they are due; And when ye judge between man and man, that ye judge with justice” (4:58). “let not the hatred of others to you make you swerve to wrong and depart from justice. Be just: that is next to piety” (5:8). The Quran repeats that every person will be shown his record, and none will be wronged “by even the weight of an atom” (4:40, 99:7–8)."
+   "“Allah doth command you to render back your Trusts to those to whom they are due; And when ye judge between man and man, that ye judge with justice” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=58\">4:58</a>). “let not the hatred of others to you make you swerve to wrong and depart from justice. Be just: that is next to piety” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=8\">5:8</a>). The Quran repeats that every person will be shown his record, and none will be wronged “by even the weight of an atom” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=40\">4:40</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=99&amp;verse=7\">99:7–8</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "akhira",
    "justice",
-   "equality"
+   "equality",
+   "akhirah-al",
+   "amala",
+   "hashr-al"
   ],
   "articles": [
    "apostasy-in-islam",
@@ -550,13 +585,14 @@
   "tr": "al-Jūdī",
   "def": "The mountain on which the Quran says Noah’s ark came to rest.",
   "what": [
-   "“O earth! swallow up thy water, and O sky! Withhold (thy rain)! and the water abated, and the matter was ended. The Ark rested on Mount Judi” (11:44). The Quran names no site on the map, and the name Judi is applied by tradition to a mountain in the Kurdish region of the upper Tigris."
+   "“O earth! swallow up thy water, and O sky! Withhold (thy rain)! and the water abated, and the matter was ended. The Ark rested on Mount Judi” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=44\">11:44</a>). The Quran names no site on the map, and the name Judi is applied by tradition to a mountain in the Kurdish region of the upper Tigris."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "noah",
-   "prophets"
+   "prophets",
+   "ark"
   ],
   "articles": [],
   "aliases": [
@@ -603,14 +639,17 @@
   "tr": "ʿadl",
   "def": "Fair dealing: the Quran commands justice even toward those one dislikes.",
   "what": [
-   "“God commands justice and excellence” (16:90). “O ye who believe! stand out firmly for Allah, as witnesses to fair dealing, and let not the hatred of others to you make you swerve to wrong and depart from justice. Be just: that is next to piety” (5:8). “Stand firm for justice, as witnesses for God, even against yourselves, your parents and relatives” (4:135). Al-‘Adl, the Just, is one of God’s names."
+   "“God commands justice and excellence” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=90\">16:90</a>). “O ye who believe! stand out firmly for Allah, as witnesses to fair dealing, and let not the hatred of others to you make you swerve to wrong and depart from justice. Be just: that is next to piety” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=8\">5:8</a>). “Stand firm for justice, as witnesses for God, even against yourselves, your parents and relatives” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=135\">4:135</a>). Al-‘Adl, the Just, is one of God’s names."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "equality",
    "judgement",
-   "ihsan"
+   "ihsan",
+   "baghy-al",
+   "amana",
+   "islamophobia"
   ],
   "articles": [],
   "aliases": [
@@ -637,8 +676,8 @@
   "tr": "al-Jabbār",
   "def": "A divine name: the Almighty, whose might determines everything in truth.",
   "what": [
-   "<em>Al-Jabbār</em> is one of the names of God and appears in the Quran’s closing verses of surah 59 among His names (59:23). It is a name of power: Faruqi renders it as He Who is almighty and Whose might truly determines everything. Its root also means to mend, as in setting a broken bone, so that it also holds the sense of One who restores the broken and repairs the weak.",
-   "The same word is used for human beings in a bad sense, as in the Quran’s description of obstinate tyrants (11:59, 14:15). The divine name has a different character, since only God has real, unlimited might, and He uses it with justice and mercy. The name is used in supplications asking Him to repair what is broken."
+   "<em>Al-Jabbār</em> is one of the names of God and appears in the Quran’s closing verses of surah 59 among His names (<a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=23\">59:23</a>). It is a name of power: Faruqi renders it as He Who is almighty and Whose might truly determines everything. Its root also means to mend, as in setting a broken bone, so that it also holds the sense of One who restores the broken and repairs the weak.",
+   "The same word is used for human beings in a bad sense, as in the Quran’s description of obstinate tyrants (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=59\">11:59</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=15\">14:15</a>). The divine name has a different character, since only God has real, unlimited might, and He uses it with justice and mercy. The name is used in supplications asking Him to repair what is broken."
   ],
   "misread": "The name is often rendered “the Tyrant” or “the Compeller”, but for God it describes lawful and just might, unlike the human jabbar, who abuses power.",
   "sources": [],
@@ -677,7 +716,7 @@
   "tr": "al-Jāhiliyya",
   "def": "The order in which God’s law does not govern; also the Arabia that preceded Islam.",
   "what": [
-   "<em>Al-jāhiliyya</em> names the condition of a society that does not live under the law of God. The word has a historical meaning, the Arabia before Islam, and Faruqi adds a wider one: any order or regime where God’s law is not in force. The Quran asks, “Is it the judgement of the <em>jāhiliyya</em> they seek? Who is better than God in judgement for people who are certain?” (5:50). The Quran uses the word four times, for the pride of the unbelievers (48:26), for the display of former times (33:33), for wrong thoughts about God (3:154) and for false judgement (5:50). Some modern Muslim writers apply the word to societies of any age that set aside divine guidance."
+   "<em>Al-jāhiliyya</em> names the condition of a society that does not live under the law of God. The word has a historical meaning, the Arabia before Islam, and Faruqi adds a wider one: any order or regime where God’s law is not in force. The Quran asks, “Is it the judgement of the <em>jāhiliyya</em> they seek? Who is better than God in judgement for people who are certain?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=50\">5:50</a>). The Quran uses the word four times, for the pride of the unbelievers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=26\">48:26</a>), for the display of former times (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=33\">33:33</a>), for wrong thoughts about God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=154\">3:154</a>) and for false judgement (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=50\">5:50</a>). Some modern Muslim writers apply the word to societies of any age that set aside divine guidance."
   ],
   "misread": "It is often taken to mean a lack of intelligence or learning, when the word refers to disregard of divine guidance in conduct and law.",
   "sources": [],
@@ -717,7 +756,7 @@
   "tr": "al-Janāba",
   "def": "A state of major ritual impurity, and any act that brings it about, which requires a full bath before prayer.",
   "what": [
-   "<em>Janāba</em> is the state of major ritual impurity. A person in this state is called <em>junub</em>, and the Quran says: “If ye are in a state of ceremonial impurity, bathe your whole body” (5:6; also 4:43). Faruqi defines the term as any act that breaks the ritual purity of the Muslim, together with the state itself. The jurists specify the causes, chiefly sexual relations and emission, and the remedy is the full bath, <em>ghusl</em>. A person in this state does not pray, touch the Quran (on the reading of 56:79, “none shall touch but those who are clean”), or perform the circumambulation of the Kaaba until he has washed. The state is a ritual condition and it carries no moral stain; it is a normal part of married life."
+   "<em>Janāba</em> is the state of major ritual impurity. A person in this state is called <em>junub</em>, and the Quran says: “If ye are in a state of ceremonial impurity, bathe your whole body” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=6\">5:6</a>; also <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=43\">4:43</a>). Faruqi defines the term as any act that breaks the ritual purity of the Muslim, together with the state itself. The jurists specify the causes, chiefly sexual relations and emission, and the remedy is the full bath, <em>ghusl</em>. A person in this state does not pray, touch the Quran (on the reading of <a href=\"https://corpus.quran.com/translation.jsp?chapter=56&amp;verse=79\">56:79</a>, “none shall touch but those who are clean”), or perform the circumambulation of the Kaaba until he has washed. The state is a ritual condition and it carries no moral stain; it is a normal part of married life."
   ],
   "misread": "It is mistaken for a sin or for dirt. It is a temporary ritual state that is removed by washing.",
   "sources": [],
@@ -758,7 +797,7 @@
   "tr": "al-Jarḥ wa-l-Taʿdīl",
   "def": "The science of assessing hadith narrators: their faults (jarḥ) or their reliability (taʿdīl).",
   "what": [
-   "<em>Jarḥ</em> means wounding, that is, finding fault in a narrator, and <em>taʿdīl</em> means declaring him upright. The science investigates the people who passed on hadith so as to judge whether each is trustworthy or not, looking at their honesty, memory and accuracy. It is a main tool for judging the strength of a chain of transmission. The practice rests on the Quranic instruction to verify news brought by a wrongdoer (49:6). Early critics such as Yahya ibn Maʿin and Ahmad ibn Hanbal gave opinions on thousands of narrators, and Ibn Abi Hatim al-Razi compiled a large work titled <em>al-Jarḥ wa-l-Taʿdīl</em>. The science produced detailed biographical dictionaries of narrators."
+   "<em>Jarḥ</em> means wounding, that is, finding fault in a narrator, and <em>taʿdīl</em> means declaring him upright. The science investigates the people who passed on hadith so as to judge whether each is trustworthy or not, looking at their honesty, memory and accuracy. It is a main tool for judging the strength of a chain of transmission. The practice rests on the Quranic instruction to verify news brought by a wrongdoer (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=6\">49:6</a>). Early critics such as Yahya ibn Maʿin and Ahmad ibn Hanbal gave opinions on thousands of narrators, and Ibn Abi Hatim al-Razi compiled a large work titled <em>al-Jarḥ wa-l-Taʿdīl</em>. The science produced detailed biographical dictionaries of narrators."
   ],
   "misread": "Some read it as slander or backbiting, though Muslim, in the introduction to his Sahih, treats it as a duty of protecting the religion from false reports.",
   "sources": [
@@ -800,7 +839,7 @@
   "tr": "Jazā",
   "def": "To repay each person on the Day of Judgement: reward for a life of virtue, or punishment for a life of sin.",
   "what": [
-   "<em>Jazā</em> means to repay, and the noun <em>jazāʾ</em> is the recompense. In the Quran it is God’s requital on the Last Day, when each person is given his due according to what he did. “Then shall anyone who has done an atom's weight of good, see it! And anyone who has done an atom's weight of evil, shall see it” (99:7–8). The reward for good is generous: “He that doeth good shall have ten times as much to his credit: He that doeth evil shall only be recompensed according to his evil” (6:160). The same root yields <em>jazāk Allāh khayran</em>, the phrase people use to thank one another. Faruqi’s definition shows that the word covers both reward and punishment, as a matter of justice."
+   "<em>Jazā</em> means to repay, and the noun <em>jazāʾ</em> is the recompense. In the Quran it is God’s requital on the Last Day, when each person is given his due according to what he did. “Then shall anyone who has done an atom's weight of good, see it! And anyone who has done an atom's weight of evil, shall see it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=99&amp;verse=7\">99:7–8</a>). The reward for good is generous: “He that doeth good shall have ten times as much to his credit: He that doeth evil shall only be recompensed according to his evil” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=160\">6:160</a>). The same root yields <em>jazāk Allāh khayran</em>, the phrase people use to thank one another. Faruqi’s definition shows that the word covers both reward and punishment, as a matter of justice."
   ],
   "misread": "",
   "sources": [],
@@ -808,7 +847,8 @@
    "akhira",
    "judgement",
    "paradise",
-   "hell"
+   "hell",
+   "jazakum-allah-khayr-al-jaza"
   ],
   "articles": [],
   "type": "belief",
@@ -876,7 +916,7 @@
   "tr": "Jizya",
   "def": "The tax paid by non-Muslim adult men of means in an Islamic state, in place of the zakat required of Muslims.",
   "what": [
-   "<em>Jizya</em> is the poll tax that the Islamic state took from its non-Muslim citizens who were free, adult, male and able to pay. Faruqi’s definition notes that the rate could differ by year or place, and that it stood in place of the <em>zakāh</em> that every Muslim must pay. The Quran mentions it once (9:29). In return for payment the state protected the lives, property and worship of those who paid, and it exempted them from military service. Abu Yusuf, in <em>Kitāb al-Kharāj</em>, records that women, children, monks devoted to worship and those unable to work were exempt. The tax ceased to apply in most modern states, where non-Muslims are citizens with equal duties."
+   "<em>Jizya</em> is the poll tax that the Islamic state took from its non-Muslim citizens who were free, adult, male and able to pay. Faruqi’s definition notes that the rate could differ by year or place, and that it stood in place of the <em>zakāh</em> that every Muslim must pay. The Quran mentions it once (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=29\">9:29</a>). In return for payment the state protected the lives, property and worship of those who paid, and it exempted them from military service. Abu Yusuf, in <em>Kitāb al-Kharāj</em>, records that women, children, monks devoted to worship and those unable to work were exempt. The tax ceased to apply in most modern states, where non-Muslims are citizens with equal duties."
   ],
   "misread": "It is often described as a punishment or a payment to avoid conversion. Jurists treated it as a fixed due in return for protection and exemption from service.",
   "sources": [],
@@ -951,7 +991,7 @@
   "tr": "al-Jumuʿa",
   "def": "Friday congregational worship, held at noon with a sermon, and the name of the day itself.",
   "what": [
-   "<em>Al-Jumuʿa</em> is the congregational prayer that Muslims perform on Friday just after midday, and the name of the day. Faruqi calls it the supreme act of worship of the Muslim congregation. The Quran commands: “O ye who believe! When the call is proclaimed to prayer on Friday (the Day of Assembly), hasten earnestly to the Remembrance of Allah, and leave off business (and traffic)” (62:9). The service has two parts: a sermon (<em>khuṭba</em>) given by the imam, and a prayer of two units. It is required of Muslim men who are resident and able, and women may attend. After the prayer, people disperse to seek God’s bounty (62:10). A hadith in Sahih Muslim calls Friday the best day on which the sun rises."
+   "<em>Al-Jumuʿa</em> is the congregational prayer that Muslims perform on Friday just after midday, and the name of the day. Faruqi calls it the supreme act of worship of the Muslim congregation. The Quran commands: “O ye who believe! When the call is proclaimed to prayer on Friday (the Day of Assembly), hasten earnestly to the Remembrance of Allah, and leave off business (and traffic)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=62&amp;verse=9\">62:9</a>). The service has two parts: a sermon (<em>khuṭba</em>) given by the imam, and a prayer of two units. It is required of Muslim men who are resident and able, and women may attend. After the prayer, people disperse to seek God’s bounty (<a href=\"https://corpus.quran.com/translation.jsp?chapter=62&amp;verse=10\">62:10</a>). A hadith in Sahih Muslim calls Friday the best day on which the sun rises."
   ],
   "misread": "It is sometimes called the “Muslim Sabbath”, but Friday is not a day of mandatory rest, since the Quran permits work after the prayer.",
   "sources": [],

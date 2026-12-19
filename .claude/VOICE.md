@@ -109,6 +109,7 @@ Leave them as they are. These decisions set no rule for other articles.
 - The other sites are never called "sister sites" or a "network".
 - Gospel with a capital G (owner's rule, 2026-12-13) only for the Gospel God gave Jesus, the Injīl ("the Torah and the Gospel"). The canonical gospels and any text Christians hold as canonical take a small g: the gospels, the four gospels, the gospel of John, Mark's gospel, the synoptic gospels. Quotations and the titles of published works keep their own spelling.
 - Keyword density (owner's rule, 2026-12-13): each target keyword of an article appears at 1 to 3 percent of its words (occurrences of the phrase divided by the word count), lower in a long article and higher in a short one, always where the sentence reads naturally. The keywords are the search terms the article is written for, and they also go into its title, excerpt, tags and at least one entry title.
+- Tags (owner's rule, 2026-12-19): lowercase names, three to six to an article, taken from the tag list in `inc/data/seed.json` and chosen for the searches the article answers. `bin/check-content.py` fails a capitalised tag.
 
 ## 5. Citations
 
