@@ -519,11 +519,10 @@ Each quotation was read at its source before use; where the original could not b
 - Quran 3:75, 3:113–114, 5:8, 17:106, 33:4–5, 33:37, 41:43, 46:9, 98:4 and 98:6 in A. Yusuf Ali, read through api.alquran.cloud (en.yusufali). Daniel 12:2 and Malachi 4:1 opened on the Bible site.
 - Wikipedia, "Afonso I of Kongo", "Kingdom of Kongo" and "Dahomey", read on 19 December 2026 (the Afonso sentences read in the article's source text).
 
-## Isaiah 7:14 and Crossway's double fulfilment (1.221.0, 2026-12-19)
+## Isaiah 7:14 and double fulfilment (1.221.0, 2026-12-19; revised 1.221.1)
 
-- Andreas J. Köstenberger and Alexander E. Stewart, "Is the Virgin Birth Actually Fulfilling Scripture?", crossway.org, read on 19 December 2026: the sentences quoted on the immediate fulfilment, Isaiah's son and Genesis 24.
 - Hebrew of Isaiah 7:14, 9:5, Genesis 24:16 and 24:43, Proverbs 30:19 and Song of Songs 6:8 (Miqra according to the Masorah), with the Jewish Publication Society's Tanakh and the Koren Jerusalem Bible, read through the Sefaria API.
 - Septuagint Genesis 34:2–3 in Rahlfs's text, read in the CCAT morphological file (ccat.sas.upenn.edu).
 - Justin Martyr, *Dialogue with Trypho* 71 and 84, Ante-Nicene Fathers vol. 1, newadvent.org/fathers/01286.htm.
-- Isaiah 7:14–16 and 8:3, Matthew 1:11–25, 2 Samuel 7:12, Numbers 1:18 and Jeremiah 22:28–30 opened on the Bible site.
+- Isaiah 7:14–16, 8:3–4, 8:8 and 8:10, Matthew 1:11–25, 2 Samuel 7:12, Numbers 1:18 and Jeremiah 22:28–30 opened on the Bible site.
 - Quran 3:47, 3:59, 6:164, 19:15 and 19:20 in A. Yusuf Ali, read through api.alquran.cloud (en.yusufali) and linked to corpus.quran.com.
