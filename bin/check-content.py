@@ -397,12 +397,16 @@ for item in seed_items:
     if len(set(tags)) != len(tags):
         errors.append('seed: "%s" lists a tag twice' % slug)
     for name in tags:
+        if name != name.lower():
+            errors.append('seed: "%s" has tag "%s"; tag names are lowercase' % (slug, name))
         if name not in vocabulary:
             errors.append('seed: "%s" uses tag "%s", which is not in the tag list' % (slug, name))
         tag_use[name] = tag_use.get(name, 0) + 1
 seen = {}
 for name, description in vocabulary.items():
     tslug = tag_slug(name)
+    if name != name.lower():
+        errors.append('tags: "%s" must be lowercase (owner\'s rule of 2026-12-19)' % name)
     if re.search(r'\d', tslug):
         errors.append('tags: "%s" has digits in its slug (%s); name scripture in words' % (name, tslug))
     key = tslug[:-1] if tslug.endswith('s') else tslug

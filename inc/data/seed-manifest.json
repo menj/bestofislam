@@ -73,6 +73,7 @@
         "content\/five-pillars-explained.json": "4a40a6fb027d9b66364a010a7622a41c",
         "content\/fly-hadith-and-adult-suckling.json": "935d0b09b445e2c9daa53836ea343b17",
         "content\/former-christian-ministers-who-embraced-islam.json": "bbd10c648fa099b618faf5b2cab0bcdc",
+        "content\/former-terrorist-testimonies.json": "a5784dff743d14c4ee101ef6730edf1f",
         "content\/from-atheism-to-islam.json": "80a6a67ddf61e83f497df767f22615e9",
         "content\/funeral-dhikr-dua.json": "c32e18d7aab8264f6c42b95a9881da6b",
         "content\/genealogies-of-jesus.json": "4163acaeb39517b1ea4ec2596307bed0",
@@ -93,6 +94,7 @@
         "content\/instruments-islamic-world.json": "cf93816e6a7fc43a07bcbf7297efba3b",
         "content\/is-allah-a-deceiver-makr.json": "ca1567ae72de0b61c7a0e57f02358aa7",
         "content\/is-allah-baal-or-hubal.json": "f9eddb0c9f1225d76697a4ea4b617085",
+        "content\/is-islam-political-islam-percentage.json": "7c157de9ca18dd4045ce0252ada4d3ae",
         "content\/is-the-cross-a-pagan-symbol.json": "6b7dd6952ab13cce99f4e6045473802d",
         "content\/is-the-mahdi-the-antichrist.json": "0340db5b8ef2a5d7819e20cf94a205eb",
         "content\/is-yahweh-satan.json": "a81f1c0735f76811b49b7720604d1a87",
@@ -117,6 +119,7 @@
         "content\/jesus-sign-of-the-hour.json": "437d2ba61962d361f363234ace8f3f5a",
         "content\/jesus-the-word-of-god-in-the-quran.json": "1428e1e805317b208f650cc6f3709453",
         "content\/jews-behind-the-stone-hadith.json": "bce2b96bfd0d730d8f0437df6e3f9191",
+        "content\/jihad-killed-millions-claim.json": "84ae48b342974d1b521c52dbfa17cce0",
         "content\/jihad-meaning-quran-hadith-jurists.json": "89881ab251e495576b617e8ff99ba707",
         "content\/jizya.json": "e411433fd8a253a41bc4f2373b3fb7ef",
         "content\/kaab-ibn-al-ashraf-and-the-poets.json": "6023e09d1fadfa083cb481c9a07681b7",
@@ -214,6 +217,7 @@
         "content\/seven-libraries.json": "6440b02f81aee0cc357d3933c862dda5",
         "content\/shared-prophets.json": "99f05766a05f9be97594257633281a8d",
         "content\/sharia-and-hudud.json": "3989591e290a0b4970ee5144cc0e64d5",
+        "content\/sharia-and-the-us-constitution.json": "fed802675219ab9919251a4abb5f11cf",
         "content\/sira-ibn-ishaq-hisham-tabari.json": "7b27f3fa1118d13624c111e6b01ef829",
         "content\/six-articles-of-faith.json": "e05e47aca5e93d8fd06a95fa53010497",
         "content\/slander-against-mary.json": "0d8ff8b07f44b3f1572ae51cef57af7e",
@@ -262,8 +266,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "463e3063ebe64f899fa7a22c88db85cd",
         "content\/women-in-the-prophets-life.json": "4496796742e79221d4e054e87f11bd01",
         "content\/women-leading-prayer.json": "7e555aa14f87eb4d5da1da051a4e2e1b",
-        "inc\/data\/seed.json": "3297740c8b8981df8a15132a2b04b270",
+        "inc\/data\/seed.json": "e7713b0471ad15515d33190d577e8f4d",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "2ed4dc14ffe8bb30ba65934d47108188"
+    "checksum": "04e222d74fa708d446b1f964ba320537"
 }

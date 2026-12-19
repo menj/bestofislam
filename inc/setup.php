@@ -476,6 +476,11 @@ function boi_ensure_seed_terms() {
 				if ( '' === trim( $existing->description ) && '' !== $description ) {
 					wp_update_term( $existing->term_id, $taxonomy, array( 'description' => $description ) );
 				}
+				// Tag names are lowercase (owner's rule of 2026-12-19); a tag made
+				// under its old capitalised name takes the new one.
+				if ( 'post_tag' === $taxonomy && $existing->name !== $name && strtolower( $existing->name ) === $name ) {
+					wp_update_term( $existing->term_id, $taxonomy, array( 'name' => $name ) );
+				}
 				$id = (int) $existing->term_id;
 			} else {
 				$made = wp_insert_term(
