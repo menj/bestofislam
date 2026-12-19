@@ -7,16 +7,22 @@
   "tr": "al-Ṣafā wa-l-Marwa",
   "def": "Two small hills beside the Kaaba between which pilgrims walk seven times in the Hajj and Umra.",
   "what": [
-   "The Quran says that “Safa and Marwa are among the signs of God” (2:158). The rite recalls Hagar’s search for water for her infant Ishmael, until the spring of Zamzam appeared, as Ibn Abbas related in Sahih al-Bukhari."
+   "The Quran says that “Safa and Marwa are among the signs of God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=158\">2:158</a>). The rite recalls Hagar’s search for water for her infant Ishmael, until the spring of Zamzam appeared, as Ibn Abbas related in Sahih al-Bukhari."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The story is told in <a href=\"https://sunnah.com/bukhari:3364\">Sahih al-Bukhari 3364</a>: Hagar climbed Safa to look for help, ran across the valley to Marwa, and went between the two hills seven times before the angel brought out the water of Zamzam. The pilgrims’ walk, the <em>saʿy</em>, follows her steps."
+  ],
   "terms": [
    "hajj",
    "ishmael",
-   "abraham"
+   "abraham",
+   "hajar"
   ],
-  "articles": [],
+  "articles": [
+   "hajj-rites-explained",
+   "islamic-rites-before-islam"
+  ],
   "aliases": [
    "As-Safa",
    "Safa",
@@ -51,7 +57,9 @@
    "hadith",
    "isnad",
    "sunnah",
-   "bukhari-al"
+   "bukhari-al",
+   "dirayah-al-hadith",
+   "muslim-ibn-al-hajjaj"
   ],
   "articles": [
    "apostasy-in-islam",
@@ -93,7 +101,7 @@
   "tr": "ṣalāh",
   "def": "The ritual prayer, performed five times a day, the second pillar of Islam.",
   "what": [
-   "“Establish prayer; indeed prayer prevents shameful and wrong deeds” (29:45). The five prayers at dawn, noon, afternoon, sunset and night (11:114, 17:78) are said facing the Kaaba, with standing, bowing and prostration, after washing (5:6). The Prophet (peace be upon him) likened them to a river at one’s door in which one bathes five times a day (<a href=\"https://sunnah.com/muslim:667\">Sahih Muslim 667</a>)."
+   "“Establish prayer; indeed prayer prevents shameful and wrong deeds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=45\">29:45</a>). The five prayers at dawn, noon, afternoon, sunset and night (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=114\">11:114</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=78\">17:78</a>) are said facing the Kaaba, with standing, bowing and prostration, after washing (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=6\">5:6</a>). The Prophet (peace be upon him) likened them to a river at one’s door in which one bathes five times a day (<a href=\"https://sunnah.com/muslim:667\">Sahih Muslim 667</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -101,7 +109,9 @@
    "sawm",
    "hajj",
    "kaaba",
-   "five-pillars"
+   "five-pillars",
+   "ibadah",
+   "east-and-west"
   ],
   "articles": [
    "why-five-prayers",
@@ -166,7 +176,7 @@
   "tr": "Ṣawm",
   "def": "Fasting from dawn to sunset in Ramadan, one of the five pillars.",
   "what": [
-   "“O ye who believe! Fasting is prescribed to you as it was prescribed to those before you, that ye may (learn) self-restraint” (2:183). Ramadan is the month in which the Quran was revealed (2:185). Muslims refrain from food, drink and sexual relations from dawn to sunset. The sick, travellers, the elderly, and women who are menstruating, pregnant or nursing may postpone it, and those who cannot fast feed a poor person (2:184)."
+   "“O ye who believe! Fasting is prescribed to you as it was prescribed to those before you, that ye may (learn) self-restraint” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=183\">2:183</a>). Ramadan is the month in which the Quran was revealed (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=185\">2:185</a>). Muslims refrain from food, drink and sexual relations from dawn to sunset. The sick, travellers, the elderly, and women who are menstruating, pregnant or nursing may postpone it, and those who cannot fast feed a poor person (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=184\">2:184</a>)."
   ],
   "misread": "",
   "sources": [
@@ -175,7 +185,10 @@
   "terms": [
    "zakat",
    "salah",
-   "hijri-calendar"
+   "hijri-calendar",
+   "five-pillars",
+   "fidya",
+   "allahumma-ahillahu-alayna-bil-yumni"
   ],
   "articles": [
    "five-pillars-explained"
@@ -213,7 +226,7 @@
   "tr": "Najwā",
   "def": "The Quran forbids plotting in secret for sin and enmity, and allows private counsel for good (58:9).",
   "what": [
-   "“O ye who believe! When ye hold secret counsel, do it not for iniquity and hostility, and disobedience to the Prophet; but do it for righteousness and self-restraint” (58:9). It is addressed to the believers of Medina, where a group of hypocrites had held private meetings to plot against the community."
+   "“O ye who believe! When ye hold secret counsel, do it not for iniquity and hostility, and disobedience to the Prophet; but do it for righteousness and self-restraint” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=58&amp;verse=9\">58:9</a>). It is addressed to the believers of Medina, where a group of hypocrites had held private meetings to plot against the community."
   ],
   "misread": "",
   "sources": [],
@@ -244,14 +257,15 @@
   "tr": "Difāʿ",
   "def": "The Quran allows defence against attack and tells believers to take precautions, within the limits of justice.",
   "what": [
-   "“Whoever defends himself after being wronged, there is no blame on him” (42:41), though “forgiving is better” (42:43). Permission to fight was given to “those against whom war is made, permission is given (to fight), because they are wronged” (22:39). Believers are told to “take your precautions” (4:71) against danger."
+   "“Whoever defends himself after being wronged, there is no blame on him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=41\">42:41</a>), though “forgiving is better” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=43\">42:43</a>). Permission to fight was given to “those against whom war is made, permission is given (to fight), because they are wronged” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=39\">22:39</a>). Believers are told to “take your precautions” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=71\">4:71</a>) against danger."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "jihad",
    "aggression",
-   "fitna"
+   "fitna",
+   "mujahid"
   ],
   "articles": [
    "jizya"
@@ -280,23 +294,28 @@
   "tr": "Sharīʿa",
   "def": "The path of God: the ethical and legal way set out in the Quran and the example of the Prophet (peace be upon him).",
   "what": [
-   "The word first meant a path to water, and the Quran uses it for “a clear way” (45:18). Most of it concerns worship, honesty, family and contracts. Scholars also describe its aims: protecting faith, life, reason, family and property.",
+   "The word first meant a path to water, and the Quran uses it for “a clear way” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=45&amp;verse=18\">45:18</a>). Most of it concerns worship, honesty, family and contracts. Scholars also describe its aims: protecting faith, life, reason, family and property.",
    "It is not a single written code. Rulings are worked out by jurists (see <em>fiqh</em>), and the schools differ on many points."
   ],
   "misread": "That sharia means a fixed list of harsh punishments imposed on everyone.",
   "sources": [
-   "The fixed punishments (<em>ḥudūd</em>) are a small part of the whole and are hedged by strict proof. For adultery the Quran demands four eye-witnesses (24:4, 24:13), and false accusation is itself punished. Jurists held that such penalties are to be avoided where there is doubt. Muslims also differ widely on whether and how a modern state should apply any of it."
+   "The fixed punishments (<em>ḥudūd</em>) are a small part of the whole and are hedged by strict proof. For adultery the Quran demands four eye-witnesses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=13\">24:13</a>), and false accusation is itself punished. Jurists held that such penalties are to be avoided where there is doubt. Muslims also differ widely on whether and how a modern state should apply any of it."
   ],
   "terms": [
    "fiqh",
    "sunnah",
-   "naskh"
+   "naskh",
+   "bidah",
+   "shariah-al",
+   "adultery"
   ],
   "articles": [
    "apostasy-in-islam",
    "sharia-and-hudud",
    "child-marriage-in-islam",
-   "islamisation-of-the-west"
+   "islamisation-of-the-west",
+   "sharia-and-the-us-constitution",
+   "is-islam-political-islam-percentage"
   ],
   "type": "law",
   "aliases": [],
@@ -319,18 +338,20 @@
   "tr": "Shirk",
   "def": "Associating partners with God: giving to anything in creation what belongs to God alone.",
   "what": [
-   "Shirk means “partnership”. It is the one sin the Quran says God does not forgive without repentance (4:48), and Luqman tells his son that it is “a great injustice” (31:13). The Prophet (peace be upon him) listed it first among the gravest sins (<a href=\"https://sunnah.com/bukhari:2654\">Sahih al-Bukhari 2654</a>).",
+   "Shirk means “partnership”. It is the one sin the Quran says God does not forgive without repentance (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=48\">4:48</a>), and Luqman tells his son that it is “a great injustice” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=31&amp;verse=13\">31:13</a>). The Prophet (peace be upon him) listed it first among the gravest sins (<a href=\"https://sunnah.com/bukhari:2654\">Sahih al-Bukhari 2654</a>).",
    "The word covers worshipping idols, but also treating wealth, status or one’s own desires as a rival to God in the heart."
   ],
   "misread": "That every non-Muslim is condemned as a pagan.",
   "sources": [
-   "The Quran itself separates the categories. It speaks of “Those who reject (Truth), among the People of the Book and among the Polytheists” as two groups (98:1), and it calls Jews and Christians by their own name, People of the Book. Ibn Taymiyya, in <em>al-Jawāb al-ṣaḥīḥ</em>, discussed at length how Trinitarian belief falls under shirk; there was no single ruling that lumped everyone together."
+   "The Quran itself separates the categories. It speaks of “Those who reject (Truth), among the People of the Book and among the Polytheists” as two groups (<a href=\"https://corpus.quran.com/translation.jsp?chapter=98&amp;verse=1\">98:1</a>), and it calls Jews and Christians by their own name, People of the Book. Ibn Taymiyya, in <em>al-Jawāb al-ṣaḥīḥ</em>, discussed at length how Trinitarian belief falls under shirk; there was no single ruling that lumped everyone together."
   ],
   "terms": [
    "tawhid",
    "kafir",
    "ahl-al-kitab",
-   "pre-islamic-arab-deities"
+   "pre-islamic-arab-deities",
+   "allah",
+   "trinity"
   ],
   "articles": [
    "same-god",
@@ -384,13 +405,14 @@
   "tr": "Shuhub",
   "def": "The Quran says that jinn used to listen at the heavens and now find guards and flames (72:8–9).",
   "what": [
-   "“We used, indeed, to sit there in (hidden) stations, to (steal) a hearing; but any who listen now will find a flaming fire watching him in ambush” (72:9; also 15:17–18, 37:6–10, 67:5). Commentators differ on what is meant: some take it as a literal driving off of eavesdropping jinn by meteors; others take it as a figure for the end of such contact after revelation came."
+   "“We used, indeed, to sit there in (hidden) stations, to (steal) a hearing; but any who listen now will find a flaming fire watching him in ambush” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=72&amp;verse=9\">72:9</a>; also <a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=17\">15:17–18</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=6\">37:6–10</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=67&amp;verse=5\">67:5</a>). Commentators differ on what is meant: some take it as a literal driving off of eavesdropping jinn by meteors; others take it as a figure for the end of such contact after revelation came."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "jinn",
-   "angels"
+   "angels",
+   "divination-and-the-unseen"
   ],
   "articles": [],
   "aliases": [
@@ -417,17 +439,20 @@
   "tr": "Shuʿayb",
   "def": "Shuayb, the prophet of Midian, sent to a people who cheated in trade; the “Companions of the Thicket” are linked to them.",
   "what": [
-   "Shuayb told the people of Midian to “Give just measure and weight, nor withhold from the people the things that are their due; and do no mischief on the earth” (11:84–85; 7:85). They rejected him and were seized by an earthquake (7:91). The “Companions of the Thicket” (<em>aṣḥāb al-ayka</em>, 26:176–191) are described in the same terms, and whether they were the same people as Midian or a second one is disputed."
+   "Shuayb told the people of Midian to “Give just measure and weight, nor withhold from the people the things that are their due; and do no mischief on the earth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=84\">11:84–85</a>; <a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=85\">7:85</a>). They rejected him and were seized by an earthquake (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=91\">7:91</a>). The “Companions of the Thicket” (<em>aṣḥāb al-ayka</em>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=26&amp;verse=176\">26:176–191</a>) are described in the same terms, and whether they were the same people as Midian or a second one is disputed."
   ],
   "misread": "",
   "sources": [
-   "Moses’ marriage in Midian, to the daughter of an old man, is told in 28:22–28, and Muslim tradition has often named him Shuayb. The Quran does not say whether the Bible’s Jethro is the same man."
+   "Moses’ marriage in Midian, to the daughter of an old man, is told in <a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=22\">28:22–28</a>, and Muslim tradition has often named him Shuayb. The Quran does not say whether the Bible’s Jethro is the same man."
   ],
   "terms": [
    "moses",
    "trade-and-business"
   ],
-  "articles": [],
+  "articles": [
+   "messenger-to-every-nation",
+   "who-sold-joseph-ishmaelites-or-midianites"
+  ],
   "aliases": [
    "Midian",
    "Madyan",
@@ -444,13 +469,15 @@
   "tr": "Shūrā",
   "def": "Mutual consultation in decisions of the community, praised in the Quran (42:38).",
   "what": [
-   "The Quran praises believers “whose affair is a matter of consultation among themselves” (42:38) and tells the Prophet (peace be upon him): “consult them in affairs (of moment)” (3:159), though he is the one chosen. Abu Bakr, Umar and Uthman were each chosen by a form of consultation."
+   "The Quran praises believers “whose affair is a matter of consultation among themselves” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=38\">42:38</a>) and tells the Prophet (peace be upon him): “consult them in affairs (of moment)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=159\">3:159</a>), though he is the one chosen. Abu Bakr, Umar and Uthman were each chosen by a form of consultation."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "caliph",
-   "ummah"
+   "ummah",
+   "bayah",
+   "khilafah"
   ],
   "articles": [
    "indonesia",
@@ -494,7 +521,10 @@
   "terms": [
    "hadith",
    "sunnah",
-   "hijra"
+   "hijra",
+   "uswah-hasanah",
+   "muhammad",
+   "aisha-bint-abi-bakr"
   ],
   "articles": [
    "prophet-died-poisoning",
@@ -523,7 +553,7 @@
   "tr": "Riqq",
   "def": "The Quran regulated an existing institution and urged freeing slaves; The Open Letter to al-Baghdadi (2014), signed by 126 scholars, states that its abolition rests on consensus.",
   "what": [
-   "The Quran speaks of “those whom your right hands possess” (4:3, 23:6) and allowed relations with slave-women within limits. At the same time it made freeing slaves an act of atonement for killing by mistake (4:92), for broken oaths (5:89) and for a type of divorce oath (58:3); it counts it among the righteous deeds (2:177, 90:13), and sets aside a share of zakat for it (9:60). It tells owners to grant a contract of manumission to slaves who ask for it (24:33). The Prophet (peace be upon him) freed his own slaves and told Muslims that the one who frees a believing slave will be freed from Hell (<a href=\"https://sunnah.com/bukhari:2517\">Sahih al-Bukhari 2517</a>)."
+   "The Quran speaks of “those whom your right hands possess” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=3\">4:3</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=23&amp;verse=6\">23:6</a>) and allowed relations with slave-women within limits. At the same time it made freeing slaves an act of atonement for killing by mistake (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=92\">4:92</a>), for broken oaths (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=89\">5:89</a>) and for a type of divorce oath (<a href=\"https://corpus.quran.com/translation.jsp?chapter=58&amp;verse=3\">58:3</a>); it counts it among the righteous deeds (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=177\">2:177</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=90&amp;verse=13\">90:13</a>), and sets aside a share of zakat for it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=60\">9:60</a>). It tells owners to grant a contract of manumission to slaves who ask for it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=33\">24:33</a>). The Prophet (peace be upon him) freed his own slaves and told Muslims that the one who frees a believing slave will be freed from Hell (<a href=\"https://sunnah.com/bukhari:2517\">Sahih al-Bukhari 2517</a>)."
   ],
   "misread": "That Islam endorses slavery and the sexual use of captives today.",
   "sources": [
@@ -532,7 +562,10 @@
   "terms": [
    "sharia",
    "fiqh",
-   "diya"
+   "diya",
+   "freedom",
+   "prisoners-of-war",
+   "race-and-skin-colour"
   ],
   "articles": [
    "morality-without-god",
@@ -566,16 +599,17 @@
   "epithet": "عليه السلام",
   "def": "Solomon, son of David, honoured in the Quran as a prophet-king with power over the winds, the jinn and the birds.",
   "what": [
-   "God gave Solomon knowledge and the “speech of the birds” (27:16), the wind subdued to him (21:81), and jinn who worked for him, “every builder and diver” (38:37). He answered the Queen of Sheba’s kingdom with a letter beginning “in the name of God, the Merciful, the Compassionate” (27:30), and the Queen believed (27:44). When he died, only the creeping of a worm on his staff showed the jinn that he was gone (34:14)."
+   "God gave Solomon knowledge and the “speech of the birds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=27&amp;verse=16\">27:16</a>), the wind subdued to him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=81\">21:81</a>), and jinn who worked for him, “every builder and diver” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=37\">38:37</a>). He answered the Queen of Sheba’s kingdom with a letter beginning “in the name of God, the Merciful, the Compassionate” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=27&amp;verse=30\">27:30</a>), and the Queen believed (<a href=\"https://corpus.quran.com/translation.jsp?chapter=27&amp;verse=44\">27:44</a>). When he died, only the creeping of a worm on his staff showed the jinn that he was gone (<a href=\"https://corpus.quran.com/translation.jsp?chapter=34&amp;verse=14\">34:14</a>)."
   ],
   "misread": "",
   "sources": [
-   "The Quran rejects the claim that Solomon practised magic: “the blasphemers Were, not Solomon, but the evil ones, teaching men Magic” (2:102). It presents him as one who thanked God and prayed that he be among the righteous."
+   "The Quran rejects the claim that Solomon practised magic: “the blasphemers Were, not Solomon, but the evil ones, teaching men Magic” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=102\">2:102</a>). It presents him as one who thanked God and prayed that he be among the righteous."
   ],
   "terms": [
    "david",
    "jinn",
-   "babel"
+   "babel",
+   "harut-and-marut"
   ],
   "articles": [
    "islam-in-china",
@@ -595,7 +629,7 @@
   "tr": "Ghanīma",
   "def": "The Quran’s rules on property taken in war, with a fifth for charity and a rule against its staying among the rich.",
   "what": [
-   "Chapter 8 (“al-Anfal”, the spoils) begins with the dispute after Badr and puts the spoils in the hands of God and the Messenger (8:1). A fifth goes to God, the Messenger, relatives, orphans, the poor and the wayfarer (8:41). Of property that comes without fighting, the Quran says it is so “that it may not circulate among the rich of you” (59:7)."
+   "Chapter 8 (“al-Anfal”, the spoils) begins with the dispute after Badr and puts the spoils in the hands of God and the Messenger (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=1\">8:1</a>). A fifth goes to God, the Messenger, relatives, orphans, the poor and the wayfarer (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=41\">8:41</a>). Of property that comes without fighting, the Quran says it is so “that it may not circulate among the rich of you” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=7\">59:7</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -638,7 +672,10 @@
   "terms": [
    "ihsan",
    "junayd-al-baghdadi",
-   "al-ghazali"
+   "al-ghazali",
+   "bulleh-shah",
+   "al-hallaj",
+   "baba-rode-shah"
   ],
   "articles": [
    "moon-craters"
@@ -668,7 +705,7 @@
   "tr": "Sunna",
   "def": "The example of the Prophet (peace be upon him): his way of acting, which Muslims follow beside the Quran.",
   "what": [
-   "The Quran says that in the Messenger of God there is a good example (33:21), and commands obedience to him (4:59, 59:7). Much of how Muslims practise comes from this: the Quran commands prayer and charity, and the sunnah shows how the prayer is performed and what share is due as zakat.",
+   "The Quran says that in the Messenger of God there is a good example (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=21\">33:21</a>), and commands obedience to him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=59\">4:59</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=7\">59:7</a>). Much of how Muslims practise comes from this: the Quran commands prayer and charity, and the sunnah shows how the prayer is performed and what share is due as zakat.",
    "The sunnah is known mostly through hadith, but the two are not the same: the sunnah is the practice, and the hadith are the reports of it."
   ],
   "misread": "That Muslims follow hadith in place of the Quran.",
@@ -680,7 +717,8 @@
    "sharia",
    "sira",
    "sunnah-al-filiyyah-al",
-   "sunnah-al-qawliyyah-al"
+   "sunnah-al-qawliyyah-al",
+   "sunnah-al-taqririyyah-al"
   ],
   "articles": [
    "why-five-prayers",
@@ -722,7 +760,7 @@
   "tr": "Ṣabara",
   "def": "To resist evil or tragedy and remain firm in adherence to the cause of Islam; the root of ṣabr, patience.",
   "what": [
-   "<em>Ṣabara</em> is the verb for holding firm. It means to resist evil or hardship and to remain steady in obeying God and in loyalty to the cause of Islam. The noun <em>ṣabr</em> is usually rendered “patience”, but it names active endurance, not passive waiting. The Quran tells believers to seek help through patience and prayer, and says that God is with the patient (2:153). It promises that the patient will be given their reward without measure (39:10). The prophets are held up as examples of this steadfastness under trials."
+   "<em>Ṣabara</em> is the verb for holding firm. It means to resist evil or hardship and to remain steady in obeying God and in loyalty to the cause of Islam. The noun <em>ṣabr</em> is usually rendered “patience”, but it names active endurance, not passive waiting. The Quran tells believers to seek help through patience and prayer, and says that God is with the patient (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=153\">2:153</a>). It promises that the patient will be given their reward without measure (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=10\">39:10</a>). The prophets are held up as examples of this steadfastness under trials."
   ],
   "misread": "That patience means passive resignation, when <em>ṣabr</em> is firm resistance and perseverance.",
   "sources": [],
@@ -801,11 +839,11 @@
   "tr": "Sabbaḥa",
   "def": "To glorify God and declare Him free of every fault, with praise and thanks for what He has done.",
   "what": [
-   "The verb <em>sabbaḥa</em> means to declare God exalted above every imperfection, and it is closely joined with praise and thanks. The Quran says that everything in the heavens and the earth glorifies Him (17:44), and it commands the believers to glorify Him morning and evening (33:42). The verbal noun is <em>tasbīḥ</em>, and the phrase <em>subḥāna Allāh</em> is its most familiar form. Muslims practise <em>tasbīḥ</em> inside the ritual prayer, in the bowing and the prostration, and after the prayer, where many repeat <em>subḥāna Allāh</em> thirty-three times. Faruqi lists the verb among the words whose sense of thanking God for His deeds is lost when it is rendered only as “to praise”."
+   "The verb <em>sabbaḥa</em> means to declare God exalted above every imperfection, and it is closely joined with praise and thanks. The Quran says that everything in the heavens and the earth glorifies Him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=44\">17:44</a>), and it commands the believers to glorify Him morning and evening (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=42\">33:42</a>). The verbal noun is <em>tasbīḥ</em>, and the phrase <em>subḥāna Allāh</em> is its most familiar form. Muslims practise <em>tasbīḥ</em> inside the ritual prayer, in the bowing and the prostration, and after the prayer, where many repeat <em>subḥāna Allāh</em> thirty-three times. Faruqi lists the verb among the words whose sense of thanking God for His deeds is lost when it is rendered only as “to praise”."
   ],
   "misread": "Rendering the verb as plain praise loses the sense of declaring God free of every defect and of thanking Him for what He has done.",
   "sources": [
-   "The Quran uses the verb in the past, present and imperative forms, and so shows that glorification belongs to all creation at all times (57:1, 62:1). The Prophet Muhammad (peace be upon him) taught that two phrases light on the tongue and heavy in the scale are <em>subḥāna Allāh wa bi-ḥamdihi</em> and <em>subḥāna Allāh al-ʿAẓīm</em> (<a href=\"https://sunnah.com/bukhari:7563\">Sahih al-Bukhari 7563</a>; <a href=\"https://sunnah.com/muslim:2694\">Sahih Muslim 2694</a>)."
+   "The Quran uses the verb in the past, present and imperative forms, and so shows that glorification belongs to all creation at all times (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=1\">57:1</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=62&amp;verse=1\">62:1</a>). The Prophet Muhammad (peace be upon him) taught that two phrases light on the tongue and heavy in the scale are <em>subḥāna Allāh wa bi-ḥamdihi</em> and <em>subḥāna Allāh al-ʿAẓīm</em> (<a href=\"https://sunnah.com/bukhari:7563\">Sahih al-Bukhari 7563</a>; <a href=\"https://sunnah.com/muslim:2694\">Sahih Muslim 2694</a>)."
   ],
   "terms": [
    "subhana-allah",
@@ -843,11 +881,11 @@
   "tr": "Ṣābir",
   "def": "One who keeps firm against evil and hardship and holds to Islam under pressure; the plural is sabirun.",
   "what": [
-   "A <em>ṣābir</em> is a person who practises <em>ṣabr</em>, the steady endurance that holds to obedience, refrains from sin and meets hardship without giving way. The word covers resisting evil or tragedy and also keeping a commitment to Islam when that is difficult. The plural is <em>ṣābirūn</em> or, in the accusative, <em>ṣābirīn</em>. The Quran says, “God is with the patient” (2:153), and promises that the patient will be given their reward “without measure” (39:10). Prophets such as Job and Jacob are presented as examples. The usual English word “patient” suggests passive waiting. The Arabic describes an active and persistent firmness."
+   "A <em>ṣābir</em> is a person who practises <em>ṣabr</em>, the steady endurance that holds to obedience, refrains from sin and meets hardship without giving way. The word covers resisting evil or tragedy and also keeping a commitment to Islam when that is difficult. The plural is <em>ṣābirūn</em> or, in the accusative, <em>ṣābirīn</em>. The Quran says, “God is with the patient” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=153\">2:153</a>), and promises that the patient will be given their reward “without measure” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=10\">39:10</a>). Prophets such as Job and Jacob are presented as examples. The usual English word “patient” suggests passive waiting. The Arabic describes an active and persistent firmness."
   ],
   "misread": "The English rendering “patient” suggests passive waiting, while the Arabic describes active and persistent resistance and loyalty.",
   "sources": [
-   "The Quran links patience with prayer as the two supports of the believer (2:45, 2:153) and praises those who remain patient in poverty, illness and in times of danger (2:177). Scholars divide <em>ṣabr</em> into patience in obeying God, patience in avoiding what He forbids, and patience in what He decrees."
+   "The Quran links patience with prayer as the two supports of the believer (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=45\">2:45</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=153\">2:153</a>) and praises those who remain patient in poverty, illness and in times of danger (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=177\">2:177</a>). Scholars divide <em>ṣabr</em> into patience in obeying God, patience in avoiding what He forbids, and patience in what He decrees."
   ],
   "terms": [
    "adversity",
@@ -886,7 +924,7 @@
   "tr": "Sajada",
   "def": "To prostrate in worship of God, with forehead, nose, palms, knees and toes on the ground.",
   "what": [
-   "<em>Sajada</em> means to bow down to the ground in worship. In the ritual prayer the worshipper places the forehead, nose, palms, knees and toes on the floor, which is the lowest and humblest posture, and says words of glorification. The act is directed to God alone. The Quran commands, “Prostrate and draw near” (96:19), and it states that all creation prostrates to God (22:18). The angels were told to prostrate to Adam as a mark of honour, and Iblis refused (2:34). The Prophet Muhammad (peace be upon him) said that the servant is nearest to his Lord when in prostration (<a href=\"https://sunnah.com/muslim:482\">Sahih Muslim 482</a>). Certain verses of the Quran call for a prostration of recitation, <em>sajdat al-tilāwa</em>."
+   "<em>Sajada</em> means to bow down to the ground in worship. In the ritual prayer the worshipper places the forehead, nose, palms, knees and toes on the floor, which is the lowest and humblest posture, and says words of glorification. The act is directed to God alone. The Quran commands, “Prostrate and draw near” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=96&amp;verse=19\">96:19</a>), and it states that all creation prostrates to God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=18\">22:18</a>). The angels were told to prostrate to Adam as a mark of honour, and Iblis refused (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=34\">2:34</a>). The Prophet Muhammad (peace be upon him) said that the servant is nearest to his Lord when in prostration (<a href=\"https://sunnah.com/muslim:482\">Sahih Muslim 482</a>). Certain verses of the Quran call for a prostration of recitation, <em>sajdat al-tilāwa</em>."
   ],
   "misread": "Prostration is sometimes read as the self-abasement of a slave before a king, when it is an act of closeness to God and is offered to Him alone.",
   "sources": [
@@ -934,11 +972,11 @@
   "tr": "Sakhkhara",
   "def": "To make something subservient to human beings by God’s command, so that they may use it with gratitude.",
   "what": [
-   "The verb <em>sakhkhara</em> means to put something at the service of another and to bend it to a use. In the Quran it is God who does this: “He has made subservient to you what is in the heavens and on the earth” (45:13). The idea carries two points. The world is created fit for human use, and human beings, who did not make it, owe thanks to the One who did. Muslim thinkers have taken the idea to support inquiry into nature, and also trusteeship, since what is placed at one’s service is a trust and not unlimited property."
+   "The verb <em>sakhkhara</em> means to put something at the service of another and to bend it to a use. In the Quran it is God who does this: “He has made subservient to you what is in the heavens and on the earth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=45&amp;verse=13\">45:13</a>). The idea carries two points. The world is created fit for human use, and human beings, who did not make it, owe thanks to the One who did. Muslim thinkers have taken the idea to support inquiry into nature, and also trusteeship, since what is placed at one’s service is a trust and not unlimited property."
   ],
   "misread": "Rendering the verb as “to subdue” or “to conquer” suggests human mastery by force. The Quran says that God makes things serve.",
   "sources": [
-   "The verb is also used in the invocation said on mounting a ride, “Glory to Him who has made this subservient to us” (43:13), which reminds the traveller that the animal or vehicle is a favour from God."
+   "The verb is also used in the invocation said on mounting a ride, “Glory to Him who has made this subservient to us” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=43&amp;verse=13\">43:13</a>), which reminds the traveller that the animal or vehicle is a favour from God."
   ],
   "terms": [
    "subhana-alladhi-sakhkhara-lana-hadha",
@@ -976,7 +1014,7 @@
   "tr": "Ṣalāh al-Farḍ",
   "def": "The obligatory ritual prayer: the five daily prayers that every adult Muslim must perform; neglecting them without excuse is a sin.",
   "what": [
-   "<em>Ṣalāh al-farḍ</em> is the prayer that the <em>sharīʿa</em> makes a binding duty. The five daily prayers are the chief example: <em>fajr</em> (dawn), <em>ẓuhr</em> (midday), <em>ʿaṣr</em> (afternoon), <em>maghrib</em> (sunset) and <em>ʿishāʾ</em> (night). The Quran says that prayer is “prescribed for the believers at fixed times” (4:103). Most schools also place the Friday congregational prayer and the funeral prayer in the obligatory class, the Friday prayer as a personal duty for men who are resident and able, the funeral prayer as a duty on the community. The word <em>farḍ</em> contrasts with <em>nāfila</em> and <em>sunna</em>, which are optional and recommended prayers. A Muslim who misses an obligatory prayer is expected to make it up."
+   "<em>Ṣalāh al-farḍ</em> is the prayer that the <em>sharīʿa</em> makes a binding duty. The five daily prayers are the chief example: <em>fajr</em> (dawn), <em>ẓuhr</em> (midday), <em>ʿaṣr</em> (afternoon), <em>maghrib</em> (sunset) and <em>ʿishāʾ</em> (night). The Quran says that prayer is “prescribed for the believers at fixed times” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=103\">4:103</a>). Most schools also place the Friday congregational prayer and the funeral prayer in the obligatory class, the Friday prayer as a personal duty for men who are resident and able, the funeral prayer as a duty on the community. The word <em>farḍ</em> contrasts with <em>nāfila</em> and <em>sunna</em>, which are optional and recommended prayers. A Muslim who misses an obligatory prayer is expected to make it up."
   ],
   "misread": "The book’s listing for this phrase describes it as recommended but not obligatory, which reverses the sense of the word farḍ, meaning an obligation.",
   "sources": [
@@ -986,7 +1024,8 @@
    "salah",
    "salah-al-nafilah",
    "salah-al-sunnah",
-   "five-pillars"
+   "five-pillars",
+   "salla"
   ],
   "articles": [],
   "type": "worship",
@@ -1019,7 +1058,7 @@
   "tr": "Ṣalāh al-Nāfila",
   "def": "A voluntary ritual prayer offered in addition to the obligatory ones; it earns reward when performed and carries no blame when omitted.",
   "what": [
-   "<em>Nāfila</em> means an addition or a surplus, and <em>ṣalāh al-nāfila</em> is the optional prayer that a Muslim adds to the obligatory ones. The best known is the night vigil, <em>tahajjud</em>. The Quran tells the Prophet to rise at night for it as an additional duty for him (17:79). Voluntary prayers are offered at many times: before or after the obligatory prayers, in the forenoon (<em>ḍuḥā</em>), and on greeting a mosque. Their purpose is to bring the worshipper nearer to God and to make up any shortfall in the obligatory prayers. Performing them is recommended, and leaving them out brings no sin."
+   "<em>Nāfila</em> means an addition or a surplus, and <em>ṣalāh al-nāfila</em> is the optional prayer that a Muslim adds to the obligatory ones. The best known is the night vigil, <em>tahajjud</em>. The Quran tells the Prophet to rise at night for it as an additional duty for him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=79\">17:79</a>). Voluntary prayers are offered at many times: before or after the obligatory prayers, in the forenoon (<em>ḍuḥā</em>), and on greeting a mosque. Their purpose is to bring the worshipper nearer to God and to make up any shortfall in the obligatory prayers. Performing them is recommended, and leaving them out brings no sin."
   ],
   "misread": "Calling these prayers optional can suggest that they matter little, although the tradition treats them as a major means of growing close to God.",
   "sources": [
@@ -1106,17 +1145,18 @@
   "tr": "Salām",
   "def": "Peace; God’s peace, meaning His greeting and blessing, and the greeting that Muslims give one another.",
   "what": [
-   "<em>Salām</em> means peace, safety and freedom from harm. In the Quran it is a word of greeting from God to the people of Paradise: “Peace! - a word (of salutation) from a Lord Most Merciful!” (36:58). It shares its root with <em>Islām</em> and with <em>al-Salām</em>, a name of God. Muslims greet one another with <em>as-salāmu ʿalaykum</em>, “peace be upon you”, and the reply is <em>wa ʿalaykum as-salām</em>. Faruqi explains the word as the peace of God, that is, His greeting and blessing, so that a person who gives the greeting is invoking God’s peace on the one greeted. It also closes the ritual prayer, when the worshipper turns right and left and says it."
+   "<em>Salām</em> means peace, safety and freedom from harm. In the Quran it is a word of greeting from God to the people of Paradise: “Peace! - a word (of salutation) from a Lord Most Merciful!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=36&amp;verse=58\">36:58</a>). It shares its root with <em>Islām</em> and with <em>al-Salām</em>, a name of God. Muslims greet one another with <em>as-salāmu ʿalaykum</em>, “peace be upon you”, and the reply is <em>wa ʿalaykum as-salām</em>. Faruqi explains the word as the peace of God, that is, His greeting and blessing, so that a person who gives the greeting is invoking God’s peace on the one greeted. It also closes the ritual prayer, when the worshipper turns right and left and says it."
   ],
   "misread": "Translating salam as “peace” alone drops the sense of a blessing given by God and wished for others, and it hides the link to the name al-Salam.",
   "sources": [
-   "The Prophet Muhammad (peace be upon him) told his Companions to spread the greeting among themselves, and said that they would not believe until they loved one another (<a href=\"https://sunnah.com/muslim:54a\">Sahih Muslim 54</a>). The Quran asks believers to reply to a greeting with a better one or at least with the same (4:86)."
+   "The Prophet Muhammad (peace be upon him) told his Companions to spread the greeting among themselves, and said that they would not believe until they loved one another (<a href=\"https://sunnah.com/muslim:54a\">Sahih Muslim 54</a>). The Quran asks believers to reply to a greeting with a better one or at least with the same (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=86\">4:86</a>)."
   ],
   "terms": [
    "salam-al",
    "greeting-non-muslims",
    "islam",
-   "salah"
+   "salah",
+   "salla-allahu-alayhi-wa-sallam"
   ],
   "articles": [],
   "type": "term",
@@ -1148,7 +1188,7 @@
   "tr": "al-Salām",
   "def": "A name of God: the Source of peace, safety and blessing, who grants security to His creatures.",
   "what": [
-   "<em>Al-Salām</em> is among the beautiful names of God. The Quran lists it in the closing verses of Surah al-Hashr, between “the Holy” and “the Granter of security”: “He is God, other than whom there is no god, the Sovereign, the Holy, the Source of Peace (<em>al-Salām</em>)” (59:23). Faruqi glosses it as the Source of peace and blessing. Commentators understood it to mean that God is free of every fault and that He grants safety and peace to His servants. The name stands behind the Muslim greeting, because a person who says <em>as-salāmu ʿalaykum</em> asks God to give His peace to the other. The Quran also calls Paradise <em>dār al-salām</em>, the abode of peace (6:127)."
+   "<em>Al-Salām</em> is among the beautiful names of God. The Quran lists it in the closing verses of Surah al-Hashr, between “the Holy” and “the Granter of security”: “He is God, other than whom there is no god, the Sovereign, the Holy, the Source of Peace (<em>al-Salām</em>)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=23\">59:23</a>). Faruqi glosses it as the Source of peace and blessing. Commentators understood it to mean that God is free of every fault and that He grants safety and peace to His servants. The name stands behind the Muslim greeting, because a person who says <em>as-salāmu ʿalaykum</em> asks God to give His peace to the other. The Quran also calls Paradise <em>dār al-salām</em>, the abode of peace (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=127\">6:127</a>)."
   ],
   "misread": "Taken only as a word for the absence of conflict, the name loses its sense of safety and wholeness that comes from God alone.",
   "sources": [
@@ -1158,7 +1198,9 @@
    "salam",
    "divine-attributes",
    "allah",
-   "salah"
+   "salah",
+   "sami-al",
+   "tabaraka-ismu-rabbika-dhi-al-jalal-wal-ikram"
   ],
   "articles": [],
   "type": "belief",
@@ -1190,7 +1232,7 @@
   "tr": "al-Ṣāliḥāt",
   "def": "The righteous deeds that God calls on men and women to perform, which earn the reward of Paradise.",
   "what": [
-   "<em>Al-Ṣāliḥāt</em> is the plural of <em>ṣāliḥa</em>, a deed that is sound, right and fitting. The Quran uses the phrase more than fifty times, nearly always joined to belief: “those who believe and work righteousness, that their portion is Gardens, beneath which rivers flow” (2:25). Faith and action are paired, and neither is complete without the other. The term covers acts of worship, honest dealing, kindness to family, care for the poor, and the avoidance of harm. It addresses both men and women: “Whoever does righteous deeds, male or female, and is a believer, We shall give a good life” (16:97). A deed counts as <em>ṣāliḥ</em> when it is done for God and in line with what He has taught."
+   "<em>Al-Ṣāliḥāt</em> is the plural of <em>ṣāliḥa</em>, a deed that is sound, right and fitting. The Quran uses the phrase more than fifty times, nearly always joined to belief: “those who believe and work righteousness, that their portion is Gardens, beneath which rivers flow” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=25\">2:25</a>). Faith and action are paired, and neither is complete without the other. The term covers acts of worship, honest dealing, kindness to family, care for the poor, and the avoidance of harm. It addresses both men and women: “Whoever does righteous deeds, male or female, and is a believer, We shall give a good life” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=97\">16:97</a>). A deed counts as <em>ṣāliḥ</em> when it is done for God and in line with what He has taught."
   ],
   "misread": "Translating the phrase as “good works” can suggest earning salvation by deeds alone, while the Quran always joins the deeds to faith and relies on God’s mercy.",
   "sources": [
@@ -1235,7 +1277,7 @@
   "def": "To perform the ritual prayer of Islam, which every adult Muslim must offer five times a day at set hours.",
   "what": [
    "The verb <em>ṣallā</em> means to perform the <em>ṣalāh</em>, the ritual prayer of Islam. It has a fixed form of standing, recitation, bowing, prostration and sitting, and it is performed at five set times: dawn, midday, afternoon, sunset and night. Every adult Muslim who is of sound mind must offer it, and it is the second pillar of Islam. The Quran commands, “Establish the prayer”",
-   "(2:43), and says that prayer is prescribed at fixed times (4:103). The noun is <em>ṣalāh</em>, the plural <em>ṣalawāt</em>. The word is also used when God and the angels “send blessings” on the Prophet (33:56), where it means mercy and blessing. Faruqi lists it as a term to be kept in Arabic form, because “to pray” in English covers any petition."
+   "(<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=43\">2:43</a>), and says that prayer is prescribed at fixed times (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=103\">4:103</a>). The noun is <em>ṣalāh</em>, the plural <em>ṣalawāt</em>. The word is also used when God and the angels “send blessings” on the Prophet (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=56\">33:56</a>), where it means mercy and blessing. Faruqi lists it as a term to be kept in Arabic form, because “to pray” in English covers any petition."
   ],
   "misread": "The English verb “to pray” covers any request addressed to God, while ṣallā names one specific act of worship with a set form and set times.",
   "sources": [
@@ -1277,7 +1319,7 @@
   "tr": "Ṣallā Allāhu ʿalayhi wa sallam",
   "def": "May God bless him and grant him peace: said after the name of the Prophet Muhammad or when he is called the Prophet of God.",
   "what": [
-   "The phrase <em>ṣallā Allāhu ʿalayhi wa sallam</em> means “may God send blessings and peace upon him”. Muslims say or write it every time they mention the Prophet Muhammad (peace be upon him), and also when they call him the Prophet of God. In English texts it is often given as “peace be upon him”. The Quran gives the basis: “God and His angels send blessings upon the Prophet. O you who believe, send blessings upon him and greet him with peace” (33:56). The practice shows love and respect for the one who brought the message. Faruqi lists it among the expressions that are said in Arabic and not replaced by a vague English equivalent."
+   "The phrase <em>ṣallā Allāhu ʿalayhi wa sallam</em> means “may God send blessings and peace upon him”. Muslims say or write it every time they mention the Prophet Muhammad (peace be upon him), and also when they call him the Prophet of God. In English texts it is often given as “peace be upon him”. The Quran gives the basis: “God and His angels send blessings upon the Prophet. O you who believe, send blessings upon him and greet him with peace” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=56\">33:56</a>). The practice shows love and respect for the one who brought the message. Faruqi lists it among the expressions that are said in Arabic and not replaced by a vague English equivalent."
   ],
   "misread": "The abbreviations SAW and PBUH can read as bare labels. The phrase is a full invocation to God for blessing and peace upon the Prophet.",
   "sources": [
@@ -1323,11 +1365,11 @@
   "tr": "al-Samīʿ",
   "def": "A name of God: the All-Hearing, who hears every call and responds to those who turn to Him.",
   "what": [
-   "<em>Al-Samīʿ</em> means the One who hears everything, near or far, spoken aloud or kept silent. The Quran pairs it often with <em>al-ʿAlīm</em>, the All-Knowing, and with <em>al-Baṣīr</em>, the All-Seeing: “there is nothing whatever like unto Him, and He is the One that hears and sees (all things)” (42:11). Faruqi adds that He hears and responds to all calls. Believers draw comfort from the name because every prayer is heard. Ibrahim and Ismail built the Kaaba with the words, “Our Lord, accept this from us; You are the All-Hearing, the All-Knowing” (2:127). The name also warns, because God hears what people say in secret. In the ritual prayer the worshipper rising from the bow says, <em>samiʿa Allāhu li-man ḥamidah</em>, “God hears those who praise Him”."
+   "<em>Al-Samīʿ</em> means the One who hears everything, near or far, spoken aloud or kept silent. The Quran pairs it often with <em>al-ʿAlīm</em>, the All-Knowing, and with <em>al-Baṣīr</em>, the All-Seeing: “there is nothing whatever like unto Him, and He is the One that hears and sees (all things)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=11\">42:11</a>). Faruqi adds that He hears and responds to all calls. Believers draw comfort from the name because every prayer is heard. Ibrahim and Ismail built the Kaaba with the words, “Our Lord, accept this from us; You are the All-Hearing, the All-Knowing” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=127\">2:127</a>). The name also warns, because God hears what people say in secret. In the ritual prayer the worshipper rising from the bow says, <em>samiʿa Allāhu li-man ḥamidah</em>, “God hears those who praise Him”."
   ],
   "misread": "Understood as simple hearing, the name loses the Quranic point that God also responds, which Faruqi stresses.",
   "sources": [
-   "The Quran says that God heard the plea of the woman who disputed with the Prophet (peace be upon him) about her husband, and that He hears the conversation of both parties (58:1). Scholars cite the verse to show that nothing escapes His hearing, and the Muslim tradition teaches that He answers supplication."
+   "The Quran says that God heard the plea of the woman who disputed with the Prophet (peace be upon him) about her husband, and that He hears the conversation of both parties (<a href=\"https://corpus.quran.com/translation.jsp?chapter=58&amp;verse=1\">58:1</a>). Scholars cite the verse to show that nothing escapes His hearing, and the Muslim tradition teaches that He answers supplication."
   ],
   "terms": [
    "divine-attributes",
@@ -1366,11 +1408,11 @@
   "tr": "Shafaʿa",
   "def": "To intercede with God on the Day of Judgement, which only those to whom He grants permission may do.",
   "what": [
-   "The verb <em>shafaʿa</em> means to intercede, to plead for someone before another. In the Quran, intercession before God belongs to Him alone to allow: “Who is there can intercede in His presence except as He permitteth?” (2:255). The Quran adds that on the Day of Judgement intercession will benefit only those to whom God gives leave and with whose word He is pleased (20:109, 21:28). Faruqi therefore stresses that this act is permissible only for those to whom God has granted it. Muslims accept intercession by the Prophet Muhammad (peace be upon him) and others whom God permits, and they reject any mediator between a person and God in this life."
+   "The verb <em>shafaʿa</em> means to intercede, to plead for someone before another. In the Quran, intercession before God belongs to Him alone to allow: “Who is there can intercede in His presence except as He permitteth?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=255\">2:255</a>). The Quran adds that on the Day of Judgement intercession will benefit only those to whom God gives leave and with whose word He is pleased (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=109\">20:109</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=28\">21:28</a>). Faruqi therefore stresses that this act is permissible only for those to whom God has granted it. Muslims accept intercession by the Prophet Muhammad (peace be upon him) and others whom God permits, and they reject any mediator between a person and God in this life."
   ],
   "misread": "Intercession is sometimes taken as a claim that holy persons can force God’s hand. The Quran makes every act of intercession depend on His permission.",
   "sources": [
-   "The Prophet is reported to have said that each prophet had a prayer that was answered, and that he had kept his in reserve as intercession for his community on the Day of Judgement (<a href=\"https://sunnah.com/bukhari:6304\">Sahih al-Bukhari 6304</a>; <a href=\"https://sunnah.com/muslim:199a\">Sahih Muslim 199</a>). This is the basis of belief in his great intercession, described in Sahih al-Bukhari 4712."
+   "The Prophet is reported to have said that each prophet had a prayer that was answered, and that he had kept his in reserve as intercession for his community on the Day of Judgement (<a href=\"https://sunnah.com/bukhari:6304\">Sahih al-Bukhari 6304</a>; <a href=\"https://sunnah.com/muslim:199a\">Sahih Muslim 199</a>). This is the basis of belief in his great intercession, described in <a href=\"https://sunnah.com/bukhari:4712\">Sahih al-Bukhari 4712</a>."
   ],
   "terms": [
    "shafaah",
@@ -1408,12 +1450,12 @@
   "tr": "Shafāʿa",
   "def": "Intercession with God: a plea made on behalf of another, which on the Day of Judgement is possible only with God’s permission.",
   "what": [
-   "<em>Shafāʿa</em> is the noun for intercession, the act of pleading with God for another person. Faruqi defines it simply as intercession with God. The Quran treats it as something that belongs wholly to God: “Say, ‘To God belongs all intercession’” (39:44), and no one can intercede “except after His permission” (10:3). Muslims believe the Prophet Muhammad (peace be upon him)",
-   "will be granted the right to intercede on the Day of Judgement. Scholars also hold that others whom God permits, such as prophets, the righteous and martyrs, may intercede. Intercession differs from the idea of a priest or saint who stands between a worshipper and God. In this life every believer addresses God directly, and the Quran says that He is near and answers (2:186)."
+   "<em>Shafāʿa</em> is the noun for intercession, the act of pleading with God for another person. Faruqi defines it simply as intercession with God. The Quran treats it as something that belongs wholly to God: “Say, ‘To God belongs all intercession’” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=44\">39:44</a>), and no one can intercede “except after His permission” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=3\">10:3</a>). Muslims believe the Prophet Muhammad (peace be upon him)",
+   "will be granted the right to intercede on the Day of Judgement. Scholars also hold that others whom God permits, such as prophets, the righteous and martyrs, may intercede. Intercession differs from the idea of a priest or saint who stands between a worshipper and God. In this life every believer addresses God directly, and the Quran says that He is near and answers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=186\">2:186</a>)."
   ],
   "misread": "Intercession is often compared with the Christian idea of a mediator, although in Islam no one acts as a mediator in this life and every act of intercession in the next depends on God’s leave.",
   "sources": [
-   "The Quran rejects the claim of the idolaters who worshipped others in the hope of intercession, and says that those they invoke have no power to intercede (10:18, 39:43). The hadith reports on intercession are many, and scholars of the main schools affirm it as part of belief, while they disagree about who will receive it."
+   "The Quran rejects the claim of the idolaters who worshipped others in the hope of intercession, and says that those they invoke have no power to intercede (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=18\">10:18</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=43\">39:43</a>). The hadith reports on intercession are many, and scholars of the main schools affirm it as part of belief, while they disagree about who will receive it."
   ],
   "terms": [
    "shafa",
@@ -1452,7 +1494,7 @@
   "tr": "Shafākum Allāh wa ʿāfākum",
   "def": "May God heal you and grant you well-being: a wish said to a person who is ill, especially when visiting the sick.",
   "what": [
-   "The phrase <em>shafākum Allāh wa ʿāfākum</em> means “may God cure you and give you health”. The first verb, <em>shafā</em>, is to heal, and the second, <em>ʿāfā</em>, is to grant safety and well-being. Muslims say it to someone who is ill, and it is often heard when visiting the sick, in the form <em>shafāka Allāh</em> to one person. Visiting the sick is a duty of one Muslim toward another, and the visitor is encouraged to pray for the patient and to speak with hope. In the Quran, Abraham says of God, “When I am ill, it is He who heals me” (26:80), which gives the believer the sense that healing comes from God, while the physician is the means."
+   "The phrase <em>shafākum Allāh wa ʿāfākum</em> means “may God cure you and give you health”. The first verb, <em>shafā</em>, is to heal, and the second, <em>ʿāfā</em>, is to grant safety and well-being. Muslims say it to someone who is ill, and it is often heard when visiting the sick, in the form <em>shafāka Allāh</em> to one person. Visiting the sick is a duty of one Muslim toward another, and the visitor is encouraged to pray for the patient and to speak with hope. In the Quran, Abraham says of God, “When I am ill, it is He who heals me” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=26&amp;verse=80\">26:80</a>), which gives the believer the sense that healing comes from God, while the physician is the means."
   ],
   "misread": "English “get well soon” is a wish about the patient, but the Arabic form turns it into a prayer to God for healing and for well-being.",
   "sources": [
@@ -1495,11 +1537,11 @@
   "tr": "Shahida",
   "def": "To bear witness that there is no god but God and that Muhammad is His servant and messenger.",
   "what": [
-   "The verb <em>shahida</em> means to witness, to testify to what one knows and has seen. Faruqi gives it, in the religious sense, as to bear witness that there is no God but God and that Muhammad (peace be upon him) is His prophet, servant and messenger. The Quran uses it of God Himself (3:18). The same root yields <em>shahāda</em>, the declaration of faith; <em>shāhid</em>, a witness; and <em>shahīd</em>, one who dies bearing witness to the truth. In the declaration the verb is in the first person, <em>ashhadu</em>, “I bear witness”, so the believer takes part in the act."
+   "The verb <em>shahida</em> means to witness, to testify to what one knows and has seen. Faruqi gives it, in the religious sense, as to bear witness that there is no God but God and that Muhammad (peace be upon him) is His prophet, servant and messenger. The Quran uses it of God Himself (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=18\">3:18</a>). The same root yields <em>shahāda</em>, the declaration of faith; <em>shāhid</em>, a witness; and <em>shahīd</em>, one who dies bearing witness to the truth. In the declaration the verb is in the first person, <em>ashhadu</em>, “I bear witness”, so the believer takes part in the act."
   ],
   "misread": "The English “witness” may suggest only a spectator, while the Arabic verb carries the duty of a person who testifies to the truth with full knowledge and commitment.",
   "sources": [
-   "The Quran calls the Muslim community a witness over mankind (2:143). The first of the five pillars is the <em>shahāda</em>, which the Prophet Muhammad (peace be upon him) placed first when he said that Islam is built on five, and the first of these is the witnessing that there is no god but God and that Muhammad is the Messenger of God (<a href=\"https://sunnah.com/bukhari:8\">Sahih al-Bukhari 8</a>; <a href=\"https://sunnah.com/muslim:16a\">Sahih Muslim 16</a>)."
+   "The Quran calls the Muslim community a witness over mankind (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=143\">2:143</a>). The first of the five pillars is the <em>shahāda</em>, which the Prophet Muhammad (peace be upon him) placed first when he said that Islam is built on five, and the first of these is the witnessing that there is no god but God and that Muhammad is the Messenger of God (<a href=\"https://sunnah.com/bukhari:8\">Sahih al-Bukhari 8</a>; <a href=\"https://sunnah.com/muslim:16a\">Sahih Muslim 16</a>)."
   ],
   "terms": [
    "shahadah-al",
@@ -1538,7 +1580,7 @@
   "def": "The declaration of faith, witnessing that there is no god but God and that Muhammad is His servant and messenger; also the words of that declaration.",
   "what": [
    "<em>Al-shahāda</em> is both the act of bearing witness and the wording that is spoken. Faruqi notes the two senses: the act of witnessing that there is no god but God and that Muhammad (peace be upon him) is His prophet, servant and messenger, and the verbal content of the act. The words are <em>ashhadu an lā ilāha illā Allāh wa ashhadu anna Muḥammadan rasūl Allāh</em>.",
-   "A person enters Islam by saying these words sincerely, and Muslims repeat them in the call to prayer, in the ritual prayer, and at the end of life. The first half affirms <em>tawḥīd</em>, the oneness of God, and the second affirms the prophethood of Muhammad. The word <em>shahāda</em> also appears in <em>al-ghayb wa al-shahāda</em>, “the unseen and the seen”, in the Quran (6:73)."
+   "A person enters Islam by saying these words sincerely, and Muslims repeat them in the call to prayer, in the ritual prayer, and at the end of life. The first half affirms <em>tawḥīd</em>, the oneness of God, and the second affirms the prophethood of Muhammad. The word <em>shahāda</em> also appears in <em>al-ghayb wa al-shahāda</em>, “the unseen and the seen”, in the Quran (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=73\">6:73</a>)."
   ],
   "misread": "The shahada is sometimes called a creed to be recited, although it is a personal act of witnessing that carries commitment.",
   "sources": [
@@ -1582,7 +1624,7 @@
   "tr": "al-Shakūr",
   "def": "A name of God: the Appreciative, ever worthy of thanks, who rewards even a little good generously.",
   "what": [
-   "<em>Al-Shakūr</em> is one of the beautiful names of God. It comes from the root <em>sh-k-r</em>, which means both to thank and to reward. Faruqi glosses it as the One who is always worthy of being thanked. Commentators add that God recognises the smallest good deed and rewards it many times over. The Quran uses it in the words of the people of Paradise: “Praise be to Allah, Who has removed from us (all) sorrow: for our Lord is indeed Oft-Forgiving Ready to appreciate (service)” (35:34). It also says that God multiplies what is given and forgives (64:17). The name teaches the believer to be thankful in return, because the One who is thanked is also the One who gives."
+   "<em>Al-Shakūr</em> is one of the beautiful names of God. It comes from the root <em>sh-k-r</em>, which means both to thank and to reward. Faruqi glosses it as the One who is always worthy of being thanked. Commentators add that God recognises the smallest good deed and rewards it many times over. The Quran uses it in the words of the people of Paradise: “Praise be to Allah, Who has removed from us (all) sorrow: for our Lord is indeed Oft-Forgiving Ready to appreciate (service)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=35&amp;verse=34\">35:34</a>). It also says that God multiplies what is given and forgives (<a href=\"https://corpus.quran.com/translation.jsp?chapter=64&amp;verse=17\">64:17</a>). The name teaches the believer to be thankful in return, because the One who is thanked is also the One who gives."
   ],
   "misread": "Taking the name as a plain “Thankful” gives the odd picture of God thanking creatures, when it describes His generous acceptance and reward of the good that they do.",
   "sources": [
@@ -1624,7 +1666,7 @@
   "tr": "Sharaʿa",
   "def": "To lay down law: God’s act of legislating for any matter of human life, personal, family or public.",
   "what": [
-   "The verb <em>sharaʿa</em> means to set out a path or ordain a rule. In the Quran God is the subject: “The same religion has He established for you as that which He enjoined on Noah” (42:13). Faruqi describes the act as legislation by God for any matter of concern in human life, personal, family or public. The Quran also criticises those who set up laws that God has not given: “Or do they have partners who have laid down (<em>sharaʿū</em>) for them in religion what God has not permitted?” (42:21). In Islamic thought the lawgiver is God alone, and scholars interpret His law."
+   "The verb <em>sharaʿa</em> means to set out a path or ordain a rule. In the Quran God is the subject: “The same religion has He established for you as that which He enjoined on Noah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=13\">42:13</a>). Faruqi describes the act as legislation by God for any matter of concern in human life, personal, family or public. The Quran also criticises those who set up laws that God has not given: “Or do they have partners who have laid down (<em>sharaʿū</em>) for them in religion what God has not permitted?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=21\">42:21</a>). In Islamic thought the lawgiver is God alone, and scholars interpret His law."
   ],
   "misread": "Translating the verb as “to legislate” may suggest human lawmaking, while the Islamic usage reserves the act for God.",
   "sources": [
@@ -1667,7 +1709,7 @@
   "tr": "al-Sharīʿa",
   "def": "The whole body of God’s law in Islam: its worship and ritual, its ethics, and its legal rules.",
   "what": [
-   "<em>Al-Sharīʿa</em> originally meant the path to a watering place. The Quran uses it of the way God sets for a community: “Then We put you on a clear way (<em>sharīʿa</em>) of the matter, so follow it” (45:18). Faruqi defines it as the collective name for all the laws of Islam, including its religious and liturgical, ethical and legal systems. The sharia is therefore wider than a penal code. It covers prayer, fasting and charity, family life, business, and conduct toward neighbours, and each act is placed in one of five classes: required, recommended, permitted, disliked or forbidden."
+   "<em>Al-Sharīʿa</em> originally meant the path to a watering place. The Quran uses it of the way God sets for a community: “Then We put you on a clear way (<em>sharīʿa</em>) of the matter, so follow it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=45&amp;verse=18\">45:18</a>). Faruqi defines it as the collective name for all the laws of Islam, including its religious and liturgical, ethical and legal systems. The sharia is therefore wider than a penal code. It covers prayer, fasting and charity, family life, business, and conduct toward neighbours, and each act is placed in one of five classes: required, recommended, permitted, disliked or forbidden."
   ],
   "misread": "In popular English “sharia” is reduced to harsh punishments, although criminal penalties form a small part of a system that is mainly about worship, ethics and daily dealings.",
   "sources": [
@@ -1712,7 +1754,7 @@
   "tr": "Ṣidq",
   "def": "Truthfulness and sincerity; the verbal noun of sadaqa, to speak the truth and keep one’s word.",
   "what": [
-   "<em>Ṣidq</em> is the verbal noun of <em>ṣadaqa</em>, to speak truly. It means truthfulness in speech, and also sincerity of intention and faithfulness in action, so that a person’s word, belief and conduct agree. The Quran says, “O you who believe, fear God and be with the truthful” (9:119). The word appears in praise of the prophets. Abraham asks for “a tongue of truth among the later generations” (26:84), and Ismail and Idris are called truthful (19:54, 19:56). A person marked by great truthfulness is a <em>ṣiddīq</em>, the title given to Abu Bakr. The related word <em>ṣadaqa</em>, charity, comes from the same root, because giving shows that a person’s faith is true."
+   "<em>Ṣidq</em> is the verbal noun of <em>ṣadaqa</em>, to speak truly. It means truthfulness in speech, and also sincerity of intention and faithfulness in action, so that a person’s word, belief and conduct agree. The Quran says, “O you who believe, fear God and be with the truthful” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=119\">9:119</a>). The word appears in praise of the prophets. Abraham asks for “a tongue of truth among the later generations” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=26&amp;verse=84\">26:84</a>), and Ismail and Idris are called truthful (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=54\">19:54</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=56\">19:56</a>). A person marked by great truthfulness is a <em>ṣiddīq</em>, the title given to Abu Bakr. The related word <em>ṣadaqa</em>, charity, comes from the same root, because giving shows that a person’s faith is true."
   ],
   "misread": "Rendering sidq only as “honesty” covers speech alone, while the Arabic also includes sincerity of heart and fidelity in deeds.",
   "sources": [
@@ -1755,8 +1797,8 @@
   "tr": "al-Ṣirāṭ",
   "def": "The straight path of righteousness revealed through the Prophet Muhammad for humanity’s guidance, usually joined to al-Mustaqim.",
   "what": [
-   "<em>Al-Ṣirāṭ</em> means the road, and in the Quran it is nearly always called <em>al-ṣirāṭ al-mustaqīm</em>, the straight path. The opening surah asks, “Show us the straight way” (1:6), a prayer that every Muslim recites in each unit of the ritual prayer. Faruqi defines it as the straight path of righteousness revealed through the Prophet Muhammad (peace be upon him) for the guidance of humanity.",
-   "The Quran describes the path as that of those whom God has favoured, and not of those who earned His anger or went astray (1:7). It also says that God’s way is what He has taught: “This is My straight path, so follow it” (6:153). In later Islamic teaching the same word names the bridge across Hell that people cross on the Day of Judgement."
+   "<em>Al-Ṣirāṭ</em> means the road, and in the Quran it is nearly always called <em>al-ṣirāṭ al-mustaqīm</em>, the straight path. The opening surah asks, “Show us the straight way” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=6\">1:6</a>), a prayer that every Muslim recites in each unit of the ritual prayer. Faruqi defines it as the straight path of righteousness revealed through the Prophet Muhammad (peace be upon him) for the guidance of humanity.",
+   "The Quran describes the path as that of those whom God has favoured, and not of those who earned His anger or went astray (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=7\">1:7</a>). It also says that God’s way is what He has taught: “This is My straight path, so follow it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=153\">6:153</a>). In later Islamic teaching the same word names the bridge across Hell that people cross on the Day of Judgement."
   ],
   "misread": "The path is sometimes taken to mean mere strictness, although the word means a clear and direct way that avoids both excess and neglect.",
   "sources": [
@@ -1800,12 +1842,12 @@
   "tr": "Subḥāna alladhī sakhkhara lanā hādhā wa mā kunnā lahu muqrinīn",
   "def": "Glory to Him who has put this at our service, for we could not have managed it ourselves: said on mounting any means of transport.",
   "what": [
-   "This invocation is said when a person boards a mount or any vehicle: a camel or horse in the past, and a car, a ship or an aircraft today. Its words come from the Quran: “Glory be to Him who has made this subservient to us, for we could not have mastered it ourselves” (43:13). The last word, <em>muqrinīn</em>, means those able to control or bring under control.",
-   "The invocation reminds the traveller that the means of travel is a favour from God, since human beings did not create it and could not have made it serve them. The Quran continues with the words, “And to our Lord we shall return” (43:14), which remind the traveller of the final journey. Many Muslims add these words and ask God for a safe journey."
+   "This invocation is said when a person boards a mount or any vehicle: a camel or horse in the past, and a car, a ship or an aircraft today. Its words come from the Quran: “Glory be to Him who has made this subservient to us, for we could not have mastered it ourselves” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=43&amp;verse=13\">43:13</a>). The last word, <em>muqrinīn</em>, means those able to control or bring under control.",
+   "The invocation reminds the traveller that the means of travel is a favour from God, since human beings did not create it and could not have made it serve them. The Quran continues with the words, “And to our Lord we shall return” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=43&amp;verse=14\">43:14</a>), which remind the traveller of the final journey. Many Muslims add these words and ask God for a safe journey."
   ],
   "misread": "The phrase is sometimes heard as a charm for safety, although it is an expression of thanks that places the credit with God.",
   "sources": [
-   "It is reported that the Prophet Muhammad (peace be upon him) said it when he had mounted and settled on his animal, after saying God’s name and praise, and then he asked for forgiveness (Sunan Abi Dawud and Jami al-Tirmidhi). The words follow the Quran’s verse about riding ships and animals (43:12–14)."
+   "It is reported that the Prophet Muhammad (peace be upon him) said it when he had mounted and settled on his animal, after saying God’s name and praise, and then he asked for forgiveness (Sunan Abi Dawud and Jami al-Tirmidhi). The words follow the Quran’s verse about riding ships and animals (<a href=\"https://corpus.quran.com/translation.jsp?chapter=43&amp;verse=12\">43:12–14</a>)."
   ],
   "terms": [
    "sakhkhara",
@@ -1834,17 +1876,19 @@
   "tr": "Subḥāna Allāh",
   "def": "Glory be to God: a declaration that God is free of every fault, said in praise or wonder on any occasion.",
   "what": [
-   "<em>Subḥāna Allāh</em> literally declares God far above any imperfection or any likeness to creatures. Muslims say it in wonder at something beautiful, in surprise, and in worship. Faruqi notes that it may be said on all occasions. The Quran uses the phrase often, as in “Glory be to God, above what they associate with Him” (23:91). The phrase is part of daily remembrance (<em>dhikr</em>). Many Muslims repeat it thirty-three times after the ritual prayer, together with <em>al-ḥamdu li-llāh</em> and <em>Allāhu akbar</em>. English renderings such as “Glory to God” are acceptable only as a gloss, because the Arabic stresses God’s freedom from fault, which affirms His oneness and transcendence."
+   "<em>Subḥāna Allāh</em> literally declares God far above any imperfection or any likeness to creatures. Muslims say it in wonder at something beautiful, in surprise, and in worship. Faruqi notes that it may be said on all occasions. The Quran uses the phrase often, as in “Glory be to God, above what they associate with Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=23&amp;verse=91\">23:91</a>). The phrase is part of daily remembrance (<em>dhikr</em>). Many Muslims repeat it thirty-three times after the ritual prayer, together with <em>al-ḥamdu li-llāh</em> and <em>Allāhu akbar</em>. English renderings such as “Glory to God” are acceptable only as a gloss, because the Arabic stresses God’s freedom from fault, which affirms His oneness and transcendence."
   ],
   "misread": "English “praise God” or “wow” captures the wonder but loses the meaning that God is far above every defect.",
   "sources": [
-   "The Quran says that all creatures glorify Him but that human beings do not understand their glorification (17:44). The Prophet Muhammad (peace be upon him) is reported to have said that to say <em>subḥāna Allāh</em> is to plant a tree in Paradise (Jami al-Tirmidhi)."
+   "The Quran says that all creatures glorify Him but that human beings do not understand their glorification (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=44\">17:44</a>). The Prophet Muhammad (peace be upon him) is reported to have said that to say <em>subḥāna Allāh</em> is to plant a tree in Paradise (Jami al-Tirmidhi)."
   ],
   "terms": [
    "subhana-allah-wa-bi-hamdih",
    "subhanahu",
    "dhikr",
-   "tawhid"
+   "tawhid",
+   "sabbaha",
+   "subhana-alladhi-sakhkhara-lana-hadha"
   ],
   "articles": [],
   "type": "worship",
@@ -1877,7 +1921,7 @@
   "tr": "Subḥāna Allāh wa bi-ḥamdih",
   "def": "Glory be to God and praise be to Him: a phrase joining the declaration of His freedom from fault with thanks, said on any occasion.",
   "what": [
-   "The phrase joins two acts: <em>tasbīḥ</em>, declaring God free of all imperfection, and <em>ḥamd</em>, praising and thanking Him for His perfection and His gifts. It can be rendered “Glory be to God, and I praise Him”. Faruqi renders it as praise and thanksgiving that belong to God, and says it may be said on all occasions. The Quran has the combined form, as in “celebrate (constantly) the praises of thy Lord, before the rising of the sun, and before its setting” (20:130). Muslims say it in the ritual prayer, in the morning and evening remembrance, and at the close of a gathering."
+   "The phrase joins two acts: <em>tasbīḥ</em>, declaring God free of all imperfection, and <em>ḥamd</em>, praising and thanking Him for His perfection and His gifts. It can be rendered “Glory be to God, and I praise Him”. Faruqi renders it as praise and thanksgiving that belong to God, and says it may be said on all occasions. The Quran has the combined form, as in “celebrate (constantly) the praises of thy Lord, before the rising of the sun, and before its setting” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=130\">20:130</a>). Muslims say it in the ritual prayer, in the morning and evening remembrance, and at the close of a gathering."
   ],
   "misread": "Treating it as a repeated word for “thank you” misses that it joins glorification with praise.",
   "sources": [
@@ -1919,17 +1963,18 @@
   "tr": "Subḥānahu",
   "def": "Glory be to Him: an invocation that Muslims say or write whenever God is mentioned.",
   "what": [
-   "<em>Subḥānahu</em> is a form of <em>subḥāna</em>, “glory be”, with the pronoun “Him”. Muslims add it after the name of God, in the form <em>Allāh subḥānahu</em>, to declare Him free of every fault and above every comparison. The Quran has the word several times: “Glory to Him! and far is He above the partners they ascribe (to Him)!” (10:18). It is usually followed by <em>wa taʿālā</em>, “and may He be exalted”. Faruqi lists the single word in his section on words and the longer pair among the expressions. The practice keeps the believer aware that God has no likeness, so that His mention always carries an act of respect."
+   "<em>Subḥānahu</em> is a form of <em>subḥāna</em>, “glory be”, with the pronoun “Him”. Muslims add it after the name of God, in the form <em>Allāh subḥānahu</em>, to declare Him free of every fault and above every comparison. The Quran has the word several times: “Glory to Him! and far is He above the partners they ascribe (to Him)!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=18\">10:18</a>). It is usually followed by <em>wa taʿālā</em>, “and may He be exalted”. Faruqi lists the single word in his section on words and the longer pair among the expressions. The practice keeps the believer aware that God has no likeness, so that His mention always carries an act of respect."
   ],
   "misread": "English writers often replace it with a bare abbreviation, which hides the fact that it is a short prayer of exaltation.",
   "sources": [
-   "The Quran uses the form both in God’s own voice and in the speech of prophets and angels, as in the angels’ reply, “Glory to Thee, of knowledge We have none, save what Thou Hast taught us” (2:32). It is an act of remembrance that gains reward."
+   "The Quran uses the form both in God’s own voice and in the speech of prophets and angels, as in the angels’ reply, “Glory to Thee, of knowledge We have none, save what Thou Hast taught us” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=32\">2:32</a>). It is an act of remembrance that gains reward."
   ],
   "terms": [
    "subhanahu-wa-taala",
    "subhana-allah",
    "taala",
-   "honorifics"
+   "honorifics",
+   "sabbaha"
   ],
   "articles": [],
   "type": "term",
@@ -1961,17 +2006,19 @@
   "tr": "Subḥānahu wa taʿālā",
   "def": "Glory be to Him and may He be exalted: said after the name of God, and abbreviated SWT in English texts.",
   "what": [
-   "The phrase joins two verbs of exaltation. <em>Subḥānahu</em> declares God free of every fault, and <em>wa taʿālā</em> adds that He is high above all things. Muslims say it, or write it, after the name of God, as in “Allah <em>subḥānahu wa taʿālā</em>”. Faruqi notes that it may be said on all occasions. Its two parts appear together in the Quran: “Glory to Him, and far is He above having the partners they ascribe unto Him!” (6:100; also 16:1). In English texts it is often abbreviated to SWT. Faruqi’s approach is to keep the Arabic in full and to gloss it, since an abbreviation hides the fact that the words are an expression of reverence."
+   "The phrase joins two verbs of exaltation. <em>Subḥānahu</em> declares God free of every fault, and <em>wa taʿālā</em> adds that He is high above all things. Muslims say it, or write it, after the name of God, as in “Allah <em>subḥānahu wa taʿālā</em>”. Faruqi notes that it may be said on all occasions. Its two parts appear together in the Quran: “Glory to Him, and far is He above having the partners they ascribe unto Him!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=100\">6:100</a>; also <a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=1\">16:1</a>). In English texts it is often abbreviated to SWT. Faruqi’s approach is to keep the Arabic in full and to gloss it, since an abbreviation hides the fact that the words are an expression of reverence."
   ],
   "misread": "The abbreviation SWT looks like a mere label, but the full Arabic is a prayer that exalts God above any limit or comparison.",
   "sources": [
-   "Scholars of language note that <em>taʿālā</em> is a verb of high rank and that the Quran reserves it for God when it speaks of exaltation above partners and likenesses (7:190, 27:63). Recording the phrase after His name is regarded as a mark of respect, though not a fixed duty."
+   "Scholars of language note that <em>taʿālā</em> is a verb of high rank and that the Quran reserves it for God when it speaks of exaltation above partners and likenesses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=190\">7:190</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=27&amp;verse=63\">27:63</a>). Recording the phrase after His name is regarded as a mark of respect, though not a fixed duty."
   ],
   "terms": [
    "subhanahu",
    "taala",
    "subhana-allah",
-   "honorifics"
+   "honorifics",
+   "subhana-allah-wa-bi-hamdih",
+   "tabaraka-ismu-rabbika-dhi-al-jalal-wal-ikram"
   ],
   "articles": [],
   "type": "term",
@@ -2004,7 +2051,7 @@
   "tr": "Sujūd",
   "def": "Prostration in the ritual prayer, with the forehead on the ground; the singular is sajda.",
   "what": [
-   "<em>Sujūd</em> is the plural of <em>sajda</em> and also the general noun for prostrating. In every unit (<em>rakʿa</em>) of the ritual prayer the worshipper makes two prostrations, placing the forehead, nose, palms, knees and toes on the ground and saying words of glorification. It is the lowest posture of the prayer. The Quran refers to those who bow and prostrate as a mark of the believers (48:29) and commands, “O ye who believe! bow down, prostrate yourselves, and adore your Lord” (22:77). Beyond the daily prayer, there are also prostrations for reciting certain verses, called <em>sajdat al-tilāwa</em>, and the prostration of thanks, <em>sajdat al-shukr</em>, which some schools allow."
+   "<em>Sujūd</em> is the plural of <em>sajda</em> and also the general noun for prostrating. In every unit (<em>rakʿa</em>) of the ritual prayer the worshipper makes two prostrations, placing the forehead, nose, palms, knees and toes on the ground and saying words of glorification. It is the lowest posture of the prayer. The Quran refers to those who bow and prostrate as a mark of the believers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=29\">48:29</a>) and commands, “O ye who believe! bow down, prostrate yourselves, and adore your Lord” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=77\">22:77</a>). Beyond the daily prayer, there are also prostrations for reciting certain verses, called <em>sajdat al-tilāwa</em>, and the prostration of thanks, <em>sajdat al-shukr</em>, which some schools allow."
   ],
   "misread": "The posture is often described in English as self-abasement, but it is an act of worship in which the worshipper draws close to God and shows that all honour belongs to Him.",
   "sources": [
@@ -2056,7 +2103,8 @@
   "terms": [
    "sunnah",
    "sunnah-al-qawliyyah-al",
-   "salah"
+   "salah",
+   "sunnah-al-taqririyyah-al"
   ],
   "articles": [],
   "type": "scripture",
@@ -2089,7 +2137,7 @@
   "tr": "al-Sunna al-Qawliyya",
   "def": "The sunna of speech: the sayings of the Prophet Muhammad that lay down guidance for Muslims.",
   "what": [
-   "<em>Al-sunna al-qawliyya</em> is the part of the Prophet’s example made up of his words. It consists of his sayings that set out commands, prohibitions, advice and teachings, and Faruqi describes it as the body of sayings that contain prescriptions for Muslims. This is the part of the sunna that is most clearly preserved in the collections of hadith. Examples include his statement that deeds are judged by their intentions (<a href=\"https://sunnah.com/bukhari:1\">Sahih al-Bukhari 1</a>; <a href=\"https://sunnah.com/muslim:1907a\">Sahih Muslim 1907</a>). The Quran stresses the duty to heed him: “He who obeys the Messenger, obeys Allah” (4:80). The Prophet Muhammad (peace be upon him) spoke concisely, and his sayings, called <em>jawāmiʿ al-kalim</em>, are valued for their brevity and breadth."
+   "<em>Al-sunna al-qawliyya</em> is the part of the Prophet’s example made up of his words. It consists of his sayings that set out commands, prohibitions, advice and teachings, and Faruqi describes it as the body of sayings that contain prescriptions for Muslims. This is the part of the sunna that is most clearly preserved in the collections of hadith. Examples include his statement that deeds are judged by their intentions (<a href=\"https://sunnah.com/bukhari:1\">Sahih al-Bukhari 1</a>; <a href=\"https://sunnah.com/muslim:1907a\">Sahih Muslim 1907</a>). The Quran stresses the duty to heed him: “He who obeys the Messenger, obeys Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=80\">4:80</a>). The Prophet Muhammad (peace be upon him) spoke concisely, and his sayings, called <em>jawāmiʿ al-kalim</em>, are valued for their brevity and breadth."
   ],
   "misread": "Equating the sunna only with the Prophet’s sayings overlooks that it also includes his actions and approvals.",
   "sources": [
@@ -2099,7 +2147,8 @@
    "sunnah",
    "hadith",
    "isnad",
-   "sunnah-al-filiyyah-al"
+   "sunnah-al-filiyyah-al",
+   "sunnah-al-taqririyyah-al"
   ],
   "articles": [],
   "type": "scripture",
@@ -2263,12 +2312,13 @@
   ],
   "misread": "",
   "sources": [
-   "Muslims believe in the virgin birth because the Quran states it (3:47, 19:20), and the dispute between Christians and Jews over Isaiah 7:14 does not touch that belief. The Septuagint’s many differences from the Hebrew show how the text of the Old Testament moved before it was fixed."
+   "Muslims believe in the virgin birth because the Quran states it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=47\">3:47</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=20\">19:20</a>), and the dispute between Christians and Jews over <a href=\"https://thebible.exposed/bible/isaiah/7/#v14\">Isaiah 7:14</a> does not touch that belief. The Septuagint’s many differences from the Hebrew show how the text of the Old Testament moved before it was fixed."
   ],
   "terms": [
    "bible",
    "masoretic-text",
-   "maryam"
+   "maryam",
+   "origen"
   ],
   "articles": [
    "septuagint",

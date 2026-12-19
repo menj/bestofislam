@@ -7,14 +7,17 @@
   "tr": "al-Kaʿba",
   "def": "The cube-shaped House in the Sacred Mosque in Mecca, built by Abraham and Ishmael, toward which Muslims face in prayer.",
   "what": [
-   "“The first House established for people was that at Bakka, blessed and a guidance to the worlds” (3:96). Abraham and Ishmael raised its foundations (2:127), and God made it “a place of assembly for men and a place of safety” (2:125). It stands empty, with a black cloth cover renewed each year, and is circled seven times in tawaf. Muslims worldwide pray toward it (2:144), which unites them in direction while they worship God alone and not the house."
+   "“The first House established for people was that at Bakka, blessed and a guidance to the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=96\">3:96</a>). Abraham and Ishmael raised its foundations (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=127\">2:127</a>), and God made it “a place of assembly for men and a place of safety” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=125\">2:125</a>). It stands empty, with a black cloth cover renewed each year, and is circled seven times in tawaf. Muslims worldwide pray toward it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=144\">2:144</a>), which unites them in direction while they worship God alone and not the house."
   ],
   "misread": "Muslims do not worship the Kaaba or the Black Stone. Umar is reported to have said at the Stone: “I know you are only a stone that cannot harm or benefit; had I not seen the Prophet kiss you, I would not” (<a href=\"https://sunnah.com/bukhari:1597\">Sahih al-Bukhari 1597</a>).",
   "sources": [],
   "terms": [
    "hajj",
    "abraham",
-   "ishmael"
+   "ishmael",
+   "bayt-al",
+   "salah",
+   "mecca"
   ],
   "articles": [
    "qibla-change",
@@ -47,8 +50,8 @@
   "tr": "Kāfir",
   "def": "One who rejects or denies the truth; literally, one who covers it up.",
   "what": [
-   "The root <em>k-f-r</em> means “to cover”. The Quran uses a related word for farmers, who cover seed with soil (57:20). As a religious term it describes a person who knows the truth and hides or rejects it, and it is a statement about belief, not a name for a people.",
-   "Chapter 109 ends “to you your religion, and to me mine”. The Quran does not forbid kindness and justice to those who do not fight Muslims over religion, and it says God loves those who act justly (60:8)."
+   "The root <em>k-f-r</em> means “to cover”. The Quran uses a related word for farmers, who cover seed with soil (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=20\">57:20</a>). As a religious term it describes a person who knows the truth and hides or rejects it, and it is a statement about belief, not a name for a people.",
+   "Chapter 109 ends “to you your religion, and to me mine”. The Quran does not forbid kindness and justice to those who do not fight Muslims over religion, and it says God loves those who act justly (<a href=\"https://corpus.quran.com/translation.jsp?chapter=60&amp;verse=8\">60:8</a>)."
   ],
   "misread": "That it is a slur, or a licence to kill anyone who is not a Muslim.",
   "sources": [
@@ -57,7 +60,10 @@
   "terms": [
    "shirk",
    "ahl-al-kitab",
-   "jihad"
+   "jihad",
+   "alliances",
+   "aggression",
+   "hatred-and-hate-speech"
   ],
   "articles": [
    "jizya",
@@ -96,7 +102,7 @@
   "tr": "kāfūr",
   "def": "A fragrant, cooling spring in Paradise, named in the Quran (76:5).",
   "what": [
-   "“As to the Righteous, they shall drink of a Cup (of Wine) mixed with Kafur,- A Fountain where the Devotees of Allah do drink, making it flow in unstinted abundance” (76:5–6). The word means camphor in Arabic; the Quran uses it as an image of coolness and fragrance in Paradise."
+   "“As to the Righteous, they shall drink of a Cup (of Wine) mixed with Kafur,- A Fountain where the Devotees of Allah do drink, making it flow in unstinted abundance” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=76&amp;verse=5\">76:5–6</a>). The word means camphor in Arabic; the Quran uses it as an image of coolness and fragrance in Paradise."
   ],
   "misread": "",
   "sources": [],
@@ -135,7 +141,10 @@
   "terms": [
    "cave-of-hira",
    "aisha-bint-abi-bakr",
-   "muhammad"
+   "muhammad",
+   "gabriel",
+   "fatra",
+   "abu-talib"
   ],
   "articles": [
    "women-in-the-prophets-life"
@@ -154,7 +163,7 @@
   "tr": "",
   "def": "A small modern movement following Rashad Khalifa (d. 1990) that accepts only the Quran.",
   "what": [
-   "Rashad Khalifa, an Egyptian-American biochemist, claimed to have found a numerical code based on 19 in the Quran, and rejected the hadith. He denied the last two verses of Surah 9. The Quran itself answers these claims: it tells believers to obey the Messenger (4:59, 59:7), and the verses were recited and written down from the time of the Prophet (peace be upon him)."
+   "Rashad Khalifa, an Egyptian-American biochemist, claimed to have found a numerical code based on 19 in the Quran, and rejected the hadith. He denied the last two verses of Surah 9. The Quran itself answers these claims: it tells believers to obey the Messenger (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=59\">4:59</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=7\">59:7</a>), and the verses were recited and written down from the time of the Prophet (peace be upon him)."
   ],
   "misread": "",
   "sources": [],
@@ -187,7 +196,10 @@
   "terms": [
    "ali-ibn-abi-talib",
    "takfir",
-   "caliph"
+   "caliph",
+   "arbitration",
+   "extremism",
+   "hukm"
   ],
   "articles": [
    "kharijites-and-takfir"
@@ -217,14 +229,16 @@
   "tr": "Khawf",
   "def": "Fear of God in Islam is joined with hope and love, and the Prophet (peace be upon him) taught that God’s mercy outstrips His wrath.",
   "what": [
-   "The Quran says “fear Me, if ye have Faith” (3:175), and also “Despair not of the Mercy of Allah” (39:53). The Prophet said that God wrote, before creating the world, “My mercy outstrips My wrath” (<a href=\"https://sunnah.com/bukhari:7553\">Sahih al-Bukhari 7553</a>). Ibn al-Qayyim, in <em>Madārij al-sālikīn</em>, likens the heart to a bird whose two wings are fear and hope."
+   "The Quran says “fear Me, if ye have Faith” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=175\">3:175</a>), and also “Despair not of the Mercy of Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=53\">39:53</a>). The Prophet said that God wrote, before creating the world, “My mercy outstrips My wrath” (<a href=\"https://sunnah.com/bukhari:7553\">Sahih al-Bukhari 7553</a>). Ibn al-Qayyim, in <em>Madārij al-sālikīn</em>, likens the heart to a bird whose two wings are fear and hope."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "taqwa",
    "ihsan",
-   "forgiveness"
+   "forgiveness",
+   "wad-al",
+   "waid-al"
   ],
   "articles": [],
   "aliases": [
@@ -251,7 +265,7 @@
   "tr": "Khaybar",
   "def": "An oasis north of Medina, where Muslims fought a campaign in 628–629 CE against a fortified group of the Jewish tribe of Banu Nadir and others.",
   "what": [
-   "After the Treaty of Hudaybiyya the Prophet (peace be upon him) marched against Khaybar, whose people had joined the coalition against Medina at the Trench. The fortresses fell after weeks of siege, and he let the inhabitants stay and work the date palms for half the produce. The Quran refers to the victory in 48:18–21."
+   "After the Treaty of Hudaybiyya the Prophet (peace be upon him) marched against Khaybar, whose people had joined the coalition against Medina at the Trench. The fortresses fell after weeks of siege, and he let the inhabitants stay and work the date palms for half the produce. The Quran refers to the victory in <a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=18\">48:18–21</a>."
   ],
   "misread": "",
   "sources": [
@@ -287,7 +301,7 @@
   "tr": "al-Khiḍr",
   "def": "A servant of God, named in the Quran only as one of “Our servants” (18:65), whose journey with Moses is told in chapter 18.",
   "what": [
-   "Moses met “one of Our servants, on whom We had bestowed Mercy from Ourselves and whom We had taught knowledge from Our own Presence” (18:65), and asked to follow him to learn. The man damaged a boat, killed a boy and rebuilt a wall, each for a reason he explained afterwards. Moses could not be patient, and so they parted (18:60–82). The Prophet (peace be upon him) named him Khidr in a hadith (<a href=\"https://sunnah.com/bukhari:3402\">Sahih al-Bukhari 3402</a>)."
+   "Moses met “one of Our servants, on whom We had bestowed Mercy from Ourselves and whom We had taught knowledge from Our own Presence” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=65\">18:65</a>), and asked to follow him to learn. The man damaged a boat, killed a boy and rebuilt a wall, each for a reason he explained afterwards. Moses could not be patient, and so they parted (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=60\">18:60–82</a>). The Prophet (peace be upon him) named him Khidr in a hadith (<a href=\"https://sunnah.com/bukhari:3402\">Sahih al-Bukhari 3402</a>)."
   ],
   "misread": "",
   "sources": [
@@ -314,7 +328,7 @@
   "tr": "qatl",
   "def": "The Quran forbids killing and says that taking one life unjustly is as if one had killed all of humanity.",
   "what": [
-   "“if any one slew a person - unless it be for murder or for spreading mischief in the land - it would be as if he slew the whole people: and if any one saved a life, it would be as if he saved the life of the whole people” (5:32). “Nor take life - which Allah has made sacred - except for just cause” (17:33; 6:151; 25:68). The law of equal retribution (2:178) includes the encouragement to forgive (2:178, 42:40) and blood-money. Women, children and the elderly may not be killed in war (<a href=\"https://sunnah.com/bukhari:3015\">Sahih al-Bukhari 3015</a>)."
+   "“if any one slew a person - unless it be for murder or for spreading mischief in the land - it would be as if he slew the whole people: and if any one saved a life, it would be as if he saved the life of the whole people” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=32\">5:32</a>). “Nor take life - which Allah has made sacred - except for just cause” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=33\">17:33</a>; <a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=151\">6:151</a>; <a href=\"https://corpus.quran.com/translation.jsp?chapter=25&amp;verse=68\">25:68</a>). The law of equal retribution (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=178\">2:178</a>) includes the encouragement to forgive (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=178\">2:178</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=40\">42:40</a>) and blood-money. Women, children and the elderly may not be killed in war (<a href=\"https://sunnah.com/bukhari:3015\">Sahih al-Bukhari 3015</a>)."
   ],
   "misread": "",
   "sources": [
@@ -351,14 +365,17 @@
   "tr": "iḥsān",
   "def": "Kindness to parents, kin, neighbours, orphans and the poor, a duty throughout the Quran.",
   "what": [
-   "“Serve Allah, and join not any partners with Him; and do good- to parents, kinsfolk, orphans, those in need, neighbours who are near, neighbours who are strangers, the companion by your side, the wayfarer (ye meet), and what your right hands possess” (4:36). The Prophet (peace be upon him) said: “He who is not merciful to others will not be shown mercy” (<a href=\"https://sunnah.com/bukhari:6013\">Sahih al-Bukhari 6013</a>), and “God is kind and loves kindness in all things” (<a href=\"https://sunnah.com/muslim:2165a\">Sahih Muslim 2165</a>). The Prophet was sent “as a Mercy for all creatures” (21:107)."
+   "“Serve Allah, and join not any partners with Him; and do good- to parents, kinsfolk, orphans, those in need, neighbours who are near, neighbours who are strangers, the companion by your side, the wayfarer (ye meet), and what your right hands possess” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=36\">4:36</a>). The Prophet (peace be upon him) said: “He who is not merciful to others will not be shown mercy” (<a href=\"https://sunnah.com/bukhari:6013\">Sahih al-Bukhari 6013</a>), and “God is kind and loves kindness in all things” (<a href=\"https://sunnah.com/muslim:2165a\">Sahih Muslim 2165</a>). The Prophet was sent “as a Mercy for all creatures” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=107\">21:107</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "ihsan",
    "family",
-   "zakat"
+   "zakat",
+   "birr-al",
+   "ajrukum-ala-allah",
+   "al-amr-bil-maruf-wal-nahy-an-al-munkar"
   ],
   "articles": [],
   "aliases": [
@@ -386,7 +403,7 @@
   "tr": "kitāb",
   "def": "The word for “book” in Arabic, used for the Quran, for earlier scripture and for God’s record of all things.",
   "what": [
-   "The Quran is “the Book, in which is no doubt” (2:2). It speaks of God sending scripture to earlier prophets, such as the Torah to Moses and the Gospel to Jesus (3:3–4), and of the “Mother of the Book” (43:4), the source. Believers have faith in the books of God (2:285). The record of deeds is also a kitab (18:49)."
+   "The Quran is “the Book, in which is no doubt” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=2\">2:2</a>). It speaks of God sending scripture to earlier prophets, such as the Torah to Moses and the Gospel to Jesus (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=3\">3:3–4</a>), and of the “Mother of the Book” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=43&amp;verse=4\">43:4</a>), the source. Believers have faith in the books of God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=285\">2:285</a>). The record of deeds is also a kitab (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=49\">18:49</a>)."
   ],
   "misread": "Reading it only as “book” as in any printed volume hides that the Quran uses the word as a name of the revelation itself.",
   "sources": [
@@ -397,9 +414,12 @@
    "injil",
    "kutub",
    "ahl-al-kitab",
-   "furqan"
+   "furqan",
+   "mathani-al"
   ],
-  "articles": [],
+  "articles": [
+   "quran-word-kitab-meanings"
+  ],
   "aliases": [
    "Book",
    "Kitab Allah",
@@ -437,14 +457,17 @@
   "tr": "ʿilm",
   "def": "Seeking knowledge is a duty in Islam, from the first word of revelation, “Read”.",
   "what": [
-   "The first revelation was “Proclaim! (or read!) in the name of thy Lord and Cherisher, Who created… He Who taught (the use of) the pen” (96:1–5). “Say: Are those equal, those who know and those who do not know?” (39:9). The Prophet (peace be upon him) said that seeking knowledge is a duty on every Muslim (<a href=\"https://sunnah.com/ibnmajah:224\">Ibn Majah 224</a>), and that the path to knowledge is a path to Paradise (<a href=\"https://sunnah.com/muslim:2699a\">Sahih Muslim 2699</a>). The Quran asks people to study creation (3:190–191) and to travel to see (29:20)."
+   "The first revelation was “Proclaim! (or read!) in the name of thy Lord and Cherisher, Who created… He Who taught (the use of) the pen” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=96&amp;verse=1\">96:1–5</a>). “Say: Are those equal, those who know and those who do not know?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=9\">39:9</a>). The Prophet (peace be upon him) said that seeking knowledge is a duty on every Muslim (<a href=\"https://sunnah.com/ibnmajah:224\">Ibn Majah 224</a>), and that the path to knowledge is a path to Paradise (<a href=\"https://sunnah.com/muslim:2699a\">Sahih Muslim 2699</a>). The Quran asks people to study creation (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=190\">3:190–191</a>) and to travel to see (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=20\">29:20</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "reason-and-faith",
    "quran",
-   "alim"
+   "alim",
+   "education",
+   "aqala",
+   "aqil"
   ],
   "articles": [],
   "aliases": [
@@ -502,14 +525,17 @@
   "tr": "kufr",
   "def": "Disbelief, or ingratitude: literally “covering” the truth, in the heart or in deed.",
   "what": [
-   "“Kafara” means to cover, as a farmer covers seed, and the Quran uses it of rejecting the truth and also of being ungrateful for God’s favours (14:7, 27:40). Kufr in this sense can be of belief or of behaviour. It is not for people to decide in whose heart faith lies: the Prophet (peace be upon him) warned that whoever calls his brother a disbeliever, it returns on one of them (<a href=\"https://sunnah.com/bukhari:6104\">Sahih al-Bukhari 6104</a>)."
+   "“Kafara” means to cover, as a farmer covers seed, and the Quran uses it of rejecting the truth and also of being ungrateful for God’s favours (<a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=7\">14:7</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=27&amp;verse=40\">27:40</a>). Kufr in this sense can be of belief or of behaviour. It is not for people to decide in whose heart faith lies: the Prophet (peace be upon him) warned that whoever calls his brother a disbeliever, it returns on one of them (<a href=\"https://sunnah.com/bukhari:6104\">Sahih al-Bukhari 6104</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "kafir",
    "iman",
-   "takfir"
+   "takfir",
+   "kafara",
+   "fasaqa",
+   "dalal"
   ],
   "articles": [],
   "aliases": [
@@ -548,16 +574,19 @@
   "tr": "Kutub",
   "def": "The scriptures God revealed: the Torah, the Psalms, the Gospel and the Quran.",
   "what": [
-   "Belief in the scriptures is one of the six articles of faith, in the hadith of Gabriel (<a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8</a>). The Quran names the Torah given to Moses (5:44), the Psalms (<em>Zabūr</em>) given to David (4:163), the Gospel given to Jesus, and the scrolls of Abraham and Moses (87:18–19). “We make no distinction (they say) between one and another of His messengers” (2:285)."
+   "Belief in the scriptures is one of the six articles of faith, in the hadith of Gabriel (<a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8</a>). The Quran names the Torah given to Moses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=44\">5:44</a>), the Psalms (<em>Zabūr</em>) given to David (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=163\">4:163</a>), the Gospel given to Jesus, and the scrolls of Abraham and Moses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=87&amp;verse=18\">87:18–19</a>). “We make no distinction (they say) between one and another of His messengers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=285\">2:285</a>)."
   ],
   "misread": "That Islam is a rival religion that sets out to cancel Judaism and Christianity.",
   "sources": [
-   "The Quran presents itself as confirming what came before it and guarding it (5:48), and as the same message from the same God. Muslims do not hold that the earlier prophets taught something else. Their claim is that the message was one, was corrupted or misunderstood in places, and was finally given in a form kept intact."
+   "The Quran presents itself as confirming what came before it and guarding it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=48\">5:48</a>), and as the same message from the same God. Muslims do not hold that the earlier prophets taught something else. Their claim is that the message was one, was corrupted or misunderstood in places, and was finally given in a form kept intact."
   ],
   "terms": [
    "injil",
    "tahrif",
-   "ahl-al-kitab"
+   "ahl-al-kitab",
+   "bible",
+   "kitab",
+   "muhaymin"
   ],
   "articles": [
    "shared-prophets"
@@ -583,7 +612,7 @@
   "tr": "Kabbara",
   "def": "To proclaim, in the prayer or otherwise, that God is the Greater: to say Allāhu akbar.",
   "what": [
-   "<em>Kabbara</em> means to declare God’s greatness by saying <em>Allāhu akbar</em>, “God is the Greater”. The noun is <em>takbīr</em>. The Quran commands: “Your Lord, magnify Him” (74:3), and “Magnify Him with a great magnification” (17:111). Faruqi defines the verb as proclaiming, within worship or outside it, that God is the Greater. The <em>takbīr</em> opens the ritual prayer, marks movements within it, and is called in the <em>adhān</em>. Muslims also say it at the festival prayers of ʿĪd, during the days of the pilgrimage, and in daily life when they see something wonderful or meet a difficulty. It reminds the speaker that God is greater than every worldly thing."
+   "<em>Kabbara</em> means to declare God’s greatness by saying <em>Allāhu akbar</em>, “God is the Greater”. The noun is <em>takbīr</em>. The Quran commands: “Your Lord, magnify Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=74&amp;verse=3\">74:3</a>), and “Magnify Him with a great magnification” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=111\">17:111</a>). Faruqi defines the verb as proclaiming, within worship or outside it, that God is the Greater. The <em>takbīr</em> opens the ritual prayer, marks movements within it, and is called in the <em>adhān</em>. Muslims also say it at the festival prayers of ʿĪd, during the days of the pilgrimage, and in daily life when they see something wonderful or meet a difficulty. It reminds the speaker that God is greater than every worldly thing."
   ],
   "misread": "It is often presented in the media as a battle cry. Muslims say it in prayer, at festivals and in everyday life.",
   "sources": [],
@@ -660,7 +689,7 @@
   "tr": "al-Khabīr",
   "def": "A divine name: the All-Aware, who knows the inner reality of all things.",
   "what": [
-   "<em>Al-Khabīr</em> is one of the names of God. It means the One who is fully aware, whose knowledge reaches the inner nature of things. The Quran pairs it often with other names: “He is the Wise, acquainted with all things” (6:18; 34:1), and it says of Him, “Should He not know,- He that created? and He is the One that understands the finest mysteries (and) is well-acquainted (with them)” (67:14). The name tells believers that nothing escapes God, neither deeds, nor intentions, nor what lies hidden in hearts. Scholars teach that it brings reassurance to those wronged and a warning to those who do wrong in secret. Faruqi glosses it as the All-Knowing, and it is close in sense to <em>al-ʿAlīm</em>, with the stress on awareness of inner detail."
+   "<em>Al-Khabīr</em> is one of the names of God. It means the One who is fully aware, whose knowledge reaches the inner nature of things. The Quran pairs it often with other names: “He is the Wise, acquainted with all things” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=18\">6:18</a>; <a href=\"https://corpus.quran.com/translation.jsp?chapter=34&amp;verse=1\">34:1</a>), and it says of Him, “Should He not know,- He that created? and He is the One that understands the finest mysteries (and) is well-acquainted (with them)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=67&amp;verse=14\">67:14</a>). The name tells believers that nothing escapes God, neither deeds, nor intentions, nor what lies hidden in hearts. Scholars teach that it brings reassurance to those wronged and a warning to those who do wrong in secret. Faruqi glosses it as the All-Knowing, and it is close in sense to <em>al-ʿAlīm</em>, with the stress on awareness of inner detail."
   ],
   "misread": "",
   "sources": [],
@@ -699,7 +728,7 @@
   "tr": "al-Khabīth",
   "def": "What is foul and evil: whatever goes against God’s will and is judged bad and wrong.",
   "what": [
-   "<em>Al-khabīth</em> is that which is bad, foul or evil. Faruqi defines it as what goes against the will of God and is counted as bad, wrong and evil. The Quran sets it against <em>al-ṭayyib</em>, the good and pure: “Say: the bad and the good are not equal, even if the abundance of the bad pleases you” (5:100). The Prophet (peace be upon him) is described as one who “he allows them as lawful what is good (and pure) and prohibits them from what is bad (and impure)” (7:157). The word covers wrong things in food, conduct and character, and jurists use it when they discuss what is forbidden. Its plural, <em>khabāʾith</em>, means wicked deeds."
+   "<em>Al-khabīth</em> is that which is bad, foul or evil. Faruqi defines it as what goes against the will of God and is counted as bad, wrong and evil. The Quran sets it against <em>al-ṭayyib</em>, the good and pure: “Say: the bad and the good are not equal, even if the abundance of the bad pleases you” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=100\">5:100</a>). The Prophet (peace be upon him) is described as one who “he allows them as lawful what is good (and pure) and prohibits them from what is bad (and impure)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=157\">7:157</a>). The word covers wrong things in food, conduct and character, and jurists use it when they discuss what is forbidden. Its plural, <em>khabāʾith</em>, means wicked deeds."
   ],
   "misread": "",
   "sources": [],
@@ -739,7 +768,7 @@
   "tr": "al-Khabīthah",
   "def": "The feminine form of khabīth, meaning a deed, word or thing that is foul, impure or bad; its plural is khabāʾith.",
   "what": [
-   "<em>Khabīth</em> means foul, impure or bad, and it is the opposite of <em>ṭayyib</em>, which means wholesome and pure. <em>Al-khabīthah</em> is the feminine form with the article, and it names a deed, word or thing that has this quality; its plural is <em>khabāʾith</em>. The Quran uses the root in several settings. It likens an evil word to an evil tree (14:26), it calls the shameful acts of the people of Lot <em>khabāʾith</em> (21:74), and it says that the Prophet Muhammad (peace be upon him) makes good things lawful and foul things unlawful (7:157). The word therefore joins moral badness and physical impurity in one term."
+   "<em>Khabīth</em> means foul, impure or bad, and it is the opposite of <em>ṭayyib</em>, which means wholesome and pure. <em>Al-khabīthah</em> is the feminine form with the article, and it names a deed, word or thing that has this quality; its plural is <em>khabāʾith</em>. The Quran uses the root in several settings. It likens an evil word to an evil tree (<a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=26\">14:26</a>), it calls the shameful acts of the people of Lot <em>khabāʾith</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=74\">21:74</a>), and it says that the Prophet Muhammad (peace be upon him) makes good things lawful and foul things unlawful (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=157\">7:157</a>). The word therefore joins moral badness and physical impurity in one term."
   ],
   "misread": "Rendering it only as “evil” hides that the word also covers what is physically foul or impure, not just what is morally bad.",
   "sources": [],
@@ -777,11 +806,11 @@
   "tr": "Khalīfah",
   "def": "The vicegerent of God in space and time; the word is also used for the successor who leads the Muslim community.",
   "what": [
-   "<em>Khalīfah</em> comes from a root meaning to succeed or to stand in the place of another. The Quran uses it when God tells the angels, “I am placing on the earth a <em>khalīfah</em>” (2:30), and it addresses David with the same word (38:26). In this sense the human being holds the earth as a trust, answerable to God for how it is used. The same word came to mean the leader of the Muslim community after Muhammad (peace be upon him), beginning with Abu Bakr, who was called <em>khalīfat rasūl Allāh</em>, the successor of the Messenger of God. English “caliph” is the usual form of this second sense."
+   "<em>Khalīfah</em> comes from a root meaning to succeed or to stand in the place of another. The Quran uses it when God tells the angels, “I am placing on the earth a <em>khalīfah</em>” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=30\">2:30</a>), and it addresses David with the same word (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=26\">38:26</a>). In this sense the human being holds the earth as a trust, answerable to God for how it is used. The same word came to mean the leader of the Muslim community after Muhammad (peace be upon him), beginning with Abu Bakr, who was called <em>khalīfat rasūl Allāh</em>, the successor of the Messenger of God. English “caliph” is the usual form of this second sense."
   ],
   "misread": "Translating it as “successor” or “caliph” alone loses the Quranic sense of the human being as God’s vicegerent on earth.",
   "sources": [
-   "Al-Tabari explains <em>khalīfa</em> as one who takes another’s place (<em>Jāmiʿ al-bayān</em>, vol. 1, p. 449), and 2:30 has been read of Adam and his descendants and of a people who succeed one another. All agree that it describes a responsibility given by God and not a share in His authority."
+   "Al-Tabari explains <em>khalīfa</em> as one who takes another’s place (<em>Jāmiʿ al-bayān</em>, vol. 1, p. 449), and <a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=30\">2:30</a> has been read of Adam and his descendants and of a people who succeed one another. All agree that it describes a responsibility given by God and not a share in His authority."
   ],
   "terms": [
    "khilafah",
@@ -815,7 +844,7 @@
   "tr": "al-Khāliq",
   "def": "A divine name meaning the Creator, the One who brings things into being from nothing and gives each its measure.",
   "what": [
-   "<em>Al-Khāliq</em>, the Creator, is one of the names of God. The Quran uses it in the verse, “He is God, the Creator, the Maker, the Fashioner” (59:24), and says, “God is the Creator of all things” (13:16). The root <em>kh-l-q</em> carries the sense of bringing into existence and of giving a measure or proportion, and the same verb is used for the creation of the heavens and the earth. Muslims use the name to affirm that everything other than God was created and depends on Him. For that reason the Quran presents worship of anything created as a mistake about what is real, and it asks its hearers to look at the creation as a sign of its Creator."
+   "<em>Al-Khāliq</em>, the Creator, is one of the names of God. The Quran uses it in the verse, “He is God, the Creator, the Maker, the Fashioner” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=24\">59:24</a>), and says, “God is the Creator of all things” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=13&amp;verse=16\">13:16</a>). The root <em>kh-l-q</em> carries the sense of bringing into existence and of giving a measure or proportion, and the same verb is used for the creation of the heavens and the earth. Muslims use the name to affirm that everything other than God was created and depends on Him. For that reason the Quran presents worship of anything created as a mistake about what is real, and it asks its hearers to look at the creation as a sign of its Creator."
   ],
   "misread": "The name is often translated “the Creator” as though it meant a first cause that then withdraws; the Quran presents God as continually sustaining what He created.",
   "sources": [],
@@ -853,18 +882,19 @@
   "tr": "Khayr",
   "def": "The good, meaning whatever is good in the sight of God, including wealth, deeds, and what leads a person to Him.",
   "what": [
-   "<em>Khayr</em> is the general Arabic word for good and for what is better. The Quran uses it for moral good: “Then shall anyone who has done an atom's weight of good, see it” (99:7). It also uses it for the best course of action, as in the call to “invite to the good” (3:104), and for the guidance that is sent from God (2:105). In a few places it is used for wealth, as in the verse that speaks of leaving <em>khayr</em> for one’s heirs (2:180).",
+   "<em>Khayr</em> is the general Arabic word for good and for what is better. The Quran uses it for moral good: “Then shall anyone who has done an atom's weight of good, see it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=99&amp;verse=7\">99:7</a>). It also uses it for the best course of action, as in the call to “invite to the good” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=104\">3:104</a>), and for the guidance that is sent from God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=105\">2:105</a>). In a few places it is used for wealth, as in the verse that speaks of leaving <em>khayr</em> for one’s heirs (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=180\">2:180</a>).",
    "Muslims use the word in everyday speech too. A person may say <em>jazāk Allāhu khayran</em>, “may God reward you with good”, as thanks, and <em>inshāʾ Allāh khayr</em>, “if God wills, it is for the good”, when the outcome is not yet known. In both cases the speaker treats God as the source of whatever good comes, which matches the Quranic use of the word."
   ],
   "misread": "A single English word such as “good” hides that <em>khayr</em> is measured by what God has commanded and approved, and not by custom or personal taste.",
   "sources": [
-   "The Quran says that a person may dislike a thing in which God has placed much <em>khayr</em> (4:19), and it teaches that good which is done for God is never lost (3:115)."
+   "The Quran says that a person may dislike a thing in which God has placed much <em>khayr</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=19\">4:19</a>), and it teaches that good which is done for God is never lost (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=115\">3:115</a>)."
   ],
   "terms": [
    "maruf-al",
    "good",
    "munkar-al",
-   "deeds"
+   "deeds",
+   "khabithah-al"
   ],
   "articles": [],
   "type": "term",
@@ -892,7 +922,7 @@
   "tr": "Khazā",
   "def": "To bring shame and disgrace on a person who breaks the commandments of God, in this world and in the next; the verbal noun is khizy.",
   "what": [
-   "<em>Khazā</em> means to disgrace or to put to shame, and its verbal noun is <em>khizy</em>, disgrace. The Quran uses it of the humiliation that follows rebellion against God, and it speaks of disgrace in this world and a greater punishment in the next (5:33). It also appears in prayers. Believers ask God not to disgrace them on the Day of Resurrection (3:194), and they say, “Our Lord! any whom Thou dost admit to the Fire, Truly Thou coverest with shame” (3:192). The word names a public and inward shame, one that falls on the person who has broken God’s commandments and been shown to have done so. It is the opposite of the honour that God gives to those who obey Him."
+   "<em>Khazā</em> means to disgrace or to put to shame, and its verbal noun is <em>khizy</em>, disgrace. The Quran uses it of the humiliation that follows rebellion against God, and it speaks of disgrace in this world and a greater punishment in the next (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=33\">5:33</a>). It also appears in prayers. Believers ask God not to disgrace them on the Day of Resurrection (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=194\">3:194</a>), and they say, “Our Lord! any whom Thou dost admit to the Fire, Truly Thou coverest with shame” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=192\">3:192</a>). The word names a public and inward shame, one that falls on the person who has broken God’s commandments and been shown to have done so. It is the opposite of the honour that God gives to those who obey Him."
   ],
   "misread": "It is often translated plainly as “humiliation” or “disgrace”, which loses that the Quran ties this shame to breaking God’s commandments and to the Day of Judgement.",
   "sources": [],
@@ -934,7 +964,7 @@
   "tr": "Khilāfah",
   "def": "The institution of man as God’s vicegerent on earth, and the government that continued the worldly rule of the Prophet Muhammad (peace be upon him).",
   "what": [
-   "<em>Khilāfah</em> is the noun for the office or institution of the <em>khalīfah</em>. It has two senses. The first is the human responsibility, given by God, to act as His vicegerent on earth (2:30). The second is the government that carried on the worldly leadership of Muhammad (peace be upon him) after his death, beginning with Abu Bakr, then Umar, Uthman and Ali. These four are called the rightly guided caliphs. Later dynasties, including the Umayyads, Abbasids and Ottomans, also held the office. The consultation of the community in choosing and advising its leader is linked in the Quran to the principle of <em>shūrā</em> (42:38)."
+   "<em>Khilāfah</em> is the noun for the office or institution of the <em>khalīfah</em>. It has two senses. The first is the human responsibility, given by God, to act as His vicegerent on earth (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=30\">2:30</a>). The second is the government that carried on the worldly leadership of Muhammad (peace be upon him) after his death, beginning with Abu Bakr, then Umar, Uthman and Ali. These four are called the rightly guided caliphs. Later dynasties, including the Umayyads, Abbasids and Ottomans, also held the office. The consultation of the community in choosing and advising its leader is linked in the Quran to the principle of <em>shūrā</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=38\">42:38</a>)."
   ],
   "misread": "“Caliphate” in English news writing usually means a state of one ruler; the word in Arabic also names the human duty of stewardship over the earth.",
   "sources": [

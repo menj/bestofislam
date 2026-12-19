@@ -16,13 +16,13 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.217.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.219.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
 | Settings | One option, `boi_settings` (`BOI_OPTION_KEY`); nine tabs under Appearance, Theme Options (`themes.php?page=boi-settings`): Display, Schema, Voting, Content, Search engines, Access, Security, Images, Errors. Contextual Links has its own screen (`boi_cl`) with Domains, Phrases and Rules |
-| Seeded content | 8 sections, 23 categories, 164 tags, 262 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 827 Glossary entries (`inc/glossary-data/`) |
-| Data versions | `BOI_GLOSSARY_VERSION` 33, `BOI_TERMS_VERSION` 3 |
+| Seeded content | 8 sections, 23 categories, 164 tags (lowercase names), 266 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 827 Glossary entries (`inc/glossary-data/`) |
+| Data versions | `BOI_GLOSSARY_VERSION` 35, `BOI_TERMS_VERSION` 4 |
 | Votes table | `{prefix}_boi_votes` |
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
 | Drop-in marker | `Best of Islam error drop-in` (`BOI_ERR_MARKER`); static copies in `wp-content/bestofislam-errors/` |
@@ -1013,6 +1013,14 @@ which Rank Math does not move into its own block as it moves
 `_wp_render_title_tag()`, so every page carried two title tags; the theme
 drops the block theme's one whenever Rank Math prints its own.
 `tests/seo-description-test.php` covers the rule.
+
+### D87. Tag names are lowercase
+
+The owner asked on 2026-12-19 that tags be lowercase, chosen for search and six at most to a post, and chose on the same day to keep the existing names rather than recast them as search phrases. Every name in the tag list of `inc/data/seed.json` is lowercase, and so is every article's list; slugs were lowercase already, so no address changes. `bin/check-content.py` fails a capitalised tag in the list or on an article, and keeps its rule of three to six tags. Seeding matches a tag term by its slug, and `boi_ensure_seed_terms()` in `inc/setup.php` now renames a term whose name differs from the list only in capitals. `BOI_TERMS_VERSION` is 4 (and `terms_version` in the seed), so the term migration runs once more on a site seeded before 1.219.0 and its tags take the lowercase names; any other name the owner has given a tag is left alone.
+
+### D86. Bible links are checked against the Bible site's own source
+
+The owner restated on 2026-12-19 that every Bible verse cited links to the Bible site (`.claude/VOICE.md` section 7), and named its theme's repository (menj/TBE) as the source. The site gives a verse its `#vN` anchor only when the verse is in its text, so a well-formed address can still land nowhere: the ESV omits John 5:4, and the site's 4 Ezra is 2 Esdras 3 to 14 numbered 1 to 12. `bin/tbe-verse-map.py` reads a checkout of that repository (the 66 books from `data/esv/`, the further books from `data/further/` as listed in `data/canons.json`) and writes `tests/tbe-verses.json`; `tests/bible-links-test.php` fails a link to a chapter or verse not in it, a "Book chapter:verse" reference with no link, and a reference that continues a linked one with no link of its own. Chapter references ("Acts 9") link to the chapter page. A further book cited in its standard numbering keeps that reference as the anchor and links to the site's place for the verse (1 Enoch 1:9 at 2:1, 4 Ezra 14:9 at 12:9). References the site cannot serve (the Ascension of Isaiah, 3 Enoch, a Septuagint numbering, a reference inside a cited title or a plain-text caption) stay unlinked and are listed in the test with the reason. Rebuild the map when the site adds a book.
 
 ### D85. Every article is audited against the owner's quality framework
 

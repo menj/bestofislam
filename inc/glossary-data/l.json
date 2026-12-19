@@ -7,7 +7,7 @@
   "tr": "Laylat al-Qadr",
   "def": "The Night of Power in Ramadan, “better than a thousand months”, on which the Quran began to be revealed.",
   "what": [
-   "“We sent it down on the Night of Power. And what will make you know what the Night of Power is? It is better than a thousand months. The angels and the Spirit descend in it by their Lord’s permission, with every command. Peace it is until the rising of dawn” (97:1–5). The Prophet (peace be upon him) advised searching for it in the odd nights of the last ten days of Ramadan (<a href=\"https://sunnah.com/bukhari:2017\">Sahih al-Bukhari 2017</a>)."
+   "“We sent it down on the Night of Power. And what will make you know what the Night of Power is? It is better than a thousand months. The angels and the Spirit descend in it by their Lord’s permission, with every command. Peace it is until the rising of dawn” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=97&amp;verse=1\">97:1–5</a>). The Prophet (peace be upon him) advised searching for it in the odd nights of the last ten days of Ramadan (<a href=\"https://sunnah.com/bukhari:2017\">Sahih al-Bukhari 2017</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -52,7 +52,7 @@
   "tr": "Lā ḥawla wa lā quwwata illā billāh",
   "def": "“There is no power and no strength except through God”, said when one meets a power greater than oneself.",
   "what": [
-   "The phrase means that no one can turn aside from harm or gain strength for good except through God. It is said when a person meets something beyond his or her ability: hardship, fear, a heavy task or a sudden shock. A form of it appears in the Quran, where a believer tells a man proud of his garden to say, “What God has willed! There is no strength but in God” (18:39).",
+   "The phrase means that no one can turn aside from harm or gain strength for good except through God. It is said when a person meets something beyond his or her ability: hardship, fear, a heavy task or a sudden shock. A form of it appears in the Quran, where a believer tells a man proud of his garden to say, “What God has willed! There is no strength but in God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=39\">18:39</a>).",
    "Muhammad (peace be upon him) is reported to have called it a treasure from the treasures of Paradise (<a href=\"https://sunnah.com/bukhari:6409\">Sahih al-Bukhari 6409</a>; <a href=\"https://sunnah.com/muslim:2704a\">Sahih Muslim 2704</a>). Muslims also say it in reply to the words <em>ḥayya ʿalā al-ṣalāh</em> in the call to prayer, as a way of admitting that they can only pray with God’s help. The phrase is also a common remedy for fear, since it places the matter in His hands."
   ],
   "misread": "It is sometimes taken as a phrase of resignation, when it is a declaration that strength comes from God alone and is asked of Him.",
@@ -61,7 +61,8 @@
    "dua",
    "dhikr",
    "tawhid",
-   "common-phrases"
+   "common-phrases",
+   "ma-shaa-allah"
   ],
   "articles": [],
   "type": "worship",
@@ -89,7 +90,7 @@
   "tr": "Lā ilāha illā Allāh",
   "def": "“There is no god but God”: the first part of the declaration of faith, said on all occasions.",
   "what": [
-   "This is the central statement of Islam. It means that no being has the right to be worshipped except God, and the Quran commands, “Know that there is no god but God” (47:19). It is the first half of the <em>shahādah</em>, the declaration of faith, which is completed by testifying that Muhammad (peace be upon him) is the Messenger of God. Muslims say it in daily remembrance (<em>dhikr</em>), in distress, and in the call to prayer, and a person who wishes to enter Islam declares it. A hadith reported by al-Tirmidhi calls it the best of remembrance. Its two parts, a denial and an affirmation, set aside every object of worship and then affirm God alone."
+   "This is the central statement of Islam. It means that no being has the right to be worshipped except God, and the Quran commands, “Know that there is no god but God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=47&amp;verse=19\">47:19</a>). It is the first half of the <em>shahādah</em>, the declaration of faith, which is completed by testifying that Muhammad (peace be upon him) is the Messenger of God. Muslims say it in daily remembrance (<em>dhikr</em>), in distress, and in the call to prayer, and a person who wishes to enter Islam declares it. A hadith reported by al-Tirmidhi calls it the best of remembrance. Its two parts, a denial and an affirmation, set aside every object of worship and then affirm God alone."
   ],
   "misread": "The Arabic “Allah” is sometimes treated as the name of a god distinct from the God of other faiths, but the word simply means God, and Arabic-speaking Christians use it too.",
   "sources": [],
@@ -97,7 +98,8 @@
    "tawhid",
    "shirk",
    "dhikr",
-   "iman"
+   "iman",
+   "la-ilaha-illa-allah-la-sharika-lah"
   ],
   "articles": [],
   "type": "belief",

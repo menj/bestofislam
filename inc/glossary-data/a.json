@@ -7,7 +7,7 @@
   "tr": "ʿĀd",
   "def": "The people of the prophet Hud, destroyed for their arrogance, according to the Quran.",
   "what": [
-   "The Quran describes ʿĀd as a powerful people who boasted “who is mightier than us in strength?” (41:15), built lofty monuments and rejected Hud, their prophet (7:65–72, 46:21–25). They were destroyed by a violent wind lasting seven nights and eight days (69:6–8). Their city is called Iram of the pillars (89:7)."
+   "The Quran describes ʿĀd as a powerful people who boasted “who is mightier than us in strength?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=41&amp;verse=15\">41:15</a>), built lofty monuments and rejected Hud, their prophet (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=65\">7:65–72</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=46&amp;verse=21\">46:21–25</a>). They were destroyed by a violent wind lasting seven nights and eight days (<a href=\"https://corpus.quran.com/translation.jsp?chapter=69&amp;verse=6\">69:6–8</a>). Their city is called Iram of the pillars (<a href=\"https://corpus.quran.com/translation.jsp?chapter=89&amp;verse=7\">89:7</a>)."
   ],
   "misread": "",
   "sources": [
@@ -15,7 +15,9 @@
   ],
   "terms": [
    "hud",
-   "thamud"
+   "thamud",
+   "iram",
+   "rass-people-of-the"
   ],
   "articles": [],
   "aliases": [
@@ -32,17 +34,19 @@
   "epithet": "عليه السلام",
   "def": "Moses’ brother and a prophet in the Quran, who stood by him before Pharaoh.",
   "what": [
-   "In the Quran Moses asks God to make his brother Aaron his helper and a partner in his mission, and God grants it (20:29–36, 19:53). Aaron is named among the prophets and honoured with Moses, as in “peace upon Moses and Aaron” (37:114–120)."
+   "In the Quran Moses asks God to make his brother Aaron his helper and a partner in his mission, and God grants it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=29\">20:29–36</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=53\">19:53</a>). Aaron is named among the prophets and honoured with Moses, as in “peace upon Moses and Aaron” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=114\">37:114–120</a>)."
   ],
   "misread": "That the Quran makes Aaron the maker of the golden calf, or confuses Mary with Aaron’s sister.",
   "sources": [
-   "In the Quran it is not Aaron but al-Samiri who makes the calf (20:85–87), and Aaron warns the people that they are being tested and tells them to follow him (20:90–94). His words to Moses, “do not seize my beard or my head”, show him as a restrained brother (20:94). On “sister of Aaron” (19:28) see Maryam."
+   "In the Quran it is not Aaron but al-Samiri who makes the calf (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=85\">20:85–87</a>), and Aaron warns the people that they are being tested and tells them to follow him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=90\">20:90–94</a>). His words to Moses, “do not seize my beard or my head”, show him as a restrained brother (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=94\">20:94</a>). On “sister of Aaron” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=28\">19:28</a>) see Maryam."
   ],
   "terms": [
    "maryam",
    "isa",
    "kutub",
-   "moses"
+   "moses",
+   "golden-calf",
+   "ark"
   ],
   "articles": [
    "ezra-and-mary",
@@ -60,7 +64,7 @@
   "tr": "Abad",
   "def": "Everlastingness, being without end; the counterpart of azal, being without beginning.",
   "what": [
-   "Muslim theologians use the pair for God’s attributes of eternity: azal, no beginning, and abad, no end. The Quran says of Him, “He is the First and the Last, the Manifest and the Hidden” (57:3), and “everything will perish except His face” (28:88)."
+   "Muslim theologians use the pair for God’s attributes of eternity: azal, no beginning, and abad, no end. The Quran says of Him, “He is the First and the Last, the Manifest and the Hidden” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=3\">57:3</a>), and “everything will perish except His face” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=88\">28:88</a>)."
   ],
   "misread": "",
   "sources": [
@@ -68,7 +72,8 @@
   ],
   "terms": [
    "allah",
-   "tawhid"
+   "tawhid",
+   "alpha-and-omega"
   ],
   "articles": [],
   "aliases": [],
@@ -92,7 +97,7 @@
   "tr": "ʿAbasa",
   "def": "Chapter 80 of the Quran, “He frowned”, in which God rebukes the Prophet (peace be upon him) for turning away from a blind man.",
   "what": [
-   "The chapter opens: “He frowned and turned away because the blind man came to him” (80:1–2). A report from Aisha in al-Tirmidhi (3331) names the blind man as Abdullah ibn Umm Maktum, who interrupted the Prophet while he was speaking with leaders of Quraysh."
+   "The chapter opens: “He frowned and turned away because the blind man came to him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=80&amp;verse=1\">80:1–2</a>). A report from Aisha in al-Tirmidhi (3331) names the blind man as Abdullah ibn Umm Maktum, who interrupted the Prophet while he was speaking with leaders of Quraysh."
   ],
   "misread": "That the incident casts doubt on the Prophet’s character.",
   "sources": [
@@ -101,7 +106,8 @@
   "terms": [
    "ibn-umm-maktum",
    "wahy",
-   "quran"
+   "quran",
+   "disability"
   ],
   "articles": [],
   "aliases": [],
@@ -126,10 +132,13 @@
   "epithet": "رضي الله عنه",
   "def": "An uncle of the Prophet (peace be upon him) and a Companion, ancestor of the Abbasid caliphs.",
   "what": [
-   "Abbas (d. about 653 CE) was the Prophet’s uncle and close in age to him. His son Abdullah ibn Abbas became one of the great early authorities on the interpretation of the Quran. The Abbasid dynasty took its name from him."
+   "Abbas (d. about 653 CE) was the Prophet’s uncle and close in age to him. His son Abdullah ibn Abbas became one of the great early authorities on the interpretation of the Quran. The Abbasid dynasty took its name from him.",
+   "A wealthy merchant who kept the well of Zamzam, he protected the Prophet in Mecca before he accepted Islam. He fought with the Quraysh at Badr, was taken prisoner and ransomed himself, and later joined the Muslims."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "When Umar complained that Abbas had not paid his zakat, the Prophet answered that he would pay it for him, and said: “the uncle of a person is like his father” (<a href=\"https://sunnah.com/muslim:983\">Sahih Muslim 983</a>)."
+  ],
   "terms": [
    "abbasid-caliphate",
    "ibn-abbas",
@@ -159,7 +168,12 @@
    "Their patronage of learning is among the best-known features of the age. Al-Khwarizmi, from whom “algorithm” takes its name, worked in the House of Wisdom in Baghdad, and the Christian physician Hunayn ibn Ishaq led a large translation of Greek medical and philosophical works into Arabic. This shows that Islam’s own sources were no barrier to learning, and in the Muslim reading encouraged it."
   ],
   "terms": [
-   "hunayn-ibn-ishaq"
+   "hunayn-ibn-ishaq",
+   "caliph",
+   "abbas-ibn-abd-al-muttalib",
+   "andalus-al",
+   "china",
+   "abu-muslim-al-khurasani"
   ],
   "articles": [
    "arabic-words-science"
@@ -185,12 +199,12 @@
   "tr": "ʿAbd, ʿĀbid",
   "def": "Servant or slave of God: the name for a human being in relation to his Creator.",
   "what": [
-   "Many names begin with it: Abdullah is “servant of God”, Abd al-Rahman “servant of the Merciful”. In the Quran the highest title is to be God’s servant. Muhammad (17:1, 25:1), Jesus (19:30, 4:172), Job (38:41) and Noah (17:3) are all called His servants.",
-   "<em>ʿAbd</em> and <em>ʿābid</em> name the person who performs <em>ʿabada</em>, the service and worship of God. The Quran calls the Prophet God’s <em>ʿabd</em> in the verse of the Night Journey, “Glory to (Allah) Who did take His servant for a Journey by night” (17:1), and the witness of faith declares that Muhammad (peace be upon him) is His servant and messenger. God addresses believers in the plural: “O my Servants who have transgressed against their souls! Despair not of the Mercy of Allah” (39:53). The Quran also describes the servants of the Most Merciful as those who walk on the earth in humility (25:63). Many Muslim names, such as ʿAbd Allāh, combine <em>ʿabd</em> with one of the names of God."
+   "Many names begin with it: Abdullah is “servant of God”, Abd al-Rahman “servant of the Merciful”. In the Quran the highest title is to be God’s servant. Muhammad (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=1\">17:1</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=25&amp;verse=1\">25:1</a>), Jesus (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=30\">19:30</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=172\">4:172</a>), Job (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=41\">38:41</a>) and Noah (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=3\">17:3</a>) are all called His servants.",
+   "<em>ʿAbd</em> and <em>ʿābid</em> name the person who performs <em>ʿabada</em>, the service and worship of God. The Quran calls the Prophet God’s <em>ʿabd</em> in the verse of the Night Journey, “Glory to (Allah) Who did take His servant for a Journey by night” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=1\">17:1</a>), and the witness of faith declares that Muhammad (peace be upon him) is His servant and messenger. God addresses believers in the plural: “O my Servants who have transgressed against their souls! Despair not of the Mercy of Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=53\">39:53</a>). The Quran also describes the servants of the Most Merciful as those who walk on the earth in humility (<a href=\"https://corpus.quran.com/translation.jsp?chapter=25&amp;verse=63\">25:63</a>). Many Muslim names, such as ʿAbd Allāh, combine <em>ʿabd</em> with one of the names of God."
   ],
   "misread": "That Islam’s “slave of God” is degrading, in contrast to Jesus calling his disciples “friends” (<a href=\"https://thebible.exposed/bible/john/15/#v15\">John 15:15</a>). The ʿabd of the Quran is a free person who chooses to serve God; the English “slave” suggests a bondage the word does not carry.",
   "sources": [
-   "The Quran has both ideas. It calls Abraham God’s friend (<em>khalīl</em>, 4:125), and says that the friends of God (<em>awliyā’</em>) “have no fear, nor do they grieve” (10:62). Being His servant means freedom from serving anything else, and the word carries honour as well as obedience."
+   "The Quran has both ideas. It calls Abraham God’s friend (<em>khalīl</em>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=125\">4:125</a>), and says that the friends of God (<em>awliyā’</em>) “have no fear, nor do they grieve” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=62\">10:62</a>). Being His servant means freedom from serving anything else, and the word carries honour as well as obedience."
   ],
   "terms": [
    "tawhid",
@@ -243,7 +257,10 @@
   ],
   "terms": [
    "aminah",
-   "abbas-ibn-abd-al-muttalib"
+   "abbas-ibn-abd-al-muttalib",
+   "abdullah-ibn-abd-al-muttalib",
+   "the-elephant",
+   "abu-talib"
   ],
   "articles": [],
   "aliases": []
@@ -256,10 +273,13 @@
   "tr": "ʿAbd al-Qādir al-Jīlānī",
   "def": "A twelfth-century preacher and jurist of Baghdad, from whom the Qadiri Sufi order takes its name.",
   "what": [
-   "Born in Jilan in about 1077 CE, he taught in Baghdad as a Hanbali jurist and preacher, and died in 1166 CE. The Qadiriyya order, among the oldest and most widespread, was formed after his death by his followers."
+   "Born in Jilan in about 1077 CE, he taught in Baghdad as a Hanbali jurist and preacher, and died in 1166 CE. The Qadiriyya order, among the oldest and most widespread, was formed after his death by his followers.",
+   "He came to Baghdad as a young man, studied Hanbali law, and drew large crowds to his sermons at his school near the Bab al-Azaj, where he was buried. His shrine in Baghdad is still visited."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Works attributed to him include <em>al-Ghunya li-ṭālibī ṭarīq al-ḥaqq</em>, a manual of belief, law and conduct. The Qadiri order spread from Baghdad to India, Africa and beyond."
+  ],
   "terms": [
    "ihsan",
    "taqwa"
@@ -297,13 +317,13 @@
   "type": "person",
   "ar": "",
   "tr": "",
-  "def": "The father of the Prophet (peace be upon him), who died before his son was born.",
+  "def": "The father of the Prophet (peace be upon him) (about 545–570 CE), who died before his son was born.",
   "what": [
    "Abdullah was the youngest son of Abdul Muttalib and the husband of Aminah. He died in Medina on his way back from a trading journey to Gaza, shortly before or after Muhammad’s birth by differing accounts, so the Prophet was orphaned from the first."
   ],
   "misread": "",
   "sources": [
-   "Abdullah means “servant of God”. That the Prophet’s father bore the name Abdullah is evidence that Allah was already known to the Arabs of Mecca as the name of God, as the Quran also says (29:61)."
+   "Abdullah means “servant of God”. That the Prophet’s father bore the name Abdullah is evidence that Allah was already known to the Arabs of Mecca as the name of God, as the Quran also says (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=61\">29:61</a>)."
   ],
   "terms": [
    "allah",
@@ -356,7 +376,7 @@
   ],
   "misread": "That he showed Muhammad “adding” to the Quran at will, so the book cannot be divine revelation.",
   "sources": [
-   "The story is that he claimed credit for the words “so blessed be God, the best of creators” (23:14) and boasted that he could produce revelation like it (6:93). The report is in some commentaries with weak chains, and the timeline does not fit, since both verses are in chapters revealed in Mecca. An author seeking credibility would hardly preserve a scribe who left the faith. The tradition recorded both his departure and his return."
+   "The story is that he claimed credit for the words “so blessed be God, the best of creators” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=23&amp;verse=14\">23:14</a>) and boasted that he could produce revelation like it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=93\">6:93</a>). The report is in some commentaries with weak chains, and the timeline does not fit, since both verses are in chapters revealed in Mecca. An author seeking credibility would hardly preserve a scribe who left the faith. The tradition recorded both his departure and his return."
   ],
   "terms": [
    "wahy",
@@ -376,14 +396,16 @@
   "tr": "ʿAbd Allāh ibn Ubayy",
   "def": "A leading man of Medina, known as the chief of the hypocrites, whom the Prophet (peace be upon him) treated with restraint.",
   "what": [
-   "Before the Prophet’s arrival Ibn Ubayy was in line to lead Medina. He outwardly joined the Muslims but repeatedly undermined them: he withdrew about 300 men on the way to Uhud, and said on one expedition, “when we return to Medina the mightier will expel the meaner from it” (63:8)."
+   "Before the Prophet’s arrival Ibn Ubayy was in line to lead Medina. He outwardly joined the Muslims but repeatedly undermined them: he withdrew about 300 men on the way to Uhud, and said on one expedition, “when we return to Medina the mightier will expel the meaner from it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=63&amp;verse=8\">63:8</a>)."
   ],
   "misread": "",
   "sources": [
-   "His own son, a sincere Muslim, offered to kill him. The Prophet refused, saying people must not say that Muhammad kills his own companions (<a href=\"https://sunnah.com/bukhari:4905\">Sahih al-Bukhari 4905</a>). When Ibn Ubayy died the Prophet prayed over him and asked forgiveness, until a revelation forbade it (9:84). Muslims cite this as an example of restraint toward a man who had caused grave harm."
+   "His own son, a sincere Muslim, offered to kill him. The Prophet refused, saying people must not say that Muhammad kills his own companions (<a href=\"https://sunnah.com/bukhari:4905\">Sahih al-Bukhari 4905</a>). When Ibn Ubayy died the Prophet prayed over him and asked forgiveness, until a revelation forbade it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=84\">9:84</a>). Muslims cite this as an example of restraint toward a man who had caused grave harm."
   ],
   "terms": [
-   "hypocrites"
+   "hypocrites",
+   "assassination-of-the-poets",
+   "blasphemy"
   ],
   "articles": [
    "questions-about-aisha"
@@ -398,15 +420,16 @@
   "tr": "Hābīl",
   "def": "The son of Adam who was killed by his brother, in the Quran’s story of the first murder.",
   "what": [
-   "The Quran tells the story without naming the brothers (5:27–31). One brother’s offering is accepted and the other’s is not. Threatened with murder, the righteous one says: “If thou dost stretch thy hand against me, to slay me, it is not for me to stretch my hand against thee to slay thee: for I do fear Allah, the cherisher of the worlds” (5:28)."
+   "The Quran tells the story without naming the brothers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=27\">5:27–31</a>). One brother’s offering is accepted and the other’s is not. Threatened with murder, the righteous one says: “If thou dost stretch thy hand against me, to slay me, it is not for me to stretch my hand against thee to slay thee: for I do fear Allah, the cherisher of the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=28\">5:28</a>)."
   ],
   "misread": "",
   "sources": [
-   "The Quran draws a lesson from it in the next verses: whoever kills a person, except for murder or corruption in the land, is as if he had killed all mankind, and whoever saves a life is as if he had saved all mankind (5:32). It addresses this to the Children of Israel and states it as a principle for everyone."
+   "The Quran draws a lesson from it in the next verses: whoever kills a person, except for murder or corruption in the land, is as if he had killed all mankind, and whoever saves a life is as if he had saved all mankind (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=32\">5:32</a>). It addresses this to the Children of Israel and states it as a principle for everyone."
   ],
   "terms": [
    "adam",
-   "fitna"
+   "fitna",
+   "funeral"
   ],
   "articles": [
    "islam-religion-of-peace"
@@ -426,7 +449,7 @@
   "tr": "Wuḍūʾ",
   "def": "Washing before prayer: the minor wudu, the full bath (ghusl), and dry ablution (tayammum) where there is no water.",
   "what": [
-   "The Quran commands it before prayer: wash the face and the arms to the elbows, wipe the head, and wash the feet (5:6). A full bath is required after sexual intercourse and similar states. Where there is no water, clean earth may be used (4:43, 5:6). God “loves those who repent and those who purify themselves” (2:222)."
+   "The Quran commands it before prayer: wash the face and the arms to the elbows, wipe the head, and wash the feet (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=6\">5:6</a>). A full bath is required after sexual intercourse and similar states. Where there is no water, clean earth may be used (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=43\">4:43</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=6\">5:6</a>). God “loves those who repent and those who purify themselves” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=222\">2:222</a>)."
   ],
   "misread": "",
   "sources": [
@@ -435,7 +458,10 @@
   "terms": [
    "salah",
    "taqwa",
-   "qiraat"
+   "qiraat",
+   "janabah-al",
+   "salla",
+   "taharah"
   ],
   "articles": [],
   "aliases": [
@@ -476,15 +502,19 @@
   "epithet": "عليه السلام",
   "def": "The friend of God and father of prophets, honoured by Muslims, Jews and Christians.",
   "what": [
-   "The Quran calls him “a nation in himself” (16:120) and God’s friend (4:125). It tells how he broke his people’s idols (21:51–70), was cast into a fire that God made “cool and safe” (21:69), and with his son Ishmael raised the foundations of the Kaaba (2:127). He is named in the daily prayer, which asks blessings on Muhammad (peace be upon him) as God blessed Abraham."
+   "The Quran calls him “a nation in himself” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=120\">16:120</a>) and God’s friend (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=125\">4:125</a>). It tells how he broke his people’s idols (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=51\">21:51–70</a>), was cast into a fire that God made “cool and safe” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=69\">21:69</a>), and with his son Ishmael raised the foundations of the Kaaba (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=127\">2:127</a>). He is named in the daily prayer, which asks blessings on Muhammad (peace be upon him) as God blessed Abraham."
   ],
   "misread": "That the Quran’s Abraham contradicts Genesis, as in his father’s name or in which son was offered.",
   "sources": [
-   "The Quran says Abraham “was neither a Jew nor a Christian, but a <em>ḥanīf</em>, a Muslim, submitting to God” (3:67), so that Jews, Christians and Muslims share him. The Quran does not name the son he was told to sacrifice (37:99–113), and reports name both; the Quran gives the good news of Isaac after the sacrifice is over (37:112), which points to Ishmael. On his father’s name see Azar."
+   "The Quran says Abraham “was neither a Jew nor a Christian, but a <em>ḥanīf</em>, a Muslim, submitting to God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=67\">3:67</a>), so that Jews, Christians and Muslims share him. The Quran does not name the son he was told to sacrifice (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=99\">37:99–113</a>), and reports name both; the Quran gives the good news of Isaac after the sacrifice is over (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=112\">37:112</a>), which points to Ishmael. On his father’s name see Azar."
   ],
   "terms": [
    "azar",
-   "kutub"
+   "kutub",
+   "kaaba",
+   "arabs",
+   "isaac",
+   "ishmael"
   ],
   "articles": [
    "shared-prophets",
@@ -504,10 +534,12 @@
   "tr": "Abū",
   "def": "“Father of”: the form of name by which Arabs call a person after his eldest child, and its counterpart “Umm”, mother of.",
   "what": [
-   "Abu Bakr, Abu Hurayra and Umm Salama are examples. The Prophet (peace be upon him) gave Companions such names, and the Quran uses one in Abu Lahab, “father of the flame” (111:1)."
+   "Abu Bakr, Abu Hurayra and Umm Salama are examples. The Prophet (peace be upon him) gave Companions such names, and the Quran uses one in Abu Lahab, “father of the flame” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=111&amp;verse=1\">111:1</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Arabic name for such a name is <em>kunya</em>. The Prophet’s own was Abu al-Qasim, after his son al-Qasim, and he told Muslims: “Name yourselves after me, but do not call yourselves by my Kuniya” (<a href=\"https://sunnah.com/bukhari:3539\">Sahih al-Bukhari 3539</a>). A kunya can also be a nickname, as with Abu Hurayra, “father of the kitten”."
+  ],
   "terms": [
    "abu-bakr"
   ],
@@ -526,7 +558,7 @@
   "epithet": "رضي الله عنه",
   "def": "The closest friend of the Prophet (peace be upon him) and the first caliph (632–634).",
   "what": [
-   "Abu Bakr was among the first to accept Islam and spent his wealth freeing slaves who were tortured for their belief, including Bilal. The Quran refers to him as the Prophet’s companion in the cave during the hijra, “he had no more than one companion; they two were in the cave” (9:40). The Prophet named him to lead the prayer in his last illness. As caliph he put down the revolts of the tribes and had the Quran’s leaves gathered at Umar’s urging, with Zayd ibn Thabit as scribe (<a href=\"https://sunnah.com/bukhari:4986\">Sahih al-Bukhari 4986</a>)."
+   "Abu Bakr was among the first to accept Islam and spent his wealth freeing slaves who were tortured for their belief, including Bilal. The Quran refers to him as the Prophet’s companion in the cave during the hijra, “he had no more than one companion; they two were in the cave” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=40\">9:40</a>). The Prophet named him to lead the prayer in his last illness. As caliph he put down the revolts of the tribes and had the Quran’s leaves gathered at Umar’s urging, with Zayd ibn Thabit as scribe (<a href=\"https://sunnah.com/bukhari:4986\">Sahih al-Bukhari 4986</a>)."
   ],
   "misread": "",
   "sources": [
@@ -535,7 +567,10 @@
   "terms": [
    "companions-of-the-prophet",
    "aisha-bint-abi-bakr",
-   "quran"
+   "quran",
+   "hafsa",
+   "umar-ibn-al-khattab",
+   "caliph"
   ],
   "articles": [
    "islam-religion-of-peace",
@@ -560,7 +595,9 @@
    "Abu Dawud was born in Sijistan and studied in Basra, Baghdad and elsewhere. His <em>Sunan</em> holds about 4,800 reports, mostly on questions of law, with his own comments where a report is weak. Scholars rank it just below the two Sahihs."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The <em>Sunan</em> is printed in Arabic in many editions and was translated into English by Ahmad Hasan as <em>Sunan Abu Dawud</em> (Lahore: Sh. Muhammad Ashraf, 1984). Its reports are numbered online at sunnah.com, where each carries a grade."
+  ],
   "terms": [
    "hadith",
    "bukhari-al",
@@ -586,7 +623,7 @@
   "epithet": "رضي الله عنه",
   "def": "A Companion from the tribe of Ghifar, known for his asceticism and for his stand against hoarding of wealth.",
   "what": [
-   "Abu Dharr accepted Islam early and returned to his tribe before joining the Prophet (peace be upon him) in Medina. The Prophet said of him that “the earth does not carry, nor the sky shade, one more truthful in speech than Abu Dharr” (<a href=\"https://sunnah.com/tirmidhi:3801\">al-Tirmidhi 3801</a>). He taught that those who store up gold and silver (9:34) must spend it, a view that brought him into conflict with Muawiya in Syria. He died in exile at al-Rabadha in 652 CE."
+   "Abu Dharr accepted Islam early and returned to his tribe before joining the Prophet (peace be upon him) in Medina. The Prophet said of him that “the earth does not carry, nor the sky shade, one more truthful in speech than Abu Dharr” (<a href=\"https://sunnah.com/tirmidhi:3801\">al-Tirmidhi 3801</a>). He taught that those who store up gold and silver (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=34\">9:34</a>) must spend it, a view that brought him into conflict with Muawiya in Syria. He died in exile at al-Rabadha in 652 CE."
   ],
   "misread": "",
   "sources": [],
@@ -618,7 +655,9 @@
   "terms": [
    "fiqh",
    "ijma",
-   "sharia"
+   "sharia",
+   "madhahib-al-khamsah-al",
+   "istihsan-al"
   ],
   "articles": [
    "jizya",
@@ -648,7 +687,8 @@
   "terms": [
    "hadith",
    "companions-of-the-prophet",
-   "isnad"
+   "isnad",
+   "musnad-al"
   ],
   "articles": [
    "companions-who-started-with-nothing"
@@ -664,7 +704,7 @@
   "type": "person",
   "ar": "أبو جهل",
   "tr": "Abū Jahl",
-  "def": "A leader of Quraysh and a bitter enemy of the Prophet (peace be upon him), killed at Badr.",
+  "def": "A leader of Quraysh and a bitter enemy of the Prophet (peace be upon him), killed at Badr in 624 CE.",
   "what": [
    "His name was Amr ibn Hisham, and the Prophet’s followers called him Abu Jahl, “father of folly”. He led the opposition in Mecca, mocking the Prophet and persecuting the weak Muslims, among them Sumayya, who is regarded as the first martyr of Islam. He was killed at the battle of Badr in 2 AH."
   ],
@@ -675,7 +715,8 @@
   "terms": [
    "badr",
    "quraysh",
-   "mecca"
+   "mecca",
+   "jahiliyya"
   ],
   "articles": [
    "companions-who-started-with-nothing"
@@ -693,10 +734,13 @@
   "tr": "Abū Muslim al-Khurāsānī",
   "def": "The leader of the movement in Khorasan that brought the Abbasids to power.",
   "what": [
-   "He raised the revolt against the Umayyads in Khorasan in 747 CE. The Abbasid caliph al-Mansur had him executed in 755 CE, suspecting his influence."
+   "He raised the revolt against the Umayyads in Khorasan in 747 CE. The Abbasid caliph al-Mansur had him executed in 755 CE, suspecting his influence.",
+   "He seized Merv at the start of the revolt and led the Abbasid advance west across Iran; after the victory he governed Khorasan. In Iran he was remembered for centuries as a martyr, and several later rebellions rose in his name."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Accounts of his origin and first name differ: some trace him to Persian nobility, others to the Abbasids or the family of Ali. The historian Gholam-Hosayn Yusofi judges all of these doubtful. He is said to have been enslaved in Kufa in his youth before the Abbasid agents freed him."
+  ],
   "terms": [
    "abbasid-caliphate"
   ],
@@ -721,9 +765,12 @@
   "terms": [
    "quraysh",
    "mecca",
-   "trench-battle-of-the"
+   "trench-battle-of-the",
+   "heraclius"
   ],
-  "articles": [],
+  "articles": [
+   "raids-badr-and-the-conquest-of-mecca"
+  ],
   "aliases": [
    "Abu Sufyan Ibn Harb"
   ]
@@ -740,14 +787,17 @@
   ],
   "misread": "",
   "sources": [
-   "He is not reported to have accepted Islam. Verses such as 28:56 say that guidance is God’s to give."
+   "He is not reported to have accepted Islam. Verses such as <a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=56\">28:56</a> say that guidance is God’s to give."
   ],
   "terms": [
    "abdul-muttalib",
    "khadija",
-   "ali-ibn-abi-talib"
+   "ali-ibn-abi-talib",
+   "aminah"
   ],
-  "articles": [],
+  "articles": [
+   "first-muslims-kept-the-faith"
+  ],
   "aliases": [
    "Abu Talib Ibn Abd Al-Muttalib"
   ]
@@ -760,10 +810,12 @@
   "tr": "Ṭalḥ",
   "def": "A tree of Paradise named in the Quran (56:29).",
   "what": [
-   "The Quran describes the companions of the right hand among “thornless lote trees and layered <em>ṭalḥ</em>” (56:28–29). Commentators differ on what the word means: some say a kind of acacia, others the banana, and early reports differ."
+   "The Quran describes the companions of the right hand among “thornless lote trees and layered <em>ṭalḥ</em>” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=56&amp;verse=28\">56:28–29</a>). Commentators differ on what the word means: some say a kind of acacia, others the banana, and early reports differ."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Yusuf Ali keeps the Arabic word and renders the verse “Among Talh trees with flowers (or fruits) piled one above another” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=56&amp;verse=29\">56:29</a>). Shakir and Sarwar give “banana trees”, Pickthall “clustered plantains” and Arberry “serried acacias”, following the two readings of the commentators."
+  ],
   "terms": [
    "akhira"
   ],
@@ -792,16 +844,19 @@
   "epithet": "عليه السلام",
   "def": "The first human being and, in Islam, the first prophet.",
   "what": [
-   "The Quran says God created Adam from clay (38:71, 15:26), taught him the names of things (2:31), and told the angels to prostrate to him. Iblis refused (2:34). Adam and his wife were told not to approach a tree, were led astray, and repented, and God accepted their repentance (2:37)."
+   "The Quran says God created Adam from clay (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=71\">38:71</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=26\">15:26</a>), taught him the names of things (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=31\">2:31</a>), and told the angels to prostrate to him. Iblis refused (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=34\">2:34</a>). Adam and his wife were told not to approach a tree, were led astray, and repented, and God accepted their repentance (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=37\">2:37</a>)."
   ],
   "misread": "That Islam teaches “original sin”, or that Adam’s mistake is held against all mankind.",
   "sources": [
-   "Muslims believe the sin was Adam’s own, was forgiven, and was not inherited. The Quran says that “no bearer of burdens bears the burden of another” (6:164, 53:38). The angels’ prostration was an act of obedience to God’s command and not worship of Adam."
+   "Muslims believe the sin was Adam’s own, was forgiven, and was not inherited. The Quran says that “no bearer of burdens bears the burden of another” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=164\">6:164</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=53&amp;verse=38\">53:38</a>). The angels’ prostration was an act of obedience to God’s command and not worship of Adam."
   ],
   "terms": [
    "akhira",
    "iblis",
-   "atonement-and-repentance"
+   "atonement-and-repentance",
+   "death",
+   "paradise",
+   "eve"
   ],
   "articles": [
    "kaaba-witnesses",
@@ -830,7 +885,11 @@
   ],
   "terms": [
    "salah",
-   "tawhid"
+   "tawhid",
+   "allahu-akbar",
+   "afternoon-prayer",
+   "aflaha",
+   "akbar"
   ],
   "articles": [
    "before-your-first-friday-prayer"
@@ -862,14 +921,16 @@
   "tr": "Tabannī",
   "def": "Islam forbids treating an adopted child as one’s own by blood, and urges caring for orphans.",
   "what": [
-   "The Quran says God did not make adopted sons into your sons, and tells people to call them by their fathers’ names (33:4–5). The rule keeps lineage true, and so inheritance and the prohibited degrees of marriage. It does not discourage care. The Prophet (peace be upon him) said that he and the guardian of an orphan would be “like these two” in Paradise, putting two fingers together (<a href=\"https://sunnah.com/bukhari:5304\">Sahih al-Bukhari 5304</a>)."
+   "The Quran says God did not make adopted sons into your sons, and tells people to call them by their fathers’ names (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=4\">33:4–5</a>). The rule keeps lineage true, and so inheritance and the prohibited degrees of marriage. It does not discourage care. The Prophet (peace be upon him) said that he and the guardian of an orphan would be “like these two” in Paradise, putting two fingers together (<a href=\"https://sunnah.com/bukhari:5304\">Sahih al-Bukhari 5304</a>)."
   ],
   "misread": "That the ban shows Islam is hard on orphans.",
   "sources": [
-   "Muslims practise fostering (<em>kafāla</em>), supporting a child as one’s own and giving him a share by gift or bequest. The Quran adds that the case of Zayd and Zaynab (33:37) was meant to break the old custom that treated an adopted son as a real one."
+   "Muslims practise fostering (<em>kafāla</em>), supporting a child as one’s own and giving him a share by gift or bequest. The Quran adds that the case of Zayd and Zaynab (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=37\">33:37</a>) was meant to break the old custom that treated an adopted son as a real one."
   ],
   "terms": [
-   "zakat"
+   "zakat",
+   "orphans-and-guardians",
+   "children"
   ],
   "articles": [],
   "aliases": [],
@@ -893,13 +954,15 @@
   "tr": "",
   "def": "An early Christian view that Jesus became God’s Son by adoption.",
   "what": [
-   "Adoptionism, or dynamic monarchianism, held that Jesus was a man chosen and adopted by God because of his obedience. Church councils rejected it. The Quran differs from both this view and the Trinitarian one: it does not say God adopted Jesus, and it says that “it is not for God to take a son” (19:35)."
+   "Adoptionism, or dynamic monarchianism, held that Jesus was a man chosen and adopted by God because of his obedience. Church councils rejected it. The Quran differs from both this view and the Trinitarian one: it does not say God adopted Jesus, and it says that “it is not for God to take a son” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=35\">19:35</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "isa",
-   "injil"
+   "injil",
+   "arius",
+   "ebionites"
   ],
   "articles": [
    "jesus-not-god"
@@ -923,13 +986,14 @@
   "tr": "",
   "def": "Prostration and worship belong to God alone, not to sun, moon or any creature (41:37).",
   "what": [
-   "“Do not prostrate to the sun or the moon, but prostrate to God who created them, if it is Him you worship” (41:37). The Quran uses the verse to teach tawhid through creation: what is worshipped should not itself be among the things that are made."
+   "“Do not prostrate to the sun or the moon, but prostrate to God who created them, if it is Him you worship” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=41&amp;verse=37\">41:37</a>). The Quran uses the verse to teach tawhid through creation: what is worshipped should not itself be among the things that are made."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "tawhid",
-   "shirk"
+   "shirk",
+   "crescent"
   ],
   "articles": [],
   "aliases": []
@@ -942,7 +1006,7 @@
   "tr": "Raḍāʿ al-kabīr",
   "def": "A single report about the nursing of an adult. Al-Nawawi records that every authority except Aisha and Dawud al-Zahiri held that fosterage counts only in infancy.",
   "what": [
-   "The Quran speaks of mothers nursing for two years (2:233) and of foster-mothers as mothers (4:23). A report in Sahih Muslim tells of Sahla, who asked the Prophet (peace be upon him) about Salim, a young man brought up in her household, and was told to nurse him. Al-Nawawi records that the Companions, the Followers and the jurists of the cities, except Aisha and Dawud al-Zahiri, held that fosterage creates a bond only in infancy, since the Prophet said “nursing is only from hunger”, meaning when it nourishes the child (<a href=\"https://sunnah.com/bukhari:5102\">Sahih al-Bukhari 5102</a>), and treated the report as a case limited to Sahla and Salim (al-Nawawi, <em>Sharḥ Ṣaḥīḥ Muslim</em>, vol. 10, pp. 30–31)."
+   "The Quran speaks of mothers nursing for two years (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=233\">2:233</a>) and of foster-mothers as mothers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=23\">4:23</a>). A report in Sahih Muslim tells of Sahla, who asked the Prophet (peace be upon him) about Salim, a young man brought up in her household, and was told to nurse him. Al-Nawawi records that the Companions, the Followers and the jurists of the cities, except Aisha and Dawud al-Zahiri, held that fosterage creates a bond only in infancy, since the Prophet said “nursing is only from hunger”, meaning when it nourishes the child (<a href=\"https://sunnah.com/bukhari:5102\">Sahih al-Bukhari 5102</a>), and treated the report as a case limited to Sahla and Salim (al-Nawawi, <em>Sharḥ Ṣaḥīḥ Muslim</em>, vol. 10, pp. 30–31)."
   ],
   "misread": "",
   "sources": [
@@ -977,7 +1041,7 @@
   "tr": "Zināʾ",
   "def": "Sexual intercourse outside marriage, which the Quran forbids and surrounds with strict conditions of proof.",
   "what": [
-   "“Do not come near adultery; it is an indecency and an evil way” (17:32). The Quran prescribes a hundred lashes for each offender (24:2). It requires four witnesses, and punishes with eighty lashes anyone who accuses a chaste person without them (24:4). A husband who charges his wife without witnesses swears oaths, and she may swear in reply (24:6–9)."
+   "“Do not come near adultery; it is an indecency and an evil way” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=32\">17:32</a>). The Quran prescribes a hundred lashes for each offender (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=2\">24:2</a>). It requires four witnesses, and punishes with eighty lashes anyone who accuses a chaste person without them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>). A husband who charges his wife without witnesses swears oaths, and she may swear in reply (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=6\">24:6–9</a>)."
   ],
   "misread": "That Islam kills people on suspicion of adultery.",
   "sources": [
@@ -986,7 +1050,10 @@
   "terms": [
    "sharia",
    "fiqh",
-   "hadith"
+   "hadith",
+   "homosexuality",
+   "hudud",
+   "halekon"
   ],
   "articles": [
    "manuscript-transmission",
@@ -1024,16 +1091,19 @@
   "tr": "Ṣabr",
   "def": "Patience in hardship: steadfastness, which the Quran promises God will reward without measure.",
   "what": [
-   "“God does not burden a soul beyond what it can bear” (2:286). “seek help with patient perseverance and prayer; for Allah is with those who patiently persevere” (2:153). “Those who are patient will be paid their reward without account” (39:10). The Prophet (peace be upon him) taught that no fatigue, illness, worry or grief reaches a believer, even the prick of a thorn, but God expiates his sins by it (<a href=\"https://sunnah.com/bukhari:5641\">Sahih al-Bukhari 5641</a>)."
+   "“God does not burden a soul beyond what it can bear” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=286\">2:286</a>). “seek help with patient perseverance and prayer; for Allah is with those who patiently persevere” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=153\">2:153</a>). “Those who are patient will be paid their reward without account” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=10\">39:10</a>). The Prophet (peace be upon him) taught that no fatigue, illness, worry or grief reaches a believer, even the prick of a thorn, but God expiates his sins by it (<a href=\"https://sunnah.com/bukhari:5641\">Sahih al-Bukhari 5641</a>)."
   ],
   "misread": "That the Quran asks believers to accept injustice and do nothing.",
   "sources": [
-   "Patience in the Quran is active. It is joined with prayer, with doing good, and with resisting oppression. The same Quran adds that “no bearer of burdens can bear the burden of another” (6:164), so hardship is not a punishment passed down, and it comes with hope: “with hardship comes ease” (94:5–6)."
+   "Patience in the Quran is active. It is joined with prayer, with doing good, and with resisting oppression. The same Quran adds that “no bearer of burdens can bear the burden of another” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=164\">6:164</a>), so hardship is not a punishment passed down, and it comes with hope: “with hardship comes ease” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=94&amp;verse=5\">94:5–6</a>)."
   ],
   "terms": [
    "taqwa",
    "ihsan",
-   "atonement-and-repentance"
+   "atonement-and-repentance",
+   "anger",
+   "sabara",
+   "sabir"
   ],
   "articles": [
    "verses-read-differently",
@@ -1072,13 +1142,14 @@
   "tr": "ʿAṣr",
   "def": "The third of the five daily prayers, between mid-afternoon and sunset.",
   "what": [
-   "The Quran tells believers to “maintain the prayers, especially the middle prayer” (2:238). The Prophet (peace be upon him) said that the middle prayer is ʿAṣr (<a href=\"https://sunnah.com/muslim:627a\">Sahih Muslim 627</a>). Chapter 103 is named after it and swears “by time” that humanity is in loss except those who believe, do good, and urge one another to truth and patience."
+   "The Quran tells believers to “maintain the prayers, especially the middle prayer” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=238\">2:238</a>). The Prophet (peace be upon him) said that the middle prayer is ʿAṣr (<a href=\"https://sunnah.com/muslim:627a\">Sahih Muslim 627</a>). Chapter 103 is named after it and swears “by time” that humanity is in loss except those who believe, do good, and urge one another to truth and patience."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "salah",
-   "adhan"
+   "adhan",
+   "duha-al"
   ],
   "articles": [
    "five-pillars-explained"
@@ -1107,16 +1178,18 @@
   "tr": "Bulūgh",
   "def": "The point at which a Muslim becomes accountable for religious duties, at puberty.",
   "what": [
-   "Jurists hold that responsibility begins with puberty, shown by physical signs, or by a fixed age where there are none, which differs by school, most often fifteen lunar years. The Quran uses the idea of reaching maturity in 4:6 for managing one’s own property, and 46:15 speaks of a person reaching full strength and forty years."
+   "Jurists hold that responsibility begins with puberty, shown by physical signs, or by a fixed age where there are none, which differs by school, most often fifteen lunar years. The Quran uses the idea of reaching maturity in <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=6\">4:6</a> for managing one’s own property, and <a href=\"https://corpus.quran.com/translation.jsp?chapter=46&amp;verse=15\">46:15</a> speaks of a person reaching full strength and forty years."
   ],
   "misread": "",
   "sources": [
-   "Before puberty a child is not held to prayer or fasting, though he is taught them. Mature judgement is also a condition: the Quran tells guardians to test orphans and return their property to them when they show sound judgement (4:6)."
+   "Before puberty a child is not held to prayer or fasting, though he is taught them. Mature judgement is also a condition: the Quran tells guardians to test orphans and return their property to them when they show sound judgement (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=6\">4:6</a>)."
   ],
   "terms": [
    "salah",
    "fiqh",
-   "aisha-bint-abi-bakr"
+   "aisha-bint-abi-bakr",
+   "child-marriage",
+   "aqil"
   ],
   "articles": [],
   "aliases": [
@@ -1143,16 +1216,19 @@
   "tr": "ʿUdwān",
   "def": "The Quran forbids transgression, allows only proportionate defence, and urges forgiveness and the better response.",
   "what": [
-   "“Fight in the cause of Allah those who fight you, but do not transgress limits; for Allah loveth not transgressors” (2:190). “if the enemy incline towards peace, do thou (also) incline towards peace, and trust in Allah” (8:61). “if ye do catch them out, catch them out no worse than they catch you out: But if ye show patience, that is indeed the best (course) for those who are patient” (16:126). “Repel evil with what is better, and the one between whom and you was enmity will become as a close friend” (41:34)."
+   "“Fight in the cause of Allah those who fight you, but do not transgress limits; for Allah loveth not transgressors” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=190\">2:190</a>). “if the enemy incline towards peace, do thou (also) incline towards peace, and trust in Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=61\">8:61</a>). “if ye do catch them out, catch them out no worse than they catch you out: But if ye show patience, that is indeed the best (course) for those who are patient” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=126\">16:126</a>). “Repel evil with what is better, and the one between whom and you was enmity will become as a close friend” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=41&amp;verse=34\">41:34</a>)."
   ],
   "misread": "That Muhammad (peace be upon him) ordered mutilation and revenge.",
   "sources": [
-   "Commentators say 16:126 was revealed at Uhud, where the body of Hamza had been mutilated and the Prophet said he would mutilate thirty of them in return; the verse held him back. Reports in Sahih al-Bukhari add that he forbade plunder and mutilation of the dead."
+   "Commentators say <a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=126\">16:126</a> was revealed at Uhud, where the body of Hamza had been mutilated and the Prophet said he would mutilate thirty of them in return; the verse held him back. Reports in Sahih al-Bukhari add that he forbade plunder and mutilation of the dead."
   ],
   "terms": [
    "jihad",
    "fitna",
-   "kafir"
+   "kafir",
+   "self-defence",
+   "enemies",
+   "baghy-al"
   ],
   "articles": [
    "islam-religion-of-peace",
@@ -1184,7 +1260,7 @@
   "tr": "Ahl al-Bayt",
   "def": "The household of the Prophet (peace be upon him), held in special honour by all Muslims.",
   "what": [
-   "The Quran says God wishes “to remove impurity from you, people of the House, and to purify you thoroughly” (33:33). All include Fatima, Ali, Hasan and Husayn, whom the Prophet covered with his cloak (<a href=\"https://sunnah.com/muslim:2424\">Sahih Muslim 2424</a>); Sunnis also include his wives, as the surrounding verses address them."
+   "The Quran says God wishes “to remove impurity from you, people of the House, and to purify you thoroughly” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=33\">33:33</a>). All include Fatima, Ali, Hasan and Husayn, whom the Prophet covered with his cloak (<a href=\"https://sunnah.com/muslim:2424\">Sahih Muslim 2424</a>); Sunnis also include his wives, as the surrounding verses address them."
   ],
   "misread": "",
   "sources": [
@@ -1192,7 +1268,11 @@
   ],
   "terms": [
    "ali-ibn-abi-talib",
-   "fatima"
+   "fatima",
+   "hasan-ibn-ali",
+   "al-bayt-al",
+   "aisha-bint-abi-bakr",
+   "al-salatu-wal-salamu-ala-sayyidina-muhammad"
   ],
   "articles": [],
   "aliases": [
@@ -1223,17 +1303,20 @@
   "tr": "Ahl al-Kitāb",
   "def": "The People of the Book: Jews and Christians, who received earlier scriptures.",
   "what": [
-   "The Quran gives them a place of their own. It invites them to “a common word” of worshipping God alone (3:64), tells Muslims to argue with them only in the best manner (29:46), permits eating their food and marrying their chaste women (5:5), and says that some of them are upright and pray through the night (3:113–115).",
-   "It says that the people nearest in affection to believers are those who say “we are Christians”, because among them are priests and monks who are not proud (5:82)."
+   "The Quran gives them a place of their own. It invites them to “a common word” of worshipping God alone (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=64\">3:64</a>), tells Muslims to argue with them only in the best manner (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=46\">29:46</a>), permits eating their food and marrying their chaste women (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=5\">5:5</a>), and says that some of them are upright and pray through the night (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=113\">3:113–115</a>).",
+   "It says that the people nearest in affection to believers are those who say “we are Christians”, because among them are priests and monks who are not proud (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=82\">5:82</a>)."
   ],
   "misread": "That the Quran declares Jews and Christians enemies.",
   "sources": [
-   "The Quran criticises specific beliefs and acts, and in specific situations, and it does so in the same chapters where it praises others. A Muslim’s relation to the People of the Book is one of respect, of disagreement on theology and, as the Quran says, of competing in good deeds (5:48)."
+   "The Quran criticises specific beliefs and acts, and in specific situations, and it does so in the same chapters where it praises others. A Muslim’s relation to the People of the Book is one of respect, of disagreement on theology and, as the Quran says, of competing in good deeds (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=48\">5:48</a>)."
   ],
   "terms": [
    "kutub",
    "tahrif",
-   "dhimmi"
+   "dhimmi",
+   "churches-and-places-of-worship",
+   "antisemitism",
+   "geiger-abraham"
   ],
   "articles": [
    "same-god",
@@ -1267,19 +1350,20 @@
   "tr": "Aḥmad",
   "def": "A name of the Prophet (peace be upon him), “the most praised”, which the Quran gives in 61:6.",
   "what": [
-   "Jesus tells the Children of Israel that he is “a messenger of God to you, confirming the Torah before me and bringing good news of a messenger to come after me whose name is Aḥmad” (61:6). Muslims take Aḥmad to be Muhammad: both come from the root <em>ḥ-m-d</em>, “to praise”. The Prophet is reported to have said, “I am Muhammad and Ahmad” (<a href=\"https://sunnah.com/bukhari:3532\">Sahih al-Bukhari 3532</a>).",
-   "<em>Maḥmūd</em>, “the praised”, comes from the same root and is also counted among his names; the Quran promises him a “praised station”, <em>maqām maḥmūd</em> (17:79). The report in Sahih al-Bukhari in which he lists his names gives Muhammad and Aḥmad among them. Aḥmad is sometimes taken for a different person from Muhammad; it is one of his own names."
+   "Jesus tells the Children of Israel that he is “a messenger of God to you, confirming the Torah before me and bringing good news of a messenger to come after me whose name is Aḥmad” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=61&amp;verse=6\">61:6</a>). Muslims take Aḥmad to be Muhammad: both come from the root <em>ḥ-m-d</em>, “to praise”. The Prophet is reported to have said, “I am Muhammad and Ahmad” (<a href=\"https://sunnah.com/bukhari:3532\">Sahih al-Bukhari 3532</a>).",
+   "<em>Maḥmūd</em>, “the praised”, comes from the same root and is also counted among his names; the Quran promises him a “praised station”, <em>maqām maḥmūd</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=79\">17:79</a>). The report in Sahih al-Bukhari in which he lists his names gives Muhammad and Aḥmad among them. Aḥmad is sometimes taken for a different person from Muhammad; it is one of his own names."
   ],
   "misread": "That Muslims invented a prophecy by changing “Paraclete” to “Periclyte”.",
   "sources": [
-   "Some Muslim writers, from Ibn Ishaq on, read the Paraclete promised in John 14–16 as Muhammad, and a Greek reading has been proposed, <em>periklytos</em>, “praised”. We do not rely on that argument, which the Quran does not make. The Quran’s own claim is simpler: that Jesus foretold a messenger coming after him."
+   "Some Muslim writers, from Ibn Ishaq on, read the Paraclete promised in <a href=\"https://thebible.exposed/bible/john/14/\">John 14–16</a> as Muhammad, and a Greek reading has been proposed, <em>periklytos</em>, “praised”. We do not rely on that argument, which the Quran does not make. The Quran’s own claim is simpler: that Jesus foretold a messenger coming after him."
   ],
   "terms": [
    "isa",
    "injil",
    "tahrif",
    "muhammad",
-   "honorifics"
+   "honorifics",
+   "bhavishya-purana"
   ],
   "articles": [
    "where-is-the-injil",
@@ -1310,7 +1394,7 @@
   ],
   "misread": "",
   "sources": [
-   "The Quran calls Muhammad (peace be upon him) the “seal of the prophets” (33:40), so no prophet can follow him. Pakistan’s parliament declared the Ahmadis non-Muslim in 1974. Many Muslims also hold that whatever the theological dispute, violence against or legal discrimination against Ahmadis is wrong."
+   "The Quran calls Muhammad (peace be upon him) the “seal of the prophets” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=40\">33:40</a>), so no prophet can follow him. Pakistan’s parliament declared the Ahmadis non-Muslim in 1974. Many Muslims also hold that whatever the theological dispute, violence against or legal discrimination against Ahmadis is wrong."
   ],
   "terms": [
    "sharia",
@@ -1347,13 +1431,15 @@
   ],
   "misread": "That Islam permits child marriage because of her marriage.",
   "sources": [
-   "Sahih al-Bukhari reports that she was betrothed at six and the marriage was consummated at nine. The classical books state it without qualification, and marriage at puberty was normal in Arabia and in other societies. Ibn Kathir and Ibn Asakir report that her sister Asma was ten years older than her, and a modern argument works back from Asma’s death at 100 in 73 AH to an older age. The Prophet is also reported to have said that a virgin should not be married until her permission is asked (<a href=\"https://sunnah.com/bukhari:5136\">Sahih al-Bukhari 5136</a>). The Prophet said that a virgin is not married until her permission is sought (Sahih al-Bukhari 5136), and that hadith and Quran 4:6 are cited for requiring maturity and consent, and most Muslim-majority countries now set a minimum marriage age by law."
+   "Sahih al-Bukhari reports that she was betrothed at six and the marriage was consummated at nine. The classical books state it without qualification, and marriage at puberty was normal in Arabia and in other societies. Ibn Kathir and Ibn Asakir report that her sister Asma was ten years older than her, and a modern argument works back from Asma’s death at 100 in 73 AH to an older age. The Prophet is also reported to have said that a virgin should not be married until her permission is asked (<a href=\"https://sunnah.com/bukhari:5136\">Sahih al-Bukhari 5136</a>). The Prophet said that a virgin is not married until her permission is sought (<a href=\"https://sunnah.com/bukhari:5136\">Sahih al-Bukhari 5136</a>), and that hadith and Quran <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=6\">4:6</a> are cited for requiring maturity and consent, and most Muslim-majority countries now set a minimum marriage age by law."
   ],
   "terms": [
    "ahl-al-bayt",
    "hadith",
    "age-of-responsibility",
-   "sira"
+   "sira",
+   "music-and-singing",
+   "child-marriage"
   ],
   "articles": [
    "questions-about-aisha",
@@ -1374,14 +1460,17 @@
   "tr": "Ākhira",
   "def": "The Hereafter: the life after death, judgement, and the abode of reward or punishment.",
   "what": [
-   "Belief in the Last Day is one of the six articles of faith. The Quran says that “the life of this world is only play and amusement, but the home of the Hereafter is the real life” (29:64). It describes resurrection, the weighing of deeds (21:47), and Paradise and Hell."
+   "Belief in the Last Day is one of the six articles of faith. The Quran says that “the life of this world is only play and amusement, but the home of the Hereafter is the real life” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=64\">29:64</a>). It describes resurrection, the weighing of deeds (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=47\">21:47</a>), and Paradise and Hell."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "paradise",
    "hell",
-   "judgement"
+   "judgement",
+   "akhirah-al",
+   "jaza",
+   "people-of-the-heights"
   ],
   "articles": [
    "apostasy-in-islam"
@@ -1460,7 +1549,7 @@
   "tr": "al-ʿAzīz",
   "def": "One of God’s names, “the Mighty”, and the Egyptian title of an official in the story of Joseph.",
   "what": [
-   "In the Quran <em>al-ʿAzīz</em> is among God’s names, often paired with “the Wise” (2:129). The word is also used for the Egyptian official who bought Joseph (12:30) and, later, for Joseph himself as the ruler (12:78, 12:88)."
+   "In the Quran <em>al-ʿAzīz</em> is among God’s names, often paired with “the Wise” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=129\">2:129</a>). The word is also used for the Egyptian official who bought Joseph (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=30\">12:30</a>) and, later, for Joseph himself as the ruler (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=78\">12:78</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=88\">12:88</a>)."
   ],
   "misread": "That the Quran gets the name of Potiphar wrong.",
   "sources": [
@@ -1468,7 +1557,11 @@
   ],
   "terms": [
    "allah",
-   "joseph"
+   "joseph",
+   "ghalib-al",
+   "hakim-al",
+   "jabbar-al",
+   "aazza"
   ],
   "articles": [],
   "aliases": [
@@ -1507,7 +1600,10 @@
   "terms": [
    "sufism",
    "ashari",
-   "ihsan"
+   "ihsan",
+   "philosophy",
+   "hujjah",
+   "maqasid-al-shariah"
   ],
   "articles": [
    "scholars-who-shaped-islamic-study"
@@ -1547,10 +1643,13 @@
   "tr": "al-Kalbī",
   "def": "A scholar of Kufa (d. around 819 CE) who wrote on Arab genealogy and on pre-Islamic religion, including The Book of Idols.",
   "what": [
-   "Hisham ibn Muhammad al-Kalbi was a prolific historian and genealogist. His Kitab al-Asnam describes the idols of pre-Islamic Arabia such as al-Lat, al-Uzza and Manat, and is a main Arabic source on them."
+   "Hisham ibn Muhammad al-Kalbi was a prolific historian and genealogist. His Kitab al-Asnam describes the idols of pre-Islamic Arabia such as al-Lat, al-Uzza and Manat, and is a main Arabic source on them.",
+   "Born in Kufa, he spent much of his life in Baghdad. Ibn al-Nadim credits him with some 140 works, and much of his history survives through al-Tabari and the <em>Kitāb al-Aghānī</em>."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Book of Idols was translated by Nabih Amin Faris as <em>The Book of Idols</em> (Princeton: Princeton University Press, 1952). Hadith scholars treated al-Kalbi as unreliable as a narrator, but his genealogies were widely used."
+  ],
   "terms": [
    "pre-islamic-arab-deities",
    "jahiliyya"
@@ -1599,14 +1698,16 @@
   ],
   "misread": "",
   "sources": [
-   "The Quran says of them “they thought no one could take them from their fortresses” (59:2). The other two tribes were Banu Qaynuqa, expelled earlier after a violation of the pact, and Banu Qurayza, whose fate is told in the entry on them. In each case the Muslim sources connect the action to a breach of the covenant."
+   "The Quran says of them “they thought no one could take them from their fortresses” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=2\">59:2</a>). The other two tribes were Banu Qaynuqa, expelled earlier after a violation of the pact, and Banu Qurayza, whose fate is told in the entry on them. In each case the Muslim sources connect the action to a breach of the covenant."
   ],
   "terms": [
    "ummah",
    "sira",
    "hijra"
   ],
-  "articles": [],
+  "articles": [
+   "kaab-ibn-al-ashraf-and-the-poets"
+  ],
   "aliases": [
    "Banu Nadir"
   ]
@@ -1619,15 +1720,17 @@
   "tr": "",
   "def": "Muslim tradition has often identified him with Dhu al-Qarnayn, but the Quran does not name him.",
   "what": [
-   "Chapter 18 tells of Dhu al-Qarnayn, “the two-horned one”, a righteous ruler who travelled west and east and built a barrier against Gog and Magog (18:83–98). The Quran gives no name. Al-Razi gives the view that he was Alexander first and argues for it (<em>Mafātīḥ al-ghayb</em>, vol. 21, p. 493); others suggested a South Arabian king or a Persian ruler such as Cyrus."
+   "Chapter 18 tells of Dhu al-Qarnayn, “the two-horned one”, a righteous ruler who travelled west and east and built a barrier against Gog and Magog (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=83\">18:83–98</a>). The Quran gives no name. Al-Razi gives the view that he was Alexander first and argues for it (<em>Mafātīḥ al-ghayb</em>, vol. 21, p. 493); others suggested a South Arabian king or a Persian ruler such as Cyrus."
   ],
   "misread": "That the Quran calls a pagan conqueror a believing Muslim.",
   "sources": [
-   "The Quran describes only a ruler who is told to deal justly, believes in God, and says of the barrier “this is a mercy from my Lord” (18:98). Nothing there requires him to be Alexander, and the identity is uncertain."
+   "The Quran describes only a ruler who is told to deal justly, believes in God, and says of the barrier “this is a mercy from my Lord” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=98\">18:98</a>). Nothing there requires him to be Alexander, and the identity is uncertain."
   ],
   "terms": [
    "gog-and-magog",
-   "thamud"
+   "thamud",
+   "astronomy",
+   "iron"
   ],
   "articles": [
    "quran-mysteries-in-the-stories",
@@ -1656,7 +1759,10 @@
   "terms": [
    "ahl-al-bayt",
    "fatima",
-   "kharijites"
+   "kharijites",
+   "hasan-ibn-ali",
+   "arbitration",
+   "caliph"
   ],
   "articles": [],
   "aliases": [
@@ -1672,13 +1778,17 @@
   "tr": "ʿĀlim",
   "def": "A scholar of religion; the plural, ulama, is the learned class of Muslim societies.",
   "what": [
-   "The Quran says: “Only those of His servants who have knowledge fear God” (35:28). It asks “Are those equal, those who know and those who do not know?” (39:9). The Prophet (peace be upon him) said that the scholars are the heirs of the prophets (Abu Dawud, al-Tirmidhi)."
+   "The Quran says: “Only those of His servants who have knowledge fear God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=35&amp;verse=28\">35:28</a>). It asks “Are those equal, those who know and those who do not know?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=9\">39:9</a>). The Prophet (peace be upon him) said that the scholars are the heirs of the prophets (Abu Dawud, al-Tirmidhi)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "fiqh",
-   "ijtihad"
+   "ijtihad",
+   "faqih",
+   "education",
+   "alim-al",
+   "knowledge"
   ],
   "articles": [
    "indonesia"
@@ -1706,17 +1816,20 @@
   "def": "The Arabic word for God, used by Arabic-speaking Muslims, Christians and Jews alike.",
   "what": [
    "Allah is the Arabic name for the one God, the Creator of everything. It is not the name of a separate Arab deity. Arabic-speaking Christians and Jews used the same word for God before Islam and use it today, and Arabic translations of the Bible render “God” as Allah.",
-   "The Quran describes God by many names, “the most beautiful names” (7:180): the Compassionate, the Merciful, the Creator, the Forgiving. Its shortest statement of who He is comes in chapter 112: He is Allah, One; the Eternal Refuge; He neither begets nor is begotten; and there is none comparable to Him.",
+   "The Quran describes God by many names, “the most beautiful names” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=180\">7:180</a>): the Compassionate, the Merciful, the Creator, the Forgiving. Its shortest statement of who He is comes in chapter 112: He is Allah, One; the Eternal Refuge; He neither begets nor is begotten; and there is none comparable to Him.",
    "Arabic grammarians derive the word from <em>al-ilāh</em>, “the God”. It is closely related to the Aramaic <em>Alāhā</em> and the Hebrew <em>Eloah</em>, which is expected for sister languages and is no problem for Muslims: the word for God has been shared among the Semitic languages for thousands of years."
   ],
   "misread": "That Allah is the name of a pagan moon god, or a different god from the God of the Bible.",
   "sources": [
-   "The pre-Islamic Arabs knew Allah as the creator, though they joined partners to Him: asked who created the heavens and the earth, they would say “Allah” (Quran 29:61, 31:25). The Quran does not introduce a new god. It calls people back to worshipping Him alone, and tells Muslims to say to Jews and Christians, “Our Allah and your Allah is one” (29:46)."
+   "The pre-Islamic Arabs knew Allah as the creator, though they joined partners to Him: asked who created the heavens and the earth, they would say “Allah” (Quran <a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=61\">29:61</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=31&amp;verse=25\">31:25</a>). The Quran does not introduce a new god. It calls people back to worshipping Him alone, and tells Muslims to say to Jews and Christians, “Our Allah and your Allah is one” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=46\">29:46</a>)."
   ],
   "terms": [
    "tawhid",
    "shirk",
-   "ahl-al-kitab"
+   "ahl-al-kitab",
+   "arabia",
+   "haqq",
+   "abad"
   ],
   "articles": [
    "who-is-allah",
@@ -1770,7 +1883,9 @@
   "terms": [
    "adhan",
    "tawhid",
-   "salah"
+   "salah",
+   "akbar",
+   "kabbara"
   ],
   "articles": [
    "before-your-first-friday-prayer"
@@ -1802,11 +1917,11 @@
   "tr": "",
   "def": "The Quran’s verses on alliance and friendship with Jews, Christians and others, which must be read with its call to justice and kindness.",
   "what": [
-   "Verses such as 5:51, “do not take the Jews and Christians as <em>awliyā’</em>”, are read by many as forbidding alliances against the Muslims. The word <em>walī</em> means protector or ally, and the commentators connect the verse to Medinan Muslims who sought the protection of Jewish and Christian tribes against the Muslims themselves."
+   "Verses such as <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=51\">5:51</a>, “do not take the Jews and Christians as <em>awliyā’</em>”, are read by many as forbidding alliances against the Muslims. The word <em>walī</em> means protector or ally, and the commentators connect the verse to Medinan Muslims who sought the protection of Jewish and Christian tribes against the Muslims themselves."
   ],
   "misread": "That Muslims are forbidden to befriend non-Muslims.",
   "sources": [
-   "The same Quran says: “Allah forbids you not, with regard to those who fight you not for (your) Faith nor drive you out of your homes, from dealing kindly and justly with them” (60:8). It permits eating the food of the People of the Book and marrying their women (5:5), and honours their upright people (3:113–115). The Prophet (peace be upon him) himself kept treaties, and traded and lived alongside non-Muslims all his life."
+   "The same Quran says: “Allah forbids you not, with regard to those who fight you not for (your) Faith nor drive you out of your homes, from dealing kindly and justly with them” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=60&amp;verse=8\">60:8</a>). It permits eating the food of the People of the Book and marrying their women (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=5\">5:5</a>), and honours their upright people (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=113\">3:113–115</a>). The Prophet (peace be upon him) himself kept treaties, and traded and lived alongside non-Muslims all his life."
   ],
   "terms": [
    "ahl-al-kitab",
@@ -1827,13 +1942,15 @@
   "tr": "",
   "def": "Zakat is the obligatory share; sadaqa is voluntary giving beyond it.",
   "what": [
-   "Zakat is a fixed duty on wealth. Sadaqa is any charity, in money or in kindness, and the Prophet (peace be upon him) said that even a smile to your brother is sadaqa (<a href=\"https://sunnah.com/tirmidhi:1956\">al-Tirmidhi 1956</a>). The Quran praises those who give “secretly and openly” (2:274), and says that charity given to please God is for the giver’s own benefit (2:272)."
+   "Zakat is a fixed duty on wealth. Sadaqa is any charity, in money or in kindness, and the Prophet (peace be upon him) said that even a smile to your brother is sadaqa (<a href=\"https://sunnah.com/tirmidhi:1956\">al-Tirmidhi 1956</a>). The Quran praises those who give “secretly and openly” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=274\">2:274</a>), and says that charity given to please God is for the giver’s own benefit (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=272\">2:272</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "zakat",
-   "ihsan"
+   "ihsan",
+   "al-muallafah-qulubuhum",
+   "begging"
   ],
   "articles": [
    "why-no-interest"
@@ -1858,7 +1975,7 @@
   "tr": "",
   "def": "The Greek letters that Revelation uses for “the first and the last”, a title the Quran also gives to God alone (57:3).",
   "what": [
-   "<a href=\"https://thebible.exposed/bible/revelation/1/#v8\">Revelation 1:8</a> and 21:6 use “the Alpha and the Omega” for the Lord God. The Quran has a parallel for God: “He is the First and the Last, the Manifest and the Hidden” (57:3). The Muslim position is that this describes God alone, and that Jesus, who is a created being and a messenger, is not the First and the Last."
+   "<a href=\"https://thebible.exposed/bible/revelation/1/#v8\">Revelation 1:8</a> and <a href=\"https://thebible.exposed/bible/revelation/21/#v6\">21:6</a> use “the Alpha and the Omega” for the Lord God. The Quran has a parallel for God: “He is the First and the Last, the Manifest and the Hidden” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=3\">57:3</a>). The Muslim position is that this describes God alone, and that Jesus, who is a created being and a messenger, is not the First and the Last."
   ],
   "misread": "",
   "sources": [],
@@ -1889,13 +2006,14 @@
   "tr": "amāna",
   "def": "Trust: a responsibility entrusted by God, and honesty in keeping what is entrusted.",
   "what": [
-   "“We did indeed offer the Trust to the Heavens and the Earth and the Mountains; but they refused to undertake it, being afraid thereof: but man undertook it” (33:72). “Allah doth command you to render back your Trusts to those to whom they are due” (4:58). The Prophet (peace be upon him) was known as al-Amin, and listed the signs of a hypocrite: when trusted he betrays."
+   "“We did indeed offer the Trust to the Heavens and the Earth and the Mountains; but they refused to undertake it, being afraid thereof: but man undertook it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=72\">33:72</a>). “Allah doth command you to render back your Trusts to those to whom they are due” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=58\">4:58</a>). The Prophet (peace be upon him) was known as al-Amin, and listed the signs of a hypocrite: when trusted he betrays."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "hypocrites",
-   "justice"
+   "justice",
+   "trade-and-business"
   ],
   "articles": [
    "second-peter",
@@ -1926,13 +2044,16 @@
   "tr": "Amāna",
   "def": "A trust: what has been entrusted to a person, whether property, a secret or a duty.",
   "what": [
-   "“God commands you to render trusts to those to whom they are due” (4:58). The Quran also says that God offered the trust to the heavens, the earth and the mountains, and they refused to bear it, and the human being took it up (33:72). The Prophet (peace be upon him) said that “there is no faith in one who has no trustworthiness” (Ahmad)."
+   "“God commands you to render trusts to those to whom they are due” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=58\">4:58</a>). The Quran also says that God offered the trust to the heavens, the earth and the mountains, and they refused to bear it, and the human being took it up (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=72\">33:72</a>). The Prophet (peace be upon him) said that “there is no faith in one who has no trustworthiness” (Ahmad)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "taqwa",
-   "ihsan"
+   "ihsan",
+   "astawdi-allah-dinaka",
+   "ahd-al",
+   "istimar"
   ],
   "articles": [],
   "aliases": [],
@@ -1962,7 +2083,8 @@
   "sources": [],
   "terms": [
    "fatiha",
-   "salah"
+   "salah",
+   "inni-dain-fa-amminu"
   ],
   "articles": [],
   "aliases": [],
@@ -1984,7 +2106,7 @@
   "type": "person",
   "ar": "آمنة",
   "tr": "Āmina",
-  "def": "The mother of the Prophet (peace be upon him), who died when he was six.",
+  "def": "The mother of the Prophet (peace be upon him), who died about 577 CE, when he was six.",
   "what": [
    "Aminah bint Wahb married Abdullah ibn Abdul Muttalib. After his early death she raised Muhammad with help from a wet-nurse of the Banu Sa’d, Halima, and died on the road from a visit to Medina at Abwa when he was about six. He was then cared for by his grandfather and then his uncle."
   ],
@@ -2008,7 +2130,7 @@
   "tr": "",
   "def": "The Quran’s references to the human body are about God’s signs, and are not a textbook of anatomy.",
   "what": [
-   "The verse often raised is “God has not placed two hearts in a man’s body” (33:4). In context it introduces the rules on adoption and on a man’s calling his wife “my mother”: a person cannot hold two contradictory loyalties. Commentators take “heart” (<em>qalb</em>) as the seat of intention and belief, not the organ."
+   "The verse often raised is “God has not placed two hearts in a man’s body” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=4\">33:4</a>). In context it introduces the rules on adoption and on a man’s calling his wife “my mother”: a person cannot hold two contradictory loyalties. Commentators take “heart” (<em>qalb</em>) as the seat of intention and belief, not the organ."
   ],
   "misread": "That the Quran gets the body wrong, for example in counting 360 joints.",
   "sources": [
@@ -2044,7 +2166,9 @@
   ],
   "terms": [
    "dhimmi",
-   "abbasid-caliphate"
+   "abbasid-caliphate",
+   "goitein-s-d",
+   "futuhat-al"
   ],
   "articles": [
    "arabic-words-science"
@@ -2070,16 +2194,19 @@
   "tr": "Malāʾika",
   "def": "Beings created from light to serve God, whom Muslims are required to believe in.",
   "what": [
-   "Belief in angels is an article of faith (2:285). They do not eat or sleep, and cannot disobey (66:6). The Quran names Gabriel, who brings revelation (2:97), and Michael (2:98); Malik, the keeper of Hell, is named in 43:77. Others record deeds (82:10–12), and the angel of death takes souls (32:11). The hadith adds Israfil, who will blow the trumpet, as well as Munkar and Nakir who question the dead."
+   "Belief in angels is an article of faith (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=285\">2:285</a>). They do not eat or sleep, and cannot disobey (<a href=\"https://corpus.quran.com/translation.jsp?chapter=66&amp;verse=6\">66:6</a>). The Quran names Gabriel, who brings revelation (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=97\">2:97</a>), and Michael (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=98\">2:98</a>); Malik, the keeper of Hell, is named in <a href=\"https://corpus.quran.com/translation.jsp?chapter=43&amp;verse=77\">43:77</a>. Others record deeds (<a href=\"https://corpus.quran.com/translation.jsp?chapter=82&amp;verse=10\">82:10–12</a>), and the angel of death takes souls (<a href=\"https://corpus.quran.com/translation.jsp?chapter=32&amp;verse=11\">32:11</a>). The hadith adds Israfil, who will blow the trumpet, as well as Munkar and Nakir who question the dead."
   ],
   "misread": "That Islam treats angels as divine or as God’s children.",
   "sources": [
-   "The Quran says the pagans made the angels “daughters of God” and rejects it (43:19), and that angels do not disobey God. They are creatures and are never worshipped. Iblis is a jinn, not an angel (18:50)."
+   "The Quran says the pagans made the angels “daughters of God” and rejects it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=43&amp;verse=19\">43:19</a>), and that angels do not disobey God. They are creatures and are never worshipped. Iblis is a jinn, not an angel (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=50\">18:50</a>)."
   ],
   "terms": [
    "iblis",
    "jinn",
-   "azrail"
+   "azrail",
+   "ruh",
+   "shooting-stars-and-the-jinn",
+   "gabriel"
   ],
   "articles": [
    "ezra-and-mary",
@@ -2116,7 +2243,7 @@
   "tr": "Ghaḍab",
   "def": "The Quran praises those who restrain anger and forgive.",
   "what": [
-   "Among those prepared for Paradise are “those who spend in prosperity and adversity, who restrain their anger and pardon people; God loves the good-doers” (3:134). The Prophet (peace be upon him) said that the strong man is not the one who overcomes others in wrestling but the one who controls himself when angry (<a href=\"https://sunnah.com/bukhari:6114\">Sahih al-Bukhari 6114</a>)."
+   "Among those prepared for Paradise are “those who spend in prosperity and adversity, who restrain their anger and pardon people; God loves the good-doers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=134\">3:134</a>). The Prophet (peace be upon him) said that the strong man is not the one who overcomes others in wrestling but the one who controls himself when angry (<a href=\"https://sunnah.com/bukhari:6114\">Sahih al-Bukhari 6114</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -2155,8 +2282,8 @@
   "tr": "Ḥayawān",
   "def": "The Quran describes animals as communities like humans, as signs of God, and as creatures owed kindness.",
   "what": [
-   "“There is not an animal (that lives) on the earth, nor a being that flies on its wings, but (forms part of) communities like you” (6:38). A bee is inspired by its Lord to make homes in the mountains and trees (16:68–69). Cattle and horses are listed among God’s gifts (16:5–8). The ant (27:18), the hoopoe (27:20) and the dog of the cave’s sleepers (18:18) have their places in stories.",
-   "The Quran says of bees that “from their bellies comes a drink of varying colours in which is healing for people” (16:69), and the Prophet (peace be upon him) recommended honey for a man with an upset stomach (<a href=\"https://sunnah.com/bukhari:5684\">Sahih al-Bukhari 5684</a>). The hoopoe, <em>hudhud</em>, brings Solomon news of the Queen of Sheba (27:20–22)."
+   "“There is not an animal (that lives) on the earth, nor a being that flies on its wings, but (forms part of) communities like you” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=38\">6:38</a>). A bee is inspired by its Lord to make homes in the mountains and trees (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=68\">16:68–69</a>). Cattle and horses are listed among God’s gifts (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=5\">16:5–8</a>). The ant (<a href=\"https://corpus.quran.com/translation.jsp?chapter=27&amp;verse=18\">27:18</a>), the hoopoe (<a href=\"https://corpus.quran.com/translation.jsp?chapter=27&amp;verse=20\">27:20</a>) and the dog of the cave’s sleepers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=18\">18:18</a>) have their places in stories.",
+   "The Quran says of bees that “from their bellies comes a drink of varying colours in which is healing for people” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=69\">16:69</a>), and the Prophet (peace be upon him) recommended honey for a man with an upset stomach (<a href=\"https://sunnah.com/bukhari:5684\">Sahih al-Bukhari 5684</a>). The hoopoe, <em>hudhud</em>, brings Solomon news of the Queen of Sheba (<a href=\"https://corpus.quran.com/translation.jsp?chapter=27&amp;verse=20\">27:20–22</a>)."
   ],
   "misread": "",
   "sources": [
@@ -2164,7 +2291,11 @@
   ],
   "terms": [
    "ant",
-   "zakat"
+   "zakat",
+   "environment",
+   "biology",
+   "dogs",
+   "sakhkhara"
   ],
   "articles": [
    "crucifixion-quran",
@@ -2214,13 +2345,17 @@
   "tr": "Anṣār",
   "def": "“The Helpers”: the people of Medina who received the Prophet (peace be upon him) and his emigrant followers.",
   "what": [
-   "The Ansar were the Aws and Khazraj tribes of Medina who invited the Prophet, gave a pledge at al-Aqaba, and shared their homes and wealth with the Muhajirun, the emigrants from Mecca. The Quran praises “the first forerunners among the Muhajirun and the Ansar” (9:100), and also those who “prefer others to themselves even if they are in need” (59:9)."
+   "The Ansar were the Aws and Khazraj tribes of Medina who invited the Prophet, gave a pledge at al-Aqaba, and shared their homes and wealth with the Muhajirun, the emigrants from Mecca. The Quran praises “the first forerunners among the Muhajirun and the Ansar” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=100\">9:100</a>), and also those who “prefer others to themselves even if they are in need” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=9\">59:9</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "hijra",
-   "companions-of-the-prophet"
+   "companions-of-the-prophet",
+   "muhajir",
+   "hajara",
+   "hijrah",
+   "radiya-allahu-anhu"
   ],
   "articles": [
    "companions-who-started-with-nothing"
@@ -2254,15 +2389,17 @@
   "tr": "Namla",
   "def": "The Quran’s story of Solomon and the ant (27:18–19) and its use of a small creature as a sign.",
   "what": [
-   "Solomon, who was given the knowledge of the speech of birds (27:16), passes a valley of ants, and an ant tells the others to go into their homes lest Solomon and his army crush them unawares. Solomon smiles and thanks God."
+   "Solomon, who was given the knowledge of the speech of birds (<a href=\"https://corpus.quran.com/translation.jsp?chapter=27&amp;verse=16\">27:16</a>), passes a valley of ants, and an ant tells the others to go into their homes lest Solomon and his army crush them unawares. Solomon smiles and thanks God."
   ],
   "misread": "That the verse says ants talk in human language, which is absurd.",
   "sources": [
-   "The Quran presents it as a gift to Solomon specifically, a miracle like those given to other prophets (21:79). Whether one understands it literally or as the communication that ants do have, the point stated in the passage is Solomon’s gratitude and justice. The Quran speaks of animals as “communities like you” (6:38)."
+   "The Quran presents it as a gift to Solomon specifically, a miracle like those given to other prophets (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=79\">21:79</a>). Whether one understands it literally or as the communication that ants do have, the point stated in the passage is Solomon’s gratitude and justice. The Quran speaks of animals as “communities like you” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=38\">6:38</a>)."
   ],
   "terms": [
    "kutub",
-   "hud"
+   "hud",
+   "animals",
+   "fables-and-legends"
   ],
   "articles": [],
   "aliases": [],
@@ -2293,7 +2430,7 @@
   "type": "person",
   "ar": "عنترة",
   "tr": "ʿAntara",
-  "def": "A pre-Islamic poet-warrior and the hero of an Arab epic.",
+  "def": "A pre-Islamic poet-warrior of the tribe of Abs (traditionally about 525–608 CE) and the hero of an Arab epic.",
   "what": [
    "Antara ibn Shaddad (late sixth century) was the son of an Arab chief and an Ethiopian slave mother. He rose by courage to become a poet of the <em>Muʿallaqāt</em>, the seven celebrated odes of pre-Islamic Arabia, and the hero of the later romance <em>Sīrat ʿAntar</em>."
   ],
@@ -2319,16 +2456,18 @@
   "tr": "",
   "def": "Hatred of Jews, which Islam’s sources do not teach; the Quran distinguishes particular acts from a whole people.",
   "what": [
-   "The Quran criticises some Jews for particular acts, and praises others (3:113–115, 7:159). It records Moses’ and the prophets’ honour (2:47, 45:16), and a hadith in Sahih al-Bukhari says the Prophet (peace be upon him) stood up for the funeral of a Jew, saying “is it not a soul?”."
+   "The Quran criticises some Jews for particular acts, and praises others (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=113\">3:113–115</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=159\">7:159</a>). It records Moses’ and the prophets’ honour (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=47\">2:47</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=45&amp;verse=16\">45:16</a>), and a hadith in Sahih al-Bukhari says the Prophet (peace be upon him) stood up for the funeral of a Jew, saying “is it not a soul?”."
   ],
   "misread": "That the Quran teaches that Jews as a race are cursed.",
   "sources": [
-   "Modern hostility to Jews among some Muslims draws on political conflict and on imported European antisemitism, as well as on selective use of verses. Against it stand the Quran’s statement that “no bearer of burdens bears another’s burden” (6:164) and the law of the covenant that protected Jewish communities. Hatred of a people is not a doctrine of the faith."
+   "Modern hostility to Jews among some Muslims draws on political conflict and on imported European antisemitism, as well as on selective use of verses. Against it stand the Quran’s statement that “no bearer of burdens bears another’s burden” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=164\">6:164</a>) and the law of the covenant that protected Jewish communities. Hatred of a people is not a doctrine of the faith."
   ],
   "terms": [
    "dhimmi",
    "ahl-al-kitab",
-   "apes"
+   "apes",
+   "haj-amin-al-husseini-and-the-handschar",
+   "hitler-adolf"
   ],
   "articles": [
    "islam-religion-of-peace"
@@ -2343,11 +2482,11 @@
   "tr": "Qirada",
   "def": "The Quran says that a group who broke the Sabbath became “apes, despised” (2:65, 7:166); Mujahid read it as a parable, and al-Tabari rejected his reading as against the plain sense of the Quran (<em>Jāmiʿ al-bayān</em>, vol. 2, p. 173).",
   "what": [
-   "The Quran refers to “those amongst you who transgressed in the matter of the Sabbath: We said to them: 'Be ye apes, despised and rejected'” (2:65; also 7:166). It is told as a lesson for the Children of Israel and not as a statement about Jews as a people."
+   "The Quran refers to “those amongst you who transgressed in the matter of the Sabbath: We said to them: 'Be ye apes, despised and rejected'” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=65\">2:65</a>; also <a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=166\">7:166</a>). It is told as a lesson for the Children of Israel and not as a statement about Jews as a people."
   ],
   "misread": "",
   "sources": [
-   "The earliest commentator, Mujahid ibn Jabr (d. about 722 CE), said that their hearts were changed and not their bodies, and that the verse is a parable. Others took it as a physical change. Both views are recorded by al-Tabari. The Quran also says that the same punishment of being turned to apes and pigs applied to “those on whom God’s wrath fell” (5:60), and neither passage names Jews of any later time."
+   "The earliest commentator, Mujahid ibn Jabr (d. about 722 CE), said that their hearts were changed and not their bodies, and that the verse is a parable. Others took it as a physical change. Both views are recorded by al-Tabari. The Quran also says that the same punishment of being turned to apes and pigs applied to “those on whom God’s wrath fell” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=60\">5:60</a>), and neither passage names Jews of any later time."
   ],
   "terms": [
    "antisemitism",
@@ -2385,13 +2524,17 @@
   "tr": "",
   "def": "The reasoned defence of a faith, which the Quran itself commands: to argue “in the best manner” (16:125).",
   "what": [
-   "The Quran tells the Prophet (peace be upon him): “Invite (all) to the Way of thy Lord with wisdom and beautiful preaching; and argue with them in ways that are best and most gracious” (16:125). It also tells Muslims to “bring your proof, if you are truthful” (2:111). Muslim writers have defended and explained their faith in this spirit since the first centuries."
+   "The Quran tells the Prophet (peace be upon him): “Invite (all) to the Way of thy Lord with wisdom and beautiful preaching; and argue with them in ways that are best and most gracious” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=125\">16:125</a>). It also tells Muslims to “bring your proof, if you are truthful” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=111\">2:111</a>). Muslim writers have defended and explained their faith in this spirit since the first centuries."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "ahl-al-kitab",
-   "tafsir"
+   "tafsir",
+   "debates",
+   "esposito-john-l",
+   "badawi-jamal",
+   "barton-james-l"
   ],
   "articles": [],
   "aliases": []
@@ -2404,7 +2547,7 @@
   "tr": "Riddah",
   "def": "Leaving Islam. The Quran gives no worldly penalty for it; the classical law did, and in 2007 Ali Gomaa, then Grand Mufti of Egypt, wrote that rejecting faith alone carries no worldly punishment.",
   "what": [
-   "The Quran says “there is no compulsion in religion” (2:256) and “Let him who will believe, and let him who will, reject (it)” (18:29). It speaks of those who believe and then disbelieve, believe again and disbelieve again (4:137), and of apostates whose deeds are void and who face the punishment of the Hereafter (2:217, 3:90), without mentioning any penalty in this world."
+   "The Quran says “there is no compulsion in religion” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=256\">2:256</a>) and “Let him who will believe, and let him who will, reject (it)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=29\">18:29</a>). It speaks of those who believe and then disbelieve, believe again and disbelieve again (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=137\">4:137</a>), and of apostates whose deeds are void and who face the punishment of the Hereafter (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=217\">2:217</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=90\">3:90</a>), without mentioning any penalty in this world."
   ],
   "misread": "That the Quran orders the killing of anyone who leaves Islam.",
   "sources": [
@@ -2413,7 +2556,10 @@
   "terms": [
    "fitna",
    "sharia",
-   "hadith"
+   "hadith",
+   "no-compulsion-in-religion",
+   "blasphemy",
+   "al-azhar"
   ],
   "articles": [
    "apostasy-in-islam",
@@ -2450,14 +2596,16 @@
   "tr": "Rasūl",
   "def": "A messenger: a prophet sent with a message and, usually, a scripture to a people.",
   "what": [
-   "The Quran distinguishes <em>nabī</em>, a prophet, from <em>rasūl</em>, a messenger; every messenger is a prophet, but not every prophet is a messenger. Messengers named include Noah, Abraham, Moses, Jesus and Muhammad (peace be upon him). The Quran says that God sent a messenger to every community (10:47) and that Muslims make no distinction between them (2:285). “Apostle” renders the Greek <em>apostolos</em>, “one sent”; the disciples of Jesus are called <em>ḥawāriyyūn</em> (3:52)."
+   "The Quran distinguishes <em>nabī</em>, a prophet, from <em>rasūl</em>, a messenger; every messenger is a prophet, but not every prophet is a messenger. Messengers named include Noah, Abraham, Moses, Jesus and Muhammad (peace be upon him). The Quran says that God sent a messenger to every community (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=47\">10:47</a>) and that Muslims make no distinction between them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=285\">2:285</a>). “Apostle” renders the Greek <em>apostolos</em>, “one sent”; the disciples of Jesus are called <em>ḥawāriyyūn</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=52\">3:52</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "kutub",
    "isa",
-   "ummah"
+   "ummah",
+   "paul",
+   "hawariyyun"
   ],
   "articles": [
    "who-is-allah",
@@ -2498,7 +2646,10 @@
   "terms": [
    "ashari",
    "tawhid",
-   "kutub"
+   "kutub",
+   "divine-attributes",
+   "iman",
+   "reason-and-faith"
   ],
   "articles": [
    "verses-read-differently",
@@ -2541,12 +2692,13 @@
   ],
   "misread": "",
   "sources": [
-   "This is how the Quran could address its audience as people who knew of Moses and Jesus, and why it speaks of a God known to them as “al-Rahman”. The Quran says its audience used to say “who is the Merciful?” (25:60) when told to prostrate to Him, which suggests unfamiliarity with the form for some, but not with the idea of a God above."
+   "This is how the Quran could address its audience as people who knew of Moses and Jesus, and why it speaks of a God known to them as “al-Rahman”. The Quran says its audience used to say “who is the Merciful?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=25&amp;verse=60\">25:60</a>) when told to prostrate to Him, which suggests unfamiliarity with the form for some, but not with the idea of a God above."
   ],
   "terms": [
    "allah",
    "jahiliyya",
-   "ahl-al-kitab"
+   "ahl-al-kitab",
+   "the-elephant"
   ],
   "articles": [
    "who-is-allah",
@@ -2573,16 +2725,19 @@
   "tr": "ʿArabiyya",
   "def": "The language of the Quran, described in the Quran as “clear Arabic” (16:103).",
   "what": [
-   "The Quran says that it was revealed in Arabic (12:2, 43:3), “in a clear Arabic tongue” (26:195). Muslims recite it in Arabic in prayer, and treat translations as renderings of its meaning. The rules of Arabic grammar were first set down largely to protect the reading of the Quran."
+   "The Quran says that it was revealed in Arabic (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=2\">12:2</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=43&amp;verse=3\">43:3</a>), “in a clear Arabic tongue” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=26&amp;verse=195\">26:195</a>). Muslims recite it in Arabic in prayer, and treat translations as renderings of its meaning. The rules of Arabic grammar were first set down largely to protect the reading of the Quran."
   ],
   "misread": "",
   "sources": [
-   "The language gave the Quran its first test. Its first hearers were masters of poetry, and the Quran says that if they doubted it they should produce a chapter like it (2:23). Muslims point to the fact that none was recorded in the time of the Prophet (peace be upon him)."
+   "The language gave the Quran its first test. Its first hearers were masters of poetry, and the Quran says that if they doubted it they should produce a chapter like it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=23\">2:23</a>). Muslims point to the fact that none was recorded in the time of the Prophet (peace be upon him)."
   ],
   "terms": [
    "quran",
    "qiraat",
-   "tafsir"
+   "tafsir",
+   "iltifat",
+   "ijaz-al-quran",
+   "antar"
   ],
   "articles": [
    "arabic-words-science",
@@ -2630,7 +2785,8 @@
   ],
   "terms": [
    "arabic",
-   "tafsir"
+   "tafsir",
+   "mujam-al"
   ],
   "articles": [],
   "aliases": [
@@ -2658,7 +2814,7 @@
   ],
   "misread": "That the tradition contradicts itself on whether Ishmael was the ancestor of the Arabs.",
   "sources": [
-   "The genealogy in Ibn Ishaq makes Ishmael the ancestor of the northern Arabs (the Adnanites), and not of the southern Arabs, who were already there. The two accounts are consistent. The Quran itself says only that Abraham settled some of his descendants “in a valley without crops, by Your sacred House” (14:37). The Prophet taught: “no Arab has any merit over a non-Arab except in righteousness” (Ahmad)."
+   "The genealogy in Ibn Ishaq makes Ishmael the ancestor of the northern Arabs (the Adnanites), and not of the southern Arabs, who were already there. The two accounts are consistent. The Quran itself says only that Abraham settled some of his descendants “in a valley without crops, by Your sacred House” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=37\">14:37</a>). The Prophet taught: “no Arab has any merit over a non-Arab except in righteousness” (Ahmad)."
   ],
   "terms": [
    "ishmael",
@@ -2701,7 +2857,7 @@
   "tr": "ʿArafāt",
   "def": "The plain near Mecca where pilgrims stand on the ninth of Dhu al-Hijja, the heart of the Hajj.",
   "what": [
-   "The Prophet (peace be upon him) said “Hajj is Arafat” (al-Tirmidhi, Abu Dawud). Pilgrims stand there from noon to sunset, praying and asking forgiveness, and without it the Hajj is not valid. The Quran says “when you pour forth from Arafat, remember God” (2:198). It was there that the Prophet gave his Farewell Sermon in the year 10 AH."
+   "The Prophet (peace be upon him) said “Hajj is Arafat” (al-Tirmidhi, Abu Dawud). Pilgrims stand there from noon to sunset, praying and asking forgiveness, and without it the Hajj is not valid. The Quran says “when you pour forth from Arafat, remember God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=198\">2:198</a>). It was there that the Prophet gave his Farewell Sermon in the year 10 AH."
   ],
   "misread": "",
   "sources": [
@@ -2709,7 +2865,8 @@
   ],
   "terms": [
    "hajj",
-   "riba"
+   "riba",
+   "wuquf"
   ],
   "articles": [
    "five-pillars-explained",
@@ -2752,7 +2909,7 @@
   "tr": "Taḥkīm",
   "def": "Settling a dispute through a neutral third party, which the Quran commends.",
   "what": [
-   "“If you fear a breach between a couple, appoint an arbiter from his family and one from hers; if they desire reconciliation, God will bring them together” (4:35). The Quran also says that “if two groups of the believers fight, make peace between them” (49:9). Arbitration at Siffin between Ali and Muawiya in 657 CE caused a lasting split, as the Kharijites rejected it."
+   "“If you fear a breach between a couple, appoint an arbiter from his family and one from hers; if they desire reconciliation, God will bring them together” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=35\">4:35</a>). The Quran also says that “if two groups of the believers fight, make peace between them” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=9\">49:9</a>). Arbitration at Siffin between Ali and Muawiya in 657 CE caused a lasting split, as the Kharijites rejected it."
   ],
   "misread": "",
   "sources": [],
@@ -2786,16 +2943,18 @@
   "tr": "",
   "def": "Archaeology bears on Islam’s early history: the Dome of the Rock, early manuscripts, and the places named in the Quran.",
   "what": [
-   "The inscriptions in the Dome of the Rock in Jerusalem, completed in 691–692 CE, are the oldest surviving dated passages from the Quran, and include verses on Jesus (4:171) and the oneness of God. Quran leaves in the University of Birmingham radiocarbon-date to 568–645 with 95.4 per cent probability. The rock tombs of Mada’in Salih (Hegra), the Nabataean city, are associated with Thamud, who are named in Assyrian records of the eighth century BCE."
+   "The inscriptions in the Dome of the Rock in Jerusalem, completed in 691–692 CE, are the oldest surviving dated passages from the Quran, and include verses on Jesus (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>) and the oneness of God. Quran leaves in the University of Birmingham radiocarbon-date to 568–645 with 95.4 per cent probability. The rock tombs of Mada’in Salih (Hegra), the Nabataean city, are associated with Thamud, who are named in Assyrian records of the eighth century BCE."
   ],
   "misread": "",
   "sources": [
-   "The evidence is partial, and scholars disagree about much of it. Muslims do not rest their faith on archaeology, and the Quran presents its sites as a lesson (“Travel through the earth and see…”, 30:42)."
+   "The evidence is partial, and scholars disagree about much of it. Muslims do not rest their faith on archaeology, and the Quran presents its sites as a lesson (“Travel through the earth and see…”, <a href=\"https://corpus.quran.com/translation.jsp?chapter=30&amp;verse=42\">30:42</a>)."
   ],
   "terms": [
    "quran",
    "mushaf",
-   "thamud"
+   "thamud",
+   "historicity-of-the-early-sources",
+   "dome-of-the-rock"
   ],
   "articles": [
    "dome-inscriptions",
@@ -2817,12 +2976,15 @@
   ],
   "misread": "That Islam’s view of Jesus is simply Arianism.",
   "sources": [
-   "Some writers, Muslim and others, have compared the Quran’s view of Jesus with Arian and Ebionite Christianity. The Quran’s own statements differ from Arianism in important ways: it calls Jesus a messenger, a servant, “a Word from God and a spirit from Him” (4:171), and has no pre-existing divine Son. Muslims hold that Jesus’ teaching was one of strict monotheism and do not derive it from any later Church party."
+   "Some writers, Muslim and others, have compared the Quran’s view of Jesus with Arian and Ebionite Christianity. The Quran’s own statements differ from Arianism in important ways: it calls Jesus a messenger, a servant, “a Word from God and a spirit from Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>), and has no pre-existing divine Son. Muslims hold that Jesus’ teaching was one of strict monotheism and do not derive it from any later Church party."
   ],
   "terms": [
    "isa",
    "adoptionism",
-   "ebionites"
+   "ebionites",
+   "da-vinci-code",
+   "eusebius",
+   "athanasius"
   ],
   "articles": [
    "jesus-not-god"
@@ -2837,7 +2999,7 @@
   "tr": "Safīna",
   "def": "The Quran names two arks: Noah’s ship and the Ark of the Covenant (<em>tābūt</em>).",
   "what": [
-   "Noah’s ark carried a pair of every kind and those who believed, and it came to rest on al-Judi (11:37–44). The Quran calls it a sign for all peoples (29:15). The Ark of the Covenant, <em>al-tābūt</em>, was a sign of the kingship of Saul, carrying “tranquillity (<em>sakīna</em>) from your Lord and a remnant of what the house of Moses and Aaron left” (2:248)."
+   "Noah’s ark carried a pair of every kind and those who believed, and it came to rest on al-Judi (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=37\">11:37–44</a>). The Quran calls it a sign for all peoples (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=15\">29:15</a>). The Ark of the Covenant, <em>al-tābūt</em>, was a sign of the kingship of Saul, carrying “tranquillity (<em>sakīna</em>) from your Lord and a remnant of what the house of Moses and Aaron left” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=248\">2:248</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -2871,7 +3033,7 @@
   "tr": "",
   "def": "The Quran mentions armour as a gift from God to David and as part of defence.",
   "what": [
-   "God taught David how to make coats of mail “to guard you from each other's violence” (21:80), and told him “make full-length coats and measure the links” (34:10–11). The Quran also says that God has given garments “garments to protect you from heat, and coats of mail to protect you from your (mutual) violence” (16:81)."
+   "God taught David how to make coats of mail “to guard you from each other's violence” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=80\">21:80</a>), and told him “make full-length coats and measure the links” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=34&amp;verse=10\">34:10–11</a>). The Quran also says that God has given garments “garments to protect you from heat, and coats of mail to protect you from your (mutual) violence” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=81\">16:81</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -2935,7 +3097,7 @@
   ],
   "misread": "",
   "sources": [
-   "We reply that Arabic has many borrowed and shared words, as the Quran itself says of Arabic as “clear” (16:103, 26:195), and that the Quran’s text was kept by memorisation and by many written copies, so that variant readings, the qira’at, are known, studied and traced to the Prophet (peace be upon him)."
+   "We reply that Arabic has many borrowed and shared words, as the Quran itself says of Arabic as “clear” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=103\">16:103</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=26&amp;verse=195\">26:195</a>), and that the Quran’s text was kept by memorisation and by many written copies, so that variant readings, the qira’at, are known, studied and traced to the Prophet (peace be upon him)."
   ],
   "terms": [
    "quran",
@@ -2960,12 +3122,15 @@
   ],
   "misread": "That verses about fighting are timeless orders to attack anyone who disbelieves.",
   "sources": [
-   "The “sword verse” (9:5) orders fighting those who broke their treaties. The verse just before it exempts the polytheists who kept their treaty (9:4), and the verse just after it says that if any of them asks for protection it must be granted, and he must be escorted to safety (9:6). Read with its context, it is a rule about a war already under way, not a general licence."
+   "The “sword verse” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=5\">9:5</a>) orders fighting those who broke their treaties. The verse just before it exempts the polytheists who kept their treaty (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=4\">9:4</a>), and the verse just after it says that if any of them asks for protection it must be granted, and he must be escorted to safety (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=6\">9:6</a>). Read with its context, it is a rule about a war already under way, not a general licence."
   ],
   "terms": [
    "tafsir",
    "jihad",
-   "naskh"
+   "naskh",
+   "nasikh-al",
+   "fighting",
+   "fitna"
   ],
   "articles": [
    "verses-read-differently",
@@ -3032,7 +3197,10 @@
   "terms": [
    "al-ghazali",
    "qadar",
-   "tawhid"
+   "tawhid",
+   "aqeeda",
+   "bila-kayf",
+   "divine-attributes"
   ],
   "articles": [
    "fate-and-free-will",
@@ -3053,11 +3221,11 @@
   "tr": "Āsiya",
   "def": "The wife of Pharaoh, praised in the Quran as a model of faith, who raised Moses.",
   "what": [
-   "The Quran says she told her husband of the infant Moses: “joy of the eye, for me and for thee: slay him not” (28:9). In 66:11 she is set as an example for believers: “O my Lord! Build for me, in nearness to Thee, a mansion in the Garden, and save me from Pharaoh and his doings” The Quran does not give her name, which comes from the hadith, where the Prophet (peace be upon him) counts her among the perfect women (<a href=\"https://sunnah.com/bukhari:3411\">Sahih al-Bukhari 3411</a>)."
+   "The Quran says she told her husband of the infant Moses: “joy of the eye, for me and for thee: slay him not” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=9\">28:9</a>). In <a href=\"https://corpus.quran.com/translation.jsp?chapter=66&amp;verse=11\">66:11</a> she is set as an example for believers: “O my Lord! Build for me, in nearness to Thee, a mansion in the Garden, and save me from Pharaoh and his doings” The Quran does not give her name, which comes from the hadith, where the Prophet (peace be upon him) counts her among the perfect women (<a href=\"https://sunnah.com/bukhari:3411\">Sahih al-Bukhari 3411</a>)."
   ],
   "misread": "That the Quran contradicts the Bible, which says Pharaoh’s daughter found Moses (<a href=\"https://thebible.exposed/bible/exodus/2/#v5\">Exodus 2:5</a>).",
   "sources": [
-   "The Quran says that “the people of Pharaoh picked him up (from the river)” (28:8), without saying who drew him from the water, and the Bible names the daughter as the one who found and drew him out. A household has several members; the accounts need not conflict."
+   "The Quran says that “the people of Pharaoh picked him up (from the river)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=8\">28:8</a>), without saying who drew him from the water, and the Bible names the daughter as the one who found and drew him out. A household has several members; the accounts need not conflict."
   ],
   "terms": [
    "moses",
@@ -3083,7 +3251,8 @@
   "terms": [
    "abdullah-ibn-ubayy",
    "sira",
-   "hadith"
+   "hadith",
+   "hassan-ibn-thabit"
   ],
   "articles": [
    "prophet-died-poisoning"
@@ -3110,16 +3279,19 @@
   "tr": "",
   "def": "The Quran invites its readers to study sun, moon and stars as signs, but it is not a textbook of astronomy.",
   "what": [
-   "The Quran says that He made the sun a radiant lamp and the moon a light (10:5), that “each swims in an orbit” (21:33, 36:40), and that the moon has stations by which to count years (10:5). Medieval Muslim astronomers, including al-Biruni, understood such verses as inviting study and they measured the earth’s circumference and developed astronomical tables."
+   "The Quran says that He made the sun a radiant lamp and the moon a light (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=5\">10:5</a>), that “each swims in an orbit” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=33\">21:33</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=36&amp;verse=40\">36:40</a>), and that the moon has stations by which to count years (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=5\">10:5</a>). Medieval Muslim astronomers, including al-Biruni, understood such verses as inviting study and they measured the earth’s circumference and developed astronomical tables."
   ],
-  "misread": "That the Quran contains errors of astronomy, for example the sun setting in a muddy spring (18:86).",
+  "misread": "That the Quran contains errors of astronomy, for example the sun setting in a muddy spring (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=86\">18:86</a>).",
   "sources": [
-   "In the story of Dhu al-Qarnayn the verse says that he “found it setting in a spring of murky water”: that is, it appeared so to the traveller at the western sea. Commentators such as al-Tabari read it as appearance. The Quran’s own aim is stated: its signs are for “people who know” (10:5)."
+   "In the story of Dhu al-Qarnayn the verse says that he “found it setting in a spring of murky water”: that is, it appeared so to the traveller at the western sea. Commentators such as al-Tabari read it as appearance. The Quran’s own aim is stated: its signs are for “people who know” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=5\">10:5</a>)."
   ],
   "terms": [
    "quran",
    "tafsir",
-   "alexander-the-great"
+   "alexander-the-great",
+   "creation",
+   "atoms",
+   "bucaille-maurice"
   ],
   "articles": [
    "seven-libraries",
@@ -3146,7 +3318,7 @@
   "tr": "Dharra",
   "def": "The Quran’s “weight of an atom” (<em>mithqāl dharra</em>) means the smallest thing one can think of.",
   "what": [
-   "“Then shall anyone who has done an atom's weight of good, see it! And anyone who has done an atom's weight of evil, shall see it” (99:7–8; also 10:61, 34:3). <em>Dharra</em> originally meant a tiny ant or a speck of dust, and translators now use “atom” for it as the smallest known thing."
+   "“Then shall anyone who has done an atom's weight of good, see it! And anyone who has done an atom's weight of evil, shall see it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=99&amp;verse=7\">99:7–8</a>; also <a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=61\">10:61</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=34&amp;verse=3\">34:3</a>). <em>Dharra</em> originally meant a tiny ant or a speck of dust, and translators now use “atom” for it as the smallest known thing."
   ],
   "misread": "That the Quran anticipates atomic physics, or that it makes an error about ants.",
   "sources": [
@@ -3154,7 +3326,8 @@
   ],
   "terms": [
    "quran",
-   "astronomy"
+   "astronomy",
+   "earthquakes"
   ],
   "articles": [
    "quran-science-claims-graded"
@@ -3180,7 +3353,7 @@
   "tr": "Tawba",
   "def": "In Islam sins are forgiven by God on repentance, without a blood sacrifice or the suffering of another.",
   "what": [
-   "“He is the One that accepts repentance from His Servants and forgives sins” (42:25). “No bearer of burdens bears the burden of another” (6:164), and each person receives what he strives for (53:38–41). Of the sacrifice at Eid the Quran says “their flesh and blood do not reach God; it is your piety that reaches Him” (22:37)."
+   "“He is the One that accepts repentance from His Servants and forgives sins” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=25\">42:25</a>). “No bearer of burdens bears the burden of another” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=164\">6:164</a>), and each person receives what he strives for (<a href=\"https://corpus.quran.com/translation.jsp?chapter=53&amp;verse=38\">53:38–41</a>). Of the sacrifice at Eid the Quran says “their flesh and blood do not reach God; it is your piety that reaches Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=37\">22:37</a>)."
   ],
   "misread": "That without a blood atonement Islam has no way of forgiving sin.",
   "sources": [
@@ -3189,7 +3362,10 @@
   "terms": [
    "istighfar",
    "zakat",
-   "tawhid"
+   "tawhid",
+   "forgiveness",
+   "astaghfir-allah-alladhi-la-ilaha-illa-huwa",
+   "awwab"
   ],
   "articles": [
    "crucifixion-quran",
@@ -3226,7 +3402,7 @@
   "tr": "",
   "def": "Those in authority: the Quran tells Muslims to obey God, the Messenger and those in authority, and to refer disputes to God and the Messenger.",
   "what": [
-   "“O ye who believe! Obey Allah, and obey the Messenger, and those charged with authority among you. If ye differ in anything among yourselves, refer it to Allah and His Messenger” (4:59). Obedience to rulers is therefore conditional. The Prophet (peace be upon him) said “there is no obedience in disobedience to God; obedience is only in what is right” (<a href=\"https://sunnah.com/bukhari:7145\">Sahih al-Bukhari 7145</a>)."
+   "“O ye who believe! Obey Allah, and obey the Messenger, and those charged with authority among you. If ye differ in anything among yourselves, refer it to Allah and His Messenger” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=59\">4:59</a>). Obedience to rulers is therefore conditional. The Prophet (peace be upon him) said “there is no obedience in disobedience to God; obedience is only in what is right” (<a href=\"https://sunnah.com/bukhari:7145\">Sahih al-Bukhari 7145</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -3252,13 +3428,14 @@
   "tr": "Āya",
   "def": "A sign, and the word for a verse of the Quran.",
   "what": [
-   "<em>Āya</em> means a sign or a miracle, and the Quran uses it for natural signs (30:22), for the miracles of the prophets, and for its own verses, each of which Muslims see as a sign of God. The Quran has about 6,200 verses, counted in slightly different ways in different traditions. The Throne Verse (2:255) is the best known."
+   "<em>Āya</em> means a sign or a miracle, and the Quran uses it for natural signs (<a href=\"https://corpus.quran.com/translation.jsp?chapter=30&amp;verse=22\">30:22</a>), for the miracles of the prophets, and for its own verses, each of which Muslims see as a sign of God. The Quran has about 6,200 verses, counted in slightly different ways in different traditions. The Throne Verse (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=255\">2:255</a>) is the best known."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "quran",
-   "qiraat"
+   "qiraat",
+   "bayyinah-al"
   ],
   "articles": [],
   "aliases": [
@@ -3291,11 +3468,11 @@
   "tr": "Āzar",
   "def": "The name the Quran gives to Abraham’s father (6:74), and the Bible’s Terah.",
   "what": [
-   "“Abraham said to his father Azar: 'Takest thou idols for gods?'” (6:74). Genesis gives the father’s name as Terah. Ibn Ishaq gave it as Tarikh, and the commentators offer several explanations: that Azar was a second name, a title or the name of an idol, or that he was Abraham’s uncle."
+   "“Abraham said to his father Azar: 'Takest thou idols for gods?'” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=74\">6:74</a>). Genesis gives the father’s name as Terah. Ibn Ishaq gave it as Tarikh, and the commentators offer several explanations: that Azar was a second name, a title or the name of an idol, or that he was Abraham’s uncle."
   ],
   "misread": "That the Quran contradicts Genesis.",
   "sources": [
-   "Arabic uses <em>ab</em>, “father”, for an uncle as well, as the Quran does when Jacob’s sons say “your fathers Abraham, Ishmael and Isaac” (2:133), and Ishmael was Jacob’s uncle. The Quran also says that Abraham’s prayer for his father was ended when it became clear that he was an enemy of God (9:114)."
+   "Arabic uses <em>ab</em>, “father”, for an uncle as well, as the Quran does when Jacob’s sons say “your fathers Abraham, Ishmael and Isaac” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=133\">2:133</a>), and Ishmael was Jacob’s uncle. The Quran also says that Abraham’s prayer for his father was ended when it became clear that he was an enemy of God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=114\">9:114</a>)."
   ],
   "terms": [
    "abraham",
@@ -3318,7 +3495,8 @@
   "sources": [],
   "terms": [
    "fiqh",
-   "sharia"
+   "sharia",
+   "birth-rate"
   ],
   "articles": [],
   "aliases": [
@@ -3344,7 +3522,7 @@
   "tr": "ʿAzrāʾīl",
   "def": "The angel of death, whose name comes from later tradition and not from the Quran or the sound hadith.",
   "what": [
-   "The Quran speaks of “the angel of death who is put in charge of you” (32:11), of “Our messengers” who take the soul (6:61), and that “It is Allah that takes the souls (of men) at death” (39:42). The name Azrail comes from later tradition."
+   "The Quran speaks of “the angel of death who is put in charge of you” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=32&amp;verse=11\">32:11</a>), of “Our messengers” who take the soul (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=61\">6:61</a>), and that “It is Allah that takes the souls (of men) at death” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=42\">39:42</a>). The name Azrail comes from later tradition."
   ],
   "misread": "That the Quran contradicts itself about who takes the soul.",
   "sources": [
@@ -3352,7 +3530,8 @@
   ],
   "terms": [
    "angels",
-   "akhira"
+   "akhira",
+   "death"
   ],
   "articles": [
    "six-articles-of-faith"
@@ -3369,7 +3548,7 @@
   "tr": "Aʿazza",
   "def": "To ennoble a person by raising him in honour and standing in society, an act the Quran ascribes to God.",
   "what": [
-   "The verb <em>aʿazza</em> is the causative of <em>ʿazza</em>, to be mighty or honoured, and means to give someone honour, rank and strength among others. The Quran says to God: “Thou enduest with honour whom Thou pleasest, and Thou bringest low whom Thou pleasest” (3:26), using the related verb <em>tuʿizzu</em>. The Muslim therefore sees honour as a gift conferred by God, and a person who rises in standing owes that rise to Him. Among people the verb describes the act of ennobling or promoting someone, for example by granting a post, a title or the respect of the community."
+   "The verb <em>aʿazza</em> is the causative of <em>ʿazza</em>, to be mighty or honoured, and means to give someone honour, rank and strength among others. The Quran says to God: “Thou enduest with honour whom Thou pleasest, and Thou bringest low whom Thou pleasest” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=26\">3:26</a>), using the related verb <em>tuʿizzu</em>. The Muslim therefore sees honour as a gift conferred by God, and a person who rises in standing owes that rise to Him. Among people the verb describes the act of ennobling or promoting someone, for example by granting a post, a title or the respect of the community."
   ],
   "misread": "Rendered as “to promote” or “to exalt”, it loses the sense that true honour is granted by God.",
   "sources": [],
@@ -3407,7 +3586,7 @@
   "tr": "ʿAbada",
   "def": "To serve, worship and obey God as He has ordered, following Muhammad (peace be upon him); the sense is noble when God is the object and degrading otherwise.",
   "what": [
-   "The verb <em>ʿabada</em> joins worship and service in a single act. When God is its object, it names the highest and most honourable thing a human being can do: to serve Him, worship Him and obey what He has ordered, following the example of Muhammad (peace be upon him). When the object is anything other than God, the same verb takes its lowest and most degrading sense, since it then describes the slavery of a person to a creature, an idol or a passion. The Quran says that humans and jinn were created to worship God (51:56), and the believer says in every prayer, “You alone we worship” (1:5). The nouns <em>ʿibādah</em> and <em>ʿabd</em> come from this root."
+   "The verb <em>ʿabada</em> joins worship and service in a single act. When God is its object, it names the highest and most honourable thing a human being can do: to serve Him, worship Him and obey what He has ordered, following the example of Muhammad (peace be upon him). When the object is anything other than God, the same verb takes its lowest and most degrading sense, since it then describes the slavery of a person to a creature, an idol or a passion. The Quran says that humans and jinn were created to worship God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=51&amp;verse=56\">51:56</a>), and the believer says in every prayer, “You alone we worship” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=5\">1:5</a>). The nouns <em>ʿibādah</em> and <em>ʿabd</em> come from this root."
   ],
   "misread": "Translating it as “worship” alone hides that it covers obedience and service in the whole of life, ritual included.",
   "sources": [],
@@ -3445,7 +3624,7 @@
   "tr": "ʿAdhāb",
   "def": "Punishment, pain and suffering in this world or the next, which God inflicts on humans who violate His Shariah.",
   "what": [
-   "<em>ʿAdhāb</em> is the pain or suffering that follows from breaking the law of God, whether it falls in this world or in the next. The Quran warns of it often, and it also sets it beside mercy: “With My punishment I visit whom I will; but My mercy extendeth to all things” (7:156). It asks, “What can Allah gain by your punishment, if ye are grateful and ye believe?” (4:147), which shows that gratitude and faith lie within the reach of every person. Scholars of the law treat <em>ʿadhāb</em> as the just consequence of disobedience after warning has been given, and the door of repentance remains open until death."
+   "<em>ʿAdhāb</em> is the pain or suffering that follows from breaking the law of God, whether it falls in this world or in the next. The Quran warns of it often, and it also sets it beside mercy: “With My punishment I visit whom I will; but My mercy extendeth to all things” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=156\">7:156</a>). It asks, “What can Allah gain by your punishment, if ye are grateful and ye believe?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=147\">4:147</a>), which shows that gratitude and faith lie within the reach of every person. Scholars of the law treat <em>ʿadhāb</em> as the just consequence of disobedience after warning has been given, and the door of repentance remains open until death."
   ],
   "misread": "Rendered “torment” or “wrath”, it can suggest cruelty for its own sake, while the Quran presents it as the just consequence of breaking God’s law after warning.",
   "sources": [],
@@ -3484,7 +3663,7 @@
   "tr": "Aflaḥa",
   "def": "To succeed in one’s endeavour; the Quran uses it for the believers who attain lasting success.",
   "what": [
-   "The verb <em>aflaḥa</em> means to succeed, to flourish and to reach what one strives for. The twenty-third surah opens with it: “Successful indeed are the believers” (23:1), and it goes on to name humility in prayer, avoidance of idle talk, giving <em>zakāh</em> and guarding chastity (23:2–5). The noun <em>falāḥ</em> comes from the same root, and the call to prayer invites people with the words <em>ḥayya ʿalā l-falāḥ</em>, “come to success”. Success in this sense is measured by a person’s standing before God, so it includes this world and the next."
+   "The verb <em>aflaḥa</em> means to succeed, to flourish and to reach what one strives for. The twenty-third surah opens with it: “Successful indeed are the believers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=23&amp;verse=1\">23:1</a>), and it goes on to name humility in prayer, avoidance of idle talk, giving <em>zakāh</em> and guarding chastity (<a href=\"https://corpus.quran.com/translation.jsp?chapter=23&amp;verse=2\">23:2–5</a>). The noun <em>falāḥ</em> comes from the same root, and the call to prayer invites people with the words <em>ḥayya ʿalā l-falāḥ</em>, “come to success”. Success in this sense is measured by a person’s standing before God, so it includes this world and the next."
   ],
   "misread": "“Success” in English usually means worldly achievement. <em>Falāḥ</em> in the Quran extends to the outcome in the hereafter.",
   "sources": [],
@@ -3523,7 +3702,7 @@
   "tr": "al-ʿAhd",
   "def": "The covenant between God and humankind, by which people pledge obedience and God rewards or punishes accordingly; a lawful pledge between people is also binding.",
   "what": [
-   "<em>Al-ʿahd</em> is the covenant by which every human being commits to obey God, while God undertakes to reward or punish according to that obedience. The Quran recalls a pledge taken from the descendants of Adam, when God asked, “Am I not your Lord?” and they answered, “Yes, we bear witness” (7:172). When two humans make a legitimate <em>ʿahd</em>, Islamic law counts it as a most serious commitment. The Quran commands, “Fulfil the covenant, for the covenant will be asked about” (17:34). Keeping promises is therefore a duty owed to God as well as to the other party."
+   "<em>Al-ʿahd</em> is the covenant by which every human being commits to obey God, while God undertakes to reward or punish according to that obedience. The Quran recalls a pledge taken from the descendants of Adam, when God asked, “Am I not your Lord?” and they answered, “Yes, we bear witness” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=172\">7:172</a>). When two humans make a legitimate <em>ʿahd</em>, Islamic law counts it as a most serious commitment. The Quran commands, “Fulfil the covenant, for the covenant will be asked about” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=34\">17:34</a>). Keeping promises is therefore a duty owed to God as well as to the other party."
   ],
   "misread": "The English word “covenant” carries Biblical overtones of a pact with one chosen people. The Quranic covenant is with all humanity.",
   "sources": [],
@@ -3615,9 +3794,14 @@
    "sunnah",
    "jamaat",
    "ummah",
-   "ashari"
+   "ashari",
+   "ibn-taymiyya",
+   "shia"
   ],
-  "articles": [],
+  "articles": [
+   "sects-in-islam-hadith-of-the-sects",
+   "temporary-marriage-mutah"
+  ],
   "type": "group",
   "aliases": [
    "Sunni",
@@ -3646,7 +3830,7 @@
   "tr": "Aḥṣana",
   "def": "To keep oneself pure from illegitimate sexual contact; muḥṣin and muḥṣana name a man or woman who guards chastity.",
   "what": [
-   "The root <em>ḥ-ṣ-n</em> gives the idea of a fortress, and <em>aḥṣana</em> means to protect oneself within one, here against illegitimate sexual contact. The derived forms are <em>muḥṣin</em> (plural <em>muḥṣinūn</em>) for a man and <em>muḥṣana</em> (plural <em>muḥṣanāt</em>) for a woman. The Quran uses <em>muḥṣanāt</em> for chaste women, as in the verse on those who accuse them falsely (24:4), and for married women (4:24). In the law of <em>zinā</em> the status of <em>iḥṣān</em> affects the ruling, and jurists set out its conditions in detail."
+   "The root <em>ḥ-ṣ-n</em> gives the idea of a fortress, and <em>aḥṣana</em> means to protect oneself within one, here against illegitimate sexual contact. The derived forms are <em>muḥṣin</em> (plural <em>muḥṣinūn</em>) for a man and <em>muḥṣana</em> (plural <em>muḥṣanāt</em>) for a woman. The Quran uses <em>muḥṣanāt</em> for chaste women, as in the verse on those who accuse them falsely (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>), and for married women (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=24\">4:24</a>). In the law of <em>zinā</em> the status of <em>iḥṣān</em> affects the ruling, and jurists set out its conditions in detail."
   ],
   "misread": "It is often rendered simply as “chaste” or “married”. The Arabic covers both as forms of protecting one’s purity.",
   "sources": [],
@@ -3687,7 +3871,7 @@
   "tr": "Ajal",
   "def": "The time that God has appointed for any event, above all the span of a life or the end of a nation.",
   "what": [
-   "<em>Ajal</em> is the term that God has fixed for an event. The Quran says: “For every nation there is a term; when their term comes, they can neither delay it by an hour nor bring it forward” (7:34), and “God never delays a soul when its term has come” (63:11). The word also serves in everyday dealings, as in the verse on debts, “a stated term” (2:282). Muslims therefore hold that the hour of death is known to God and fixed by Him, and that no one can hasten or postpone it."
+   "<em>Ajal</em> is the term that God has fixed for an event. The Quran says: “For every nation there is a term; when their term comes, they can neither delay it by an hour nor bring it forward” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=34\">7:34</a>), and “God never delays a soul when its term has come” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=63&amp;verse=11\">63:11</a>). The word also serves in everyday dealings, as in the verse on debts, “a stated term” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=282\">2:282</a>). Muslims therefore hold that the hour of death is known to God and fixed by Him, and that no one can hasten or postpone it."
   ],
   "misread": "Rendered “fate” or “doom”, it suggests a blind force, while <em>ajal</em> is a term known to God within which people remain responsible for their deeds.",
   "sources": [],
@@ -3724,7 +3908,7 @@
   "tr": "Ajrukum ʿalā Allāh",
   "def": "“Your reward rests with God”: said to a person who deserves compensation, as a prayer that God repay what the person gave or lost.",
   "what": [
-   "The words mean literally “your reward is upon God”. A Muslim says them to someone who has spent effort or money, or who has suffered a loss or inconvenience on another person’s behalf, and so deserves compensation. The speaker asks that God repay the person, since God repays far better than any human can. The thought behind it is stated in the Quran: “whatever good ye send forth for your souls ye shall find it in Allah's Presence,- yea, better and greater, in Reward” (73:20). The phrase turns a debt of gratitude into a prayer."
+   "The words mean literally “your reward is upon God”. A Muslim says them to someone who has spent effort or money, or who has suffered a loss or inconvenience on another person’s behalf, and so deserves compensation. The speaker asks that God repay the person, since God repays far better than any human can. The thought behind it is stated in the Quran: “whatever good ye send forth for your souls ye shall find it in Allah's Presence,- yea, better and greater, in Reward” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=73&amp;verse=20\">73:20</a>). The phrase turns a debt of gratitude into a prayer."
   ],
   "misread": "Often reduced to “thank you”, it is a prayer that places the reward with God.",
   "sources": [],
@@ -3761,7 +3945,7 @@
   "tr": "Akbar",
   "def": "A divine attribute meaning the Greater: God is greater than anything that can be named or compared, as in the takbir Allahu akbar.",
   "what": [
-   "<em>Akbar</em> is the comparative of <em>kabīr</em>, great, and as a divine attribute it means that God is greater than all that exists and beyond every comparison. Scholars explain that no description of Him can reach His greatness. The Quran says, “The remembrance of God is greater” (29:45). The attribute gives the <em>takbīr</em>, <em>Allāhu akbar</em>, which opens the call to prayer, begins the ritual prayer and is said at the festivals. Muslims also say it at moments of joy and of difficulty, to recall that God is greater than the matter at hand."
+   "<em>Akbar</em> is the comparative of <em>kabīr</em>, great, and as a divine attribute it means that God is greater than all that exists and beyond every comparison. Scholars explain that no description of Him can reach His greatness. The Quran says, “The remembrance of God is greater” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=45\">29:45</a>). The attribute gives the <em>takbīr</em>, <em>Allāhu akbar</em>, which opens the call to prayer, begins the ritual prayer and is said at the festivals. Muslims also say it at moments of joy and of difficulty, to recall that God is greater than the matter at hand."
   ],
   "misread": "<em>Allāhu akbar</em> is often presented in English as a battle cry. Muslims say it in prayer, at birth and at every occasion that recalls God’s greatness.",
   "sources": [],
@@ -3799,7 +3983,7 @@
   "tr": "Akh",
   "def": "A brother in faith; the plurals are ikhwah and ikhwān.",
   "what": [
-   "<em>Akh</em> means a brother, and in Islamic usage it also names a fellow believer. The Quran says, “The Believers are but a single Brotherhood” (49:10), and the Prophet (peace be upon him) is reported to have said that none of you truly believes until he loves for his brother what he loves for himself (<a href=\"https://sunnah.com/bukhari:13\">Sahih al-Bukhari 13</a>; <a href=\"https://sunnah.com/muslim:45a\">Sahih Muslim 45</a>). The feminine form is <em>ukht</em>, sister. After the migration to Medina, the Prophet joined emigrants from Mecca and helpers from Medina as brothers in pairs, and the bond of faith was given the weight of kinship. Muslims greet one another as <em>akhī</em>, my brother, for this reason."
+   "<em>Akh</em> means a brother, and in Islamic usage it also names a fellow believer. The Quran says, “The Believers are but a single Brotherhood” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=10\">49:10</a>), and the Prophet (peace be upon him) is reported to have said that none of you truly believes until he loves for his brother what he loves for himself (<a href=\"https://sunnah.com/bukhari:13\">Sahih al-Bukhari 13</a>; <a href=\"https://sunnah.com/muslim:45a\">Sahih Muslim 45</a>). The feminine form is <em>ukht</em>, sister. After the migration to Medina, the Prophet joined emigrants from Mecca and helpers from Medina as brothers in pairs, and the bond of faith was given the weight of kinship. Muslims greet one another as <em>akhī</em>, my brother, for this reason."
   ],
   "misread": "Translated only as “brother”, it loses the bond of shared faith that Muslims extend to one another across lineage.",
   "sources": [],
@@ -3838,7 +4022,7 @@
   "tr": "al-Ākhira",
   "def": "The hereafter: the judgement, and the eternal consummation of that judgement in Paradise or Hell.",
   "what": [
-   "<em>Al-Ākhira</em> means “the last” or “the later”, and it is the counterpart of <em>al-dunyā</em>, this present life. Belief in it is one of the articles of Islamic faith. It includes the resurrection, the reckoning of deeds, and the eternal outcome in Paradise or Hell. The Quran describes the believers as those who are certain of the hereafter (2:4) and says, “The hereafter is better and more lasting” (87:17). Awareness of the <em>ākhira</em> shapes conduct in this life, because deeds are weighed and judged by God, who is both just and merciful."
+   "<em>Al-Ākhira</em> means “the last” or “the later”, and it is the counterpart of <em>al-dunyā</em>, this present life. Belief in it is one of the articles of Islamic faith. It includes the resurrection, the reckoning of deeds, and the eternal outcome in Paradise or Hell. The Quran describes the believers as those who are certain of the hereafter (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=4\">2:4</a>) and says, “The hereafter is better and more lasting” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=87&amp;verse=17\">87:17</a>). Awareness of the <em>ākhira</em> shapes conduct in this life, because deeds are weighed and judged by God, who is both just and merciful."
   ],
   "misread": "Rendered “afterlife”, it suggests a mere continuation of life, while the <em>ākhira</em> is a judgement that gives moral weight to conduct now.",
   "sources": [],
@@ -3878,7 +4062,7 @@
   "tr": "al-Amr bi-l-Maʿrūf wa-l-Nahy ʿan al-Munkar",
   "def": "Commanding what is commonly known as good and forbidding what is evil or undesirable, a duty laid on the Muslim community.",
   "what": [
-   "<em>Maʿrūf</em> is what is known and recognised as good, and <em>munkar</em> is what is rejected as evil or undesirable. The Quran says, “Let there arise out of you a band of people inviting to all that is good, enjoining what is right, and forbidding what is wrong” (3:104), and it describes the believers as “the best community brought forth for people” because they do so (3:110). The duty belongs to the whole community, and scholars attach conditions to it: knowledge of the matter, gentleness in manner, and care that the correction does not cause a greater harm."
+   "<em>Maʿrūf</em> is what is known and recognised as good, and <em>munkar</em> is what is rejected as evil or undesirable. The Quran says, “Let there arise out of you a band of people inviting to all that is good, enjoining what is right, and forbidding what is wrong” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=104\">3:104</a>), and it describes the believers as “the best community brought forth for people” because they do so (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=110\">3:110</a>). The duty belongs to the whole community, and scholars attach conditions to it: knowledge of the matter, gentleness in manner, and care that the correction does not cause a greater harm."
   ],
   "misread": "It is often equated with a religious police. In the Quran it is a duty of the whole community carried out with knowledge and gentleness.",
   "sources": [
@@ -3920,7 +4104,7 @@
   "tr": "Āl al-Bayt",
   "def": "The household of the Prophet Muhammad (peace be upon him), whom Muslims honour and include in their blessings on him.",
   "what": [
-   "<em>Āl</em> means family and <em>bayt</em> means house, so the name is “the family of the house”, the household of Muhammad (peace be upon him). The Quran addresses his household in surah 33, where God wishes to remove impurity from them and purify them (33:33). In the prayer of blessing on the Prophet, which Muslims say in every ritual prayer, they ask God to bless him and his family (<em>āl</em>). The verse on the household (33:33) comes in a passage addressed to his wives, and the hadith of the cloak names Ali, Fatima, al-Hasan and al-Husayn (Sahih Muslim 2424). Muslims of every school honour them for their closeness to the Prophet."
+   "<em>Āl</em> means family and <em>bayt</em> means house, so the name is “the family of the house”, the household of Muhammad (peace be upon him). The Quran addresses his household in surah 33, where God wishes to remove impurity from them and purify them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=33\">33:33</a>). In the prayer of blessing on the Prophet, which Muslims say in every ritual prayer, they ask God to bless him and his family (<em>āl</em>). The verse on the household (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=33\">33:33</a>) comes in a passage addressed to his wives, and the hadith of the cloak names Ali, Fatima, al-Hasan and al-Husayn (<a href=\"https://sunnah.com/muslim:2424\">Sahih Muslim 2424</a>). Muslims of every school honour them for their closeness to the Prophet."
   ],
   "misread": "The household is sometimes treated as the concern of one sect, yet all Muslims honour it and bless it in prayer.",
   "sources": [],
@@ -3961,7 +4145,7 @@
   "tr": "al-Bayt al-Ḥarām",
   "def": "The Sacred House, a name of the Kaaba in Mecca, toward which Muslims face in prayer and around which they circle in the hajj.",
   "what": [
-   "<em>Al-Bayt al-Ḥarām</em> means “the Sacred House” and is a name of the Kaaba. The Quran says, “God has made the Kaaba, the Sacred House, a standing place for people” (5:97). <em>Ḥarām</em> here means inviolable: the House and the precinct around it in Mecca are a sanctuary with special rules of conduct. Muslims face it in each ritual prayer (2:144), and pilgrims circle it during the hajj and the <em>ʿumra</em>. The Quran links it to Abraham, who raised its foundations with Ishmael (2:127)."
+   "<em>Al-Bayt al-Ḥarām</em> means “the Sacred House” and is a name of the Kaaba. The Quran says, “God has made the Kaaba, the Sacred House, a standing place for people” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=97\">5:97</a>). <em>Ḥarām</em> here means inviolable: the House and the precinct around it in Mecca are a sanctuary with special rules of conduct. Muslims face it in each ritual prayer (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=144\">2:144</a>), and pilgrims circle it during the hajj and the <em>ʿumra</em>. The Quran links it to Abraham, who raised its foundations with Ishmael (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=127\">2:127</a>)."
   ],
   "misread": "Called “the House of God” in English, it can seem that God dwells there, but Muslims hold that God is not confined to a place and that the Kaaba is the direction of worship.",
   "sources": [],
@@ -4037,7 +4221,7 @@
   "tr": "al-Ḥamdu li-llāh",
   "def": "“All praise and thanksgiving be to Allah”: said after finishing eating, drinking or any other activity.",
   "what": [
-   "The words mean that praise and thanks belong to God. They open the Fatiha, “Praise be to God, Lord of the worlds” (1:2), and they come to the lips of a Muslim after a meal, after a drink, after sneezing, on good news, on safe arrival and at the close of any task. A hadith in Sahih Muslim, reported by Anas, says that God is pleased with the servant who eats a morsel or drinks a draught and praises Him for it. The phrase is also the ordinary answer to the question “How are you?”, and it keeps the thought of God close in daily speech."
+   "The words mean that praise and thanks belong to God. They open the Fatiha, “Praise be to God, Lord of the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=2\">1:2</a>), and they come to the lips of a Muslim after a meal, after a drink, after sneezing, on good news, on safe arrival and at the close of any task. A hadith in Sahih Muslim, reported by Anas, says that God is pleased with the servant who eats a morsel or drinks a draught and praises Him for it. The phrase is also the ordinary answer to the question “How are you?”, and it keeps the thought of God close in daily speech."
   ],
   "misread": "Rendered “thank God”, it captures the gratitude but leaves out the praise that <em>ḥamd</em> includes.",
   "sources": [],
@@ -4045,7 +4229,9 @@
    "al-hamdu-lillahi",
    "dhikr",
    "dua",
-   "common-phrases"
+   "common-phrases",
+   "al-hamdu-lillah-alladhi-atamana",
+   "al-hamdu-lillah-rabb-al-alamin-rahimakum-allah-ajmain"
   ],
   "articles": [],
   "type": "worship",
@@ -4077,7 +4263,7 @@
   "tr": "al-Ḥamdu li-llāhi alladhī aṭʿamanā wa saqānā wa jaʿalanā muslimīn",
   "def": "“Praise be to Allah who gave us to eat and drink and made us Muslims”: said at the conclusion of every meal.",
   "what": [
-   "The words close a meal with praise of God for food, drink and Islam itself. They place the gift of faith beside the gifts of nourishment, so that the Muslim remembers that both come from God. The phrase is reported in a hadith in Abu Dawud. The Quran commands, “Eat of the good things We have provided for you, and give thanks to God” (2:172). Saying these words at the end of a meal answers that command and completes the blessing with which a Muslim begins, the <em>basmala</em>."
+   "The words close a meal with praise of God for food, drink and Islam itself. They place the gift of faith beside the gifts of nourishment, so that the Muslim remembers that both come from God. The phrase is reported in a hadith in Abu Dawud. The Quran commands, “Eat of the good things We have provided for you, and give thanks to God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=172\">2:172</a>). Saying these words at the end of a meal answers that command and completes the blessing with which a Muslim begins, the <em>basmala</em>."
   ],
   "misread": "",
   "sources": [],
@@ -4104,7 +4290,7 @@
   "tr": "al-Ḥamdu li-llāhi alladhī kasānī",
   "def": "“Praise be to Allah who clothed me”: said each time one puts on one’s clothes.",
   "what": [
-   "The Muslim thanks God each time he or she dresses. The words recognise clothing as a gift from God: “O ye Children of Adam! We have bestowed raiment upon you to cover your shame, as well as to be an adornment to you” (7:26). A longer wording of the phrase is reported in the hadith collections of Abu Dawud and al-Tirmidhi, in which the person adds that the clothing came without any power or strength of his own. Saying it connects an ordinary action to gratitude and to the modesty that clothing serves."
+   "The Muslim thanks God each time he or she dresses. The words recognise clothing as a gift from God: “O ye Children of Adam! We have bestowed raiment upon you to cover your shame, as well as to be an adornment to you” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=26\">7:26</a>). A longer wording of the phrase is reported in the hadith collections of Abu Dawud and al-Tirmidhi, in which the person adds that the clothing came without any power or strength of his own. Saying it connects an ordinary action to gratitude and to the modesty that clothing serves."
   ],
   "misread": "",
   "sources": [],
@@ -4161,7 +4347,7 @@
   "tr": "al-Ḥamdu li-llāhi / al-Ḥamdu li-llāhi rabbi l-ʿālamīn",
   "def": "Praise and thanksgiving to Allah, Lord of the universe, said at the end of any activity.",
   "what": [
-   "The longer form is the second verse of the Fatiha, “Praise be to God, Lord of the worlds” (1:2). The Quran says that the last prayer of those in Paradise will be “Praise be to God, Lord of the worlds” (10:10), and the same words close the account of the judgement (39:75). Muslims therefore use them to end a task, a speech or a prayer. The phrase unites praise and gratitude and ascribes every success to God. It is among the most frequent words on Muslim lips."
+   "The longer form is the second verse of the Fatiha, “Praise be to God, Lord of the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=2\">1:2</a>). The Quran says that the last prayer of those in Paradise will be “Praise be to God, Lord of the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=10\">10:10</a>), and the same words close the account of the judgement (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=75\">39:75</a>). Muslims therefore use them to end a task, a speech or a prayer. The phrase unites praise and gratitude and ascribes every success to God. It is among the most frequent words on Muslim lips."
   ],
   "misread": "",
   "sources": [
@@ -4190,7 +4376,7 @@
   "tr": "al-Muʾallafa Qulūbuhum",
   "def": "Those whose hearts are yet to be reconciled; the Quran lists them among the recipients of zakah.",
   "what": [
-   "The phrase means “those whose hearts are to be reconciled”. The Quran names them in its list of eight classes who may receive <em>zakāh</em> (9:60). They are people whose goodwill or friendship is to be won, such as new converts, or leaders whose support would help the community. The Prophet (peace be upon him) gave gifts to some leading men of Quraysh after the battle of Hunayn to win their hearts, and the practice rests on that example. Jurists differ on whether the class applies in later times."
+   "The phrase means “those whose hearts are to be reconciled”. The Quran names them in its list of eight classes who may receive <em>zakāh</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=60\">9:60</a>). They are people whose goodwill or friendship is to be won, such as new converts, or leaders whose support would help the community. The Prophet (peace be upon him) gave gifts to some leading men of Quraysh after the battle of Hunayn to win their hearts, and the practice rests on that example. Jurists differ on whether the class applies in later times."
   ],
   "misread": "",
   "sources": [],
@@ -4275,7 +4461,8 @@
    "fiqh",
    "ijtihad",
    "qiyas",
-   "ijma"
+   "ijma",
+   "al-qawaid-al-fiqhiyyah"
   ],
   "articles": [],
   "type": "law",
@@ -4306,7 +4493,7 @@
   "tr": "al-Salāmu ʿalaykum wa raḥmatu llāh",
   "def": "“Peace be upon you and the mercy of God”: said whenever a Muslim meets a Muslim and on entering a house or room.",
   "what": [
-   "This is the Muslim greeting in its fuller form, and the short form is <em>al-salāmu ʿalaykum</em>. The reply is <em>wa ʿalaykumu l-salām wa raḥmatu llāh</em>. The Quran commands, “When a (courteous) greeting is offered you, meet it with a greeting still more courteous, or (at least) of equal courtesy” (4:86), and it tells people entering houses to greet one another with a greeting from God, blessed and good (24:61). A hadith in Sahih Muslim, reported by Abu Hurayra, tells believers to spread the greeting among themselves, and it names this as a means of mutual love."
+   "This is the Muslim greeting in its fuller form, and the short form is <em>al-salāmu ʿalaykum</em>. The reply is <em>wa ʿalaykumu l-salām wa raḥmatu llāh</em>. The Quran commands, “When a (courteous) greeting is offered you, meet it with a greeting still more courteous, or (at least) of equal courtesy” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=86\">4:86</a>), and it tells people entering houses to greet one another with a greeting from God, blessed and good (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=61\">24:61</a>). A hadith in Sahih Muslim, reported by Abu Hurayra, tells believers to spread the greeting among themselves, and it names this as a means of mutual love."
   ],
   "misread": "The words are sometimes heard as a password for insiders. The greeting is a prayer for peace and mercy offered to every person addressed.",
   "sources": [],
@@ -4336,7 +4523,7 @@
   "tr": "al-Ṣalātu wa-l-salāmu ʿalā sayyidinā Muḥammad wa ʿalā ālihi wa ṣaḥbihi ajmaʿīn",
   "def": "“Blessings and peace on our master Muhammad, on his family and on all his companions”: it opens speeches and writings and may be said at any time.",
   "what": [
-   "The formula asks God’s blessing and peace for Muhammad (peace be upon him), his family and all his companions. The Quran says, “God and His angels send blessings on the Prophet; O you who believe, send blessings on him and greet him with peace” (33:56). A hadith in Sahih Muslim, reported by Abu Hurayra, says that whoever asks for one blessing on him receives ten from God. Together with the <em>ḥamdala</em> it opens a speech, an essay or a book, and Muslims may say it on any occasion."
+   "The formula asks God’s blessing and peace for Muhammad (peace be upon him), his family and all his companions. The Quran says, “God and His angels send blessings on the Prophet; O you who believe, send blessings on him and greet him with peace” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=56\">33:56</a>). A hadith in Sahih Muslim, reported by Abu Hurayra, says that whoever asks for one blessing on him receives ten from God. Together with the <em>ḥamdala</em> it opens a speech, an essay or a book, and Muslims may say it on any occasion."
   ],
   "misread": "The word <em>sayyid</em> is sometimes read as raising Muhammad above his human rank. It means master or leader, and the formula obeys a command of the Quran.",
   "sources": [],
@@ -4364,7 +4551,7 @@
   "tr": "al-ʿUrwa al-Wuthqā",
   "def": "The firmest handhold: the indissoluble bond of Islam to which a believer holds fast.",
   "what": [
-   "<em>ʿUrwa</em> is a handle by which something is grasped, and <em>wuthqā</em> means the firmest. The Quran says that whoever believes in God has grasped “the firmest handhold that never breaks” (2:256), and that whoever submits his whole self to God while doing good has grasped the same handhold (31:22). Commentators explain it as faith itself, or the declaration of God’s oneness, and Muslims use the phrase for the bond of Islam that cannot be dissolved."
+   "<em>ʿUrwa</em> is a handle by which something is grasped, and <em>wuthqā</em> means the firmest. The Quran says that whoever believes in God has grasped “the firmest handhold that never breaks” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=256\">2:256</a>), and that whoever submits his whole self to God while doing good has grasped the same handhold (<a href=\"https://corpus.quran.com/translation.jsp?chapter=31&amp;verse=22\">31:22</a>). Commentators explain it as faith itself, or the declaration of God’s oneness, and Muslims use the phrase for the bond of Islam that cannot be dissolved."
   ],
   "misread": "",
   "sources": [],
@@ -4403,7 +4590,7 @@
   "tr": "al-ʿĀlamīn",
   "def": "The worlds: creation in its totality in space and time, of which God is the Lord.",
   "what": [
-   "<em>Al-ʿālamīn</em> is the plural of <em>ʿālam</em>, world, and it names the whole of creation across all its worlds and every age. It includes humans, jinn, angels and everything else that God has made. The Quran begins with it: “Praise be to God, Lord of the worlds” (1:2), and it says of the Prophet (peace be upon him), “We sent thee not, but as a Mercy for all creatures” (21:107). The plural makes the point that God is Lord of everything in space and time, and the believer’s praise is addressed to that Lord."
+   "<em>Al-ʿālamīn</em> is the plural of <em>ʿālam</em>, world, and it names the whole of creation across all its worlds and every age. It includes humans, jinn, angels and everything else that God has made. The Quran begins with it: “Praise be to God, Lord of the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=2\">1:2</a>), and it says of the Prophet (peace be upon him), “We sent thee not, but as a Mercy for all creatures” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=107\">21:107</a>). The plural makes the point that God is Lord of everything in space and time, and the believer’s praise is addressed to that Lord."
   ],
   "misread": "“The universe” and “mankind” each narrow the word, since the plural covers every world and every age.",
   "sources": [],
@@ -4443,7 +4630,7 @@
   "tr": "ʿalayhi l-salām / ʿalayhim al-salām",
   "def": "“Peace be upon him” or “upon them”: said when a prophet other than Muhammad is mentioned by name, and abbreviated AS in writing.",
   "what": [
-   "The words are a prayer for peace on a prophet. Muslims say them when they name a prophet other than Muhammad (peace be upon him), and in writing they abbreviate them to AS. The Quran uses the same words for earlier messengers: “Peace and salutation to Noah among the nations!” (37:79), “Peace be upon Abraham” (37:109) and “Peace be upon Moses and Aaron” (37:120). For Muhammad the fuller formula <em>ṣallā llāhu ʿalayhi wa sallam</em> is used. Each formula honours the prophet named and keeps the memory of the whole line of prophets."
+   "The words are a prayer for peace on a prophet. Muslims say them when they name a prophet other than Muhammad (peace be upon him), and in writing they abbreviate them to AS. The Quran uses the same words for earlier messengers: “Peace and salutation to Noah among the nations!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=79\">37:79</a>), “Peace be upon Abraham” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=109\">37:109</a>) and “Peace be upon Moses and Aaron” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=120\">37:120</a>). For Muhammad the fuller formula <em>ṣallā llāhu ʿalayhi wa sallam</em> is used. Each formula honours the prophet named and keeps the memory of the whole line of prophets."
   ],
   "misread": "The abbreviation (AS) is often copied without it being known that it stands for a prayer of peace.",
   "sources": [],
@@ -4483,7 +4670,7 @@
   "tr": "al-ʿAlīm",
   "def": "A divine name meaning the All-Knowing, He whose knowledge extends to everything.",
   "what": [
-   "<em>Al-ʿAlīm</em> is one of the names of God and occurs many times in the Quran. It teaches that God’s knowledge encompasses everything, seen and unseen: “With Him are the keys of the unseen, the treasures that none knoweth but He” (6:59). It appears in the Quran alongside other names, such as <em>al-ḥakīm</em>, the Wise. A hadith in Sahih al-Bukhari and Sahih Muslim speaks of ninety-nine names of God. The believer who recalls that God knows every action and every intention is moved to sincerity and to trust."
+   "<em>Al-ʿAlīm</em> is one of the names of God and occurs many times in the Quran. It teaches that God’s knowledge encompasses everything, seen and unseen: “With Him are the keys of the unseen, the treasures that none knoweth but He” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=59\">6:59</a>). It appears in the Quran alongside other names, such as <em>al-ḥakīm</em>, the Wise. A hadith in Sahih al-Bukhari and Sahih Muslim speaks of ninety-nine names of God. The believer who recalls that God knows every action and every intention is moved to sincerity and to trust."
   ],
   "misread": "Rendered “Omniscient”, a philosophical label, the name loses its relational sense: God knows each creature and responds with mercy and justice.",
   "sources": [],
@@ -4523,7 +4710,7 @@
   "tr": "al-ʿAliyy",
   "def": "A divine name meaning the Highest, God being exalted above all creation and every comparison.",
   "what": [
-   "<em>Al-ʿAliyy</em> is one of the names of God. The verse of the Throne ends with “He is the Most High, the Supreme (in glory)” (2:255), and the same pair of names appears in 42:4. The name expresses God’s rank and transcendence: the Quran says, “There is nothing like Him” (42:11). The Muslim keeps this together with the closeness of God, who answers those who call on Him, and the two together describe the relation between Creator and creature."
+   "<em>Al-ʿAliyy</em> is one of the names of God. The verse of the Throne ends with “He is the Most High, the Supreme (in glory)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=255\">2:255</a>), and the same pair of names appears in <a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=4\">42:4</a>. The name expresses God’s rank and transcendence: the Quran says, “There is nothing like Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=11\">42:11</a>). The Muslim keeps this together with the closeness of God, who answers those who call on Him, and the two together describe the relation between Creator and creature."
   ],
   "misread": "The word is sometimes taken in a spatial sense, as though God sat somewhere high up. The name asserts rank and transcendence.",
   "sources": [],
@@ -4563,7 +4750,7 @@
   "tr": "Allāhumma",
   "def": "The invocation form of the name Allah, used to call on God in worship and prayer.",
   "what": [
-   "<em>Allāhumma</em> is the form of the name <em>Allāh</em> used in direct address, and grammarians explain the final <em>-umma</em> as standing for the call <em>yā</em>. It is used to open a supplication. The Quran has it in the prayer, “O God, Master of sovereignty” (3:26), and in the prayer of Jesus, “O Allah our Lord! Send us from heaven a table set (with viands)” (5:114). Muslims say it at the start of a <em>duʿāʾ</em>, and it occurs in the opening supplication of the ritual prayer, <em>subḥānaka llāhumma wa bi-ḥamdika</em>."
+   "<em>Allāhumma</em> is the form of the name <em>Allāh</em> used in direct address, and grammarians explain the final <em>-umma</em> as standing for the call <em>yā</em>. It is used to open a supplication. The Quran has it in the prayer, “O God, Master of sovereignty” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=26\">3:26</a>), and in the prayer of Jesus, “O Allah our Lord! Send us from heaven a table set (with viands)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=114\">5:114</a>). Muslims say it at the start of a <em>duʿāʾ</em>, and it occurs in the opening supplication of the ritual prayer, <em>subḥānaka llāhumma wa bi-ḥamdika</em>."
   ],
   "misread": "",
   "sources": [],
@@ -4571,7 +4758,8 @@
    "allah",
    "dua",
    "dhikr",
-   "salah"
+   "salah",
+   "allahumma-inni-audhu-bika-min-al-hamm-wal-hazan"
   ],
   "articles": [],
   "type": "worship",
@@ -4602,7 +4790,7 @@
   "tr": "Allāhumma ahillahu ʿalaynā bi-l-yumni wa-l-īmān wa-l-salāmati wa-l-islām wa-l-tawfīq limā tuḥibbu wa tarḍā",
   "def": "A prayer on sighting the new moon, asking that the month bring benefit, faith, security, Islam and success in what God loves.",
   "what": [
-   "Muslims say this prayer when they see the new crescent, which marks the start of a lunar month. It asks that the month bring blessing and faith, safety and Islam, and success in what pleases God. The Quran says that the new moons are “measures of time for people and for the hajj” (2:189). A prayer of this kind is reported from the Prophet (peace be upon him) in the collection of al-Tirmidhi. The Islamic calendar runs by the moon, so each month opens with a sighting and a supplication."
+   "Muslims say this prayer when they see the new crescent, which marks the start of a lunar month. It asks that the month bring blessing and faith, safety and Islam, and success in what pleases God. The Quran says that the new moons are “measures of time for people and for the hajj” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=189\">2:189</a>). A prayer of this kind is reported from the Prophet (peace be upon him) in the collection of al-Tirmidhi. The Islamic calendar runs by the moon, so each month opens with a sighting and a supplication."
   ],
   "misread": "",
   "sources": [],
@@ -4630,7 +4818,7 @@
   "tr": "Allāhumma ikfinī bi-ḥalālika ʿan ḥarāmika wa aghninī bi-faḍlika ʿamman siwāk",
   "def": "A prayer for sufficiency from lawful gain, freedom from need of the forbidden, and enrichment by God’s grace alone; said before any enterprise or day of work.",
   "what": [
-   "The supplication asks God for three things: enough from what is lawful (<em>ḥalāl</em>) so that no need of the forbidden arises, freedom from dependence on anyone other than God, and enrichment from His grace. A Muslim says it before beginning an enterprise or a day of productive work. It rests on the Quranic command, “Eat of what is lawful and good on the earth” (2:168), and on the belief that provision comes from God. The prayer is the usual dua for lawful earning."
+   "The supplication asks God for three things: enough from what is lawful (<em>ḥalāl</em>) so that no need of the forbidden arises, freedom from dependence on anyone other than God, and enrichment from His grace. A Muslim says it before beginning an enterprise or a day of productive work. It rests on the Quranic command, “Eat of what is lawful and good on the earth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=168\">2:168</a>), and on the belief that provision comes from God. The prayer is the usual dua for lawful earning."
   ],
   "misread": "",
   "sources": [],
@@ -4658,7 +4846,7 @@
   "tr": "Allāhumma anta rabbī, lā ilāha illā anta, ʿalayka tawakkaltu wa anta rabbu l-ʿarshi l-ʿaẓīm",
   "def": "“O God, You are my Lord; there is no god but You; in You I put my trust, Lord of the great Throne”: said when one sets out on an activity.",
   "what": [
-   "Muslims say these words at the start of an undertaking. They declare God to be Lord, affirm that there is no god but Him, and place trust (<em>tawakkul</em>) in Him. The last words echo the end of surah 9: “On Him is my trust,- He the Lord of the Throne (of Glory) Supreme!” (9:129). The Quran also instructs the believer, “When you have decided, put your trust in God” (3:159). The prayer joins effort with reliance on God for the result."
+   "Muslims say these words at the start of an undertaking. They declare God to be Lord, affirm that there is no god but Him, and place trust (<em>tawakkul</em>) in Him. The last words echo the end of surah 9: “On Him is my trust,- He the Lord of the Throne (of Glory) Supreme!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=129\">9:129</a>). The Quran also instructs the believer, “When you have decided, put your trust in God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=159\">3:159</a>). The prayer joins effort with reliance on God for the result."
   ],
   "misread": "",
   "sources": [],
@@ -4714,7 +4902,7 @@
   "tr": "Allāhumma rabba hādhihi l-daʿwati l-tāmma wa-l-ṣalāti l-qāʾima, āti Muḥammadan al-wasīlata wa-l-faḍīla wa-bʿathhu maqāman maḥmūdan alladhī waʿadtah",
   "def": "The supplication said after hearing a complete adhan, asking God to grant Muhammad (peace be upon him) the highest station and the place of praise He promised.",
   "what": [
-   "After the call to prayer is finished, the listener asks God, Lord of this perfect call and of the prayer about to be established, to grant Muhammad (peace be upon him) the <em>wasīla</em> and the <em>faḍīla</em>, and to raise him to the praised station that God promised. The promise is in the Quran: “soon will thy Lord raise thee to a Station of Praise and Glory” (17:79). The supplication is said after hearing a complete <em>adhān</em>, and it joins the believer’s love for the Prophet to the call to prayer."
+   "After the call to prayer is finished, the listener asks God, Lord of this perfect call and of the prayer about to be established, to grant Muhammad (peace be upon him) the <em>wasīla</em> and the <em>faḍīla</em>, and to raise him to the praised station that God promised. The promise is in the Quran: “soon will thy Lord raise thee to a Station of Praise and Glory” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=79\">17:79</a>). The supplication is said after hearing a complete <em>adhān</em>, and it joins the believer’s love for the Prophet to the call to prayer."
   ],
   "misread": "",
   "sources": [
@@ -4744,7 +4932,7 @@
   "tr": "ʿAmala",
   "def": "To do good or evil works in an active, participatory life, fully engaged with the processes of history.",
   "what": [
-   "The verb <em>ʿamila</em> and its noun <em>ʿamal</em> cover deeds of every kind, good or evil, done by a person who takes part actively in the life of the world and its history. The Quran joins faith to action again and again, in the phrase “those who believe and do righteous deeds” (103:3), and it says that whoever does an atom’s weight of good will see it, and whoever does an atom’s weight of evil will see it (99:7–8). Islam therefore asks the believer to engage in the affairs of this life with faith and responsibility, since every deed is recorded and will be judged."
+   "The verb <em>ʿamila</em> and its noun <em>ʿamal</em> cover deeds of every kind, good or evil, done by a person who takes part actively in the life of the world and its history. The Quran joins faith to action again and again, in the phrase “those who believe and do righteous deeds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=103&amp;verse=3\">103:3</a>), and it says that whoever does an atom’s weight of good will see it, and whoever does an atom’s weight of evil will see it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=99&amp;verse=7\">99:7–8</a>). Islam therefore asks the believer to engage in the affairs of this life with faith and responsibility, since every deed is recorded and will be judged."
   ],
   "misread": "Rendered “to work”, it loses the sense that every deed, good or evil, carries moral weight before God.",
   "sources": [],
@@ -4752,7 +4940,8 @@
    "iman",
    "akhira",
    "judgement",
-   "ethics-and-conduct"
+   "ethics-and-conduct",
+   "aazza"
   ],
   "articles": [],
   "type": "ethics",
@@ -4784,11 +4973,11 @@
   "def": "To build or operate a land, site, building or piece of equipment so that it fulfils its purpose.",
   "what": [
    "<em>ʿAmara</em> comes from a root meaning to build, inhabit and keep in good order. In Faruqi’s usage it describes the work of making a place or a thing serve the purpose for which it exists, so that a field is cultivated, a building is lived in and a tool is used for what it was made to do. The sense is practical and carries an ethical weight, because the Muslim is expected to leave the earth better ordered than he found it.",
-   "The Quran uses forms of the root in several places. It says that God made humankind settle in the earth and bade them develop it (11:61), and it speaks of those who keep God’s mosques in use and in repair as the true believers (9:18). The word therefore joins ordinary building and cultivation to devotion, and it shows that worship and the care of the earth belong to one life."
+   "The Quran uses forms of the root in several places. It says that God made humankind settle in the earth and bade them develop it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=61\">11:61</a>), and it speaks of those who keep God’s mosques in use and in repair as the true believers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=18\">9:18</a>). The word therefore joins ordinary building and cultivation to devotion, and it shows that worship and the care of the earth belong to one life."
   ],
   "misread": "That it only means to construct buildings, when it also covers cultivating and operating whatever one has been given to use.",
   "sources": [
-   "The two verses cited above, 11:61 and 9:18, are the usual starting points. Later writers drew on the same root for the word <em>ʿumrān</em>, the flourishing of settled life, which Ibn Khaldun made central to his study of society."
+   "The two verses cited above, <a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=61\">11:61</a> and <a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=18\">9:18</a>, are the usual starting points. Later writers drew on the same root for the word <em>ʿumrān</em>, the flourishing of settled life, which Ibn Khaldun made central to his study of society."
   ],
   "terms": [
    "ibadah",
@@ -4829,7 +5018,8 @@
   "terms": [
    "common-phrases",
    "dua",
-   "greeting-non-muslims"
+   "greeting-non-muslims",
+   "baraka-allah-fik"
   ],
   "articles": [],
   "type": "topic",
@@ -4857,7 +5047,7 @@
   "tr": "ʿAqala",
   "def": "To reason, and by reasoning to arrive at knowledge (<em>ʿilm</em>).",
   "what": [
-   "<em>ʿAqala</em> is the verb of reasoning. In Faruqi’s account it names the act of the mind that ties evidence together and so reaches knowledge, which is <em>ʿilm</em>. The root originally pictured tying a camel’s leg, and the sense of holding the mind back from error and tying one thing to another has stayed with it. The Quran uses forms of this verb dozens of times, and it does not use the noun <em>ʿaql</em>. Its question “Will you not reason?” (<em>afalā taʿqilūn</em>, as in 2:44) invites the listener to weigh the evidence before him. Revelation here appeals to the mind and does not bypass it."
+   "<em>ʿAqala</em> is the verb of reasoning. In Faruqi’s account it names the act of the mind that ties evidence together and so reaches knowledge, which is <em>ʿilm</em>. The root originally pictured tying a camel’s leg, and the sense of holding the mind back from error and tying one thing to another has stayed with it. The Quran uses forms of this verb dozens of times, and it does not use the noun <em>ʿaql</em>. Its question “Will you not reason?” (<em>afalā taʿqilūn</em>, as in <a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=44\">2:44</a>) invites the listener to weigh the evidence before him. Revelation here appeals to the mind and does not bypass it."
   ],
   "misread": "That Islam sets faith against reason, when the Quran repeatedly calls on people to reason.",
   "sources": [
@@ -4894,7 +5084,7 @@
   "tr": "Aqāma",
   "def": "To establish, hold or fulfil something; to make it present again.",
   "what": [
-   "<em>Aqāma</em> means to set something upright and make it stand, and so to establish, hold or carry out. Faruqi adds the sense of making present again, which suits an act that is renewed each time it is performed. It is the verb used with prayer in the Quran, where believers are told <em>aqīmū al-ṣalāh</em>, that is, to establish the prayer (2:43). The choice of this verb is deliberate. Establishing the <em>salah</em> means more than saying words: it means performing it fully and regularly and making it a living institution. The related noun <em>iqāma</em> names the second call, said just before the congregational prayer begins, which in this sense establishes the prayer."
+   "<em>Aqāma</em> means to set something upright and make it stand, and so to establish, hold or carry out. Faruqi adds the sense of making present again, which suits an act that is renewed each time it is performed. It is the verb used with prayer in the Quran, where believers are told <em>aqīmū al-ṣalāh</em>, that is, to establish the prayer (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=43\">2:43</a>). The choice of this verb is deliberate. Establishing the <em>salah</em> means more than saying words: it means performing it fully and regularly and making it a living institution. The related noun <em>iqāma</em> names the second call, said just before the congregational prayer begins, which in this sense establishes the prayer."
   ],
   "misread": "That “to pray” fully renders <em>aqāma al-ṣalāh</em>, when the verb adds the sense of setting the prayer up and keeping it in being.",
   "sources": [],
@@ -4967,11 +5157,11 @@
   "tr": "Aqsaṭa",
   "def": "To do justice; to act with fairness and equity.",
   "what": [
-   "<em>Aqsaṭa</em> means to act justly, to give each party its due share. Its participle <em>muqsiṭ</em> names the one who acts with equity. It is close in meaning to <em>ʿadala</em> and the noun <em>ʿadl</em>, and the Quran uses both groups of words for the same duty. The Quran says that God loves those who act justly (<em>al-muqsiṭīn</em>) in the passages dealing with settlement between two parties (49:9) and with dealings with those who have not fought against the believers (60:8). The command to be just is addressed to every Muslim in every dealing, whatever the feelings he holds toward the other party."
+   "<em>Aqsaṭa</em> means to act justly, to give each party its due share. Its participle <em>muqsiṭ</em> names the one who acts with equity. It is close in meaning to <em>ʿadala</em> and the noun <em>ʿadl</em>, and the Quran uses both groups of words for the same duty. The Quran says that God loves those who act justly (<em>al-muqsiṭīn</em>) in the passages dealing with settlement between two parties (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=9\">49:9</a>) and with dealings with those who have not fought against the believers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=60&amp;verse=8\">60:8</a>). The command to be just is addressed to every Muslim in every dealing, whatever the feelings he holds toward the other party."
   ],
   "misread": "That justice is a matter for judges alone, when the Quran asks every believer to act with equity.",
   "sources": [
-   "The Quran also says that hatred of a people must not lead the believers to be unjust, and bids them be just because that is nearer to <em>taqwa</em> (5:8)."
+   "The Quran also says that hatred of a people must not lead the believers to be unjust, and bids them be just because that is nearer to <em>taqwa</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=8\">5:8</a>)."
   ],
   "terms": [
    "justice",
@@ -5004,7 +5194,7 @@
   "tr": "Asmāʾ Allāh al-Ḥusnā",
   "def": "The most beautiful names of Allah, by which He is called upon and known.",
   "what": [
-   "<em>Asmāʾ Allāh al-ḥusnā</em> means “the most beautiful names of God”. They include <em>al-Raḥmān</em>, <em>al-Raḥīm</em>, <em>al-Malik</em>, <em>al-Ḥayy</em>, <em>al-ʿAzīm</em> and many more. Each name points to a quality that belongs to God in perfection, and the names are used in prayer, remembrance (<em>dhikr</em>) and the study of God’s attributes. The Quran says that to God belong the most beautiful names and that people should call on Him by them (7:180); a similar statement appears at 17:110 and 59:24. A well-known hadith, in the collections of al-Bukhari and Muslim, speaks of ninety-nine names. The lists of ninety-nine differ between the reports, and the Quran names more than ninety-nine."
+   "<em>Asmāʾ Allāh al-ḥusnā</em> means “the most beautiful names of God”. They include <em>al-Raḥmān</em>, <em>al-Raḥīm</em>, <em>al-Malik</em>, <em>al-Ḥayy</em>, <em>al-ʿAzīm</em> and many more. Each name points to a quality that belongs to God in perfection, and the names are used in prayer, remembrance (<em>dhikr</em>) and the study of God’s attributes. The Quran says that to God belong the most beautiful names and that people should call on Him by them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=180\">7:180</a>); a similar statement appears at <a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=110\">17:110</a> and <a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=24\">59:24</a>. A well-known hadith, in the collections of al-Bukhari and Muslim, speaks of ninety-nine names. The lists of ninety-nine differ between the reports, and the Quran names more than ninety-nine."
   ],
   "misread": "That the names are mere titles, when they are descriptions of real attributes that believers use to call on God.",
   "sources": [
@@ -5014,7 +5204,9 @@
    "divine-attributes",
    "allah",
    "dhikr",
-   "dua"
+   "dua",
+   "azim-al",
+   "baqi-al"
   ],
   "articles": [],
   "type": "belief",
@@ -5042,7 +5234,7 @@
   "tr": "Astaghfir Allāh alladhī lā ilāha illā Huwa",
   "def": "“I seek the forgiveness of Allah, other than Whom there is no god, the Ever-Living, the Sustainer, and I turn to Him in repentance.”",
   "what": [
-   "The phrase is a prayer for forgiveness. The speaker asks God to pardon his faults, names Him as the one besides whom there is no god, the Ever-Living (<em>al-Ḥayy</em>) and the Self-Subsisting Sustainer (<em>al-Qayyūm</em>), and ends with a pledge to return to Him in repentance. Faruqi notes that it is said on rising, on going to bed and after every <em>salah</em>. Seeking forgiveness (<em>istighfār</em>) is a regular part of Muslim devotion. The Quran urges it many times and describes God as most forgiving. The names <em>al-Ḥayy al-Qayyūm</em> also appear together at the start of the Throne Verse (2:255)."
+   "The phrase is a prayer for forgiveness. The speaker asks God to pardon his faults, names Him as the one besides whom there is no god, the Ever-Living (<em>al-Ḥayy</em>) and the Self-Subsisting Sustainer (<em>al-Qayyūm</em>), and ends with a pledge to return to Him in repentance. Faruqi notes that it is said on rising, on going to bed and after every <em>salah</em>. Seeking forgiveness (<em>istighfār</em>) is a regular part of Muslim devotion. The Quran urges it many times and describes God as most forgiving. The names <em>al-Ḥayy al-Qayyūm</em> also appear together at the start of the Throne Verse (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=255\">2:255</a>)."
   ],
   "misread": "That repentance is something one does only after a grave sin, when this phrase is said daily by believers as a habit of turning back to God.",
   "sources": [
@@ -5119,11 +5311,11 @@
   "tr": "Aʿūdhu billāhi min al-shayṭān al-rajīm",
   "def": "“I take refuge in Allah from Satan, the accursed”: said whenever one feels threatened, and before reciting the Quran.",
   "what": [
-   "The phrase is a plea for protection. <em>Aʿūdhu</em> means “I seek refuge”, and the one sought against is <em>al-shayṭān al-rajīm</em>, Satan the accursed. Faruqi says it is said whenever one feels threatened in any way. It is also spoken before reciting the Quran, and many Muslims say it when angry or afraid. The Quran commands it. When you recite the Quran, it says, seek refuge in God from Satan the accursed (16:98). The phrase places the speaker under God’s protection and admits that no one can guard himself against the whisperings of evil without God’s help. It is followed in recitation by the <em>basmala</em>."
+   "The phrase is a plea for protection. <em>Aʿūdhu</em> means “I seek refuge”, and the one sought against is <em>al-shayṭān al-rajīm</em>, Satan the accursed. Faruqi says it is said whenever one feels threatened in any way. It is also spoken before reciting the Quran, and many Muslims say it when angry or afraid. The Quran commands it. When you recite the Quran, it says, seek refuge in God from Satan the accursed (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=98\">16:98</a>). The phrase places the speaker under God’s protection and admits that no one can guard himself against the whisperings of evil without God’s help. It is followed in recitation by the <em>basmala</em>."
   ],
   "misread": "That it is a charm against evil, when it is a prayer that asks God for protection and expresses the speaker’s dependence on Him.",
   "sources": [
-   "The Quran also tells the believer to seek refuge in God when an evil prompting from Satan comes to him (7:200)."
+   "The Quran also tells the believer to seek refuge in God when an evil prompting from Satan comes to him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=200\">7:200</a>)."
   ],
   "terms": [
    "iblis",
@@ -5146,17 +5338,18 @@
   "tr": "Awwāb",
   "def": "The Muslim who repeatedly turns back to God in repentance after any misdeed; plural <em>awwābūn</em>.",
   "what": [
-   "<em>Awwāb</em> comes from the root meaning to return. It names the believer who turns back to God again and again, particularly after a lapse. The form of the word suggests repetition: this is a person who returns every time he strays, with no single return that ends the matter. The Quran uses the word for several prophets. David is called <em>awwāb</em> (38:17) and so is Solomon (38:30). It also promises Paradise to everyone who is <em>awwāb</em> and mindful (50:32). The word therefore carries honour: constant repentance belongs to the best of God’s servants."
+   "<em>Awwāb</em> comes from the root meaning to return. It names the believer who turns back to God again and again, particularly after a lapse. The form of the word suggests repetition: this is a person who returns every time he strays, with no single return that ends the matter. The Quran uses the word for several prophets. David is called <em>awwāb</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=17\">38:17</a>) and so is Solomon (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=30\">38:30</a>). It also promises Paradise to everyone who is <em>awwāb</em> and mindful (<a href=\"https://corpus.quran.com/translation.jsp?chapter=50&amp;verse=32\">50:32</a>). The word therefore carries honour: constant repentance belongs to the best of God’s servants."
   ],
   "misread": "That repentance marks a bad person, when the Quran gives this title to prophets.",
   "sources": [
-   "Quranic usage links the <em>awwāb</em> with those who keep God’s limits and guard their duty to Him, in the passage promising Paradise at 50:32."
+   "Quranic usage links the <em>awwāb</em> with those who keep God’s limits and guard their duty to Him, in the passage promising Paradise at <a href=\"https://corpus.quran.com/translation.jsp?chapter=50&amp;verse=32\">50:32</a>."
   ],
   "terms": [
    "atonement-and-repentance",
    "istighfar",
    "taqwa",
-   "forgiveness"
+   "forgiveness",
+   "ayibun-taibun-li-rabbina-hamidun"
   ],
   "articles": [],
   "type": "worship",
@@ -5192,11 +5385,11 @@
   "tr": "al-Awwal",
   "def": "A divine name: the First, before whom there is nothing.",
   "what": [
-   "<em>Al-Awwal</em> means “the First”. It is a name of God and teaches that He has no beginning and that nothing existed before Him. It is usually recited together with <em>al-Ākhir</em>, the Last, and Faruqi lists it among the divine names in his word list. The Quran pairs it with three other names: He is the First and the Last, the Manifest and the Hidden, and He knows all things (57:3). Believers think of this name when they reflect that creation had a beginning and God did not. The pairing with <em>al-Ākhir</em> includes the whole of time."
+   "<em>Al-Awwal</em> means “the First”. It is a name of God and teaches that He has no beginning and that nothing existed before Him. It is usually recited together with <em>al-Ākhir</em>, the Last, and Faruqi lists it among the divine names in his word list. The Quran pairs it with three other names: He is the First and the Last, the Manifest and the Hidden, and He knows all things (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=3\">57:3</a>). Believers think of this name when they reflect that creation had a beginning and God did not. The pairing with <em>al-Ākhir</em> includes the whole of time."
   ],
   "misread": "That the name says only that God came first among many beings, when it says that He has no beginning and every other thing depends on Him.",
   "sources": [
-   "The verse (57:3) is the Quranic source for the name, and Muslim theologians used it in arguments that the world has a Creator who is not a part of it."
+   "The verse (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=3\">57:3</a>) is the Quranic source for the name, and Muslim theologians used it in arguments that the world has a Creator who is not a part of it."
   ],
   "terms": [
    "divine-attributes",
@@ -5234,11 +5427,11 @@
   "def": "To interpret what is not plainly known, such as dreams or the hidden meanings of a text; verbal noun <em>taʾwīl</em>.",
   "what": [
    "<em>Awwala</em> means to interpret, and its verbal noun is <em>taʾwīl</em>. Faruqi applies it to what lies beyond ordinary knowledge, such as the meaning of dreams or the inner sense of a text. The root carries the idea of bringing a matter back to its source or final outcome. It comes from the same root as <em>awwal</em>, first, because it traces a matter back to its beginning.",
-   "The Quran uses <em>taʾwīl</em> for the interpretation of dreams, as in the story of Joseph, to whom God taught the interpretation of events (12:6). It also uses the word in 3:7, which says that no one knows the <em>taʾwīl</em> of the ambiguous verses except God, and where the reciter pauses in that verse decides who else may know it. In later usage <em>taʾwīl</em> came to mean a reading of a text that departs from its apparent sense. For this reason jurists and theologians set conditions for when such a reading is allowed."
+   "The Quran uses <em>taʾwīl</em> for the interpretation of dreams, as in the story of Joseph, to whom God taught the interpretation of events (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=6\">12:6</a>). It also uses the word in <a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=7\">3:7</a>, which says that no one knows the <em>taʾwīl</em> of the ambiguous verses except God, and where the reciter pauses in that verse decides who else may know it. In later usage <em>taʾwīl</em> came to mean a reading of a text that departs from its apparent sense. For this reason jurists and theologians set conditions for when such a reading is allowed."
   ],
   "misread": "That <em>taʾwīl</em> is the same as <em>tafsīr</em>, when the Quran uses it for a deeper interpretation or the final outcome of a matter.",
   "sources": [
-   "Al-Tabari held that the stop in 3:7 comes after “God”, so that only God knows the <em>taʾwīl</em> (<em>Jāmiʿ al-bayān</em>, vol. 6, p. 181), and others read on, so that “those firmly grounded in knowledge” know it too."
+   "Al-Tabari held that the stop in <a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=7\">3:7</a> comes after “God”, so that only God knows the <em>taʾwīl</em> (<em>Jāmiʿ al-bayān</em>, vol. 6, p. 181), and others read on, so that “those firmly grounded in knowledge” know it too."
   ],
   "terms": [
    "tafsir",
@@ -5269,7 +5462,8 @@
    "dua",
    "atonement-and-repentance",
    "common-phrases",
-   "awwab"
+   "awwab",
+   "bismi-allah-majraha-wa-mursaha"
   ],
   "articles": [],
   "type": "worship",
@@ -5286,7 +5480,7 @@
   "tr": "al-ʿAẓīm",
   "def": "A divine name meaning the Great, the Mighty and the Glorious.",
   "what": [
-   "<em>Al-ʿAẓīm</em> is a name of God, and means the Great, the Magnificent, the One whose greatness is beyond measure. Faruqi glosses it as the Great, the High, the Glorious and the Mighty. It is among the names most often used in worship, since the Muslim says <em>subḥāna rabbiya al-ʿaẓīm</em>, “glory to my Lord, the Great”, when bowing in the prayer. The Quran uses the name often. The Throne Verse ends by describing God as the High (<em>al-ʿAlī</em>) and the Great (<em>al-ʿAẓīm</em>) (2:255), and believers are told to glorify the name of their Lord, the Great (56:74). The name calls on people to hold God above every thing they might wrongly treat as great."
+   "<em>Al-ʿAẓīm</em> is a name of God, and means the Great, the Magnificent, the One whose greatness is beyond measure. Faruqi glosses it as the Great, the High, the Glorious and the Mighty. It is among the names most often used in worship, since the Muslim says <em>subḥāna rabbiya al-ʿaẓīm</em>, “glory to my Lord, the Great”, when bowing in the prayer. The Quran uses the name often. The Throne Verse ends by describing God as the High (<em>al-ʿAlī</em>) and the Great (<em>al-ʿAẓīm</em>) (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=255\">2:255</a>), and believers are told to glorify the name of their Lord, the Great (<a href=\"https://corpus.quran.com/translation.jsp?chapter=56&amp;verse=74\">56:74</a>). The name calls on people to hold God above every thing they might wrongly treat as great."
   ],
   "misread": "That the name describes mere size, when it speaks of a majesty that has no equal.",
   "sources": [],
@@ -5333,7 +5527,8 @@
   "terms": [
    "musnad-al",
    "madhahib-al-khamsah-al",
-   "hadith"
+   "hadith",
+   "ibn-qudama"
   ],
   "articles": [
    "taqiyya-myths",
@@ -5357,9 +5552,9 @@
    "The Catholic and Orthodox Old Testaments contain books absent from the Hebrew Bible, among them Tobit, Judith, Wisdom, Sirach and 1 and 2 Maccabees. Protestants call them the Apocrypha; Catholics call them deuterocanonical, and the Council of Trent fixed their place in 1546.",
    "The New Testament apocrypha include gospels of the childhood of Jesus, such as the Infancy Gospel of Thomas."
   ],
-  "misread": "That the Quran took its account of Jesus forming birds from clay (3:49) from the Infancy Gospel of Thomas.",
+  "misread": "That the Quran took its account of Jesus forming birds from clay (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=49\">3:49</a>) from the Infancy Gospel of Thomas.",
   "sources": [
-   "A Christian writing that tells of the same miracle shows that Christians remembered it. The Quran gives it as revelation, with its own wording and meaning: Jesus acts “by God’s permission” (3:49), which the infancy story lacks."
+   "A Christian writing that tells of the same miracle shows that Christians remembered it. The Quran gives it as revelation, with its own wording and meaning: Jesus acts “by God’s permission” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=49\">3:49</a>), which the infancy story lacks."
   ],
   "terms": [
    "bible",

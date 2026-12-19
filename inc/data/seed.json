@@ -1,5 +1,5 @@
 {
-	"terms_version": 3,
+	"terms_version": 4,
 	"topics": {
 		"belief-and-practices": {
 			"name": "Belief & Practices",
@@ -168,10 +168,10 @@
 			"seo_title": "Is Islam the religion of peace? 6 reasons",
 			"category": "muslim-world",
 			"tags": [
-				"Jihad",
-				"Violence",
-				"Quran",
-				"Myths"
+				"jihad",
+				"violence",
+				"quran",
+				"myths"
 			]
 		},
 		{
@@ -182,10 +182,10 @@
 			"seo_title": "Did the Prophet die from poisoning?",
 			"category": "prophets-life",
 			"tags": [
-				"Prophet Muhammad",
-				"Prophethood",
-				"Hadith",
-				"Sira"
+				"prophet muhammad",
+				"prophethood",
+				"hadith",
+				"sira"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -197,10 +197,10 @@
 			"seo_title": "Did Muhammad fail as a prophet? 5 answers",
 			"category": "prophets-life",
 			"tags": [
-				"Prophet Muhammad",
-				"Prophethood",
-				"Miracles",
-				"Prophecy"
+				"prophet muhammad",
+				"prophethood",
+				"miracles",
+				"prophecy"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -212,10 +212,10 @@
 			"seo_title": "Did Muhammad perform miracles?",
 			"category": "prophets-life",
 			"tags": [
-				"Prophet Muhammad",
-				"Miracles",
-				"Prophethood",
-				"Polemics"
+				"prophet muhammad",
+				"miracles",
+				"prophethood",
+				"polemics"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -226,9 +226,9 @@
 			"topic": "faith-and-reason",
 			"category": "hadith-sira",
 			"tags": [
-				"Prophet Muhammad",
-				"Hadith",
-				"Polemics"
+				"prophet muhammad",
+				"hadith",
+				"polemics"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -240,11 +240,11 @@
 			"seo_title": "The Islamic Dilemma: 5 hidden assumptions",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Islamic Dilemma",
-				"Tahrif",
-				"Bible",
-				"Injil",
-				"Torah"
+				"islamic dilemma",
+				"tahrif",
+				"bible",
+				"injil",
+				"torah"
 			]
 		},
 		{
@@ -255,10 +255,10 @@
 			"seo_title": "Did Islam teach the Bible was corrupted?",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Tahrif",
-				"Bible",
-				"Islamic Dilemma",
-				"Quran commentary"
+				"tahrif",
+				"bible",
+				"islamic dilemma",
+				"quran commentary"
 			]
 		},
 		{
@@ -269,10 +269,10 @@
 			"seo_title": "A Christian twin of the Islamic dilemma?",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Islamic Dilemma",
-				"Tahrif",
-				"New Testament",
-				"Early Christianity"
+				"islamic dilemma",
+				"tahrif",
+				"new testament",
+				"early christianity"
 			]
 		},
 		{
@@ -283,10 +283,10 @@
 			"seo_title": "The Quran on the Torah and Gospel",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Torah",
-				"Injil",
-				"Tahrif",
-				"Islamic Dilemma"
+				"torah",
+				"injil",
+				"tahrif",
+				"islamic dilemma"
 			]
 		},
 		{
@@ -297,10 +297,10 @@
 			"seo_title": "Early Christians on corrupted scripture",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Early Christianity",
-				"Tahrif",
-				"Textual criticism",
-				"Bible"
+				"early christianity",
+				"tahrif",
+				"textual criticism",
+				"bible"
 			]
 		},
 		{
@@ -311,10 +311,10 @@
 			"seo_title": "What the Quran means by \"the Book\"",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Quran",
-				"Revelation",
-				"Tahrif",
-				"People of the Book"
+				"quran",
+				"revelation",
+				"tahrif",
+				"people of the book"
 			]
 		},
 		{
@@ -325,10 +325,10 @@
 			"seo_title": "Is the Trinity in the Hebrew Bible?",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Trinity",
-				"Old Testament",
-				"Tawhid",
-				"Biblical prophecy"
+				"trinity",
+				"old testament",
+				"tawhid",
+				"biblical prophecy"
 			]
 		},
 		{
@@ -339,10 +339,10 @@
 			"seo_title": "Who is the Holy Spirit?",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Trinity",
-				"Gabriel",
-				"Angels",
-				"Tawhid"
+				"trinity",
+				"gabriel",
+				"angels",
+				"tawhid"
 			]
 		},
 		{
@@ -354,9 +354,9 @@
 			"category": "bible-text",
 			"tags": [
 				"gospels",
-				"Biblical prophecy",
-				"Old Testament",
-				"Jesus"
+				"biblical prophecy",
+				"old testament",
+				"jesus"
 			]
 		},
 		{
@@ -366,11 +366,11 @@
 			"topic": "belief-and-practices",
 			"category": "worship-rituals",
 			"tags": [
-				"Five pillars",
-				"Prayer",
-				"Fasting",
-				"Ramadan",
-				"Hajj"
+				"five pillars",
+				"prayer",
+				"fasting",
+				"ramadan",
+				"hajj"
 			]
 		},
 		{
@@ -381,10 +381,10 @@
 			"seo_title": "Before you convert to Islam: 7 answers",
 			"category": "worship-rituals",
 			"tags": [
-				"Conversion",
-				"Five pillars",
-				"Fasting",
-				"Myths"
+				"conversion",
+				"five pillars",
+				"fasting",
+				"myths"
 			]
 		},
 		{
@@ -395,10 +395,10 @@
 			"seo_title": "Who is Allah? 5 misunderstandings",
 			"category": "creed-theology",
 			"tags": [
-				"Allah",
-				"Tawhid",
-				"Arabic",
-				"Same God"
+				"allah",
+				"tawhid",
+				"arabic",
+				"same god"
 			]
 		},
 		{
@@ -409,10 +409,10 @@
 			"seo_title": "Is Allah a deceiver? Makr in the Quran",
 			"category": "creed-theology",
 			"tags": [
-				"Allah",
-				"Divine attributes",
-				"Arabic",
-				"Polemics"
+				"allah",
+				"divine attributes",
+				"arabic",
+				"polemics"
 			]
 		},
 		{
@@ -423,9 +423,9 @@
 			"seo_title": "Does the universe demand a creator?",
 			"category": "faith-and-reason",
 			"tags": [
-				"Existence of God",
-				"Creation",
-				"Atheism"
+				"existence of god",
+				"creation",
+				"atheism"
 			]
 		},
 		{
@@ -436,9 +436,9 @@
 			"seo_title": "Why does God allow suffering?",
 			"category": "creed-theology",
 			"tags": [
-				"Justice",
-				"Day of Judgement",
-				"Divine decree"
+				"justice",
+				"day of judgement",
+				"divine decree"
 			]
 		},
 		{
@@ -449,9 +449,9 @@
 			"seo_title": "Morality without God: 4 fatal flaws",
 			"category": "faith-and-reason",
 			"tags": [
-				"Ethics",
-				"Atheism",
-				"Existence of God"
+				"ethics",
+				"atheism",
+				"existence of god"
 			]
 		},
 		{
@@ -462,9 +462,9 @@
 			"seo_title": "6 scientific instruments from Islam",
 			"category": "science",
 			"tags": [
-				"Islamic science",
-				"Astronomy",
-				"Golden Age"
+				"islamic science",
+				"astronomy",
+				"golden age"
 			]
 		},
 		{
@@ -475,9 +475,9 @@
 			"seo_title": "7 libraries of the Islamic world",
 			"category": "arts-and-culture",
 			"tags": [
-				"Libraries",
-				"Golden Age",
-				"Islamic science"
+				"libraries",
+				"golden age",
+				"islamic science"
 			]
 		},
 		{
@@ -488,9 +488,9 @@
 			"seo_title": "Deuteronomy 18, the Paraclete and Muhammad",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Prophet Muhammad",
-				"Biblical prophecy",
-				"Moses",
+				"prophet muhammad",
+				"biblical prophecy",
+				"moses",
 				"gospels"
 			]
 		},
@@ -502,10 +502,10 @@
 			"seo_title": "Is Allah the same God as in the Bible?",
 			"category": "yahweh-same-god",
 			"tags": [
-				"Same God",
-				"Allah",
-				"Yahweh",
-				"Tawhid"
+				"same god",
+				"allah",
+				"yahweh",
+				"tawhid"
 			]
 		},
 		{
@@ -516,10 +516,10 @@
 			"seo_title": "Why Muslims believe Jesus is not God",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Jesus",
-				"Divinity of Jesus",
-				"Trinity",
-				"Tawhid"
+				"jesus",
+				"divinity of jesus",
+				"trinity",
+				"tawhid"
 			]
 		},
 		{
@@ -530,10 +530,10 @@
 			"seo_title": "Where did Jesus say he is God? 6 answers",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Jesus",
-				"Divinity of Jesus",
+				"jesus",
+				"divinity of jesus",
 				"gospels",
-				"Trinity"
+				"trinity"
 			]
 		},
 		{
@@ -544,9 +544,9 @@
 			"seo_title": "Did Jesus pray, and to whom?",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Jesus",
-				"Divinity of Jesus",
-				"Prayer",
+				"jesus",
+				"divinity of jesus",
+				"prayer",
 				"gospels"
 			]
 		},
@@ -558,10 +558,10 @@
 			"seo_title": "Quran vs New Testament manuscripts",
 			"category": "bible-text",
 			"tags": [
-				"Manuscripts",
-				"Quran preservation",
-				"New Testament",
-				"Textual criticism"
+				"manuscripts",
+				"quran preservation",
+				"new testament",
+				"textual criticism"
 			]
 		},
 		{
@@ -572,11 +572,11 @@
 			"seo_title": "6 prophets shared by the Bible and Quran",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Prophets",
-				"Abraham",
-				"Moses",
-				"Jesus",
-				"Bible"
+				"prophets",
+				"abraham",
+				"moses",
+				"jesus",
+				"bible"
 			]
 		},
 		{
@@ -587,11 +587,11 @@
 			"seo_title": "7 verses Christians and Muslims read apart",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Bible",
-				"Quran",
-				"Jesus",
-				"Divinity of Jesus",
-				"Crucifixion"
+				"bible",
+				"quran",
+				"jesus",
+				"divinity of jesus",
+				"crucifixion"
 			]
 		},
 		{
@@ -602,10 +602,10 @@
 			"seo_title": "Is Haman a Quranic mistake? 5 answers",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Haman",
-				"Moses",
-				"Quran and history",
-				"Polemics"
+				"haman",
+				"moses",
+				"quran and history",
+				"polemics"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -617,10 +617,10 @@
 			"seo_title": "Where is the Injil? 5 answers",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Injil",
+				"injil",
 				"gospels",
-				"Jesus",
-				"Tahrif"
+				"jesus",
+				"tahrif"
 			]
 		},
 		{
@@ -631,10 +631,10 @@
 			"seo_title": "Paul and the Law: 6 verses vs Matthew 5:17",
 			"category": "bible-text",
 			"tags": [
-				"Paul",
-				"Torah",
+				"paul",
+				"torah",
 				"gospels",
-				"Early Christianity"
+				"early christianity"
 			]
 		},
 		{
@@ -645,10 +645,10 @@
 			"seo_title": "Idol food: did Paul overrule the apostles?",
 			"category": "bible-text",
 			"tags": [
-				"Paul",
-				"New Testament",
-				"Early Christianity",
-				"Polemics"
+				"paul",
+				"new testament",
+				"early christianity",
+				"polemics"
 			]
 		},
 		{
@@ -659,9 +659,9 @@
 			"seo_title": "Was Paul an apostle? 6 questions",
 			"category": "bible-text",
 			"tags": [
-				"Paul",
-				"Early Christianity",
-				"New Testament"
+				"paul",
+				"early christianity",
+				"new testament"
 			]
 		},
 		{
@@ -672,10 +672,10 @@
 			"seo_title": "Which letters did Paul really write?",
 			"category": "bible-text",
 			"tags": [
-				"Paul",
-				"New Testament",
-				"Pseudepigrapha",
-				"Textual criticism"
+				"paul",
+				"new testament",
+				"pseudepigrapha",
+				"textual criticism"
 			]
 		},
 		{
@@ -686,11 +686,11 @@
 			"seo_title": "Ezra and Mary in the Quran: 5 points",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Ezra",
-				"Mary",
-				"Jews",
-				"Christians",
-				"Quran commentary"
+				"ezra",
+				"mary",
+				"jews",
+				"christians",
+				"quran commentary"
 			]
 		},
 		{
@@ -701,11 +701,11 @@
 			"seo_title": "A'isha's report of the sheep and the verse",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Aisha",
-				"Stoning verse",
-				"Adult suckling",
-				"Abrogation",
-				"Hadith"
+				"aisha",
+				"stoning verse",
+				"adult suckling",
+				"abrogation",
+				"hadith"
 			]
 		},
 		{
@@ -716,10 +716,10 @@
 			"seo_title": "Seven ahruf, Cairo 1924, stoning verse",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Qiraat",
-				"Stoning verse",
-				"Quran preservation",
-				"Manuscripts"
+				"qiraat",
+				"stoning verse",
+				"quran preservation",
+				"manuscripts"
 			]
 		},
 		{
@@ -730,10 +730,10 @@
 			"seo_title": "Hafs, Warsh: more than one Quran?",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Qiraat",
-				"Quran preservation",
-				"Manuscripts",
-				"Polemics"
+				"qiraat",
+				"quran preservation",
+				"manuscripts",
+				"polemics"
 			]
 		},
 		{
@@ -744,10 +744,10 @@
 			"seo_title": "Uthman's copies of the Quran: 5 facts",
 			"category": "companions-early-muslims",
 			"tags": [
-				"Uthman",
-				"Manuscripts",
-				"Quran preservation",
-				"Companions of the Prophet"
+				"uthman",
+				"manuscripts",
+				"quran preservation",
+				"companions of the prophet"
 			]
 		},
 		{
@@ -758,10 +758,10 @@
 			"seo_title": "The change of qibla: 5 facts",
 			"category": "prophets-life",
 			"tags": [
-				"Qibla",
-				"Jerusalem",
-				"Mecca",
-				"Prayer"
+				"qibla",
+				"jerusalem",
+				"mecca",
+				"prayer"
 			]
 		},
 		{
@@ -772,10 +772,10 @@
 			"seo_title": "Why five prayers? What the Quran says",
 			"category": "worship-rituals",
 			"tags": [
-				"Prayer",
-				"Hadith",
-				"Five pillars",
-				"Quran"
+				"prayer",
+				"hadith",
+				"five pillars",
+				"quran"
 			]
 		},
 		{
@@ -786,10 +786,10 @@
 			"seo_title": "Who saw Gabriel? Witnesses to revelation",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Gabriel",
-				"Revelation",
-				"Angels",
-				"Prophet Muhammad"
+				"gabriel",
+				"revelation",
+				"angels",
+				"prophet muhammad"
 			]
 		},
 		{
@@ -800,9 +800,9 @@
 			"seo_title": "Is Islam the fastest-growing religion?",
 			"category": "muslim-world",
 			"tags": [
-				"Demographics",
-				"Conversion",
-				"Pew Research"
+				"demographics",
+				"conversion",
+				"pew research"
 			]
 		},
 		{
@@ -813,10 +813,10 @@
 			"seo_title": "6 science words that came from Arabic",
 			"category": "science",
 			"tags": [
-				"Arabic",
-				"Islamic science",
-				"Golden Age",
-				"Astronomy"
+				"arabic",
+				"islamic science",
+				"golden age",
+				"astronomy"
 			]
 		},
 		{
@@ -827,10 +827,10 @@
 			"seo_title": "Who wrote 2 Peter? 5 facts",
 			"category": "bible-text",
 			"tags": [
-				"New Testament",
-				"Pseudepigrapha",
-				"Textual criticism",
-				"Early Christianity"
+				"new testament",
+				"pseudepigrapha",
+				"textual criticism",
+				"early christianity"
 			]
 		},
 		{
@@ -841,9 +841,9 @@
 			"seo_title": "Muslim astronomers named on the Moon",
 			"category": "science",
 			"tags": [
-				"Astronomy",
-				"Islamic science",
-				"Golden Age"
+				"astronomy",
+				"islamic science",
+				"golden age"
 			]
 		},
 		{
@@ -854,9 +854,9 @@
 			"seo_title": "Indonesia, the largest Muslim country",
 			"category": "muslim-world",
 			"tags": [
-				"Southeast Asia",
-				"Demographics",
-				"Muslim societies"
+				"southeast asia",
+				"demographics",
+				"muslim societies"
 			]
 		},
 		{
@@ -867,10 +867,10 @@
 			"seo_title": "How an ex-Muslim blog persuades",
 			"category": "muslim-world",
 			"tags": [
-				"Apostasy",
-				"Southeast Asia",
-				"Polemics",
-				"Muslim societies"
+				"apostasy",
+				"southeast asia",
+				"polemics",
+				"muslim societies"
 			]
 		},
 		{
@@ -881,11 +881,11 @@
 			"seo_title": "The Kaaba before Islam: 5 witnesses",
 			"category": "islam-other-peoples",
 			"tags": [
-				"Kaaba",
-				"Mecca",
-				"Arabia before Islam",
-				"Archaeology",
-				"Polytheism"
+				"kaaba",
+				"mecca",
+				"arabia before islam",
+				"archaeology",
+				"polytheism"
 			]
 		},
 		{
@@ -896,11 +896,11 @@
 			"seo_title": "Dome of the Rock inscriptions: 6 facts",
 			"category": "arts-and-culture",
 			"tags": [
-				"Dome of the Rock",
-				"Jerusalem",
-				"Islamic architecture",
-				"Calligraphy",
-				"Jesus"
+				"dome of the rock",
+				"jerusalem",
+				"islamic architecture",
+				"calligraphy",
+				"jesus"
 			]
 		},
 		{
@@ -912,9 +912,9 @@
 			"category": "islam-other-peoples",
 			"category_v1": "arts-and-culture",
 			"tags": [
-				"Libraries",
-				"Umar ibn al-Khattab",
-				"Myths"
+				"libraries",
+				"umar ibn al-khattab",
+				"myths"
 			]
 		},
 		{
@@ -924,10 +924,10 @@
 			"topic": "history",
 			"category": "islam-other-peoples",
 			"tags": [
-				"Jizya",
-				"Sharia",
-				"Christians",
-				"People of the Book"
+				"jizya",
+				"sharia",
+				"christians",
+				"people of the book"
 			]
 		},
 		{
@@ -938,10 +938,10 @@
 			"seo_title": "Has the Quran been changed? Reddit debate",
 			"category": "history",
 			"tags": [
-				"Quran preservation",
-				"Manuscripts",
-				"Uthman",
-				"Textual criticism"
+				"quran preservation",
+				"manuscripts",
+				"uthman",
+				"textual criticism"
 			]
 		},
 		{
@@ -952,10 +952,10 @@
 			"seo_title": "Apostasy in Islam: 6 facts",
 			"category": "law-ethics",
 			"tags": [
-				"Apostasy",
-				"Sharia",
-				"Hudud",
-				"Freedom of religion"
+				"apostasy",
+				"sharia",
+				"hudud",
+				"freedom of religion"
 			]
 		},
 		{
@@ -966,10 +966,10 @@
 			"seo_title": "Apostates and LGBT friends: 7 answers",
 			"category": "law-ethics",
 			"tags": [
-				"Apostasy",
-				"Homosexuality",
-				"Conversion",
-				"Freedom of religion"
+				"apostasy",
+				"homosexuality",
+				"conversion",
+				"freedom of religion"
 			]
 		},
 		{
@@ -980,9 +980,9 @@
 			"seo_title": "Was Jesus crucified? Quran 4:157, 6 facts",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Crucifixion",
-				"Jesus",
-				"Quran commentary"
+				"crucifixion",
+				"jesus",
+				"quran commentary"
 			]
 		},
 		{
@@ -993,10 +993,10 @@
 			"seo_title": "Can God die?",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Crucifixion",
-				"Divinity of Jesus",
-				"Divine attributes",
-				"Tawhid"
+				"crucifixion",
+				"divinity of jesus",
+				"divine attributes",
+				"tawhid"
 			]
 		},
 		{
@@ -1007,11 +1007,11 @@
 			"seo_title": "The First and the Last: 57:3 and Jesus",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Divinity of Jesus",
-				"Divine attributes",
-				"Tawhid",
-				"Bible",
-				"Polemics"
+				"divinity of jesus",
+				"divine attributes",
+				"tawhid",
+				"bible",
+				"polemics"
 			]
 		},
 		{
@@ -1022,10 +1022,10 @@
 			"seo_title": "Is Islam an Arian heresy?",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Early Christianity",
-				"Divinity of Jesus",
-				"Tawhid",
-				"Polemics"
+				"early christianity",
+				"divinity of jesus",
+				"tawhid",
+				"polemics"
 			]
 		},
 		{
@@ -1036,11 +1036,11 @@
 			"seo_title": "The 6 articles of faith, explained",
 			"category": "creed-theology",
 			"tags": [
-				"Angels",
-				"Prophets",
-				"Day of Judgement",
-				"Divine decree",
-				"Tawhid"
+				"angels",
+				"prophets",
+				"day of judgement",
+				"divine decree",
+				"tawhid"
 			]
 		},
 		{
@@ -1051,9 +1051,9 @@
 			"seo_title": "Predestination and free will in Islam",
 			"category": "creed-theology",
 			"tags": [
-				"Divine decree",
-				"Tawhid",
-				"Ashari theology"
+				"divine decree",
+				"tawhid",
+				"ashari theology"
 			]
 		},
 		{
@@ -1064,9 +1064,9 @@
 			"seo_title": "Is depression un-Islamic?",
 			"category": "creed-theology",
 			"tags": [
-				"Dua",
-				"Prophet Muhammad",
-				"Hadith"
+				"dua",
+				"prophet muhammad",
+				"hadith"
 			]
 		},
 		{
@@ -1077,10 +1077,10 @@
 			"seo_title": "What Muslims believe about the end of time",
 			"category": "creed-theology",
 			"tags": [
-				"Day of Judgement",
-				"Signs of the Hour",
-				"Afterlife",
-				"Paradise"
+				"day of judgement",
+				"signs of the hour",
+				"afterlife",
+				"paradise"
 			]
 		},
 		{
@@ -1091,10 +1091,10 @@
 			"seo_title": "Blasphemy and the Prophet: 4 facts",
 			"category": "islamophobia",
 			"tags": [
-				"Blasphemy",
-				"Prophet Muhammad",
-				"Sharia",
-				"Freedom of religion"
+				"blasphemy",
+				"prophet muhammad",
+				"sharia",
+				"freedom of religion"
 			]
 		},
 		{
@@ -1105,9 +1105,9 @@
 			"seo_title": "6 myths about sharia law and hudud",
 			"category": "law-ethics",
 			"tags": [
-				"Sharia",
-				"Hudud",
-				"Myths"
+				"sharia",
+				"hudud",
+				"myths"
 			]
 		},
 		{
@@ -1117,9 +1117,9 @@
 			"topic": "belief-and-practices",
 			"category": "law-ethics",
 			"tags": [
-				"Ethics",
-				"Quran",
-				"Justice"
+				"ethics",
+				"quran",
+				"justice"
 			]
 		},
 		{
@@ -1129,10 +1129,10 @@
 			"topic": "belief-and-practices",
 			"category": "law-ethics",
 			"tags": [
-				"Riba",
-				"Sharia",
-				"Justice",
-				"Ethics"
+				"riba",
+				"sharia",
+				"justice",
+				"ethics"
 			]
 		},
 		{
@@ -1143,11 +1143,11 @@
 			"seo_title": "7 women in the Prophet's life",
 			"category": "prophets-life",
 			"tags": [
-				"Women in Islam",
-				"Khadija",
-				"Aisha",
-				"Fatima",
-				"Prophet Muhammad"
+				"women in islam",
+				"khadija",
+				"aisha",
+				"fatima",
+				"prophet muhammad"
 			]
 		},
 		{
@@ -1158,9 +1158,9 @@
 			"seo_title": "6 Companions who started with nothing",
 			"category": "companions-early-muslims",
 			"tags": [
-				"Companions of the Prophet",
-				"Abu Bakr",
-				"Early Muslims"
+				"companions of the prophet",
+				"abu bakr",
+				"early muslims"
 			]
 		},
 		{
@@ -1171,10 +1171,10 @@
 			"seo_title": "Questions about Aisha, answered",
 			"category": "prophets-life",
 			"tags": [
-				"Aisha",
-				"Marriages of the Prophet",
-				"Hadith",
-				"Child marriage"
+				"aisha",
+				"marriages of the prophet",
+				"hadith",
+				"child marriage"
 			]
 		},
 		{
@@ -1184,10 +1184,10 @@
 			"topic": "belief-and-practices",
 			"category": "women-marriage",
 			"tags": [
-				"Child marriage",
-				"Marriage",
-				"Sharia",
-				"Aisha"
+				"child marriage",
+				"marriage",
+				"sharia",
+				"aisha"
 			]
 		},
 		{
@@ -1198,10 +1198,10 @@
 			"seo_title": "Quran 4:34 on striking wives: 5 facts",
 			"category": "women-marriage",
 			"tags": [
-				"Women in Islam",
-				"Marriage",
-				"Quran commentary",
-				"Sharia"
+				"women in islam",
+				"marriage",
+				"quran commentary",
+				"sharia"
 			]
 		},
 		{
@@ -1212,10 +1212,10 @@
 			"seo_title": "When a father says \"this is Islam\"",
 			"category": "women-marriage",
 			"tags": [
-				"Women in Islam",
-				"Marriage",
-				"Hadith",
-				"Jews"
+				"women in islam",
+				"marriage",
+				"hadith",
+				"jews"
 			]
 		},
 		{
@@ -1225,10 +1225,10 @@
 			"topic": "history",
 			"category": "islam-other-peoples",
 			"tags": [
-				"Slavery",
-				"Sharia",
-				"Justice",
-				"Myths"
+				"slavery",
+				"sharia",
+				"justice",
+				"myths"
 			]
 		},
 		{
@@ -1238,10 +1238,10 @@
 			"topic": "belief-and-practices",
 			"category": "law-ethics",
 			"tags": [
-				"Homosexuality",
-				"Sharia",
-				"Ethics",
-				"Prophets"
+				"homosexuality",
+				"sharia",
+				"ethics",
+				"prophets"
 			]
 		},
 		{
@@ -1251,9 +1251,9 @@
 			"topic": "belief-and-practices",
 			"category": "women-marriage",
 			"tags": [
-				"Hijab",
-				"Women in Islam",
-				"Myths"
+				"hijab",
+				"women in islam",
+				"myths"
 			]
 		},
 		{
@@ -1264,10 +1264,10 @@
 			"seo_title": "Women in the rules for converts: 7 answers",
 			"category": "women-marriage",
 			"tags": [
-				"Women in Islam",
-				"Marriage",
-				"Conversion",
-				"Myths"
+				"women in islam",
+				"marriage",
+				"conversion",
+				"myths"
 			]
 		},
 		{
@@ -1278,9 +1278,9 @@
 			"seo_title": "The houris and Paradise: 5 facts",
 			"category": "creed-theology",
 			"tags": [
-				"Paradise",
-				"Afterlife",
-				"Quran commentary"
+				"paradise",
+				"afterlife",
+				"quran commentary"
 			]
 		},
 		{
@@ -1291,10 +1291,10 @@
 			"seo_title": "War, killing and execution in Islam",
 			"category": "islamophobia",
 			"tags": [
-				"Jihad",
-				"Violence",
-				"Hudud",
-				"Ethics of war"
+				"jihad",
+				"violence",
+				"hudud",
+				"ethics of war"
 			]
 		},
 		{
@@ -1305,9 +1305,9 @@
 			"seo_title": "Quran and science: 4 verses that hold up",
 			"category": "science",
 			"tags": [
-				"Quran and science",
-				"Miracles",
-				"Islamic science"
+				"quran and science",
+				"miracles",
+				"islamic science"
 			]
 		},
 		{
@@ -1318,9 +1318,9 @@
 			"seo_title": "5 Quran verses on the natural world",
 			"category": "science",
 			"tags": [
-				"Quran and science",
-				"Creation",
-				"Quran commentary"
+				"quran and science",
+				"creation",
+				"quran commentary"
 			]
 		},
 		{
@@ -1331,9 +1331,9 @@
 			"seo_title": "6 Quranic stories and history",
 			"category": "history",
 			"tags": [
-				"Quran and history",
-				"Prophets",
-				"Archaeology"
+				"quran and history",
+				"prophets",
+				"archaeology"
 			]
 		},
 		{
@@ -1343,9 +1343,9 @@
 			"topic": "belief-and-practices",
 			"category": "creed-theology",
 			"tags": [
-				"Prophets",
-				"Quran",
-				"Quran and history"
+				"prophets",
+				"quran",
+				"quran and history"
 			]
 		},
 		{
@@ -1355,9 +1355,9 @@
 			"topic": "history",
 			"category": "history",
 			"tags": [
-				"Quran and history",
-				"Quran commentary",
-				"Prophets"
+				"quran and history",
+				"quran commentary",
+				"prophets"
 			]
 		},
 		{
@@ -1368,9 +1368,9 @@
 			"seo_title": "God's hand, face and throne in the Quran",
 			"category": "creed-theology",
 			"tags": [
-				"Divine attributes",
-				"Tawhid",
-				"Ashari theology"
+				"divine attributes",
+				"tawhid",
+				"ashari theology"
 			]
 		},
 		{
@@ -1381,10 +1381,10 @@
 			"seo_title": "Mutah, temporary marriage: 7 points",
 			"category": "women-marriage",
 			"tags": [
-				"Mutah",
-				"Marriage",
-				"Shia Islam",
-				"Sharia"
+				"mutah",
+				"marriage",
+				"shia islam",
+				"sharia"
 			]
 		},
 		{
@@ -1395,10 +1395,10 @@
 			"seo_title": "Do Muslims worship Muhammad?",
 			"category": "creed-theology",
 			"tags": [
-				"Prophet Muhammad",
-				"Tawhid",
-				"Worship",
-				"Shirk"
+				"prophet muhammad",
+				"tawhid",
+				"worship",
+				"shirk"
 			]
 		},
 		{
@@ -1408,9 +1408,9 @@
 			"topic": "history",
 			"category": "islam-other-peoples",
 			"tags": [
-				"Crusades",
-				"Jerusalem",
-				"Myths"
+				"crusades",
+				"jerusalem",
+				"myths"
 			]
 		},
 		{
@@ -1421,9 +1421,9 @@
 			"seo_title": "Muslims by the numbers: 7 facts",
 			"category": "muslim-world",
 			"tags": [
-				"Demographics",
-				"Pew Research",
-				"Muslim societies"
+				"demographics",
+				"pew research",
+				"muslim societies"
 			]
 		},
 		{
@@ -1434,9 +1434,9 @@
 			"seo_title": "Islam in China: 5 facts",
 			"category": "muslim-world",
 			"tags": [
-				"China",
-				"Muslim societies",
-				"Demographics"
+				"china",
+				"muslim societies",
+				"demographics"
 			]
 		},
 		{
@@ -1446,10 +1446,10 @@
 			"topic": "history",
 			"category": "companions-early-muslims",
 			"tags": [
-				"Kharijites",
-				"Extremism",
-				"Early Muslims",
-				"Apostasy"
+				"kharijites",
+				"extremism",
+				"early muslims",
+				"apostasy"
 			]
 		},
 		{
@@ -1459,10 +1459,10 @@
 			"topic": "islamophobia",
 			"category": "islamophobia",
 			"tags": [
-				"Taqiyya",
-				"Myths",
-				"Shia Islam",
-				"Islamophobia"
+				"taqiyya",
+				"myths",
+				"shia islam",
+				"islamophobia"
 			],
 			"seo_title": "Taqiyya and lying in Islam: 5 myths"
 		},
@@ -1474,10 +1474,10 @@
 			"seo_title": "Your first Friday prayer: 7 things to know",
 			"category": "worship-rituals",
 			"tags": [
-				"Prayer",
-				"Mosques",
-				"Conversion",
-				"Worship"
+				"prayer",
+				"mosques",
+				"conversion",
+				"worship"
 			]
 		},
 		{
@@ -1487,11 +1487,11 @@
 			"topic": "belief-and-practices",
 			"category": "worship-rituals",
 			"tags": [
-				"Hajj",
-				"Mecca",
-				"Kaaba",
-				"Abraham",
-				"Five pillars"
+				"hajj",
+				"mecca",
+				"kaaba",
+				"abraham",
+				"five pillars"
 			]
 		},
 		{
@@ -1502,10 +1502,10 @@
 			"seo_title": "The last ten nights of Ramadan",
 			"category": "worship-rituals",
 			"tags": [
-				"Ramadan",
-				"Laylat al-Qadr",
-				"Fasting",
-				"Worship"
+				"ramadan",
+				"laylat al-qadr",
+				"fasting",
+				"worship"
 			]
 		},
 		{
@@ -1516,9 +1516,9 @@
 			"seo_title": "Muslim funerals: dhikr, dua and farewell",
 			"category": "worship-rituals",
 			"tags": [
-				"Dhikr",
-				"Dua",
-				"Worship"
+				"dhikr",
+				"dua",
+				"worship"
 			]
 		},
 		{
@@ -1528,9 +1528,9 @@
 			"topic": "history",
 			"category": "companions-early-muslims",
 			"tags": [
-				"Islamic scholarship",
-				"Hadith",
-				"Orientalism"
+				"islamic scholarship",
+				"hadith",
+				"orientalism"
 			]
 		},
 		{
@@ -1541,9 +1541,9 @@
 			"seo_title": "5 Western scholars of Islam",
 			"category": "islam-other-peoples",
 			"tags": [
-				"Orientalism",
-				"Islamic scholarship",
-				"Revisionism"
+				"orientalism",
+				"islamic scholarship",
+				"revisionism"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -1555,9 +1555,9 @@
 			"seo_title": "Islamic art and the arabesque: 5 ideas",
 			"category": "arts-and-culture",
 			"tags": [
-				"Islamic art",
-				"Calligraphy",
-				"Tawhid"
+				"islamic art",
+				"calligraphy",
+				"tawhid"
 			]
 		},
 		{
@@ -1568,10 +1568,10 @@
 			"seo_title": "5 mosques that adapt to place",
 			"category": "arts-and-culture",
 			"tags": [
-				"Mosques",
-				"Islamic architecture",
-				"Islamic art",
-				"China"
+				"mosques",
+				"islamic architecture",
+				"islamic art",
+				"china"
 			]
 		},
 		{
@@ -1582,9 +1582,9 @@
 			"seo_title": "Islamophobia: 5 facts",
 			"category": "islamophobia",
 			"tags": [
-				"Islamophobia",
-				"Myths",
-				"Muslims in Europe"
+				"islamophobia",
+				"myths",
+				"muslims in europe"
 			]
 		},
 		{
@@ -1595,10 +1595,10 @@
 			"seo_title": "The \"Islamisation of the West\" claim",
 			"category": "islamophobia",
 			"tags": [
-				"Islamophobia",
-				"Demographics",
-				"Muslims in Europe",
-				"Myths"
+				"islamophobia",
+				"demographics",
+				"muslims in europe",
+				"myths"
 			]
 		},
 		{
@@ -1609,10 +1609,10 @@
 			"seo_title": "Are Muslim countries \"backward\"? 5 facts",
 			"category": "muslim-world",
 			"tags": [
-				"Muslim societies",
-				"Golden Age",
-				"Islamophobia",
-				"Myths"
+				"muslim societies",
+				"golden age",
+				"islamophobia",
+				"myths"
 			]
 		},
 		{
@@ -1623,11 +1623,11 @@
 			"seo_title": "Why Muslims touch the Black Stone",
 			"category": "worship-rituals",
 			"tags": [
-				"Black Stone",
-				"Kaaba",
-				"Hajj",
-				"Shirk",
-				"Umar ibn al-Khattab"
+				"black stone",
+				"kaaba",
+				"hajj",
+				"shirk",
+				"umar ibn al-khattab"
 			]
 		},
 		{
@@ -1638,10 +1638,10 @@
 			"seo_title": "Women, testimony and inheritance in Islam",
 			"category": "women-marriage",
 			"tags": [
-				"Women in Islam",
-				"Marriage",
-				"Sharia",
-				"Fiqh"
+				"women in islam",
+				"marriage",
+				"sharia",
+				"fiqh"
 			]
 		},
 		{
@@ -1653,10 +1653,10 @@
 			"category": "hadith-sira",
 			"category_v1": "belief-and-practices",
 			"tags": [
-				"Hadith criticism",
-				"Adult suckling",
-				"Hadith",
-				"Aisha"
+				"hadith criticism",
+				"adult suckling",
+				"hadith",
+				"aisha"
 			]
 		},
 		{
@@ -1668,9 +1668,9 @@
 			"category": "hadith-sira",
 			"category_v1": "belief-and-practices",
 			"tags": [
-				"Hadith criticism",
-				"Hadith",
-				"Polemics"
+				"hadith criticism",
+				"hadith",
+				"polemics"
 			]
 		},
 		{
@@ -1681,10 +1681,10 @@
 			"seo_title": "Grammatical errors in the Quran? 4 facts",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Arabic",
-				"Quran",
-				"Qiraat",
-				"Polemics"
+				"arabic",
+				"quran",
+				"qiraat",
+				"polemics"
 			]
 		},
 		{
@@ -1695,10 +1695,10 @@
 			"seo_title": "Has the Quran's challenge been met?",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Quran",
-				"Arabic",
-				"Miracles",
-				"Polemics"
+				"quran",
+				"arabic",
+				"miracles",
+				"polemics"
 			]
 		},
 		{
@@ -1709,11 +1709,11 @@
 			"seo_title": "Why the Quran switches between He, We and I",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Arabic",
-				"Quran",
-				"Quran commentary",
-				"Orientalism",
-				"Polemics"
+				"arabic",
+				"quran",
+				"quran commentary",
+				"orientalism",
+				"polemics"
 			]
 		},
 		{
@@ -1724,10 +1724,10 @@
 			"seo_title": "Who wrote the Quran? 6 answers",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Revelation",
-				"Prophet Muhammad",
-				"Quran",
-				"Sources of the Quran"
+				"revelation",
+				"prophet muhammad",
+				"quran",
+				"sources of the quran"
 			]
 		},
 		{
@@ -1738,10 +1738,10 @@
 			"seo_title": "Contradictions in the Quran? 6 points",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Quran",
-				"Quran commentary",
-				"Abrogation",
-				"Polemics"
+				"quran",
+				"quran commentary",
+				"abrogation",
+				"polemics"
 			]
 		},
 		{
@@ -1752,9 +1752,9 @@
 			"seo_title": "Does a preserved text prove it is true?",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Quran preservation",
-				"Revelation",
-				"Textual criticism"
+				"quran preservation",
+				"revelation",
+				"textual criticism"
 			]
 		},
 		{
@@ -1765,9 +1765,9 @@
 			"seo_title": "Do Muslims have a relationship with God?",
 			"category": "creed-theology",
 			"tags": [
-				"Worship",
-				"Dua",
-				"Tawhid"
+				"worship",
+				"dua",
+				"tawhid"
 			]
 		},
 		{
@@ -1778,9 +1778,9 @@
 			"seo_title": "6 miracle stories critics call fairy tales",
 			"category": "hadith-sira",
 			"tags": [
-				"Miracles",
-				"Isra and Miraj",
-				"Jerusalem",
+				"miracles",
+				"isra and miraj",
+				"jerusalem",
 				"gospels"
 			],
 			"topic_v1": "comparative-religion"
@@ -1793,11 +1793,11 @@
 			"seo_title": "Badr, the raids and the conquest of Mecca",
 			"category": "prophets-life",
 			"tags": [
-				"Battle of Badr",
-				"Prophet Muhammad",
-				"Ethics of war",
-				"Mecca",
-				"Medina"
+				"battle of badr",
+				"prophet muhammad",
+				"ethics of war",
+				"mecca",
+				"medina"
 			]
 		},
 		{
@@ -1808,10 +1808,10 @@
 			"seo_title": "The revisionist case on Islam: 6 answers",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Revisionism",
-				"Manuscripts",
-				"Archaeology",
-				"Mecca"
+				"revisionism",
+				"manuscripts",
+				"archaeology",
+				"mecca"
 			]
 		},
 		{
@@ -1822,11 +1822,11 @@
 			"seo_title": "Ka'b ibn al-Ashraf and the poets",
 			"category": "islam-other-peoples",
 			"tags": [
-				"Prophet Muhammad",
-				"Medina",
-				"Ethics of war",
-				"Sira",
-				"Polemics"
+				"prophet muhammad",
+				"medina",
+				"ethics of war",
+				"sira",
+				"polemics"
 			]
 		},
 		{
@@ -1837,10 +1837,10 @@
 			"seo_title": "Medina's Jewish tribes and Banu Qurayza",
 			"category": "islam-other-peoples",
 			"tags": [
-				"Medina",
-				"Jews",
-				"Banu Qurayza",
-				"Ethics of war"
+				"medina",
+				"jews",
+				"banu qurayza",
+				"ethics of war"
 			]
 		},
 		{
@@ -1851,11 +1851,11 @@
 			"seo_title": "Was the first revelation demonic?",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Revelation",
-				"Cave of Hira",
-				"Khadija",
-				"Gabriel",
-				"Polemics"
+				"revelation",
+				"cave of hira",
+				"khadija",
+				"gabriel",
+				"polemics"
 			]
 		},
 		{
@@ -1866,10 +1866,10 @@
 			"seo_title": "Which rites existed before Islam?",
 			"category": "worship-rituals",
 			"tags": [
-				"Arabia before Islam",
-				"Hanif",
-				"Abraham",
-				"Hajj"
+				"arabia before islam",
+				"hanif",
+				"abraham",
+				"hajj"
 			]
 		},
 		{
@@ -1880,10 +1880,10 @@
 			"seo_title": "Terrorism and Muslims: 7 facts",
 			"category": "islamophobia",
 			"tags": [
-				"Terrorism",
-				"Extremism",
-				"Islamophobia",
-				"Violence"
+				"terrorism",
+				"extremism",
+				"islamophobia",
+				"violence"
 			]
 		},
 		{
@@ -1895,10 +1895,10 @@
 			"category": "hadith-sira",
 			"category_v1": "belief-and-practices",
 			"tags": [
-				"Jinn",
-				"Satan",
-				"Hadith criticism",
-				"Hadith"
+				"jinn",
+				"satan",
+				"hadith criticism",
+				"hadith"
 			]
 		},
 		{
@@ -1909,10 +1909,10 @@
 			"seo_title": "How reliable is the Sira? 5 facts",
 			"category": "hadith-sira",
 			"tags": [
-				"Sira",
-				"Tabari",
-				"Isnad",
-				"Hadith criticism"
+				"sira",
+				"tabari",
+				"isnad",
+				"hadith criticism"
 			]
 		},
 		{
@@ -1923,10 +1923,10 @@
 			"seo_title": "Muhammad's marriages: 7 facts",
 			"category": "prophets-life",
 			"tags": [
-				"Marriages of the Prophet",
-				"Prophet Muhammad",
-				"Aisha",
-				"Women in Islam"
+				"marriages of the prophet",
+				"prophet muhammad",
+				"aisha",
+				"women in islam"
 			]
 		},
 		{
@@ -1937,10 +1937,10 @@
 			"seo_title": "Apes, pigs and the Jews in the Quran",
 			"category": "hadith-sira",
 			"tags": [
-				"Jews",
-				"Quran commentary",
-				"Hadith",
-				"Myths"
+				"jews",
+				"quran commentary",
+				"hadith",
+				"myths"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -1952,10 +1952,10 @@
 			"seo_title": "The Satanic Verses report: 5 facts",
 			"category": "hadith-sira",
 			"tags": [
-				"Satanic Verses",
-				"Tabari",
-				"Isnad",
-				"Polemics"
+				"satanic verses",
+				"tabari",
+				"isnad",
+				"polemics"
 			]
 		},
 		{
@@ -1966,10 +1966,10 @@
 			"seo_title": "Abrogation and the Sword Verse: 5 facts",
 			"category": "law-ethics",
 			"tags": [
-				"Abrogation",
-				"Sword verse",
-				"Fighting verses",
-				"Quran commentary"
+				"abrogation",
+				"sword verse",
+				"fighting verses",
+				"quran commentary"
 			]
 		},
 		{
@@ -1981,9 +1981,9 @@
 			"category": "hadith-sira",
 			"category_v1": "belief-and-practices",
 			"tags": [
-				"Signs of the Hour",
-				"Hadith criticism",
-				"Prophecy"
+				"signs of the hour",
+				"hadith criticism",
+				"prophecy"
 			]
 		},
 		{
@@ -1994,10 +1994,10 @@
 			"seo_title": "Race in the Quran and hadith: 5 answers",
 			"category": "islamophobia",
 			"tags": [
-				"Race",
-				"Slavery",
-				"Hadith",
-				"Islamophobia"
+				"race",
+				"slavery",
+				"hadith",
+				"islamophobia"
 			]
 		},
 		{
@@ -2008,10 +2008,10 @@
 			"seo_title": "What the Quran says about Christians",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Christians",
-				"People of the Book",
-				"Trinity",
-				"Quran"
+				"christians",
+				"people of the book",
+				"trinity",
+				"quran"
 			]
 		},
 		{
@@ -2022,10 +2022,10 @@
 			"seo_title": "The fighting verses in context: 6 facts",
 			"category": "islamophobia",
 			"tags": [
-				"Fighting verses",
-				"Jihad",
-				"Sword verse",
-				"Ethics of war"
+				"fighting verses",
+				"jihad",
+				"sword verse",
+				"ethics of war"
 			],
 			"topic_v1": "belief-and-practices"
 		},
@@ -2037,9 +2037,9 @@
 			"seo_title": "Why the first Muslims kept the faith",
 			"category": "prophets-life",
 			"tags": [
-				"Early Muslims",
-				"Mecca",
-				"Companions of the Prophet"
+				"early muslims",
+				"mecca",
+				"companions of the prophet"
 			]
 		},
 		{
@@ -2050,10 +2050,10 @@
 			"seo_title": "Does the Quran get history wrong?",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Quran and history",
-				"Haman",
-				"Mary",
-				"Polemics"
+				"quran and history",
+				"haman",
+				"mary",
+				"polemics"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -2065,10 +2065,10 @@
 			"seo_title": "Jihad in the Quran and hadith: 5 facts",
 			"category": "islamophobia",
 			"tags": [
-				"Jihad",
-				"Ethics of war",
-				"Fiqh",
-				"Fighting verses"
+				"jihad",
+				"ethics of war",
+				"fiqh",
+				"fighting verses"
 			],
 			"topic_v1": "belief-and-practices"
 		},
@@ -2080,10 +2080,10 @@
 			"seo_title": "Did the Quran borrow from the Talmud?",
 			"category": "answering-polemics",
 			"tags": [
-				"Sources of the Quran",
-				"Jews",
-				"Polemics",
-				"Quran and history"
+				"sources of the quran",
+				"jews",
+				"polemics",
+				"quran and history"
 			]
 		},
 		{
@@ -2094,11 +2094,11 @@
 			"seo_title": "Did the Quran borrow the story of Iblis?",
 			"category": "answering-polemics",
 			"tags": [
-				"Satan",
-				"Angels",
-				"Sources of the Quran",
-				"Jinn",
-				"Polemics"
+				"satan",
+				"angels",
+				"sources of the quran",
+				"jinn",
+				"polemics"
 			]
 		},
 		{
@@ -2109,10 +2109,10 @@
 			"seo_title": "Was Iblis punished unjustly?",
 			"category": "answering-polemics",
 			"tags": [
-				"Satan",
-				"Angels",
-				"Jinn",
-				"Polemics"
+				"satan",
+				"angels",
+				"jinn",
+				"polemics"
 			]
 		},
 		{
@@ -2123,10 +2123,10 @@
 			"seo_title": "Reply to \"I read the entire Quran\"",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Polemics",
-				"Prophet Muhammad",
-				"Abrogation",
-				"Divinity of Jesus"
+				"polemics",
+				"prophet muhammad",
+				"abrogation",
+				"divinity of jesus"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -2138,10 +2138,10 @@
 			"topic": "comparative-religion",
 			"category": "yahweh-same-god",
 			"tags": [
-				"Yahweh",
-				"Satan",
-				"Old Testament",
-				"Gnosticism"
+				"yahweh",
+				"satan",
+				"old testament",
+				"gnosticism"
 			]
 		},
 		{
@@ -2152,10 +2152,10 @@
 			"topic": "comparative-religion",
 			"category": "yahweh-same-god",
 			"tags": [
-				"Yahweh",
-				"Archaeology",
-				"Ancient Israel",
-				"Old Testament"
+				"yahweh",
+				"archaeology",
+				"ancient israel",
+				"old testament"
 			]
 		},
 		{
@@ -2166,10 +2166,10 @@
 			"topic": "comparative-religion",
 			"category": "yahweh-same-god",
 			"tags": [
-				"Yahweh",
-				"Ancient Israel",
-				"Polytheism",
-				"Old Testament"
+				"yahweh",
+				"ancient israel",
+				"polytheism",
+				"old testament"
 			]
 		},
 		{
@@ -2180,10 +2180,10 @@
 			"topic": "comparative-religion",
 			"category": "yahweh-same-god",
 			"tags": [
-				"Yahweh",
-				"Gnosticism",
-				"Early Christianity",
-				"Old Testament"
+				"yahweh",
+				"gnosticism",
+				"early christianity",
+				"old testament"
 			]
 		},
 		{
@@ -2194,10 +2194,10 @@
 			"topic": "comparative-religion",
 			"category": "yahweh-same-god",
 			"tags": [
-				"Yahweh",
-				"Allah",
-				"Same God",
-				"Tawhid"
+				"yahweh",
+				"allah",
+				"same god",
+				"tawhid"
 			]
 		},
 		{
@@ -2208,10 +2208,10 @@
 			"seo_title": "The Hanif poets, Musaylima and the Quran",
 			"category": "islam-other-peoples",
 			"tags": [
-				"Hanif",
-				"Musaylima",
-				"Arabia before Islam",
-				"Sources of the Quran"
+				"hanif",
+				"musaylima",
+				"arabia before islam",
+				"sources of the quran"
 			]
 		},
 		{
@@ -2222,10 +2222,10 @@
 			"seo_title": "Schacht, isnads and dating hadith",
 			"category": "hadith-sira",
 			"tags": [
-				"Isnad",
-				"Orientalism",
-				"Hadith",
-				"Revisionism"
+				"isnad",
+				"orientalism",
+				"hadith",
+				"revisionism"
 			]
 		},
 		{
@@ -2236,10 +2236,10 @@
 			"seo_title": "Was Muhammad illiterate? 5 answers",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Ummi",
-				"Prophet Muhammad",
-				"Revelation",
-				"Cave of Hira"
+				"ummi",
+				"prophet muhammad",
+				"revelation",
+				"cave of hira"
 			]
 		},
 		{
@@ -2250,10 +2250,10 @@
 			"seo_title": "Abu Bakr, the Ridda wars and Fadak",
 			"category": "companions-early-muslims",
 			"tags": [
-				"Ridda wars",
-				"Abu Bakr",
-				"Fatima",
-				"Musaylima"
+				"ridda wars",
+				"abu bakr",
+				"fatima",
+				"musaylima"
 			]
 		},
 		{
@@ -2264,10 +2264,10 @@
 			"seo_title": "Nabi or rasul? The two words for prophet",
 			"category": "creed-theology",
 			"tags": [
-				"Prophethood",
-				"Prophets",
-				"Arabic",
-				"Quran"
+				"prophethood",
+				"prophets",
+				"arabic",
+				"quran"
 			]
 		},
 		{
@@ -2278,10 +2278,10 @@
 			"seo_title": "A messenger to every nation? 6 answers",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Prophets",
-				"Prophethood",
-				"Quran",
-				"People of the Book"
+				"prophets",
+				"prophethood",
+				"quran",
+				"people of the book"
 			]
 		},
 		{
@@ -2292,10 +2292,10 @@
 			"seo_title": "Did Muhammad know the Hebrew prophets?",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Prophets",
-				"Prophet Muhammad",
-				"Old Testament",
-				"Sources of the Quran"
+				"prophets",
+				"prophet muhammad",
+				"old testament",
+				"sources of the quran"
 			]
 		},
 		{
@@ -2305,10 +2305,10 @@
 			"topic": "comparative-religion",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Ishmael",
-				"Abraham",
-				"Old Testament",
-				"Mecca"
+				"ishmael",
+				"abraham",
+				"old testament",
+				"mecca"
 			]
 		},
 		{
@@ -2319,10 +2319,10 @@
 			"seo_title": "The Scrolls of Abraham: 7 answers",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Abraham",
-				"Sources of the Quran",
-				"Polemics",
-				"Hanif"
+				"abraham",
+				"sources of the quran",
+				"polemics",
+				"hanif"
 			]
 		},
 		{
@@ -2333,10 +2333,10 @@
 			"seo_title": "No compulsion in religion: Quran 2:256",
 			"category": "law-ethics",
 			"tags": [
-				"Freedom of religion",
-				"Jihad",
-				"Quran commentary",
-				"Apostasy"
+				"freedom of religion",
+				"jihad",
+				"quran commentary",
+				"apostasy"
 			]
 		},
 		{
@@ -2347,10 +2347,10 @@
 			"seo_title": "Holy war in the Bible: 7 facts",
 			"category": "answering-polemics",
 			"tags": [
-				"Old Testament",
-				"Jihad",
-				"Ethics of war",
-				"Violence"
+				"old testament",
+				"jihad",
+				"ethics of war",
+				"violence"
 			]
 		},
 		{
@@ -2361,10 +2361,10 @@
 			"seo_title": "The Septuagint: 7 facts",
 			"category": "bible-text",
 			"tags": [
-				"Septuagint",
-				"Old Testament",
-				"Textual criticism",
-				"Manuscripts"
+				"septuagint",
+				"old testament",
+				"textual criticism",
+				"manuscripts"
 			]
 		},
 		{
@@ -2375,10 +2375,10 @@
 			"seo_title": "The oldest Bibles: 8 facts",
 			"category": "bible-text",
 			"tags": [
-				"Manuscripts",
-				"New Testament",
-				"Textual criticism",
-				"Bible"
+				"manuscripts",
+				"new testament",
+				"textual criticism",
+				"bible"
 			]
 		},
 		{
@@ -2389,9 +2389,9 @@
 			"seo_title": "Jamnia and the canon: 6 facts",
 			"category": "bible-text",
 			"tags": [
-				"Bible",
-				"Old Testament",
-				"Torah"
+				"bible",
+				"old testament",
+				"torah"
 			]
 		},
 		{
@@ -2402,10 +2402,10 @@
 			"seo_title": "Earliest New Testament lists",
 			"category": "bible-text",
 			"tags": [
-				"Bible",
-				"New Testament",
-				"Early Christianity",
-				"Manuscripts"
+				"bible",
+				"new testament",
+				"early christianity",
+				"manuscripts"
 			]
 		},
 		{
@@ -2416,9 +2416,9 @@
 			"seo_title": "Revelation 22:18 and the canon",
 			"category": "answering-polemics",
 			"tags": [
-				"Bible",
-				"New Testament",
-				"Revelation"
+				"bible",
+				"new testament",
+				"revelation"
 			]
 		},
 		{
@@ -2429,9 +2429,9 @@
 			"seo_title": "Disputed New Testament books",
 			"category": "bible-text",
 			"tags": [
-				"Bible",
-				"New Testament",
-				"Early Christianity"
+				"bible",
+				"new testament",
+				"early christianity"
 			]
 		},
 		{
@@ -2442,10 +2442,10 @@
 			"seo_title": "1 John 5:7: the verse that left the Bible",
 			"category": "bible-text",
 			"tags": [
-				"Comma Johanneum",
-				"Trinity",
-				"Textual criticism",
-				"New Testament"
+				"comma johanneum",
+				"trinity",
+				"textual criticism",
+				"new testament"
 			]
 		},
 		{
@@ -2456,10 +2456,10 @@
 			"seo_title": "Old Testament variant readings: 8 cases",
 			"category": "bible-text",
 			"tags": [
-				"Old Testament",
-				"Textual criticism",
-				"Manuscripts",
-				"Septuagint"
+				"old testament",
+				"textual criticism",
+				"manuscripts",
+				"septuagint"
 			]
 		},
 		{
@@ -2470,9 +2470,9 @@
 			"seo_title": "Numbers in Kings and Chronicles",
 			"category": "bible-text",
 			"tags": [
-				"Old Testament",
-				"Biblical contradictions",
-				"Textual criticism"
+				"old testament",
+				"biblical contradictions",
+				"textual criticism"
 			]
 		},
 		{
@@ -2483,10 +2483,10 @@
 			"seo_title": "The two genealogies of Jesus",
 			"category": "bible-text",
 			"tags": [
-				"Jesus",
+				"jesus",
 				"gospels",
-				"Biblical contradictions",
-				"Mary"
+				"biblical contradictions",
+				"mary"
 			]
 		},
 		{
@@ -2497,10 +2497,10 @@
 			"seo_title": "Bible alteration claims before Islam",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Tahrif",
-				"Early Christianity",
-				"Textual criticism",
-				"Bible"
+				"tahrif",
+				"early christianity",
+				"textual criticism",
+				"bible"
 			]
 		},
 		{
@@ -2511,11 +2511,11 @@
 			"seo_title": "Revelatory exegesis, Daniel to the Quran",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Islamic Dilemma",
-				"Revelation",
-				"Old Testament",
+				"islamic dilemma",
+				"revelation",
+				"old testament",
 				"gospels",
-				"Quran commentary"
+				"quran commentary"
 			]
 		},
 		{
@@ -2526,11 +2526,11 @@
 			"seo_title": "Can a later prophet reinterpret the Quran?",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Islamic Dilemma",
-				"Prophethood",
-				"Prophet Muhammad",
-				"Quran commentary",
-				"Revelation"
+				"islamic dilemma",
+				"prophethood",
+				"prophet muhammad",
+				"quran commentary",
+				"revelation"
 			]
 		},
 		{
@@ -2541,11 +2541,11 @@
 			"seo_title": "The covenant of the prophets in the Quran",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Islamic Dilemma",
-				"Prophethood",
-				"Quran commentary",
-				"Tabari",
-				"People of the Book"
+				"islamic dilemma",
+				"prophethood",
+				"quran commentary",
+				"tabari",
+				"people of the book"
 			]
 		},
 		{
@@ -2556,11 +2556,11 @@
 			"seo_title": "Ask those who read the scripture",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Islamic Dilemma",
-				"People of the Book",
-				"Bible",
-				"Moses",
-				"Quran commentary"
+				"islamic dilemma",
+				"people of the book",
+				"bible",
+				"moses",
+				"quran commentary"
 			]
 		},
 		{
@@ -2571,11 +2571,11 @@
 			"seo_title": "The Torah on the cushion hadith",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Torah",
-				"Tahrif",
-				"Hadith",
-				"Jews",
-				"Islamic Dilemma"
+				"torah",
+				"tahrif",
+				"hadith",
+				"jews",
+				"islamic dilemma"
 			]
 		},
 		{
@@ -2586,11 +2586,11 @@
 			"seo_title": "Who changed the Bible, and when?",
 			"category": "bible-text",
 			"tags": [
-				"Textual criticism",
-				"New Testament",
+				"textual criticism",
+				"new testament",
 				"gospels",
-				"Tahrif",
-				"Manuscripts"
+				"tahrif",
+				"manuscripts"
 			]
 		},
 		{
@@ -2601,11 +2601,11 @@
 			"seo_title": "Muhammad never wrote it down: 7 answers",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Quran preservation",
-				"Isnad",
-				"Hadith criticism",
+				"quran preservation",
+				"isnad",
+				"hadith criticism",
 				"gospels",
-				"Companions of the Prophet"
+				"companions of the prophet"
 			]
 		},
 		{
@@ -2616,11 +2616,11 @@
 			"seo_title": "Ransom in the Bible and the Quran",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Crucifixion",
+				"crucifixion",
 				"gospels",
-				"Old Testament",
-				"Quran commentary",
-				"Abraham"
+				"old testament",
+				"quran commentary",
+				"abraham"
 			]
 		},
 		{
@@ -2631,10 +2631,10 @@
 			"seo_title": "Does the Quran damn all non-Muslims?",
 			"category": "creed-theology",
 			"tags": [
-				"Afterlife",
-				"Day of Judgement",
-				"People of the Book",
-				"Shirk"
+				"afterlife",
+				"day of judgement",
+				"people of the book",
+				"shirk"
 			]
 		},
 		{
@@ -2645,10 +2645,10 @@
 			"seo_title": "The Jews behind the stone hadith",
 			"category": "hadith-sira",
 			"tags": [
-				"Jews",
-				"Hadith",
-				"Signs of the Hour",
-				"Myths"
+				"jews",
+				"hadith",
+				"signs of the hour",
+				"myths"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -2660,10 +2660,10 @@
 			"seo_title": "Can a Muslim befriend a non-Muslim?",
 			"category": "law-ethics",
 			"tags": [
-				"People of the Book",
-				"Christians",
-				"Jews",
-				"Quran commentary"
+				"people of the book",
+				"christians",
+				"jews",
+				"quran commentary"
 			]
 		},
 		{
@@ -2674,10 +2674,10 @@
 			"seo_title": "Women in Hell: the hadith examined",
 			"category": "women-marriage",
 			"tags": [
-				"Women in Islam",
-				"Hadith",
-				"Afterlife",
-				"Day of Judgement"
+				"women in islam",
+				"hadith",
+				"afterlife",
+				"day of judgement"
 			]
 		},
 		{
@@ -2688,10 +2688,10 @@
 			"seo_title": "Three divorces and the one-night marriage",
 			"category": "women-marriage",
 			"tags": [
-				"Marriage",
-				"Women in Islam",
-				"Sharia",
-				"Hadith"
+				"marriage",
+				"women in islam",
+				"sharia",
+				"hadith"
 			]
 		},
 		{
@@ -2702,10 +2702,10 @@
 			"seo_title": "Was Muhammad a narcissist?",
 			"category": "prophets-life",
 			"tags": [
-				"Prophet Muhammad",
-				"Prophethood",
-				"Polemics",
-				"Myths"
+				"prophet muhammad",
+				"prophethood",
+				"polemics",
+				"myths"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -2717,10 +2717,10 @@
 			"seo_title": "Safiyya and the captives of Khaybar",
 			"category": "prophets-life",
 			"tags": [
-				"Marriages of the Prophet",
-				"Prophet Muhammad",
-				"Slavery",
-				"Women in Islam"
+				"marriages of the prophet",
+				"prophet muhammad",
+				"slavery",
+				"women in islam"
 			]
 		},
 		{
@@ -2731,10 +2731,10 @@
 			"seo_title": "What ex-Muslim testimonies show",
 			"category": "muslim-world",
 			"tags": [
-				"Apostasy",
-				"Polemics",
-				"Conversion",
-				"Muslim societies"
+				"apostasy",
+				"polemics",
+				"conversion",
+				"muslim societies"
 			]
 		},
 		{
@@ -2745,10 +2745,10 @@
 			"seo_title": "A stranger says Islam is a cult",
 			"category": "islamophobia",
 			"tags": [
-				"Islamophobia",
-				"Polemics",
-				"Hijab",
-				"Freedom of religion"
+				"islamophobia",
+				"polemics",
+				"hijab",
+				"freedom of religion"
 			]
 		},
 		{
@@ -2759,10 +2759,10 @@
 			"seo_title": "Nine questions from the floor",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Islamic Dilemma",
-				"Tahrif",
-				"Polemics",
-				"Torah"
+				"islamic dilemma",
+				"tahrif",
+				"polemics",
+				"torah"
 			]
 		},
 		{
@@ -2773,10 +2773,10 @@
 			"seo_title": "The new covenant: Jeremiah, Hebrews, Quran",
 			"category": "islamic-dilemma-tahrif",
 			"tags": [
-				"Islamic Dilemma",
-				"Torah",
-				"Quran commentary",
-				"People of the Book"
+				"islamic dilemma",
+				"torah",
+				"quran commentary",
+				"people of the book"
 			]
 		},
 		{
@@ -2787,10 +2787,10 @@
 			"seo_title": "What the pagans of Mecca said about Allah",
 			"category": "islam-other-peoples",
 			"tags": [
-				"Allah",
-				"Arabia before Islam",
-				"Same God",
-				"Polemics"
+				"allah",
+				"arabia before islam",
+				"same god",
+				"polemics"
 			],
 			"topic_v1": "belief-and-practices"
 		},
@@ -2802,10 +2802,10 @@
 			"seo_title": "The sun in a muddy spring? 6 points",
 			"category": "science",
 			"tags": [
-				"Quran and science",
-				"Astronomy",
-				"Quran commentary",
-				"Hadith"
+				"quran and science",
+				"astronomy",
+				"quran commentary",
+				"hadith"
 			]
 		},
 		{
@@ -2816,10 +2816,10 @@
 			"seo_title": "Follow the Quran alone? 6 answers",
 			"category": "hadith-sira",
 			"tags": [
-				"Hadith",
-				"Hadith criticism",
-				"Prayer",
-				"Islamic scholarship"
+				"hadith",
+				"hadith criticism",
+				"prayer",
+				"islamic scholarship"
 			]
 		},
 		{
@@ -2830,10 +2830,10 @@
 			"seo_title": "Did Muhammad sin? 6 points",
 			"category": "creed-theology",
 			"tags": [
-				"Prophet Muhammad",
-				"Prophethood",
-				"Prophets",
-				"Quran commentary"
+				"prophet muhammad",
+				"prophethood",
+				"prophets",
+				"quran commentary"
 			]
 		},
 		{
@@ -2844,10 +2844,10 @@
 			"seo_title": "Can Islam accept evolution? 7 points",
 			"category": "science",
 			"tags": [
-				"Creation",
-				"Quran and science",
-				"Pew Research",
-				"Islamic scholarship"
+				"creation",
+				"quran and science",
+				"pew research",
+				"islamic scholarship"
 			]
 		},
 		{
@@ -2858,10 +2858,10 @@
 			"seo_title": "The slander against Mary: 6 answers",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Mary",
-				"Jesus",
-				"Jews",
-				"Early Christianity"
+				"mary",
+				"jesus",
+				"jews",
+				"early christianity"
 			]
 		},
 		{
@@ -2872,10 +2872,10 @@
 			"seo_title": "Is the uncreated Quran a Logos?",
 			"category": "creed-theology",
 			"tags": [
-				"Ashari theology",
-				"Divine attributes",
-				"Trinity",
-				"Quran"
+				"ashari theology",
+				"divine attributes",
+				"trinity",
+				"quran"
 			]
 		},
 		{
@@ -2886,10 +2886,10 @@
 			"seo_title": "Does Islam permit honour killing?",
 			"category": "law-ethics",
 			"tags": [
-				"Women in Islam",
-				"Sharia",
-				"Justice",
-				"Muslim societies"
+				"women in islam",
+				"sharia",
+				"justice",
+				"muslim societies"
 			]
 		},
 		{
@@ -2900,10 +2900,10 @@
 			"seo_title": "Can a woman lead the prayer? 6 points",
 			"category": "women-marriage",
 			"tags": [
-				"Women in Islam",
-				"Prayer",
-				"Hadith criticism",
-				"Fiqh"
+				"women in islam",
+				"prayer",
+				"hadith criticism",
+				"fiqh"
 			]
 		},
 		{
@@ -2914,10 +2914,10 @@
 			"seo_title": "Why does the Quran swear by creation?",
 			"category": "quran-text-revelation",
 			"tags": [
-				"Quran",
-				"Arabic",
-				"Quran commentary",
-				"Creation"
+				"quran",
+				"arabic",
+				"quran commentary",
+				"creation"
 			]
 		},
 		{
@@ -2928,11 +2928,11 @@
 			"seo_title": "Is the cross a pagan symbol? 6 facts",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Crucifixion",
-				"Early Christianity",
-				"Jesus",
-				"Myths",
-				"Polemics"
+				"crucifixion",
+				"early christianity",
+				"jesus",
+				"myths",
+				"polemics"
 			]
 		},
 		{
@@ -2943,11 +2943,11 @@
 			"seo_title": "Jesus fell on his face: 5 Bible passages",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Jesus",
-				"Prayer",
+				"jesus",
+				"prayer",
 				"gospels",
-				"Worship",
-				"Old Testament"
+				"worship",
+				"old testament"
 			],
 			"publish_on": "2026-12-11T01:00:00Z"
 		},
@@ -2959,11 +2959,11 @@
 			"seo_title": "Did Jesus fast? 5 facts from the gospels",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Jesus",
-				"Fasting",
-				"Ramadan",
+				"jesus",
+				"fasting",
+				"ramadan",
 				"gospels",
-				"Early Christianity"
+				"early christianity"
 			],
 			"publish_on": "2027-01-30T01:00:00Z"
 		},
@@ -2975,11 +2975,11 @@
 			"seo_title": "The birth of Jesus in Surah Maryam",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Jesus",
-				"Mary",
-				"Quran commentary",
-				"Sources of the Quran",
-				"Miracles"
+				"jesus",
+				"mary",
+				"quran commentary",
+				"sources of the quran",
+				"miracles"
 			],
 			"publish_on": "2026-12-01T01:00:00Z"
 		},
@@ -2991,10 +2991,10 @@
 			"seo_title": "Did Jesus break the Sabbath? 5 disputes",
 			"category": "bible-text",
 			"tags": [
-				"Jesus",
+				"jesus",
 				"gospels",
-				"Torah",
-				"Jews"
+				"torah",
+				"jews"
 			],
 			"publish_on": "2027-03-01T01:00:00Z"
 		},
@@ -3006,10 +3006,10 @@
 			"seo_title": "Original sin: 6 questions and the Quran",
 			"category": "creed-theology",
 			"tags": [
-				"Original sin",
-				"Paul",
-				"Early Christianity",
-				"Christians"
+				"original sin",
+				"paul",
+				"early christianity",
+				"christians"
 			],
 			"publish_on": "2026-12-31T01:00:00Z"
 		},
@@ -3021,11 +3021,11 @@
 			"seo_title": "Does God need blood to forgive sins?",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Atonement",
-				"Crucifixion",
-				"Old Testament",
-				"Bible",
-				"Christians"
+				"atonement",
+				"crucifixion",
+				"old testament",
+				"bible",
+				"christians"
 			],
 			"publish_on": "2027-01-20T01:00:00Z"
 		},
@@ -3037,11 +3037,11 @@
 			"seo_title": "Islamic repentance and Christian atonement",
 			"category": "creed-theology",
 			"tags": [
-				"Atonement",
-				"Repentance",
-				"Crucifixion",
-				"Christians",
-				"Original sin"
+				"atonement",
+				"repentance",
+				"crucifixion",
+				"christians",
+				"original sin"
 			],
 			"publish_on": "2027-02-09T01:00:00Z"
 		},
@@ -3053,10 +3053,10 @@
 			"seo_title": "Are children born sinful? 5 answers",
 			"category": "creed-theology",
 			"tags": [
-				"Original sin",
-				"Christians",
-				"Afterlife",
-				"Hadith"
+				"original sin",
+				"christians",
+				"afterlife",
+				"hadith"
 			],
 			"publish_on": "2027-01-10T01:00:00Z"
 		},
@@ -3068,12 +3068,12 @@
 			"seo_title": "Adam and Eve in Genesis and the Quran",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Prophets",
-				"Satan",
-				"Original sin",
-				"Women in Islam",
-				"Bible",
-				"Sources of the Quran"
+				"prophets",
+				"satan",
+				"original sin",
+				"women in islam",
+				"bible",
+				"sources of the quran"
 			],
 			"publish_on": "2027-02-19T01:00:00Z"
 		},
@@ -3085,11 +3085,11 @@
 			"seo_title": "Jesus as a Word from God in the Quran",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Jesus",
-				"Divinity of Jesus",
-				"Trinity",
+				"jesus",
+				"divinity of jesus",
+				"trinity",
 				"gospels",
-				"Quran commentary"
+				"quran commentary"
 			],
 			"publish_on": "2026-12-21T01:00:00Z"
 		},
@@ -3101,9 +3101,9 @@
 			"seo_title": "Sam Shamoun under oath: 7 findings",
 			"category": "islamophobia",
 			"tags": [
-				"Polemics",
-				"Islamophobia",
-				"Christians"
+				"polemics",
+				"islamophobia",
+				"christians"
 			],
 			"topic_v1": "comparative-religion"
 		},
@@ -3115,11 +3115,11 @@
 			"seo_title": "Does Quran 43:61 make Jesus divine?",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Jesus",
-				"Divinity of Jesus",
-				"Quran commentary",
-				"Signs of the Hour",
-				"Tabari"
+				"jesus",
+				"divinity of jesus",
+				"quran commentary",
+				"signs of the hour",
+				"tabari"
 			],
 			"publish_on": "2027-03-11T01:00:00Z"
 		},
@@ -3131,11 +3131,11 @@
 			"seo_title": "Sons of God in the Bible: 7 uses",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Jesus",
-				"Divinity of Jesus",
-				"Bible",
-				"Old Testament",
-				"Trinity"
+				"jesus",
+				"divinity of jesus",
+				"bible",
+				"old testament",
+				"trinity"
 			],
 			"publish_on": "2027-03-21T01:00:00Z"
 		},
@@ -3147,11 +3147,11 @@
 			"seo_title": "Ezekiel 23: 5 facts about its allegory",
 			"category": "bible-text",
 			"tags": [
-				"Bible",
-				"Old Testament",
-				"Tahrif",
-				"Polytheism",
-				"Jerusalem"
+				"bible",
+				"old testament",
+				"tahrif",
+				"polytheism",
+				"jerusalem"
 			],
 			"publish_on": "2027-03-31T01:00:00Z"
 		},
@@ -3163,10 +3163,10 @@
 			"seo_title": "Ezekiel 23 in Malay and Indonesian Bibles",
 			"category": "bible-text",
 			"tags": [
-				"Bible",
-				"Old Testament",
-				"Southeast Asia",
-				"Tahrif"
+				"bible",
+				"old testament",
+				"southeast asia",
+				"tahrif"
 			],
 			"publish_on": "2027-04-10T01:00:00Z"
 		},
@@ -3178,11 +3178,11 @@
 			"seo_title": "Biblical anthropomorphism: 6 passages",
 			"category": "yahweh-same-god",
 			"tags": [
-				"Divine attributes",
-				"Ashari theology",
-				"Yahweh",
-				"Old Testament",
-				"Tawhid"
+				"divine attributes",
+				"ashari theology",
+				"yahweh",
+				"old testament",
+				"tawhid"
 			],
 			"publish_on": "2027-04-20T01:00:00Z"
 		},
@@ -3194,11 +3194,11 @@
 			"seo_title": "The Camel Method: 6 facts",
 			"category": "answering-polemics",
 			"tags": [
-				"Christians",
-				"Polemics",
-				"Conversion",
-				"Quran commentary",
-				"Jesus"
+				"christians",
+				"polemics",
+				"conversion",
+				"quran commentary",
+				"jesus"
 			],
 			"publish_on": "2027-04-30T01:00:00Z"
 		},
@@ -3210,11 +3210,11 @@
 			"seo_title": "5 Quranic passages missionaries use",
 			"category": "answering-polemics",
 			"tags": [
-				"Polemics",
-				"Christians",
-				"Jesus",
-				"Quran commentary",
-				"Divinity of Jesus"
+				"polemics",
+				"christians",
+				"jesus",
+				"quran commentary",
+				"divinity of jesus"
 			],
 			"publish_on": "2027-05-10T01:00:00Z"
 		},
@@ -3226,10 +3226,10 @@
 			"seo_title": "Does the virgin birth make Jesus divine?",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Jesus",
-				"Mary",
-				"Divinity of Jesus",
-				"Quran commentary"
+				"jesus",
+				"mary",
+				"divinity of jesus",
+				"quran commentary"
 			],
 			"publish_on": "2027-05-20T01:00:00Z"
 		},
@@ -3241,10 +3241,10 @@
 			"seo_title": "6 principles of da'wah in the Quran",
 			"category": "law-ethics",
 			"tags": [
-				"Freedom of religion",
-				"People of the Book",
-				"Conversion",
-				"Quran commentary"
+				"freedom of religion",
+				"people of the book",
+				"conversion",
+				"quran commentary"
 			],
 			"publish_on": "2027-05-30T01:00:00Z"
 		},
@@ -3256,10 +3256,10 @@
 			"seo_title": "Religious pluralism and Islam",
 			"category": "creed-theology",
 			"tags": [
-				"People of the Book",
-				"Afterlife",
-				"Freedom of religion",
-				"Tawhid"
+				"people of the book",
+				"afterlife",
+				"freedom of religion",
+				"tawhid"
 			],
 			"publish_on": "2027-06-09T01:00:00Z"
 		},
@@ -3271,9 +3271,9 @@
 			"seo_title": "Sam Shamoun on two podcasts: 14 claims",
 			"category": "islamophobia",
 			"tags": [
-				"Polemics",
-				"Islamophobia",
-				"Christians"
+				"polemics",
+				"islamophobia",
+				"christians"
 			]
 		},
 		{
@@ -3284,9 +3284,9 @@
 			"seo_title": "Sam Shamoun against himself: 16 pairs",
 			"category": "islamophobia",
 			"tags": [
-				"Polemics",
-				"Islamophobia",
-				"Christians"
+				"polemics",
+				"islamophobia",
+				"christians"
 			]
 		},
 		{
@@ -3297,9 +3297,9 @@
 			"seo_title": "David Wood's 7 \"facts\" checked",
 			"category": "islamophobia",
 			"tags": [
-				"Polemics",
-				"Islamophobia",
-				"Christians"
+				"polemics",
+				"islamophobia",
+				"christians"
 			]
 		},
 		{
@@ -3310,9 +3310,9 @@
 			"seo_title": "Was Jesus born on 25 December? 6 facts",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Christmas",
-				"Jesus",
-				"Early Christianity",
+				"christmas",
+				"jesus",
+				"early christianity",
 				"gospels"
 			],
 			"publish_on": "2027-11-06T01:00:00Z"
@@ -3325,11 +3325,11 @@
 			"seo_title": "Christmas and the Quran: 5 differences",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Christmas",
-				"Jesus",
-				"Mary",
+				"christmas",
+				"jesus",
+				"mary",
 				"gospels",
-				"Quran commentary"
+				"quran commentary"
 			],
 			"publish_on": "2027-11-16T01:00:00Z"
 		},
@@ -3341,9 +3341,9 @@
 			"seo_title": "6 Christmas traditions and their origins",
 			"category": "arts-and-culture",
 			"tags": [
-				"Christmas",
-				"Christians",
-				"Myths"
+				"christmas",
+				"christians",
+				"myths"
 			],
 			"publish_on": "2027-11-26T01:00:00Z"
 		},
@@ -3355,10 +3355,10 @@
 			"seo_title": "Can Muslims say Merry Christmas?",
 			"category": "law-ethics",
 			"tags": [
-				"Christmas",
-				"Fiqh",
-				"Christians",
-				"Southeast Asia"
+				"christmas",
+				"fiqh",
+				"christians",
+				"southeast asia"
 			],
 			"publish_on": "2027-12-06T01:00:00Z"
 		},
@@ -3370,9 +3370,9 @@
 			"seo_title": "5 former ministers who embraced Islam",
 			"category": "muslim-world",
 			"tags": [
-				"Conversion",
-				"Christians",
-				"Freedom of religion"
+				"conversion",
+				"christians",
+				"freedom of religion"
 			],
 			"publish_on": "2027-06-19T01:00:00Z"
 		},
@@ -3384,10 +3384,10 @@
 			"seo_title": "From atheism to Islam: 5 questions",
 			"category": "creed-theology",
 			"tags": [
-				"Atheism",
-				"Conversion",
-				"Existence of God",
-				"Tawhid"
+				"atheism",
+				"conversion",
+				"existence of god",
+				"tawhid"
 			],
 			"publish_on": "2027-06-29T01:00:00Z"
 		},
@@ -3399,9 +3399,9 @@
 			"seo_title": "4 Indonesian conversion stories",
 			"category": "muslim-world",
 			"tags": [
-				"Conversion",
-				"Southeast Asia",
-				"Freedom of religion"
+				"conversion",
+				"southeast asia",
+				"freedom of religion"
 			],
 			"publish_on": "2027-07-09T01:00:00Z"
 		},
@@ -3413,9 +3413,9 @@
 			"seo_title": "Opponents of Islam who converted: 4 stories",
 			"category": "islamophobia",
 			"tags": [
-				"Conversion",
-				"Islamophobia",
-				"Myths"
+				"conversion",
+				"islamophobia",
+				"myths"
 			],
 			"publish_on": "2027-07-19T01:00:00Z"
 		},
@@ -3427,9 +3427,9 @@
 			"seo_title": "Why do people convert to Islam? 7 reasons",
 			"category": "muslim-world",
 			"tags": [
-				"Conversion",
-				"Pew Research",
-				"Demographics"
+				"conversion",
+				"pew research",
+				"demographics"
 			],
 			"publish_on": "2027-07-29T01:00:00Z"
 		},
@@ -3441,9 +3441,9 @@
 			"seo_title": "The Natrah case: 7 facts",
 			"category": "islam-other-peoples",
 			"tags": [
-				"Southeast Asia",
-				"Freedom of religion",
-				"Christians"
+				"southeast asia",
+				"freedom of religion",
+				"christians"
 			],
 			"publish_on": "2027-08-08T01:00:00Z"
 		},
@@ -3455,9 +3455,9 @@
 			"seo_title": "6 facts about Saul before his conversion",
 			"category": "bible-text",
 			"tags": [
-				"Paul",
-				"Early Christianity",
-				"New Testament"
+				"paul",
+				"early christianity",
+				"new testament"
 			],
 			"publish_on": "2027-08-18T01:00:00Z"
 		},
@@ -3469,9 +3469,9 @@
 			"seo_title": "The Damascus road: 5 differences in Acts",
 			"category": "bible-text",
 			"tags": [
-				"Paul",
-				"Biblical contradictions",
-				"New Testament"
+				"paul",
+				"biblical contradictions",
+				"new testament"
 			],
 			"publish_on": "2027-08-28T01:00:00Z"
 		},
@@ -3483,9 +3483,9 @@
 			"seo_title": "Paul and Peter at Antioch: 5 facts",
 			"category": "bible-text",
 			"tags": [
-				"Paul",
-				"Early Christianity",
-				"New Testament"
+				"paul",
+				"early christianity",
+				"new testament"
 			],
 			"publish_on": "2027-09-07T01:00:00Z"
 		},
@@ -3497,10 +3497,10 @@
 			"seo_title": "Paul and James on faith and works",
 			"category": "bible-text",
 			"tags": [
-				"Paul",
-				"Abraham",
-				"Biblical contradictions",
-				"New Testament"
+				"paul",
+				"abraham",
+				"biblical contradictions",
+				"new testament"
 			],
 			"publish_on": "2027-09-17T01:00:00Z"
 		},
@@ -3512,10 +3512,10 @@
 			"seo_title": "The Epimenides paradox and Titus 1:12",
 			"category": "bible-text",
 			"tags": [
-				"Paul",
-				"Biblical contradictions",
-				"New Testament",
-				"Pseudepigrapha"
+				"paul",
+				"biblical contradictions",
+				"new testament",
+				"pseudepigrapha"
 			],
 			"publish_on": "2027-09-27T01:00:00Z"
 		},
@@ -3527,10 +3527,10 @@
 			"seo_title": "Did Paul receive his gospel from Jesus?",
 			"category": "bible-text",
 			"tags": [
-				"Paul",
+				"paul",
 				"gospels",
-				"Early Christianity",
-				"New Testament"
+				"early christianity",
+				"new testament"
 			],
 			"publish_on": "2027-10-07T01:00:00Z"
 		},
@@ -3542,10 +3542,10 @@
 			"seo_title": "Paul and circumcision: 5 passages",
 			"category": "bible-text",
 			"tags": [
-				"Paul",
-				"Abraham",
-				"Torah",
-				"New Testament"
+				"paul",
+				"abraham",
+				"torah",
+				"new testament"
 			],
 			"publish_on": "2027-10-17T01:00:00Z"
 		},
@@ -3557,10 +3557,10 @@
 			"seo_title": "6 Pauline teachings that shaped theology",
 			"category": "bible-text",
 			"tags": [
-				"Paul",
-				"Atonement",
-				"Original sin",
-				"Divinity of Jesus"
+				"paul",
+				"atonement",
+				"original sin",
+				"divinity of jesus"
 			],
 			"publish_on": "2027-10-27T01:00:00Z"
 		},
@@ -3572,10 +3572,10 @@
 			"seo_title": "4 times Jesus prayed at night",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Jesus",
-				"Prayer",
+				"jesus",
+				"prayer",
 				"gospels",
-				"Worship"
+				"worship"
 			],
 			"publish_on": "2027-12-16T01:00:00Z"
 		},
@@ -3587,10 +3587,10 @@
 			"seo_title": "6 practices of Jesus Muslims recognise",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Jesus",
-				"Prayer",
-				"Fasting",
-				"Worship"
+				"jesus",
+				"prayer",
+				"fasting",
+				"worship"
 			],
 			"publish_on": "2027-12-26T01:00:00Z"
 		},
@@ -3602,11 +3602,11 @@
 			"seo_title": "The Talmud on Jesus: 5 passages",
 			"category": "answering-polemics",
 			"tags": [
-				"Jesus",
-				"Jews",
-				"Mary",
-				"Sources of the Quran",
-				"Polemics"
+				"jesus",
+				"jews",
+				"mary",
+				"sources of the quran",
+				"polemics"
 			]
 		},
 		{
@@ -3617,11 +3617,11 @@
 			"seo_title": "Is Allah Baal or Hubal? 5 answers",
 			"category": "islam-other-peoples",
 			"tags": [
-				"Allah",
-				"Polytheism",
-				"Kaaba",
-				"Arabia before Islam",
-				"Polemics"
+				"allah",
+				"polytheism",
+				"kaaba",
+				"arabia before islam",
+				"polemics"
 			]
 		},
 		{
@@ -3632,11 +3632,11 @@
 			"seo_title": "Did Abraham build the Kaaba? 5 points",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Abraham",
-				"Ishmael",
-				"Kaaba",
-				"Mecca",
-				"Arabia before Islam"
+				"abraham",
+				"ishmael",
+				"kaaba",
+				"mecca",
+				"arabia before islam"
 			]
 		},
 		{
@@ -3647,10 +3647,10 @@
 			"seo_title": "Synagogues in the Quran and Islamic history",
 			"category": "islam-other-peoples",
 			"tags": [
-				"Jews",
-				"Freedom of religion",
-				"People of the Book",
-				"Mosques"
+				"jews",
+				"freedom of religion",
+				"people of the book",
+				"mosques"
 			]
 		},
 		{
@@ -3661,11 +3661,11 @@
 			"seo_title": "Monogenes and \"only begotten\": 5 points",
 			"category": "jesus-and-trinity",
 			"tags": [
-				"Jesus",
-				"Divinity of Jesus",
-				"New Testament",
+				"jesus",
+				"divinity of jesus",
+				"new testament",
 				"gospels",
-				"Tawhid"
+				"tawhid"
 			]
 		},
 		{
@@ -3676,11 +3676,11 @@
 			"seo_title": "\"A God who hates\": 10 attacks checked",
 			"category": "islamophobia",
 			"tags": [
-				"Islamophobia",
-				"Polemics",
-				"Women in Islam",
-				"Marriages of the Prophet",
-				"Blasphemy"
+				"islamophobia",
+				"polemics",
+				"women in islam",
+				"marriages of the prophet",
+				"blasphemy"
 			]
 		},
 		{
@@ -3691,11 +3691,11 @@
 			"seo_title": "Aisha, Fatima and the moral model",
 			"category": "women-marriage",
 			"tags": [
-				"Aisha",
-				"Fatima",
-				"Marriage",
-				"Child marriage",
-				"Prophet Muhammad"
+				"aisha",
+				"fatima",
+				"marriage",
+				"child marriage",
+				"prophet muhammad"
 			]
 		},
 		{
@@ -3706,10 +3706,10 @@
 			"seo_title": "Charlie Kirk's 6 charges against Islam",
 			"category": "islamophobia",
 			"tags": [
-				"Islamophobia",
-				"Polemics",
-				"Blasphemy",
-				"Muslims in Europe"
+				"islamophobia",
+				"polemics",
+				"blasphemy",
+				"muslims in europe"
 			]
 		},
 		{
@@ -3720,10 +3720,10 @@
 			"seo_title": "Paradise in Islam and Christianity: 7 facts",
 			"category": "answering-polemics",
 			"tags": [
-				"Paradise",
-				"Afterlife",
-				"Bible",
-				"Polemics"
+				"paradise",
+				"afterlife",
+				"bible",
+				"polemics"
 			]
 		},
 		{
@@ -3734,10 +3734,10 @@
 			"seo_title": "Milwaukee mosque shooting: 8 facts",
 			"category": "islamophobia",
 			"tags": [
-				"Islamophobia",
-				"Mosques",
-				"Terrorism",
-				"Violence"
+				"islamophobia",
+				"mosques",
+				"terrorism",
+				"violence"
 			]
 		},
 		{
@@ -3748,10 +3748,10 @@
 			"seo_title": "Must the prophet be from Israel? 7 answers",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Prophet Muhammad",
-				"Biblical prophecy",
-				"Moses",
-				"Old Testament"
+				"prophet muhammad",
+				"biblical prophecy",
+				"moses",
+				"old testament"
 			]
 		},
 		{
@@ -3762,10 +3762,10 @@
 			"seo_title": "Name on the forehead: 6 facts on borrowing",
 			"category": "answering-polemics",
 			"tags": [
-				"Sources of the Quran",
-				"Jews",
-				"Polemics",
-				"Signs of the Hour"
+				"sources of the quran",
+				"jews",
+				"polemics",
+				"signs of the hour"
 			]
 		},
 		{
@@ -3776,10 +3776,10 @@
 			"seo_title": "Song of Solomon 5:16 and Muhammad: 6 facts",
 			"category": "prophets-both-scriptures",
 			"tags": [
-				"Prophet Muhammad",
-				"Biblical prophecy",
-				"Old Testament",
-				"Polemics"
+				"prophet muhammad",
+				"biblical prophecy",
+				"old testament",
+				"polemics"
 			]
 		},
 		{
@@ -3790,10 +3790,10 @@
 			"seo_title": "Cain and Abel in the Quran: 6 answers",
 			"category": "answering-polemics",
 			"tags": [
-				"Sources of the Quran",
-				"Jews",
-				"Polemics",
-				"Old Testament"
+				"sources of the quran",
+				"jews",
+				"polemics",
+				"old testament"
 			]
 		},
 		{
@@ -3804,10 +3804,10 @@
 			"seo_title": "Is salvation in Islam by works? 6 answers",
 			"category": "creed-theology",
 			"tags": [
-				"Day of Judgement",
-				"Repentance",
-				"Tawhid",
-				"Atonement"
+				"day of judgement",
+				"repentance",
+				"tawhid",
+				"atonement"
 			]
 		},
 		{
@@ -3818,10 +3818,10 @@
 			"seo_title": "Is the Mahdi the Antichrist? 6 answers",
 			"category": "creed-theology",
 			"tags": [
-				"Signs of the Hour",
-				"Day of Judgement",
-				"Jesus",
-				"Polemics"
+				"signs of the hour",
+				"day of judgement",
+				"jesus",
+				"polemics"
 			]
 		},
 		{
@@ -3832,10 +3832,10 @@
 			"seo_title": "Sects in Islam: 6 facts on the 73 sects",
 			"category": "creed-theology",
 			"tags": [
-				"Shia Islam",
-				"Hadith",
-				"Kharijites",
-				"Christians"
+				"shia islam",
+				"hadith",
+				"kharijites",
+				"christians"
 			]
 		},
 		{
@@ -3846,10 +3846,10 @@
 			"seo_title": "Ishmaelites or Midianites? Who sold Joseph",
 			"category": "bible-text",
 			"tags": [
-				"Biblical contradictions",
-				"Old Testament",
-				"Prophets",
-				"Ishmael"
+				"biblical contradictions",
+				"old testament",
+				"prophets",
+				"ishmael"
 			]
 		},
 		{
@@ -3860,10 +3860,74 @@
 			"seo_title": "What is Chrislam? 6 facts",
 			"category": "muslim-world",
 			"tags": [
-				"Christians",
-				"Tawhid",
-				"Freedom of religion",
-				"Muslim societies"
+				"christians",
+				"tawhid",
+				"freedom of religion",
+				"muslim societies"
+			]
+		},
+		{
+			"slug": "jihad-killed-millions-claim",
+			"title": "270 million killed by jihad? 6 problems with the figure",
+			"excerpt": "Where the claim of 270 million killed by jihad comes from, and why each of its four parts fails when checked. Read on.",
+			"topic": "islamophobia",
+			"seo_title": "270 million killed by jihad? 6 problems",
+			"category": "islamophobia",
+			"tags": [
+				"islamophobia",
+				"jihad",
+				"ethics of war",
+				"violence",
+				"myths",
+				"polemics"
+			]
+		},
+		{
+			"slug": "is-islam-political-islam-percentage",
+			"title": "Is Islam 84 percent politics? 6 facts on the political Islam claim",
+			"excerpt": "Is Islam 84 percent government and 16 percent religion? Six facts from Bill Warner's own pages and Bukhari's chapters. Read on.",
+			"topic": "islamophobia",
+			"seo_title": "Is Islam 84 percent politics? 6 facts",
+			"category": "islamophobia",
+			"tags": [
+				"islamophobia",
+				"sharia",
+				"tawhid",
+				"hadith",
+				"myths",
+				"polemics"
+			]
+		},
+		{
+			"slug": "sharia-and-the-us-constitution",
+			"title": "Sharia and the US Constitution: 6 facts from the courts and the Quran",
+			"excerpt": "Does sharia threaten the US Constitution? Six facts from Oklahoma's ban, the Beth Din and the Quran. See what the court found.",
+			"topic": "islamophobia",
+			"seo_title": "Sharia and the US Constitution: 6 facts",
+			"category": "islamophobia",
+			"tags": [
+				"islamophobia",
+				"sharia",
+				"freedom of religion",
+				"justice",
+				"myths",
+				"polemics"
+			]
+		},
+		{
+			"slug": "former-terrorist-testimonies",
+			"title": "Former terrorist testimonies: 6 facts on the stories and the records",
+			"excerpt": "Kamal Saleem, Walid Shoebat and Ergun Caner tell former terrorist stories. Six facts on what the records show. Check them.",
+			"topic": "islamophobia",
+			"seo_title": "Former terrorist testimonies: 6 facts",
+			"category": "islamophobia",
+			"tags": [
+				"islamophobia",
+				"terrorism",
+				"extremism",
+				"conversion",
+				"myths",
+				"polemics"
 			]
 		}
 	],
@@ -4325,169 +4389,169 @@
 		}
 	},
 	"tags": {
-		"Abraham": "Articles on Abraham, the friend of God, in the Quran and in Genesis.",
-		"Abrogation": "How the Quran and the jurists handle naskh, one ruling replacing an earlier one.",
-		"Abu Bakr": "Abu Bakr al-Siddiq, the first convert outside the Prophet's house and the first caliph.",
-		"Adult suckling": "The reports on suckling an adult, read with their chains and the jurists' rulings.",
-		"Afterlife": "What the Quran says comes after death: the grave, the resurrection and the reckoning.",
-		"Aisha": "Aisha bint Abi Bakr, wife of the Prophet, narrator of hadith and teacher of the Companions.",
-		"Allah": "The name of God in Arabic, used by Muslims and by Arabic-speaking Jews and Christians.",
-		"Ancient Israel": "The religion of Israel and Judah before the exile, as the texts and the digs show it.",
-		"Angels": "Belief in the angels, one of the six articles of faith.",
-		"Apostasy": "Leaving Islam: the texts, the classical rulings and the modern debate.",
-		"Arabia before Islam": "The Arabian peninsula before the Prophet: its shrines, its poets and its rites.",
-		"Arabic": "The language of the Quran, its grammar and the words it gave to other languages.",
-		"Archaeology": "What inscriptions, coins, manuscripts and digs add to the written sources.",
-		"Ashari theology": "The school of al-Ashari on the attributes of God, taken as revealed and without likening.",
-		"Astronomy": "Muslim astronomers, their instruments and the stars and craters that carry their names.",
-		"Atheism": "Answers to the case against God, from the cosmos and from conscience.",
-		"Atonement": "The Christian teaching that the death of Jesus reconciles mankind to God, and the Torah's sacrifices it draws on, set beside the Quran's call to repentance.",
-		"Banu Qurayza": "",
-		"Battle of Badr": "",
-		"Bible": "The Bible as Muslims read it: honoured as a record that carries revelation, and examined as a text.",
-		"Biblical contradictions": "Places where two passages of the Bible give different numbers, names or events.",
-		"Biblical prophecy": "Old Testament passages read as prophecies, and what they say in their own setting.",
-		"Black Stone": "",
-		"Blasphemy": "Articles on blasphemy and insults to the Prophet, and what Islamic law and Muslim courts have done with them.",
-		"Calligraphy": "Arabic script as an art, on paper, on tile and on the walls of mosques.",
-		"Cave of Hira": "The cave near Mecca where the first revelation came to the Prophet.",
-		"Child marriage": "The age of marriage in the texts, in history and in modern law.",
-		"China": "Islam in China, from the Tang dynasty to the present day.",
-		"Christians": "What the Quran and the Prophet said about Christians, and how Muslims live beside them.",
-		"Christmas": "Articles on Christmas: the date of the feast, its customs, the Quran's account of the birth of Jesus, and the rulings on greetings.",
-		"Comma Johanneum": "",
-		"Companions of the Prophet": "The men and women who knew the Prophet and carried his teaching.",
-		"Conversion": "People who come to Islam: their numbers, and what a newcomer needs to know.",
-		"Creation": "The Quran on how God made the heavens, the earth and man.",
-		"Crucifixion": "The Quran on the crucifixion of Jesus, and how the commentators read it.",
-		"Crusades": "",
-		"Day of Judgement": "The Last Day, when every soul answers for its deeds.",
-		"Demographics": "How many Muslims there are, where they live and how the numbers are changing.",
-		"Dhikr": "",
-		"Divine attributes": "The names and attributes of God in the Quran, and how the theologians read them.",
-		"Divine decree": "Qadar: belief that God knows and decrees all things, and what that means for human choice.",
-		"Divinity of Jesus": "Whether Jesus claimed to be God, read from the gospels and from the Quran.",
-		"Dome of the Rock": "",
-		"Dua": "Supplication: asking God directly, with no one in between.",
-		"Early Christianity": "The first centuries of the Church: its sects, its debates and its scriptures.",
-		"Early Muslims": "The first generations of Muslims in Mecca and Medina.",
-		"Ethics": "The moral teaching of the Quran and the case that morality needs God.",
-		"Ethics of war": "The rules Islam sets for fighting: who may be fought, when, and who may never be harmed.",
-		"Existence of God": "Arguments that the world points to its Creator.",
-		"Extremism": "Groups that declare other Muslims unbelievers and take up arms, and what the scholars answered.",
-		"Ezra": "",
-		"Fasting": "Fasting in Ramadan and at other times, its rules and its purpose.",
-		"Fatima": "Fatima, daughter of the Prophet and mother of al-Hasan and al-Husayn.",
-		"Fighting verses": "The Quran's verses on fighting, read with their context and their limits.",
-		"Fiqh": "Islamic jurisprudence: how the jurists derive rulings from the Quran and the Sunnah.",
-		"Five pillars": "The testimony of faith, prayer, zakat, fasting and the Hajj.",
-		"Freedom of religion": "The Quran on compulsion in faith, and the legal debate around it.",
-		"Gabriel": "Jibril, the angel who brought the revelation to the Prophet.",
-		"Gnosticism": "Early Christian sects that set a higher god against the god of the Old Testament.",
-		"Golden Age": "The centuries when Muslim cities led the world in science, medicine and learning.",
+		"abraham": "Articles on Abraham, the friend of God, in the Quran and in Genesis.",
+		"abrogation": "How the Quran and the jurists handle naskh, one ruling replacing an earlier one.",
+		"abu bakr": "Abu Bakr al-Siddiq, the first convert outside the Prophet's house and the first caliph.",
+		"adult suckling": "The reports on suckling an adult, read with their chains and the jurists' rulings.",
+		"afterlife": "What the Quran says comes after death: the grave, the resurrection and the reckoning.",
+		"aisha": "Aisha bint Abi Bakr, wife of the Prophet, narrator of hadith and teacher of the Companions.",
+		"allah": "The name of God in Arabic, used by Muslims and by Arabic-speaking Jews and Christians.",
+		"ancient israel": "The religion of Israel and Judah before the exile, as the texts and the digs show it.",
+		"angels": "Belief in the angels, one of the six articles of faith.",
+		"apostasy": "Leaving Islam: the texts, the classical rulings and the modern debate.",
+		"arabia before islam": "The Arabian peninsula before the Prophet: its shrines, its poets and its rites.",
+		"arabic": "The language of the Quran, its grammar and the words it gave to other languages.",
+		"archaeology": "What inscriptions, coins, manuscripts and digs add to the written sources.",
+		"ashari theology": "The school of al-Ashari on the attributes of God, taken as revealed and without likening.",
+		"astronomy": "Muslim astronomers, their instruments and the stars and craters that carry their names.",
+		"atheism": "Answers to the case against God, from the cosmos and from conscience.",
+		"atonement": "The Christian teaching that the death of Jesus reconciles mankind to God, and the Torah's sacrifices it draws on, set beside the Quran's call to repentance.",
+		"banu qurayza": "",
+		"battle of badr": "",
+		"bible": "The Bible as Muslims read it: honoured as a record that carries revelation, and examined as a text.",
+		"biblical contradictions": "Places where two passages of the Bible give different numbers, names or events.",
+		"biblical prophecy": "Old Testament passages read as prophecies, and what they say in their own setting.",
+		"black stone": "",
+		"blasphemy": "Articles on blasphemy and insults to the Prophet, and what Islamic law and Muslim courts have done with them.",
+		"calligraphy": "Arabic script as an art, on paper, on tile and on the walls of mosques.",
+		"cave of hira": "The cave near Mecca where the first revelation came to the Prophet.",
+		"child marriage": "The age of marriage in the texts, in history and in modern law.",
+		"china": "Islam in China, from the Tang dynasty to the present day.",
+		"christians": "What the Quran and the Prophet said about Christians, and how Muslims live beside them.",
+		"christmas": "Articles on Christmas: the date of the feast, its customs, the Quran's account of the birth of Jesus, and the rulings on greetings.",
+		"comma johanneum": "",
+		"companions of the prophet": "The men and women who knew the Prophet and carried his teaching.",
+		"conversion": "People who come to Islam: their numbers, and what a newcomer needs to know.",
+		"creation": "The Quran on how God made the heavens, the earth and man.",
+		"crucifixion": "The Quran on the crucifixion of Jesus, and how the commentators read it.",
+		"crusades": "",
+		"day of judgement": "The Last Day, when every soul answers for its deeds.",
+		"demographics": "How many Muslims there are, where they live and how the numbers are changing.",
+		"dhikr": "",
+		"divine attributes": "The names and attributes of God in the Quran, and how the theologians read them.",
+		"divine decree": "Qadar: belief that God knows and decrees all things, and what that means for human choice.",
+		"divinity of jesus": "Whether Jesus claimed to be God, read from the gospels and from the Quran.",
+		"dome of the rock": "",
+		"dua": "Supplication: asking God directly, with no one in between.",
+		"early christianity": "The first centuries of the Church: its sects, its debates and its scriptures.",
+		"early muslims": "The first generations of Muslims in Mecca and Medina.",
+		"ethics": "The moral teaching of the Quran and the case that morality needs God.",
+		"ethics of war": "The rules Islam sets for fighting: who may be fought, when, and who may never be harmed.",
+		"existence of god": "Arguments that the world points to its Creator.",
+		"extremism": "Groups that declare other Muslims unbelievers and take up arms, and what the scholars answered.",
+		"ezra": "",
+		"fasting": "Fasting in Ramadan and at other times, its rules and its purpose.",
+		"fatima": "Fatima, daughter of the Prophet and mother of al-Hasan and al-Husayn.",
+		"fighting verses": "The Quran's verses on fighting, read with their context and their limits.",
+		"fiqh": "Islamic jurisprudence: how the jurists derive rulings from the Quran and the Sunnah.",
+		"five pillars": "The testimony of faith, prayer, zakat, fasting and the Hajj.",
+		"freedom of religion": "The Quran on compulsion in faith, and the legal debate around it.",
+		"gabriel": "Jibril, the angel who brought the revelation to the Prophet.",
+		"gnosticism": "Early Christian sects that set a higher god against the god of the Old Testament.",
+		"golden age": "The centuries when Muslim cities led the world in science, medicine and learning.",
 		"gospels": "Matthew, Mark, Luke and John: what they say and how they came to be written.",
-		"Hadith": "The reports of what the Prophet said and did, and how scholars graded them.",
-		"Hadith criticism": "Reports critics cite against Islam, tested by the methods hadith scholars use.",
-		"Hajj": "The pilgrimage to Mecca, its rites and their origin with Abraham.",
-		"Haman": "Haman in the Quran and the claim that his place in the story is a mistake.",
-		"Hanif": "The hanifs, Arabs before Islam who kept to the religion of Abraham.",
-		"Hijab": "Articles on hijab and modesty, and the verses and reports behind them.",
-		"Homosexuality": "What the Quran, the hadith and the jurists say about same-sex desire and acts.",
-		"Hudud": "The fixed punishments of Islamic law and the strict conditions on applying them.",
-		"Injil": "The Gospel God gave to Jesus, as the Quran speaks of it.",
-		"Ishmael": "Articles on Ishmael, the son of Abraham and Hagar, in the Quran and in Genesis.",
-		"Islamic architecture": "Mosques, domes and minarets, and how builders fitted them to each land.",
-		"Islamic art": "Art made under the belief in one God: pattern, script and space.",
-		"Islamic Dilemma": "The argument that the Quran's praise of the Torah and the Gospel traps it, and its two claims answered.",
-		"Islamic scholarship": "The scholars, Muslim and Western, who shaped how Islam is studied.",
-		"Islamic science": "Discoveries and instruments from the Muslim world that science still uses.",
-		"Islamophobia": "Prejudice against Muslims, the claims that feed it and the harm it does.",
-		"Isnad": "The chain of narrators behind a report, and how scholars test it.",
-		"Isra and Miraj": "",
-		"Jerusalem": "Jerusalem in Islam: the first qibla, the Night Journey and the Dome of the Rock.",
-		"Jesus": "Jesus son of Mary, servant and messenger of God, in the Quran and in the gospels.",
-		"Jews": "What the Quran and the hadith say about the Jews, read in context.",
-		"Jihad": "Striving in the way of God, and what the Quran, the hadith and the jurists mean by it.",
-		"Jinn": "The jinn, beings made from smokeless fire, in the Quran and the hadith.",
-		"Jizya": "",
-		"Justice": "The Quran's demand for justice in trade, in law and between people.",
-		"Kaaba": "The House in Mecca that Abraham and Ishmael raised, and its history.",
-		"Khadija": "Khadija bint Khuwaylid, the Prophet's first wife and the first to believe.",
-		"Kharijites": "The Kharijites, the first group to break from the main body of Muslims, and the doctrine of takfir.",
-		"Laylat al-Qadr": "",
-		"Libraries": "The great libraries of the Muslim world, and the stories told about their loss.",
-		"Manuscripts": "The oldest copies of the Quran and the Bible, and what they show about the text.",
-		"Marriage": "Marriage in Islamic law: consent, rights, dowry and divorce.",
-		"Marriages of the Prophet": "The Prophet's wives, and the reasons the sources give for each marriage.",
-		"Mary": "Mary, mother of Jesus, the only woman named in the Quran.",
-		"Mecca": "Mecca, the city of the Kaaba and of the Prophet's birth.",
-		"Medina": "Medina, the city that took in the Prophet and became the first Muslim state.",
-		"Miracles": "The signs the prophets were given, and the miracle stories critics question.",
-		"Moses": "Moses in the Quran and the Torah, the prophet named most often in the Quran.",
-		"Mosques": "The mosque: its prayer, its manners and its many forms across the world.",
-		"Musaylima": "Musaylima, who claimed prophethood in Arabia and fought Abu Bakr.",
-		"Muslim societies": "Muslim-majority countries today: their people, their problems and their record.",
-		"Muslims in Europe": "Muslims in Europe and the claims made about them.",
-		"Mutah": "",
-		"Myths": "Popular claims about Islam set against the sources.",
-		"New Testament": "The 27 books of the New Testament, their authors and their manuscripts.",
-		"Old Testament": "The Hebrew Bible, its text, its translations and its history.",
-		"Orientalism": "Western scholarship on Islam, and where Muslim scholars part ways with it.",
-		"Original sin": "The Christian doctrine of Adam's sin and what passed to his descendants, and the Quran's account of Adam's repentance.",
-		"Paradise": "The Garden the Quran promises, and what its descriptions mean.",
-		"Paul": "Paul of Tarsus, his letters and his claim to speak for Jesus.",
-		"People of the Book": "Jews and Christians as the Quran addresses them.",
-		"Pew Research": "Figures from the Pew Research Center on the world's religions.",
-		"Polemics": "Common attacks on Islam, answered from the sources.",
-		"Polytheism": "The worship of many gods, in Arabia and in ancient Israel.",
-		"Prayer": "Salah, the five daily prayers, and how the Prophet taught them.",
-		"Prophecy": "Predictions in the Quran and the hadith, and whether they came true.",
-		"Prophet Muhammad": "The life, character and mission of Muhammad, the final messenger of God.",
-		"Prophethood": "What a prophet is in Islam, and the signs of a true one.",
-		"Prophets": "The prophets of the Quran, from Adam to Muhammad.",
-		"Pseudepigrapha": "Books written under the name of someone who did not write them.",
-		"Qibla": "",
-		"Qiraat": "The recognised readings of the Quran and how they were passed down.",
-		"Quran": "The Quran: its message, its language and its claims about itself.",
-		"Quran and history": "Quranic stories set beside other ancient sources.",
-		"Quran and science": "Scientific claims made for the Quran, and an honest grading of them.",
-		"Quran commentary": "How the classical commentators read a verse, in tafsir.",
-		"Quran preservation": "How the Quran was recorded, collected and passed down.",
-		"Race": "",
-		"Ramadan": "The month of fasting and the Night of Power within it.",
-		"Repentance": "Tawbah, turning back to God: its conditions in Islamic teaching, and the practice of contrition and confession in the churches.",
-		"Revelation": "How God spoke to the Prophet, and how the Quran came down.",
-		"Revisionism": "The theory that the early sources on Islam cannot be trusted, and the evidence against it.",
-		"Riba": "",
-		"Ridda wars": "",
-		"Same God": "Whether Muslims, Jews and Christians worship the same God.",
-		"Satan": "Iblis and the devils in the Quran and the hadith.",
-		"Satanic Verses": "",
-		"Septuagint": "The Greek translation of the Hebrew scriptures that the early Church used.",
-		"Sharia": "Islamic law: its sources, its aims and what it is often mistaken for.",
-		"Shia Islam": "The Shia branch of Islam and where its law differs from the Sunni schools.",
-		"Shirk": "Associating partners with God, the one sin the Quran says God will not forgive.",
-		"Signs of the Hour": "The signs the hadith say will come before the end of the world.",
-		"Sira": "The biographies of the Prophet, from Ibn Ishaq onward.",
-		"Slavery": "Slavery in Islamic law and history, and the Quran's steps toward ending it.",
-		"Sources of the Quran": "The claim that the Quran borrowed from other books and people, answered.",
-		"Southeast Asia": "Muslims in Indonesia, Malaysia and their neighbours.",
-		"Stoning verse": "The report of a verse on stoning that is not in the written Quran.",
-		"Sword verse": "Quran 9:5, the verse named the Sword Verse, and how far the jurists said it reaches.",
-		"Tabari": "Al-Tabari, historian and commentator, and how to read the reports he collected.",
-		"Tahrif": "The charge that scripture was altered, in the Quran and in the debates around it.",
-		"Taqiyya": "",
-		"Tawhid": "The oneness of God, the core of Islam.",
-		"Terrorism": "Attacks on civilians for a political or religious end, the data on who carries them out and who suffers them, and what the scholars say.",
-		"Textual criticism": "The study of manuscripts to recover what a text first said.",
-		"Torah": "The Torah God gave to Moses, as the Quran speaks of it.",
-		"Trinity": "The doctrine of the Trinity, tested against the Bible and the Quran.",
-		"Umar ibn al-Khattab": "Umar ibn al-Khattab, the second caliph.",
-		"Ummi": "",
-		"Uthman": "Uthman ibn Affan, the third caliph, and the copies of the Quran he sent out.",
-		"Violence": "Violence done in the name of Islam, and what the texts say about it.",
-		"Women in Islam": "Women in the Quran, in the law and in the life of the Prophet.",
-		"Worship": "Ibadah: prayer, remembrance and devotion directed to God alone.",
-		"Yahweh": "The God of Israel in the Hebrew Bible, and the questions scholars ask about his origins."
+		"hadith": "The reports of what the Prophet said and did, and how scholars graded them.",
+		"hadith criticism": "Reports critics cite against Islam, tested by the methods hadith scholars use.",
+		"hajj": "The pilgrimage to Mecca, its rites and their origin with Abraham.",
+		"haman": "Haman in the Quran and the claim that his place in the story is a mistake.",
+		"hanif": "The hanifs, Arabs before Islam who kept to the religion of Abraham.",
+		"hijab": "Articles on hijab and modesty, and the verses and reports behind them.",
+		"homosexuality": "What the Quran, the hadith and the jurists say about same-sex desire and acts.",
+		"hudud": "The fixed punishments of Islamic law and the strict conditions on applying them.",
+		"injil": "The Gospel God gave to Jesus, as the Quran speaks of it.",
+		"ishmael": "Articles on Ishmael, the son of Abraham and Hagar, in the Quran and in Genesis.",
+		"islamic architecture": "Mosques, domes and minarets, and how builders fitted them to each land.",
+		"islamic art": "Art made under the belief in one God: pattern, script and space.",
+		"islamic dilemma": "The argument that the Quran's praise of the Torah and the Gospel traps it, and its two claims answered.",
+		"islamic scholarship": "The scholars, Muslim and Western, who shaped how Islam is studied.",
+		"islamic science": "Discoveries and instruments from the Muslim world that science still uses.",
+		"islamophobia": "Prejudice against Muslims, the claims that feed it and the harm it does.",
+		"isnad": "The chain of narrators behind a report, and how scholars test it.",
+		"isra and miraj": "",
+		"jerusalem": "Jerusalem in Islam: the first qibla, the Night Journey and the Dome of the Rock.",
+		"jesus": "Jesus son of Mary, servant and messenger of God, in the Quran and in the gospels.",
+		"jews": "What the Quran and the hadith say about the Jews, read in context.",
+		"jihad": "Striving in the way of God, and what the Quran, the hadith and the jurists mean by it.",
+		"jinn": "The jinn, beings made from smokeless fire, in the Quran and the hadith.",
+		"jizya": "",
+		"justice": "The Quran's demand for justice in trade, in law and between people.",
+		"kaaba": "The House in Mecca that Abraham and Ishmael raised, and its history.",
+		"khadija": "Khadija bint Khuwaylid, the Prophet's first wife and the first to believe.",
+		"kharijites": "The Kharijites, the first group to break from the main body of Muslims, and the doctrine of takfir.",
+		"laylat al-qadr": "",
+		"libraries": "The great libraries of the Muslim world, and the stories told about their loss.",
+		"manuscripts": "The oldest copies of the Quran and the Bible, and what they show about the text.",
+		"marriage": "Marriage in Islamic law: consent, rights, dowry and divorce.",
+		"marriages of the prophet": "The Prophet's wives, and the reasons the sources give for each marriage.",
+		"mary": "Mary, mother of Jesus, the only woman named in the Quran.",
+		"mecca": "Mecca, the city of the Kaaba and of the Prophet's birth.",
+		"medina": "Medina, the city that took in the Prophet and became the first Muslim state.",
+		"miracles": "The signs the prophets were given, and the miracle stories critics question.",
+		"moses": "Moses in the Quran and the Torah, the prophet named most often in the Quran.",
+		"mosques": "The mosque: its prayer, its manners and its many forms across the world.",
+		"musaylima": "Musaylima, who claimed prophethood in Arabia and fought Abu Bakr.",
+		"muslim societies": "Muslim-majority countries today: their people, their problems and their record.",
+		"muslims in europe": "Muslims in Europe and the claims made about them.",
+		"mutah": "",
+		"myths": "Popular claims about Islam set against the sources.",
+		"new testament": "The 27 books of the New Testament, their authors and their manuscripts.",
+		"old testament": "The Hebrew Bible, its text, its translations and its history.",
+		"orientalism": "Western scholarship on Islam, and where Muslim scholars part ways with it.",
+		"original sin": "The Christian doctrine of Adam's sin and what passed to his descendants, and the Quran's account of Adam's repentance.",
+		"paradise": "The Garden the Quran promises, and what its descriptions mean.",
+		"paul": "Paul of Tarsus, his letters and his claim to speak for Jesus.",
+		"people of the book": "Jews and Christians as the Quran addresses them.",
+		"pew research": "Figures from the Pew Research Center on the world's religions.",
+		"polemics": "Common attacks on Islam, answered from the sources.",
+		"polytheism": "The worship of many gods, in Arabia and in ancient Israel.",
+		"prayer": "Salah, the five daily prayers, and how the Prophet taught them.",
+		"prophecy": "Predictions in the Quran and the hadith, and whether they came true.",
+		"prophet muhammad": "The life, character and mission of Muhammad, the final messenger of God.",
+		"prophethood": "What a prophet is in Islam, and the signs of a true one.",
+		"prophets": "The prophets of the Quran, from Adam to Muhammad.",
+		"pseudepigrapha": "Books written under the name of someone who did not write them.",
+		"qibla": "",
+		"qiraat": "The recognised readings of the Quran and how they were passed down.",
+		"quran": "The Quran: its message, its language and its claims about itself.",
+		"quran and history": "Quranic stories set beside other ancient sources.",
+		"quran and science": "Scientific claims made for the Quran, and an honest grading of them.",
+		"quran commentary": "How the classical commentators read a verse, in tafsir.",
+		"quran preservation": "How the Quran was recorded, collected and passed down.",
+		"race": "",
+		"ramadan": "The month of fasting and the Night of Power within it.",
+		"repentance": "Tawbah, turning back to God: its conditions in Islamic teaching, and the practice of contrition and confession in the churches.",
+		"revelation": "How God spoke to the Prophet, and how the Quran came down.",
+		"revisionism": "The theory that the early sources on Islam cannot be trusted, and the evidence against it.",
+		"riba": "",
+		"ridda wars": "",
+		"same god": "Whether Muslims, Jews and Christians worship the same God.",
+		"satan": "Iblis and the devils in the Quran and the hadith.",
+		"satanic verses": "",
+		"septuagint": "The Greek translation of the Hebrew scriptures that the early Church used.",
+		"sharia": "Islamic law: its sources, its aims and what it is often mistaken for.",
+		"shia islam": "The Shia branch of Islam and where its law differs from the Sunni schools.",
+		"shirk": "Associating partners with God, the one sin the Quran says God will not forgive.",
+		"signs of the hour": "The signs the hadith say will come before the end of the world.",
+		"sira": "The biographies of the Prophet, from Ibn Ishaq onward.",
+		"slavery": "Slavery in Islamic law and history, and the Quran's steps toward ending it.",
+		"sources of the quran": "The claim that the Quran borrowed from other books and people, answered.",
+		"southeast asia": "Muslims in Indonesia, Malaysia and their neighbours.",
+		"stoning verse": "The report of a verse on stoning that is not in the written Quran.",
+		"sword verse": "Quran 9:5, the verse named the Sword Verse, and how far the jurists said it reaches.",
+		"tabari": "Al-Tabari, historian and commentator, and how to read the reports he collected.",
+		"tahrif": "The charge that scripture was altered, in the Quran and in the debates around it.",
+		"taqiyya": "",
+		"tawhid": "The oneness of God, the core of Islam.",
+		"terrorism": "Attacks on civilians for a political or religious end, the data on who carries them out and who suffers them, and what the scholars say.",
+		"textual criticism": "The study of manuscripts to recover what a text first said.",
+		"torah": "The Torah God gave to Moses, as the Quran speaks of it.",
+		"trinity": "The doctrine of the Trinity, tested against the Bible and the Quran.",
+		"umar ibn al-khattab": "Umar ibn al-Khattab, the second caliph.",
+		"ummi": "",
+		"uthman": "Uthman ibn Affan, the third caliph, and the copies of the Quran he sent out.",
+		"violence": "Violence done in the name of Islam, and what the texts say about it.",
+		"women in islam": "Women in the Quran, in the law and in the life of the Prophet.",
+		"worship": "Ibadah: prayer, remembrance and devotion directed to God alone.",
+		"yahweh": "The God of Israel in the Hebrew Bible, and the questions scholars ask about his origins."
 	}
 }

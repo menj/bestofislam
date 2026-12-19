@@ -7,15 +7,17 @@
   "tr": "Arḍ",
   "def": "The Quran describes the earth as spread out as a resting place for people; Ibn Hazm argued that it is round (<em>al-Fiṣal</em>, part 2, p. 78).",
   "what": [
-   "The Quran says God “spread out” the earth (<em>dahāhā</em>, 79:30; <em>madda</em>, 13:3), made it a resting place (2:22) and set mountains on it as stabilisers (16:15). It also speaks of the night wrapping or coiling around the day (39:5). These are descriptions as seen from the ground."
+   "The Quran says God “spread out” the earth (<em>dahāhā</em>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=79&amp;verse=30\">79:30</a>; <em>madda</em>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=13&amp;verse=3\">13:3</a>), made it a resting place (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=22\">2:22</a>) and set mountains on it as stabilisers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=15\">16:15</a>). It also speaks of the night wrapping or coiling around the day (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=5\">39:5</a>). These are descriptions as seen from the ground."
   ],
   "misread": "That the Quran teaches a flat earth, or that it states the earth is egg-shaped.",
   "sources": [
-   "The word in 79:30 has been rendered “spread out”, and some translate it “egg-shaped” on the basis of a rarer meaning, which scholars do not generally accept. The earth was known to be a sphere: al-Biruni and the astronomers under the caliph al-Ma’mun measured its circumference in the ninth century, and Ibn Hazm argued from it. The Quran’s point in the verses is God’s provision."
+   "The word in <a href=\"https://corpus.quran.com/translation.jsp?chapter=79&amp;verse=30\">79:30</a> has been rendered “spread out”, and some translate it “egg-shaped” on the basis of a rarer meaning, which scholars do not generally accept. The earth was known to be a sphere: al-Biruni and the astronomers under the caliph al-Ma’mun measured its circumference in the ninth century, and Ibn Hazm argued from it. The Quran’s point in the verses is God’s provision."
   ],
   "terms": [
    "astronomy",
-   "creation"
+   "creation",
+   "taskhir",
+   "istimar"
   ],
   "articles": [
    "moon-craters",
@@ -56,7 +58,7 @@
   "tr": "Zalzala",
   "def": "In the Quran earthquakes are among the signs by which earlier peoples were destroyed, and chapter 99 describes the final quake.",
   "what": [
-   "Thamud and Midian were seized by an earthquake (7:78, 7:91). Chapter 99, “The Earthquake”, describes the earth shaken and giving up its burdens on the Day of Judgement, when people see the results of what they did, “anyone who has done an atom's weight of good, see it” (99:7)."
+   "Thamud and Midian were seized by an earthquake (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=78\">7:78</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=91\">7:91</a>). Chapter 99, “The Earthquake”, describes the earth shaken and giving up its burdens on the Day of Judgement, when people see the results of what they did, “anyone who has done an atom's weight of good, see it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=99&amp;verse=7\">99:7</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -88,11 +90,11 @@
   "tr": "Mashriq wa-maghrib",
   "def": "“To God belong the east and the west” (2:115): no direction contains God, though prayer faces the Kaaba.",
   "what": [
-   "“To Allah belong the east and the West: Whithersoever ye turn, there is the presence of Allah” (2:115). “It is not righteousness that ye turn your faces Towards east or West; but it is righteousness- to believe in Allah and the Last Day…” (2:177). The Quran also speaks of “the Lord of the two easts and the two wests” (55:17), and “Lord of the East and the West” (73:9)."
+   "“To Allah belong the east and the West: Whithersoever ye turn, there is the presence of Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=115\">2:115</a>). “It is not righteousness that ye turn your faces Towards east or West; but it is righteousness- to believe in Allah and the Last Day…” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=177\">2:177</a>). The Quran also speaks of “the Lord of the two easts and the two wests” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=17\">55:17</a>), and “Lord of the East and the West” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=73&amp;verse=9\">73:9</a>)."
   ],
   "misread": "",
   "sources": [
-   "The two easts and two wests are read as the two points of sunrise and sunset in summer and winter. The direction of prayer was changed from Jerusalem to Mecca in 2 AH (2:142–150), as the entry on the qibla explains."
+   "The two easts and two wests are read as the two points of sunrise and sunset in summer and winter. The direction of prayer was changed from Jerusalem to Mecca in 2 AH (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=142\">2:142–150</a>), as the entry on the qibla explains."
   ],
   "terms": [
    "salah",
@@ -138,12 +140,13 @@
   ],
   "misread": "That the Quran’s account of Jesus comes from the Ebionites.",
   "sources": [
-   "Adolf von Harnack and Hans-Joachim Schoeps proposed a link, and Muslims reject it. The Quran affirms the virgin birth (3:47, 19:20), which the Ebionites generally denied, and it does not describe Jesus as a Jewish sect’s teacher. Its portrait of Jesus is the Quran’s own, and Muslims hold that it comes from God."
+   "Adolf von Harnack and Hans-Joachim Schoeps proposed a link, and Muslims reject it. The Quran affirms the virgin birth (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=47\">3:47</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=20\">19:20</a>), which the Ebionites generally denied, and it does not describe Jesus as a Jewish sect’s teacher. Its portrait of Jesus is the Quran’s own, and Muslims hold that it comes from God."
   ],
   "terms": [
    "isa",
    "arius",
-   "adoptionism"
+   "adoptionism",
+   "irenaeus"
   ],
   "articles": [
    "jesus-not-god"
@@ -166,7 +169,8 @@
   ],
   "terms": [
    "salah",
-   "astronomy"
+   "astronomy",
+   "ibrahim-ibn-muhammad"
   ],
   "articles": [],
   "aliases": [],
@@ -199,13 +203,15 @@
   "tr": "taʿlīm",
   "def": "Islam makes seeking knowledge a duty, and Muslim societies built schools, libraries and universities.",
   "what": [
-   "The first revelation begins “Read” (96:1). The Prophet (peace be upon him) freed Badr captives who could teach ten Muslims to read (Musnad Ahmad). The madrasa system, from the eleventh century, set up endowed schools, and al-Qarawiyyin in Fez, founded by Fatima al-Fihri in 859 CE, is often called the oldest continuously operating university."
+   "The first revelation begins “Read” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=96&amp;verse=1\">96:1</a>). The Prophet (peace be upon him) freed Badr captives who could teach ten Muslims to read (Musnad Ahmad). The madrasa system, from the eleventh century, set up endowed schools, and al-Qarawiyyin in Fez, founded by Fatima al-Fihri in 859 CE, is often called the oldest continuously operating university."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "knowledge",
-   "alim"
+   "alim",
+   "ilm-al",
+   "jadidism"
   ],
   "articles": [
    "jizya",
@@ -238,7 +244,7 @@
   "tr": "Miṣr",
   "def": "The land of Joseph and of Moses, whose stories the Quran tells at length.",
   "what": [
-   "Joseph rose in Egypt from a slave to a minister (12:21, 12:54–56), and later Moses faced Pharaoh there. The Quran names nine signs given to Moses (17:101), among them the flood, locusts, lice, frogs and blood (7:133), and tells of the sea parting (26:63). Pharaoh’s pursuit ends with his drowning, and God says “This day shall We save thee in the body, that thou mayest be a sign to those who come after thee” (10:92)."
+   "Joseph rose in Egypt from a slave to a minister (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=21\">12:21</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=54\">12:54–56</a>), and later Moses faced Pharaoh there. The Quran names nine signs given to Moses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=101\">17:101</a>), among them the flood, locusts, lice, frogs and blood (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=133\">7:133</a>), and tells of the sea parting (<a href=\"https://corpus.quran.com/translation.jsp?chapter=26&amp;verse=63\">26:63</a>). Pharaoh’s pursuit ends with his drowning, and God says “This day shall We save thee in the body, that thou mayest be a sign to those who come after thee” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=92\">10:92</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -316,7 +322,10 @@
   "terms": [
    "sawm",
    "hajj",
-   "zakat"
+   "zakat",
+   "astaghfiru-allah-li-wa-lakum",
+   "id-mubarak",
+   "kabbara"
   ],
   "articles": [],
   "aliases": [
@@ -345,14 +354,15 @@
   "epithet": "عليه السلام",
   "def": "Elijah, a prophet of Israel who the Quran says called his people from Baal to God.",
   "what": [
-   "The Quran lists Elijah among the righteous (6:85) and tells of his call: “Do you invoke Baal and forsake the best of creators?” (37:123–126). He is praised: “peace upon Elijah” (37:130). A later passage speaks of “Ilyasin”, which some read as the same name."
+   "The Quran lists Elijah among the righteous (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=85\">6:85</a>) and tells of his call: “Do you invoke Baal and forsake the best of creators?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=123\">37:123–126</a>). He is praised: “peace upon Elijah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=130\">37:130</a>). A later passage speaks of “Ilyasin”, which some read as the same name."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "baal",
    "elisha",
-   "kutub"
+   "kutub",
+   "idris"
   ],
   "articles": [
    "prophets-you-may-not-know"
@@ -371,10 +381,12 @@
   "epithet": "عليه السلام",
   "def": "Elisha, a prophet named among the righteous (6:86, 38:48).",
   "what": [
-   "The Quran names him with Ishmael, Jonah and Lot among those “whom We favoured over the worlds” (6:86), and again among “the chosen and the best” (38:48). The stories of his miracles are not told in the Quran."
+   "The Quran names him with Ishmael, Jonah and Lot among those “whom We favoured over the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=86\">6:86</a>), and again among “the chosen and the best” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=48\">38:48</a>). The stories of his miracles are not told in the Quran."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Quran names him <em>al-Yasaʿ</em>, and Muslims identify him with the Elisha of the Bible, who follows Elijah (<em>Ilyās</em>) as prophet in <a href=\"https://thebible.exposed/bible/2-kings/2/\">2 Kings 2</a>. The Quran names him twice and tells no story of him, so the wonders the Bible ascribes to him are no part of the Quran’s account."
+  ],
   "terms": [
    "elijah",
    "kutub"
@@ -395,7 +407,7 @@
   "tr": "",
   "def": "The Quran describes human creation from clay and then a drop, a clinging substance, and a lump, in stages (23:12–14).",
   "what": [
-   "“We created man from an essence of clay; then We made him a drop in a firm resting place; then We made the drop a clinging clot, then the clot a lump, then made the lump bones, then clothed the bones with flesh; then We produced him as another creation” (23:12–14; also 22:5, 75:37–39). The Prophet (peace be upon him) is reported to have said that the creation is assembled over forty days, and that an angel then breathes in the spirit (<a href=\"https://sunnah.com/bukhari:3208\">Sahih al-Bukhari 3208</a>)."
+   "“We created man from an essence of clay; then We made him a drop in a firm resting place; then We made the drop a clinging clot, then the clot a lump, then made the lump bones, then clothed the bones with flesh; then We produced him as another creation” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=23&amp;verse=12\">23:12–14</a>; also <a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=5\">22:5</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=75&amp;verse=37\">75:37–39</a>). The Prophet (peace be upon him) is reported to have said that the creation is assembled over forty days, and that an angel then breathes in the spirit (<a href=\"https://sunnah.com/bukhari:3208\">Sahih al-Bukhari 3208</a>)."
   ],
   "misread": "That the Quran gets embryology wrong, or that it predicted modern embryology.",
   "sources": [
@@ -404,7 +416,10 @@
   "terms": [
    "biology",
    "birth",
-   "commission-on-scientific-signs"
+   "commission-on-scientific-signs",
+   "conception",
+   "anatomy",
+   "bucaille-maurice"
   ],
   "articles": [],
   "aliases": [
@@ -429,14 +444,15 @@
   "tr": "ʿAdūw",
   "def": "The Quran tells believers to repel evil with good, to be just to enemies, and perhaps to turn enmity into friendship.",
   "what": [
-   "“Repel evil with what is better, and the one between whom and you is enmity will be as if he were a close friend” (41:34). “let not the hatred of others to you make you swerve to wrong and depart from justice. Be just: that is next to piety” (5:8). “Perhaps God will place affection between you and those whom you have held as enemies” (60:7). The Prophet (peace be upon him), after he was stoned at Ta’if, was offered by the angel of the mountains to crush the town between two mountains. He refused, saying “perhaps God will bring from their descendants those who worship God alone” (<a href=\"https://sunnah.com/bukhari:3231\">Sahih al-Bukhari 3231</a>)."
+   "“Repel evil with what is better, and the one between whom and you is enmity will be as if he were a close friend” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=41&amp;verse=34\">41:34</a>). “let not the hatred of others to you make you swerve to wrong and depart from justice. Be just: that is next to piety” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=8\">5:8</a>). “Perhaps God will place affection between you and those whom you have held as enemies” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=60&amp;verse=7\">60:7</a>). The Prophet (peace be upon him), after he was stoned at Ta’if, was offered by the angel of the mountains to crush the town between two mountains. He refused, saying “perhaps God will bring from their descendants those who worship God alone” (<a href=\"https://sunnah.com/bukhari:3231\">Sahih al-Bukhari 3231</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "aggression",
    "ihsan",
-   "curses-and-cursing"
+   "curses-and-cursing",
+   "hatred-and-hate-speech"
   ],
   "articles": [
    "crucifixion-quran",
@@ -464,13 +480,17 @@
   "tr": "",
   "def": "The Quran calls humans stewards (<em>khalīfa</em>) of the earth, forbids waste and corruption, and sets a balance (<em>mīzān</em>).",
   "what": [
-   "“Eat and drink, but do not be wasteful; He does not love the wasteful” (7:31, 6:141). “Do not cause corruption on the earth after it has been set right” (7:56). “He raised the heaven and set up the balance, so do not transgress the balance” (55:7–8). The Prophet (peace be upon him) said that if the Hour is about to come and one of you has a sapling in his hand, he should plant it (Ahmad), and that any Muslim who plants a tree or sows a crop from which a bird, person or animal eats has given charity (<a href=\"https://sunnah.com/bukhari:2320\">Sahih al-Bukhari 2320</a>)."
+   "“Eat and drink, but do not be wasteful; He does not love the wasteful” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=31\">7:31</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=141\">6:141</a>). “Do not cause corruption on the earth after it has been set right” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=56\">7:56</a>). “He raised the heaven and set up the balance, so do not transgress the balance” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=7\">55:7–8</a>). The Prophet (peace be upon him) said that if the Hour is about to come and one of you has a sapling in his hand, he should plant it (Ahmad), and that any Muslim who plants a tree or sows a crop from which a bird, person or animal eats has given charity (<a href=\"https://sunnah.com/bukhari:2320\">Sahih al-Bukhari 2320</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "animals",
-   "zakat"
+   "zakat",
+   "sakhkhara",
+   "amara",
+   "istimar",
+   "taskhir"
   ],
   "articles": [],
   "aliases": [
@@ -487,7 +507,7 @@
   "tr": "Ḥasad",
   "def": "Envy, the wish that another lose what God has given him, is forbidden and condemned in the Quran (4:32, 113:5).",
   "what": [
-   "“Do not covet what God has bestowed on some of you over others” (4:32). Chapter 113 asks refuge “from the mischief of the envious one as he practises envy”. The Prophet (peace be upon him) said: “Do not envy one another, and do not hate one another” (<a href=\"https://sunnah.com/bukhari:6065\">Sahih al-Bukhari 6065</a>). He allowed envy only in a figure of speech, for two people: one who is given wealth and spends it rightly, and one who is given wisdom and teaches it (<a href=\"https://sunnah.com/bukhari:73\">Sahih al-Bukhari 73</a>)."
+   "“Do not covet what God has bestowed on some of you over others” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=32\">4:32</a>). Chapter 113 asks refuge “from the mischief of the envious one as he practises envy”. The Prophet (peace be upon him) said: “Do not envy one another, and do not hate one another” (<a href=\"https://sunnah.com/bukhari:6065\">Sahih al-Bukhari 6065</a>). He allowed envy only in a figure of speech, for two people: one who is given wealth and spends it rightly, and one who is given wisdom and teaches it (<a href=\"https://sunnah.com/bukhari:73\">Sahih al-Bukhari 73</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -517,16 +537,19 @@
   "tr": "Musāwāt",
   "def": "The Quran teaches the equality of all people before God (49:13) and commands justice (4:135); the rules of classical law, however, did draw distinctions of status.",
   "what": [
-   "“O you who believe, stand firmly for justice, as witnesses for God, even against yourselves, or your parents and relatives” (4:135). The Quran says the noblest before God is the most pious (49:13). The Prophet (peace be upon him) said that no Arab is superior to a non-Arab except in piety. The Quran’s “law of retaliation” (2:178) sets equal penalty for killing."
+   "“O you who believe, stand firmly for justice, as witnesses for God, even against yourselves, or your parents and relatives” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=135\">4:135</a>). The Quran says the noblest before God is the most pious (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=13\">49:13</a>). The Prophet (peace be upon him) said that no Arab is superior to a non-Arab except in piety. The Quran’s “law of retaliation” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=178\">2:178</a>) sets equal penalty for killing."
   ],
   "misread": "That Islam teaches the equality of all people in law, or that it teaches the inequality of some.",
   "sources": [
-   "Classical law made distinctions between free and slave, Muslim and non-Muslim, man and woman in some matters of inheritance, witness and retaliation. The principle is equality before God and justice for all (49:13, 4:135), and many Muslim-majority states have revised the particular rules in law."
+   "Classical law made distinctions between free and slave, Muslim and non-Muslim, man and woman in some matters of inheritance, witness and retaliation. The principle is equality before God and justice for all (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=13\">49:13</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=135\">4:135</a>), and many Muslim-majority states have revised the particular rules in law."
   ],
   "terms": [
    "human-dignity",
    "inheritance",
-   "dhimmi"
+   "dhimmi",
+   "bilal",
+   "judgement",
+   "justice"
   ],
   "articles": [],
   "aliases": [],
@@ -570,14 +593,17 @@
   "tr": "Akhlāq",
   "def": "The Quran’s teaching on character, justice, honesty and kindness in everyday life.",
   "what": [
-   "“Allah commands justice, the doing of good, and liberality to kith and kin, and He forbids all shameful deeds, and injustice and rebellion” (16:90). “Be just; it is closer to piety” (5:8). “Do not follow what you have no knowledge of” (17:36). “Avoid much suspicion” (49:12). The Quran tells the Prophet (peace be upon him): “you are of great character” (68:4). He said that he was sent to perfect good character (Ahmad)."
+   "“Allah commands justice, the doing of good, and liberality to kith and kin, and He forbids all shameful deeds, and injustice and rebellion” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=90\">16:90</a>). “Be just; it is closer to piety” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=8\">5:8</a>). “Do not follow what you have no knowledge of” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=36\">17:36</a>). “Avoid much suspicion” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=12\">49:12</a>). The Quran tells the Prophet (peace be upon him): “you are of great character” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=68&amp;verse=4\">68:4</a>). He said that he was sent to perfect good character (Ahmad)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "ihsan",
    "taqwa",
-   "sharia"
+   "sharia",
+   "birr-al",
+   "golden-rule",
+   "sidq"
   ],
   "articles": [],
   "aliases": [
@@ -610,9 +636,14 @@
   "sources": [],
   "terms": [
    "arius",
-   "isa"
+   "isa",
+   "council-of-nicaea"
   ],
-  "articles": [],
+  "articles": [
+   "disputed-books-of-the-new-testament",
+   "second-peter",
+   "genealogies-of-jesus"
+  ],
   "aliases": []
  },
  {
@@ -623,11 +654,11 @@
   "tr": "Ḥawwāʾ",
   "def": "Adam’s wife, who in the Quran shares Adam’s mistake and his repentance.",
   "what": [
-   "The Quran does not name her. It says God created people “from a single person, created, of like nature, His mate” (4:1). In the story of the tree both Adam and his wife are tempted and both repent (7:19–23); in 20:121 the slip is Adam’s, and in 2:36 Satan caused both of them to slip. The Quran does not blame her alone."
+   "The Quran does not name her. It says God created people “from a single person, created, of like nature, His mate” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=1\">4:1</a>). In the story of the tree both Adam and his wife are tempted and both repent (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=19\">7:19–23</a>); in <a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=121\">20:121</a> the slip is Adam’s, and in <a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=36\">2:36</a> Satan caused both of them to slip. The Quran does not blame her alone."
   ],
   "misread": "That Islam blames woman for the fall, or that she was made from a rib.",
   "sources": [
-   "A hadith says that “woman was created from a rib, so treat women kindly” (<a href=\"https://sunnah.com/bukhari:3331\">Sahih al-Bukhari 3331</a>). Its own wording opens and closes with “treat women kindly” (Sahih al-Bukhari 3331), and it uses a figure of speech about women’s nature as advice on kindness. The Quran’s own account says nothing of a rib."
+   "A hadith says that “woman was created from a rib, so treat women kindly” (<a href=\"https://sunnah.com/bukhari:3331\">Sahih al-Bukhari 3331</a>). Its own wording opens and closes with “treat women kindly” (<a href=\"https://sunnah.com/bukhari:3331\">Sahih al-Bukhari 3331</a>), and it uses a figure of speech about women’s nature as advice on kindness. The Quran’s own account says nothing of a rib."
   ],
   "terms": [
    "adam",
@@ -647,14 +678,17 @@
   "tr": "Sharr",
   "def": "The Quran teaches that good and evil befall people as trials by God’s permission, and that a person is responsible for his own wrong.",
   "what": [
-   "“Whatever good befalls you is from God, and whatever evil befalls you is from yourself” (4:79). “We test you by evil and by good by way of trial” (21:35). The Quran also says “repel evil with what is better” (41:34, 13:22) and describes the reward of the patient (28:54)."
+   "“Whatever good befalls you is from God, and whatever evil befalls you is from yourself” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=79\">4:79</a>). “We test you by evil and by good by way of trial” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=35\">21:35</a>). The Quran also says “repel evil with what is better” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=41&amp;verse=34\">41:34</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=13&amp;verse=22\">13:22</a>) and describes the reward of the patient (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=54\">28:54</a>)."
   ],
   "misread": "",
   "sources": [],
   "terms": [
    "adversity",
    "iblis",
-   "qadar"
+   "qadar",
+   "batil",
+   "hasanah-al",
+   "khabith-al"
   ],
   "articles": [
    "fate-and-free-will",
@@ -690,7 +724,8 @@
   "terms": [
    "envy",
    "shirk",
-   "dhikr"
+   "dhikr",
+   "ma-shaa-allah"
   ],
   "articles": [],
   "aliases": [
@@ -717,11 +752,11 @@
   "tr": "",
   "def": "Muslims differ on evolution: many accept it for animals, and most hold that Adam was created directly.",
   "what": [
-   "The Quran says that God created people “in stages” (71:14) and “from clay” (38:71). Medieval writers such as al-Jahiz and Ibn Khaldun described a gradual ranking of living things, which some modern writers have called a forerunner. In recent times Muslim opinion has been divided: some accept evolution, some reject it, and some, like many Christians, accept it and hold that God guided it."
+   "The Quran says that God created people “in stages” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=71&amp;verse=14\">71:14</a>) and “from clay” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=71\">38:71</a>). Medieval writers such as al-Jahiz and Ibn Khaldun described a gradual ranking of living things, which some modern writers have called a forerunner. In recent times Muslim opinion has been divided: some accept evolution, some reject it, and some, like many Christians, accept it and hold that God guided it."
   ],
   "misread": "",
   "sources": [
-   "The Quran presents Adam as a distinct and honoured creation (15:28–29, 17:70), and we take that account as it stands. Others point out that the Quran does not say how long the creation of people took."
+   "The Quran presents Adam as a distinct and honoured creation (<a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=28\">15:28–29</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=70\">17:70</a>), and we take that account as it stands. Others point out that the Quran does not say how long the creation of people took."
   ],
   "terms": [
    "adam",
@@ -741,7 +776,7 @@
   "tr": "Ghuluww",
   "def": "The Quran calls Muslims a “middle community” and forbids excess in religion; the Open Letter to al-Baghdadi (2014), signed by 126 scholars, condemns the killing of the innocent.",
   "what": [
-   "“Thus We made you a middle community” (2:143). “People of the Book, do not go to excess in your religion” (4:171, 5:77). The Prophet (peace be upon him) said: “Beware of excess in religion; those before you were destroyed by excess” (Ahmad, al-Nasa’i) and “those who go to extremes are destroyed” (<a href=\"https://sunnah.com/muslim:2670\">Sahih Muslim 2670</a>). He described a group who would recite the Quran but whom it would not benefit, a description Ali ibn Abi Talib applied to the Kharijites he fought (Sahih Muslim 1066)."
+   "“Thus We made you a middle community” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=143\">2:143</a>). “People of the Book, do not go to excess in your religion” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=77\">5:77</a>). The Prophet (peace be upon him) said: “Beware of excess in religion; those before you were destroyed by excess” (Ahmad, al-Nasa’i) and “those who go to extremes are destroyed” (<a href=\"https://sunnah.com/muslim:2670\">Sahih Muslim 2670</a>). He described a group who would recite the Quran but whom it would not benefit, a description Ali ibn Abi Talib applied to the Kharijites he fought (<a href=\"https://sunnah.com/muslim:1066a\">Sahih Muslim 1066</a>)."
   ],
   "misread": "",
   "sources": [
@@ -754,7 +789,8 @@
   ],
   "articles": [
    "islam-religion-of-peace",
-   "kharijites-and-takfir"
+   "kharijites-and-takfir",
+   "former-terrorist-testimonies"
   ],
   "aliases": [
    "Terrorism",
@@ -780,7 +816,7 @@
   "tr": "Ḥizqīl",
   "def": "A prophet of Israel; Wahb ibn Munabbih, in al-Tabari’s commentary, links the Quran’s story of the thousands who left their homes and were revived (2:243) with his vision.",
   "what": [
-   "“Didst thou not Turn by vision to those who abandoned their homes, though they were thousands (In number), for fear of death? Allah said to them: 'Die': Then He restored them to life” (2:243). Commentators such as al-Tabari relate it to the vision of the dry bones of Ezekiel, and say that Ezekiel prayed over them. The Quran does not name him here."
+   "“Didst thou not Turn by vision to those who abandoned their homes, though they were thousands (In number), for fear of death? Allah said to them: 'Die': Then He restored them to life” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=243\">2:243</a>). Commentators such as al-Tabari relate it to the vision of the dry bones of Ezekiel, and say that Ezekiel prayed over them. The Quran does not name him here."
   ],
   "misread": "",
   "sources": [],
@@ -804,7 +840,7 @@
   "tr": "ʿUzayr",
   "def": "The Quran says “the Jews say Uzayr is the son of God” (9:30); Al-Tabari reports from Ibn Abbas that it was said by Sallam ibn Mishkam and other Jews of Medina (<em>Jāmiʿ al-bayān</em>, vol. 14, p. 202).",
   "what": [
-   "“The Jews call 'Uzair a son of Allah, and the Christians call Christ the son of Allah” (9:30). Commentators such as Ibn Abbas relate it to a few Jews of Medina and elsewhere in Arabia. Ezra the scribe is held in great honour in Judaism for restoring the Torah after the exile, and later Jewish writings exalt him."
+   "“The Jews call 'Uzair a son of Allah, and the Christians call Christ the son of Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=30\">9:30</a>). Commentators such as Ibn Abbas relate it to a few Jews of Medina and elsewhere in Arabia. Ezra the scribe is held in great honour in Judaism for restoring the Torah after the exile, and later Jewish writings exalt him."
   ],
   "misread": "That the Quran makes an error about Jewish belief.",
   "sources": [

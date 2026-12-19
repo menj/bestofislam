@@ -484,3 +484,20 @@ Three paragraphs added to `adam-and-eve-in-genesis-and-the-quran`, each quotatio
 - Home Office, *Hate crime, England and Wales, year ending March 2025*: Muslims the most frequent targets of religious hate crime in raw numbers, as in the earlier bulletins.
 - GASTAT hajj statistics for 2023 and 2024: between one and a half and two million pilgrims.
 - Web sources given addresses: each page was fetched, or found by search at that exact address, and its title matched the note. Pages behind a bot check that could not be confirmed (the State Department reports, Etymonline, the World History Encyclopedia, Smarthistory) were left without an address.
+
+## Four listicles on the "Charlie Kirk Sent Me" page (1.219.0, 2026-12-19)
+
+Each quotation was read at its source before use; where the original could not be fetched, the outlet that printed it is cited and the note says so.
+
+- Transformation Michigan, "Islam", *Charlie Kirk Sent Me* website, read on 18 December 2026: the 270 million, 84 percent, sharia and video claims.
+- "Tears of Jihad", Political Islam (Center for the Study of Political Islam), 3 March 2008, with the sources it names (Sowell, Livingstone, Barrett and Johnson, Elst); the Trans-Atlantic Slave Trade Database (NEH, slavevoyages.org); Open Library, searched for Raphael Moore's *History of Asia Minor* (no record); Zylstra, *Christianity Today*, September 2013; Moghul, Al Jazeera, 3 January 2013.
+- Bill Warner, *American Thinker*, 9 September 2010; cspii.org and politicalislam.com/trilogy-project/; Ashrof, Countercurrents, 27 July 2026; the book ranges of Sahih al-Bukhari on sunnah.com; al-Faruqi, *Al Tawhid* (2nd ed., 1992).
+- Itamar Rosensweig, Beth Din of America blog, 31 July 2019; *Awad v. Ziriax*, 670 F.3d 1111 (10th Cir. 2012), opinion of 10 January 2012, pp. 8 and 28–32, read in full; Pew Research Center, "Identity, assimilation and community", 26 July 2017; the First Amendment at archives.gov.
+- Tim Murphy, *Mother Jones*, March/April 2012 and 15 September 2012; Huma Imtiaz, *The Express Tribune*, 11 September 2011 (quoting Shoebat's site, CAIR's letter of May 2011 and CNN's report of July 2011, which could not be fetched); Jennifer Riley, *The Christian Post*, 29 June 2010; Associated Press, 25 June 2010; David Neff, *Christianity Today*, 26 June 2010.
+- Quran quotations in A. Yusuf Ali, each checked on corpus.quran.com; hadith matched against fawazahmed0's hadith-api; Exodus 20:16 opened on the Bible site.
+
+## Glossary links and additions (1.219.0, 2026-12-19)
+
+- Quran references: sura and verse checked against the verse counts of the Tanzil metadata (114 suras, 6,236 verses); one Mishnah reference (Sanhedrin 4:5) left unlinked.
+- Hadith: Sahih al-Bukhari 1, 1243, 3331, 3539, 4474, 4712, 5013, 5136, 5896, 2924, 3364 and 7; Sahih Muslim 719, 983, 1066, 2135 and 2424; Sunan Abi Dawud 4282 and 4285; Jami' al-Tirmidhi 2230: each read in fawazahmed0's hadith-api, Muslim by ʿAbd al-Bāqī's numbering.
+- Short entries: facts checked against the Wikipedia articles on each person, with editions confirmed on Open Library (Faris's *Book of Idols*, Princeton 1952; Barton's *The Christian Approach to Islam*, 1918, and *Story of Near East Relief*, 1930; Ahmad Hasan's *Sunan Abu Dawud*, Lahore 1984; Cairo editions of al-Baydawi's commentary). Translations of 56:29 and 25:38 compared on corpus.quran.com.
