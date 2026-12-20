@@ -539,3 +539,12 @@ Taqiyya, Dajjal, Mahdi, Jazakum Allah Khayr al-Jaza', Begotten, Fitna and Iman w
 - Dates: Muhammad Ahmad's claim in the Sudan in 1881 and the seizure of the Grand Mosque in 1979, as in the Wikipedia articles on each. Quran 33:40 in A. Yusuf Ali.
 - The Iman e Mufassal and Iman e Mujmal are given in their common published form and described as teaching formulas, not hadith.
 - Answer-first openings of `same-god` and `paradise-in-islam-and-christianity`: Quran 29:46, 9:72 and 75:22–23 in A. Yusuf Ali, read through the Quran.com API (translation 22); Matthew 26:29 opened on the Bible site.
+
+## Asr prayer, Bismillah and Mahram (1.224.0, 2026-12-20)
+
+- Quran 1:1, 2:238, 4:22, 4:23, 4:24, 4:103, 6:118, 6:121, 7:156, 9:1, 9:128, 11:41, 17:110, 24:31, 27:30, 33:43, 33:55, 50:39 and 103:1–3 in A. Yusuf Ali, read through the Quran.com API (translation 22) and linked to corpus.quran.com.
+- Hadith, each read in fawazahmed0's hadith-api with the grades it carries: Sahih al-Bukhari 7, 141, 350, 552, 553, 554, 555, 574, 579, 586, 596, 597, 746, 1088, 1090, 1860, 1862, 3006, 3280, 5232, 5239, 5376 and 6000; Sahih Muslim 400a, 452a, 612a, 622, 627a, 628, 634a, 1339a, 2018, 2022a and 2752a; Sunan Abi Dawud 393 (hasan sahih, al-Albani), 788 (sahih), 1271 (hasan), 3767 (sahih) and 4840 (daif, cited as weak); Jami' al-Tirmidhi 149 (hasan sahih), 430 (hasan) and 3086 (daif per al-Albani, cited as weak).
+- Ibn Kathir on 1:1, 2:238 and 9:1 (the abridged English, Quran.com tafsir 169), read on 20 December 2026: the Sunni schools on the basmala as a verse, Ibn Abbas and al-Azrami on al-Rahman and al-Rahim, Musaylima, the majority reading of the middle prayer as asr, and the absence of the basmala from Sura 9 in the copy collected under Uthman.
+- The start of asr: Faraz Rabbani, "The Hanafi Asr Time", and Yusuf Weltch, "Why Does the Hanafi School Differ regarding the Prayer Times?", seekersguidance.org, both read on 20 December 2026.
+- Mahram in Malay: Kamus Dewan, fourth edition, "mahram" and "muhrim", read on prpm.dbp.gov.my on 20 December 2026. Pejabat Mufti Wilayah Persekutuan, al-Kafi 1118 (wudu and skin contact in the Shafiʿi school) and Bayan Li al-Haj 39 (a woman's umrah without a mahram, citing al-Nawawi's commentary on Sahih Muslim), muftiwp.gov.my, read on 20 December 2026.
+- Images: Cleveland Museum of Art open access (CC0), 1924.746, 1933.480.a, 1933.493.a, 2012.184, 2012.194 and 2012.227, records read through its API. The text on 1924.746 (al-Fatiha with the basmala) and 1933.480.a (Sura al-Zumar from 39:42) was read from the images.

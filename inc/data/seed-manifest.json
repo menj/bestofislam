@@ -12,6 +12,7 @@
         "content\/arabic-words-science.json": "3ad29ac537580a7da00c9f0f906b98a5",
         "content\/are-children-born-sinful.json": "95660670ec94f4e2a8444ccf250a84ee",
         "content\/ask-those-who-read-the-scripture.json": "57db72dd980b6f36ab74819cb73a6694",
+        "content\/asr-prayer.json": "f3bdba8510a9095a202a3bdd30bbb1ec",
         "content\/authority-of-the-sunnah-quran-alone.json": "28f5622d3474e78c39394510e3989188",
         "content\/before-you-convert-apostates-and-lgbt-friends.json": "9e1035f26d681c3bf7052e7541a4a943",
         "content\/before-you-convert-to-islam.json": "0b94fbba6eb04239fb105a753468ab3a",
@@ -21,6 +22,7 @@
         "content\/biblical-anthropomorphism.json": "84a2dee46bc14dd99a4fd403509b435e",
         "content\/bill-warner-political-islam-claims.json": "552aaa30b93fd0fa9789e360a97daa85",
         "content\/birth-of-jesus-in-surah-maryam.json": "f66792550c4d8a5de724f5eaec3c94d4",
+        "content\/bismillah.json": "faf93ec2019b5f6a99346ca38e10eed4",
         "content\/black-stone-and-kissing.json": "654e3dc03ec84dc3b65227c6f40cdea9",
         "content\/blasphemy-and-insults-to-the-prophet.json": "7bccead73ae332a8decfd6a94b25cc58",
         "content\/buraq-and-miracle-stories.json": "70a4781892bd23514e1a2cac0344ed05",
@@ -269,8 +271,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "463e3063ebe64f899fa7a22c88db85cd",
         "content\/women-in-the-prophets-life.json": "4496796742e79221d4e054e87f11bd01",
         "content\/women-leading-prayer.json": "7e555aa14f87eb4d5da1da051a4e2e1b",
-        "inc\/data\/seed.json": "45c8d0aa17f3bb1ce01da67ed53e1383",
+        "inc\/data\/seed.json": "6b705dc41b30e4b7ae313ca5309c96d1",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "dad240ce727a1901b5c3df106358362a"
+    "checksum": "4e1a399cf53402bc66a9686d121adb57"
 }

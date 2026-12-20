@@ -118,7 +118,8 @@
    "five-pillars-explained",
    "moon-craters",
    "qibla-change",
-   "relationship-with-god"
+   "relationship-with-god",
+   "asr-prayer"
   ],
   "aliases": [
    "Salat",
@@ -1027,7 +1028,9 @@
    "five-pillars",
    "salla"
   ],
-  "articles": [],
+  "articles": [
+   "asr-prayer"
+  ],
   "type": "worship",
   "aliases": [
    "Salat al-Fard",

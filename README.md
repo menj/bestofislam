@@ -4,7 +4,7 @@ A child theme of Twenty Twenty-Five (1.5) for bestofislam.org, a publication of
 numbered arguments: each article states the objections to Islam in their own
 terms and answers them from the Quran, the hadith and the historical record.
 
-Version 1.223.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme. The one plugin it works with is Rank Math: its Redirections module carries the theme's moved addresses as 301 rules, and without it those addresses return 404. See `docs/SSOT.md`
+Version 1.224.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme. The one plugin it works with is Rank Math: its Redirections module carries the theme's moved addresses as 301 rules, and without it those addresses return 404. See `docs/SSOT.md`
 for the decisions behind the design, `CHANGELOG.md` for the history,
 `docs/UPGRADING.md` for updates and `docs/CREDITS.md` for credits.
 
@@ -14,7 +14,7 @@ for the decisions behind the design, `CHANGELOG.md` for the history,
 
 - **Listicle blocks.** A `Listicle` container and a `Listicle Entry` child block, both rendered on the server, so rank numbers and tallies always reflect the current state. Numbering counts down or up, and renumbers itself when entries are added, removed or reordered.
 - **Memes.** The Memes page (`/memes/`, seeded with the other standing pages) holds the `bestofislam/memes` block from `inc/memes.php`, which lists every meme in `inc/data/memes.json` (slug, topic, title, alt, caption; the caption may carry links). Each meme is a card in the style of the front page's lists: the picture, the topic as a small capital label, the title in Platypi, the caption, and an azure pill (the `download` icon from `assets/icons/ui/`) that downloads the JPEG. The grid steps out of the reading column to the wide size, three cards across on a desktop and one on a phone, and the page carries no article contents box and no drop cap: its intro reads as a lead, as on the Sitemap. Each meme is two files in `assets/images/memes/`: `{slug}.avif` at 800×800 for the page, and `{slug}.jpg` at full size for the download link, which saves it as `best-of-islam-{slug}.jpg` and names its size. A meme with either file missing is left out. Styles are in `assets/css/front.css` (`.boi-memes`). `bin/check-content.py` fails on a meme without its files or text, and on a file without an entry; `bin/check-voice.py` reads the titles, captions and alt text; `tests/memes-test.php` checks the block (SSOT D84).
-- **Seeded content.** 269 seeded articles across eight sections, published on activation or, for those with a `publish_on` date, scheduled for that day (SSOT D71), each with one featured image and at least two in the text, from Wikimedia Commons, Pexels, Pixabay and the Cleveland Museum of Art or drawn by the theme, and the About, FAQ, Contact, Sources and standards, Privacy, Sitemap and Memes pages. Seeded content belongs to the site's first administrator.
+- **Seeded content.** 271 seeded articles across eight sections, published on activation or, for those with a `publish_on` date, scheduled for that day (SSOT D71), each with one featured image and at least two in the text, from Wikimedia Commons, Pexels, Pixabay and the Cleveland Museum of Art or drawn by the theme, and the About, FAQ, Contact, Sources and standards, Privacy, Sitemap and Memes pages. Seeded content belongs to the site's first administrator.
 - **Sections.** A hierarchical `listicle-topic` taxonomy at `/topic/<section>/`, with its own template.
 - **Categories and tags.** Each seeded article also carries one WordPress category and 3 to 6 tags, listed in `inc/data/seed.json` (`categories`, `tags`, and `category` and `tags` on each article). Every category mirrors a section; the section archive is canonical, so category archives are noindexed, point their canonical link at the section and stay out of the sitemap. A tag archive with fewer than 2 articles is noindexed too. `bin/check-content.py --summary` prints the counts.
 - **Reading order.** Seven parts told as one story, from whether there is a God to the call to worship one God, with a "Read next" card at the foot of every article (showing the next part's lead sentence where a part begins), a numbered list of the parts in the footer, and the sections sorted into the same arc (`boi_section_order`).
@@ -175,9 +175,9 @@ bestofislam/
 │                        schema-entities.json, supersedes.json (old slug to new,
 │                        ships empty), seed-manifest.json (the checksums the
 │                        content sync trusts). Read, never executed
-├── inc/glossary-data/   a.json to z.json: the 827 Glossary entries
+├── inc/glossary-data/   a.json to z.json: the 828 Glossary entries
 ├── inc/*.json           images-data.json, glossary-images.json, related-articles.json
-├── content/             The 269 seeded articles as block markup, one JSON file each
+├── content/             The 271 seeded articles as block markup, one JSON file each
 ├── blocks/              abstract, entry, listicle, theme-toggle: block.json and editor scripts
 ├── templates/           404, archive, front-page, home, page, page-glossary,
 │                        search, single, single-listicle, tag, taxonomy-listicle-topic
@@ -268,7 +268,7 @@ Set these in `wp-config.php`. Each is optional.
 | `BOI_DISABLE_CONTENT_SYNC` | `true` stops the content sync: no updates, removals or hiding of seeded articles, and no superseded-article rules for Rank Math. The Content tab says so |
 | `WP_ENVIRONMENT_TYPE` | `local` or `development` keeps the development files |
 
-Fixed in code: `BOI_VERSION`, `BOI_DIR`, `BOI_URI`, `BOI_OPTION_KEY` (`boi_settings`), `BOI_GLOSSARY_VERSION` (35), `BOI_TERMS_VERSION` (4), `BOI_UNLISTED_OPTION` (`boi_unlisted`), `BOI_CL_OPTION` (`boi_cl`), `BOI_ERR_MARKER`, `BOI_STATIC_ERRORS` (`bestofislam-errors`), `BOI_SEC_FILES_MARKER`, and the `BOI_SEC_*` option names.
+Fixed in code: `BOI_VERSION`, `BOI_DIR`, `BOI_URI`, `BOI_OPTION_KEY` (`boi_settings`), `BOI_GLOSSARY_VERSION` (37), `BOI_TERMS_VERSION` (4), `BOI_UNLISTED_OPTION` (`boi_unlisted`), `BOI_CL_OPTION` (`boi_cl`), `BOI_ERR_MARKER`, `BOI_STATIC_ERRORS` (`bestofislam-errors`), `BOI_SEC_FILES_MARKER`, and the `BOI_SEC_*` option names.
 
 ## Security
 
@@ -393,7 +393,7 @@ python3 bin/build-related.py                         # rebuild inc/related-artic
 python3 bin/convert-images.py                        # every image to AVIF
 python3 bin/commons-api.py info "File:Name.jpg"      # a Commons file's licence and author
 sh bin/install-hooks.sh                              # run the image scripts before each commit
-git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.223.0.zip HEAD   # the committed files: commit the release first
+git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.224.0.zip HEAD   # the committed files: commit the release first
 ```
 
 Every PHP script in `tests/` and `bin/` exits unless PHP runs it from the command line. CI runs `checks.yml` (content checks and PHP syntax), `images.yml` (Commons swaps and AVIF conversion, committed back) and `package.yml` on GitHub. The release zip is the one `package.yml` builds: it copies the checkout with `rsync`, leaving out `.git`, `.github`, `.githooks`, `/.claude`, `/.gitattributes`, `/.gitignore`, `/.editorconfig`, `bin`, `tests` and `dist`, then zips `dist/bestofislam`. The `git archive` line above gives the same files for a clean checkout, since `.gitattributes` export-ignores the same paths. `.gitattributes` keeps `.github`, `.githooks`, `.gitattributes`, `.gitignore`, `.editorconfig`, `bin`, `tests` and `.claude` out of the zip.

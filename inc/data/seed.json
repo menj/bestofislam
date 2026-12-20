@@ -3977,6 +3977,36 @@
 				"myths",
 				"polemics"
 			]
+		},
+		{
+			"slug": "asr-prayer",
+			"title": "Asr prayer: 5 things to know about the afternoon prayer",
+			"excerpt": "Asr prayer: when it begins, its four rakat, the middle prayer and the warning for missing it, from Quran and hadith. Read on.",
+			"topic": "belief-and-practices",
+			"seo_title": "Asr prayer: time, rakat and virtue",
+			"category": "worship-rituals",
+			"tags": [
+				"prayer",
+				"worship",
+				"five pillars",
+				"hadith",
+				"quran"
+			]
+		},
+		{
+			"slug": "bismillah",
+			"title": "Bismillah: 5 things to know about its meaning, Arabic and use",
+			"excerpt": "Bismillah meaning: in the name of Allah. Its Arabic, its place in 113 suras, al-Rahman and al-Rahim, and when Muslims say it. Read on.",
+			"topic": "belief-and-practices",
+			"seo_title": "Bismillah meaning in Arabic and the Quran",
+			"category": "worship-rituals",
+			"tags": [
+				"dhikr",
+				"arabic",
+				"quran",
+				"divine attributes",
+				"worship"
+			]
 		}
 	],
 	"pages": {
@@ -4475,7 +4505,7 @@
 		"crusades": "",
 		"day of judgement": "The Last Day, when every soul answers for its deeds.",
 		"demographics": "How many Muslims there are, where they live and how the numbers are changing.",
-		"dhikr": "",
+		"dhikr": "The remembrance of God in words: the phrases Muslims say through the day and the Sunnah behind them.",
 		"divine attributes": "The names and attributes of God in the Quran, and how the theologians read them.",
 		"divine decree": "Qadar: belief that God knows and decrees all things, and what that means for human choice.",
 		"divinity of jesus": "Whether Jesus claimed to be God, read from the gospels and from the Quran.",

@@ -4,6 +4,14 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.224.0] - 2026-12-20
+
+### Added
+
+- Two articles from the SEO audit's content briefs, in Worship & Rituals: `asr-prayer` ("Asr prayer: 5 things to know about the afternoon prayer") and `bismillah` ("Bismillah: 5 things to know about its meaning, Arabic and use"). Each answers its question in the first paragraph, ends its list with "Questions people ask" as FAQ-style Details blocks before "The bottom line", and has a featured image and two inline images, all CC0 from the Cleveland Museum of Art. They sit in the Belief & Practices reading order after `why-five-prayers` and before `funeral-dhikr-dua`.
+- A Glossary entry, Mahram (`/glossary/mahram/`), with sections on who is and is not a mahram, travel and Malay usage, and five questions. The Salah, Salah al-Fard, Bismi Allah al-Rahman al-Rahim, al-Rahman and al-Rahim entries list the new articles. `BOI_GLOSSARY_VERSION` is 37.
+- The `dhikr` tag has a description.
+
 ## [1.223.0] - 2026-12-20
 
 ### Changed

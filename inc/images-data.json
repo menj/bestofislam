@@ -8693,5 +8693,61 @@
     "source": "https://clevelandart.org/art/1939.507.a"
    }
   ]
+ },
+ "asr-prayer": {
+  "featured": {
+   "file": "asr-prayer.avif",
+   "alt": "A domed fountain for ablution under tall striped arches in a mosque courtyard, with people sitting and standing around it.",
+   "caption": "The courtyard of the Mosque of Sultan Hasan, Cairo, a lithograph by Louis Haghe after David Roberts, 1842 to 1849 (Cleveland Museum of Art).",
+   "artist": "Louis Haghe after David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/2012.184"
+  },
+  "inline": [
+   {
+    "file": "asr-prayer-1.avif",
+    "alt": "A tall minaret with carved balconies rising over a street, with people resting in the shade below.",
+    "caption": "The minaret of the principal mosque of Asyut, Upper Egypt, a lithograph by Louis Haghe after David Roberts, 1849 (Cleveland Museum of Art).",
+    "artist": "Louis Haghe after David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/2012.227"
+   },
+   {
+    "file": "asr-prayer-2.avif",
+    "alt": "A crowded market street in Cairo with awnings and two minarets above a great gate.",
+    "caption": "Minarets over the Bab Zuwayla gate in Cairo, which Roberts called the Metwaleys, a lithograph by Louis Haghe after David Roberts, 1848 (Cleveland Museum of Art).",
+    "artist": "Louis Haghe after David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/2012.194"
+   }
+  ]
+ },
+ "bismillah": {
+  "featured": {
+   "file": "bismillah.avif",
+   "alt": "Black script on a gold panel framed by blue and gold floral borders, its first line the basmala.",
+   "caption": "The opening of a Quran with Sura al-Fatiha, its first line the basmala, Herat, Safavid period, 1500s (Cleveland Museum of Art).",
+   "artist": "Afghanistan, Herat, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1924.746"
+  },
+  "inline": [
+   {
+    "file": "bismillah-1.avif",
+    "alt": "Large brown Kufic letters with red and green dots on a pale parchment leaf.",
+    "caption": "A leaf from a Quran in Kufic script on parchment, probably Egypt, Abbasid period, 800s (Cleveland Museum of Art).",
+    "artist": "Probably Egypt, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1933.493.a"
+   },
+   {
+    "file": "bismillah-2.avif",
+    "alt": "Lines of black naskh script with gold rosettes marking the ends of verses.",
+    "caption": "A page from a Quran with part of Sura al-Zumar 39, Mamluk Egypt, 1300s (Cleveland Museum of Art).",
+    "artist": "Egypt, Mamluk sultanate, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1933.480.a"
+   }
+  ]
  }
 }
