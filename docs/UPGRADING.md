@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.222.0
+
+Replace the theme files. If you edited the single post template in the Site Editor, your copy keeps the old order of tags and previous and next links; clear your customisations to the template to take the new one. If a caching plugin is active, clear its page cache.
+
 ## Upgrading to 1.221.1
 
 Replace the theme files. The article on Isaiah 7:14 and the virgin birth changed in this release, so Theme Options, Content lists it as differing from this version; update it there. If a caching plugin is active, clear its page cache once that has run.

@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.221.1
+Stable tag: 1.222.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.222.0 =
+* The foot of each article is tidier. The tags follow the text as a row of chips, the "Add as preferred source" link sits at the end of the share buttons in the same shape, and the previous and next articles are two labelled cards above "Keep reading".
 
 = 1.221.1 =
 * The article on Isaiah 7:14 and the virgin birth now argues from the Hebrew, the Greek and the Quran alone, under a new title: "Does Isaiah 7:14 predict the virgin birth? 8 answers".
@@ -774,6 +777,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.222.0 =
+Replace the theme files. If a caching plugin is active, clear its page cache.
 
 = 1.221.1 =
 Replace the theme files, then update the Isaiah 7:14 article under Theme Options, Content.

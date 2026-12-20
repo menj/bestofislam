@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.222.0] - 2026-12-20
+
+### Changed
+
+- The foot of a post (`templates/single.html`). The tags move up to follow the text and are drawn as chips under a "Tagged" label. The previous and next links move from the very end to just after the author card, as a `nav` of two cards (core `post-navigation-link` with `linkLabel`, labelled "Previous article" and "Next article"), side by side and stacked on phones.
+- The preferred-source link (`boi_render_share()`, `assets/css/listicle.css`) now closes the share row on a post, at the far end on a wide screen and on its own line on a phone. It is the height of the round share buttons, with a light outline in place of the gold leading rule, and turns navy on hover and focus like them.
+
 ## [1.221.1] - 2026-12-19
 
 ### Changed

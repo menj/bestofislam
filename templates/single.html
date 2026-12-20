@@ -33,24 +33,24 @@
 
 	<!-- wp:post-content {"layout":{"type":"constrained"}} /-->
 
+	<!-- wp:group {"className":"boi-tags","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group boi-tags">
+		<!-- wp:post-terms {"term":"post_tag","prefix":"Tagged","separator":""} /-->
+	</div>
+	<!-- /wp:group -->
+
 	<!-- wp:bestofislam/read-next /-->
 
 	<!-- wp:bestofislam/share /-->
 	<!-- wp:bestofislam/author-card /-->
+	<!-- wp:group {"tagName":"nav","className":"boi-postnav","ariaLabel":"Previous and next articles","layout":{"type":"default"}} -->
+	<nav class="wp-block-group boi-postnav" aria-label="Previous and next articles">
+		<!-- wp:post-navigation-link {"type":"previous","label":"Previous article","showTitle":true,"linkLabel":true} /-->
+		<!-- wp:post-navigation-link {"label":"Next article","showTitle":true,"linkLabel":true} /-->
+	</nav>
+	<!-- /wp:group -->
+
 	<!-- wp:bestofislam/related /-->
-
-	<!-- wp:group {"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
-	<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--50)">
-		<!-- wp:post-terms {"term":"post_tag","prefix":"Tagged: ","style":{"typography":{"fontSize":"0.85rem"}}} /-->
-	</div>
-	<!-- /wp:group -->
-
-	<!-- wp:group {"className":"boi-postnav","style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}},"layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap"}} -->
-	<div class="wp-block-group boi-postnav" style="margin-top:var(--wp--preset--spacing--40)">
-		<!-- wp:post-navigation-link {"type":"previous","label":"Previous","showTitle":true,"arrow":"arrow"} /-->
-		<!-- wp:post-navigation-link {"label":"Next","showTitle":true,"arrow":"arrow"} /-->
-	</div>
-	<!-- /wp:group -->
 
 	<!-- wp:spacer {"height":"var:preset|spacing|50"} -->
 	<div style="height:var(--wp--preset--spacing--50)" aria-hidden="true" class="wp-block-spacer"></div>
