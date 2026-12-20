@@ -795,8 +795,9 @@ every term, and a letter page lists its own terms in an ItemList. The search
 names are served by a read-only REST route and fetched on first use. Old
 links to `/glossary/#letter-x` are sent to the letter's page by the script.
 An entry may also carry `sections` and `faq` for a fuller treatment; its
-questions are marked up as an FAQPage that is part of the entry's page, and
-the DefinedTerm stays the page's main entity.
+questions are marked up as an FAQPage that is part of the entry's page, read
+from the entry's content as shown (so an edited entry stays true to its page),
+and the DefinedTerm stays the page's main entity.
 
 ### D57. Glossary entries may quote the classical word-books
 

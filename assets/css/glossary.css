@@ -278,7 +278,7 @@
 	text-decoration: none;
 	background: var(--boi-base);
 	border: 1px solid var(--boi-rule);
-	border-radius: 10px;
+	border-radius: var(--wp--custom--radius--md, 10px);
 	transition: border-color 0.15s, background-color 0.15s;
 }
 
@@ -336,7 +336,7 @@
 	color: var(--boi-ink);
 	text-decoration: none;
 	border: 1px solid var(--boi-rule);
-	border-radius: 10px;
+	border-radius: var(--wp--custom--radius--md, 10px);
 }
 
 .boi-gpager a:hover,
@@ -507,7 +507,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.boi-glossary__item {
+	.boi-glossary__item,
+	.boi-gdir__link {
 		transition: none;
 	}
 

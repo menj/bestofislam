@@ -1696,19 +1696,19 @@ function boi_glossary_schema_nodes() {
 
 		$graph[] = $page;
 
-		// An entry's questions, as on the page, in an FAQPage that is part
-		// of it; the DefinedTerm stays the page's main entity.
-		$data = boi_glossary_term_by_slug( $post->post_name );
-		$qs   = array();
+		// An entry's questions, read from the page as shown (an edited
+		// entry keeps its own text), in an FAQPage that is part of it; the
+		// DefinedTerm stays the page's main entity.
+		$qs = array();
 
-		foreach ( ( $data && ! empty( $data['faq'] ) ) ? (array) $data['faq'] : array() as $i => $qa ) {
+		foreach ( boi_glossary_faq_pairs( $post->post_content ) as $i => $qa ) {
 			$qs[] = array(
 				'@type'          => 'Question',
 				'@id'            => $url . '#faq-' . ( $i + 1 ),
-				'name'           => wp_strip_all_tags( $qa['q'] ),
+				'name'           => $qa[0],
 				'acceptedAnswer' => array(
 					'@type' => 'Answer',
-					'text'  => html_entity_decode( wp_strip_all_tags( $qa['a'] ), ENT_QUOTES, 'UTF-8' ),
+					'text'  => $qa[1],
 				),
 			);
 		}
@@ -1724,6 +1724,33 @@ function boi_glossary_schema_nodes() {
 	}
 
 	return $graph;
+}
+
+/**
+ * The questions and answers of the FAQ-style Details blocks in an entry's
+ * content, as the reader sees them, so an edited entry's data matches its page.
+ *
+ * @param string $content Post content.
+ * @return array List of array( question, answer ), plain text.
+ */
+function boi_glossary_faq_pairs( $content ) {
+	$text  = static function ( $html ) {
+		return trim( (string) preg_replace( '/\s+/u', ' ', html_entity_decode( wp_strip_all_tags( (string) $html ), ENT_QUOTES, 'UTF-8' ) ) );
+	};
+	$pairs = array();
+
+	preg_match_all( '#<details\b[^>]*\bclass="[^"]*\bis-style-faq\b[^"]*"[^>]*>\s*<summary[^>]*>(.*?)</summary>(.*?)</details>#is', (string) $content, $m, PREG_SET_ORDER );
+
+	foreach ( $m as $qa ) {
+		$q = $text( $qa[1] );
+		$a = $text( preg_replace( '#<!--.*?-->#s', '', $qa[2] ) );
+
+		if ( '' !== $q && '' !== $a ) {
+			$pairs[] = array( $q, $a );
+		}
+	}
+
+	return $pairs;
 }
 
 /**

@@ -12,6 +12,11 @@ versioning.
 - A Glossary entry, Mahram (`/glossary/mahram/`), with sections on who is and is not a mahram, travel and Malay usage, and five questions. The Salah, Salah al-Fard, Bismi Allah al-Rahman al-Rahim, al-Rahman and al-Rahim entries list the new articles. `BOI_GLOSSARY_VERSION` is 37.
 - The `dhikr` tag has a description.
 
+### Fixed
+
+- A Glossary entry's FAQPage now reads the questions from the entry's own content (`boi_glossary_faq_pairs()`), so an entry the owner has edited advertises the questions its page shows, not the bundled ones.
+- The Glossary letter cards and pager use the theme's medium radius token, and the letter cards drop their transition under reduced motion.
+
 ## [1.223.0] - 2026-12-20
 
 ### Changed
