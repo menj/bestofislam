@@ -876,12 +876,16 @@
   "title": "Jazakum Allah Khayr al-Jaza'",
   "ar": "جزاكم الله خير الجزاء",
   "tr": "Jazākum Allāhu khayra al-jazāʾ",
-  "def": "“May God grant you the best reward”: an expression of thanks to someone who has given a gift or done a service.",
+  "def": "“May God grant you the best reward”: the Muslim way of thanking someone who has given a gift or done a service, leaving the reward to God.",
   "what": [
-   "The words mean “May God repay you with the best of repayments.” Muslims say them to thank anyone who has given something or helped. The form with <em>-kum</em> addresses several people, while <em>jazāka Allāhu khayran</em> addresses one man, and <em>jazāki Allāhu khayran</em> one woman. The speaker leaves the reward to God, who can give more than any person can. Al-Tirmidhi reports a saying of the Prophet (peace be upon him) that whoever is shown kindness and says to the giver “May God reward you with good” has done the utmost in praise. Muslims use the phrase in many settings and often as a reply to a favour. It sits alongside the plain <em>shukran</em>, “thank you”, which Muslims also use."
+   "The words mean “May God repay you with the best of repayments.” Muslims say them to thank anyone who has given something or helped. The speaker leaves the reward to God, who can give more than any person can, so the thanks is also a prayer for the one who did the favour.",
+   "Al-Tirmidhi reports from Usama ibn Zayd that the Prophet (peace be upon him) said: “Whoever some good was done to him, and he says: ‘May Allah reward you in goodness’ then he has done the most that he can of praise” (<a href=\"https://sunnah.com/tirmidhi:2035\">Jami‘ al-Tirmidhi 2035</a>, graded sahih by al-Albani). The Arabic of the phrase in that report is <em>jazāka Allāhu khayran</em>, the form most Muslims use today."
   ],
-  "misread": "",
-  "sources": [],
+  "misread": "That the phrase is a formality, or that it replaces repaying a kindness.",
+  "sources": [
+   "The phrase rests on a wider teaching about gratitude. The Prophet said: “He who does not thank the people is not thankful to Allah” (<a href=\"https://sunnah.com/abudawud:4811\">Sunan Abi Dawud 4811</a>, graded sahih). He told believers to repay a kindness, and when they lacked the means, to “pray for him until you feel that you have compensated him” (<a href=\"https://sunnah.com/abudawud:1672\">Sunan Abi Dawud 1672</a>, graded sahih by al-Albani). Saying <em>jazāka Allāhu khayran</em> is that prayer in its shortest form.",
+   "The Quran asks: “Is there any Reward for Good - other than Good?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=60\">55:60</a>). It also praises those who give for God’s sake and say: “no reward do we desire from you, nor thanks” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=76&amp;verse=9\">76:9</a>). The giver looks to God for the reward, and the one thanked asks God to give it."
+  ],
   "terms": [
    "jaza",
    "common-phrases",
@@ -909,7 +913,47 @@
      "url": "https://arabiclexicon.hawramani.com/?p=61747#4190a6"
     }
    ]
-  }
+  },
+  "sections": [
+   {
+    "h": "The forms of the phrase",
+    "p": [
+     "Arabic changes the ending of <em>jazā</em> to match the person thanked. The full form in this entry, with <em>-kum</em>, addresses several people, or one person with respect, and adds <em>khayr al-jazāʾ</em>, “the best of rewards”."
+    ],
+    "ul": [
+     "<em>Jazāka Allāhu khayran</em>: to one man.",
+     "<em>Jazāki Allāhu khayran</em>: to one woman.",
+     "<em>Jazākumā Allāhu khayran</em>: to two people.",
+     "<em>Jazākum Allāhu khayran</em>: to a group, or to one person with respect.",
+     "<em>Jazākunna Allāhu khayran</em>: to a group of women."
+    ]
+   },
+   {
+    "h": "Spellings and the reply",
+    "p": [
+     "In English and Malay the phrase is written many ways: Jazakallah, JazakAllah khair, Jazakallahu khairan. Many teachers advise saying the whole phrase, with <em>khayran</em>, “with good”, since “May God repay you” alone does not say with what. In Malaysia and Indonesia it is often lengthened to <em>jazākallāhu khayran kathīran</em>, “with abundant good”.",
+     "There is no fixed reply in the hadith. Common answers are <em>wa iyyāk</em> or <em>wa iyyākum</em>, “and you too”, or returning the prayer: <em>wa jazāka</em>, “and may He reward you”. Each one sends the prayer back to the person who made it."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does Jazakallah khair mean?",
+    "a": "It means “May God reward you with good”. Muslims say it to thank someone, leaving the reward to God, who can repay more fully than any person."
+   },
+   {
+    "q": "How do you reply to Jazakallah khair?",
+    "a": "A common reply is wa iyyāk (to one person) or wa iyyākum (to several), meaning “and you too”. Some reply wa jazāka, “and may He reward you”, which returns the prayer."
+   },
+   {
+    "q": "Is it Jazakallah or Jazakallahu khairan?",
+    "a": "Both are used. The fuller jazāka Allāhu khayran is the form in the hadith of al-Tirmidhi, and many teachers advise saying khayran, “with good”, so the prayer is complete."
+   },
+   {
+    "q": "Can I say Jazakallah to a woman?",
+    "a": "Yes. To one woman the grammatical form is jazāki Allāhu khayran, with -ki in place of -ka. In everyday speech many people use one form for everyone."
+   }
+  ]
  },
  {
   "slug": "jizyah",

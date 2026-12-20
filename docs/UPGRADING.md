@@ -64,7 +64,7 @@ twice.
 
 ## Upgrading to 1.223.0
 
-Replace the theme files. If a caching plugin is active, clear its page cache. A full-page cache must key on the query string for the Glossary letter pages (`/glossary/?letter=a`), as every common one does by default. If a security plugin blocks anonymous REST reads, allow `GET /wp-json/bestofislam/v1/glossary-terms`, or the Glossary search box shows no suggestions.
+Replace the theme files. Two articles changed (`same-god` and `paradise-in-islam-and-christianity`), so Theme Options, Content lists them as differing from this version; update them there. The Glossary version is now 36, so the first admin visit updates the Glossary pages, seven of them much longer; an entry you have edited keeps your text. If a caching plugin is active, clear its page cache once that has run. A full-page cache must key on the query string for the Glossary letter pages (`/glossary/?letter=a`), as every common one does by default. If a security plugin blocks anonymous REST reads, allow `GET /wp-json/bestofislam/v1/glossary-terms`, or the Glossary search box shows no suggestions.
 
 ## Upgrading to 1.222.0
 

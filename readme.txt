@@ -168,8 +168,10 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 
 = 1.223.0 =
 * The Glossary opens on a card for each letter, and each letter has its own page with its own title, so no page carries all 827 entries. Search suggestions load the first time the box is used.
-* Glossary entries get clearer title tags ("Sawm: meaning in Islam") and descriptions that lead with the term, and eight much-searched entries carry their own.
+* Glossary entries get clearer title tags ("Sawm: meaning in Islam") and descriptions that lead with the term, and seven much-searched entries carry their own.
 * On the front page, an Article type added by Rank Math is removed.
+* Two articles, on whether Allah is the same God and on Paradise in Islam and Christianity, now open with a direct answer.
+* Seven Glossary entries are much fuller, each with questions and answers: Taqiyya, Dajjal, Mahdi, Jazakallah khair, Begotten, Fitna and Iman.
 
 = 1.222.0 =
 * The foot of each article is tidier. The tags follow the text as a row of chips, the "Add as preferred source" link sits at the end of the share buttons in the same shape, and the previous and next articles are two labelled cards above "Keep reading".
@@ -784,7 +786,7 @@ Earlier releases are in CHANGELOG.md.
 == Upgrade Notice ==
 
 = 1.223.0 =
-Replace the theme files. If a caching plugin is active, clear its page cache.
+Replace the theme files, then visit the admin once so the Glossary pages update. If a caching plugin is active, clear its page cache.
 
 = 1.222.0 =
 Replace the theme files. If a caching plugin is active, clear its page cache.

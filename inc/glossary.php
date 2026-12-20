@@ -15,7 +15,7 @@ defined( 'ABSPATH' ) || exit;
 
 require_once BOI_DIR . '/inc/glossary-data.php';
 
-const BOI_GLOSSARY_VERSION = '35';
+const BOI_GLOSSARY_VERSION = '36';
 
 /** Entries created or refreshed per request, so a large glossary seeds in steps. */
 const BOI_GLOSSARY_BATCH = 30;
@@ -122,6 +122,29 @@ function boi_glossary_content( $t ) {
 		$out .= $h( 'What the sources say' );
 		foreach ( $t['sources'] as $para ) {
 			$out .= $p( $para );
+		}
+	}
+
+	// Longer entries carry further sections, each a heading with paragraphs
+	// and an optional list, and questions shown as FAQ-style Details blocks.
+	foreach ( isset( $t['sections'] ) ? (array) $t['sections'] : array() as $sec ) {
+		$out .= $h( $sec['h'] );
+		foreach ( (array) ( isset( $sec['p'] ) ? $sec['p'] : array() ) as $para ) {
+			$out .= $p( $para );
+		}
+		if ( ! empty( $sec['ul'] ) ) {
+			$out .= "<!-- wp:list -->\n<ul class=\"wp-block-list\">";
+			foreach ( (array) $sec['ul'] as $item ) {
+				$out .= "<!-- wp:list-item -->\n<li>" . $item . "</li>\n<!-- /wp:list-item -->\n";
+			}
+			$out .= "</ul>\n<!-- /wp:list -->\n\n";
+		}
+	}
+
+	if ( ! empty( $t['faq'] ) ) {
+		$out .= $h( 'Questions people ask' );
+		foreach ( (array) $t['faq'] as $qa ) {
+			$out .= "<!-- wp:details {\"className\":\"is-style-faq\"} -->\n<details class=\"wp-block-details is-style-faq\"><summary>" . $qa['q'] . "</summary><!-- wp:paragraph -->\n<p>" . $qa['a'] . "</p>\n<!-- /wp:paragraph --></details>\n<!-- /wp:details -->\n\n";
 		}
 	}
 
@@ -1673,6 +1696,31 @@ function boi_glossary_schema_nodes() {
 
 		$graph[] = $page;
 
+		// An entry's questions, as on the page, in an FAQPage that is part
+		// of it; the DefinedTerm stays the page's main entity.
+		$data = boi_glossary_term_by_slug( $post->post_name );
+		$qs   = array();
+
+		foreach ( ( $data && ! empty( $data['faq'] ) ) ? (array) $data['faq'] : array() as $i => $qa ) {
+			$qs[] = array(
+				'@type'          => 'Question',
+				'@id'            => $url . '#faq-' . ( $i + 1 ),
+				'name'           => wp_strip_all_tags( $qa['q'] ),
+				'acceptedAnswer' => array(
+					'@type' => 'Answer',
+					'text'  => html_entity_decode( wp_strip_all_tags( $qa['a'] ), ENT_QUOTES, 'UTF-8' ),
+				),
+			);
+		}
+
+		if ( $qs ) {
+			$graph[] = array(
+				'@type'      => 'FAQPage',
+				'@id'        => $url . '#faq',
+				'isPartOf'   => array( '@id' => $page_id ),
+				'mainEntity' => $qs,
+			);
+		}
 	}
 
 	return $graph;

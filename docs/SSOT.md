@@ -22,7 +22,7 @@ runs a separate theme.
 | Text domain | `bestofislam` |
 | Settings | One option, `boi_settings` (`BOI_OPTION_KEY`); nine tabs under Appearance, Theme Options (`themes.php?page=boi-settings`): Display, Schema, Voting, Content, Search engines, Access, Security, Images, Errors. Contextual Links has its own screen (`boi_cl`) with Domains, Phrases and Rules |
 | Seeded content | 8 sections, 23 categories, 164 tags (lowercase names), 269 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 827 Glossary entries (`inc/glossary-data/`) |
-| Data versions | `BOI_GLOSSARY_VERSION` 35, `BOI_TERMS_VERSION` 4 |
+| Data versions | `BOI_GLOSSARY_VERSION` 36, `BOI_TERMS_VERSION` 4 |
 | Votes table | `{prefix}_boi_votes` |
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
 | Drop-in marker | `Best of Islam error drop-in` (`BOI_ERR_MARKER`); static copies in `wp-content/bestofislam-errors/` |
@@ -794,6 +794,9 @@ Glossary page's Rank Math fields; the root's DefinedTermSet no longer lists
 every term, and a letter page lists its own terms in an ItemList. The search
 names are served by a read-only REST route and fetched on first use. Old
 links to `/glossary/#letter-x` are sent to the letter's page by the script.
+An entry may also carry `sections` and `faq` for a fuller treatment; its
+questions are marked up as an FAQPage that is part of the entry's page, and
+the DefinedTerm stays the page's main entity.
 
 ### D57. Glossary entries may quote the classical word-books
 

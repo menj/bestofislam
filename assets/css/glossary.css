@@ -1350,3 +1350,12 @@ html:has(.boi-gbar) .boi-glossary__group {
 	font-size: 0.8125rem;
 	color: var(--wp--preset--color--accent-5, #4A5A6E);
 }
+
+/* A line of Arabic standing alone in an entry's text (a formula such as Iman e Mufassal). */
+.boi-ar-line {
+	display: block;
+	font-family: "BOI Arabic", "Noto Naskh Arabic", serif;
+	font-size: 1.45rem;
+	line-height: 1.9;
+	text-align: right;
+}

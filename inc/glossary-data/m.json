@@ -5,13 +5,15 @@
   "type": "belief",
   "ar": "مهدي",
   "tr": "mahdī",
-  "def": "The “guided one” whom many Muslims expect near the end of time to restore justice.",
+  "def": "The “guided one” whom Muslims expect near the end of time: a just ruler from the Prophet’s family who will fill the earth with justice.",
   "what": [
-   "Hadith in the collections of Abu Dawud and al-Tirmidhi speak of a man from the family of the Prophet (peace be upon him) who will fill the earth with justice as it was filled with injustice. The Quran does not mention the Mahdi."
+   "<em>Mahdī</em> means “the guided one”, from the root <em>h-d-y</em>, guidance. Hadith in the collections of Abu Dawud, al-Tirmidhi and Ibn Majah speak of a man from the family of the Prophet (peace be upon him), bearing his name and his father’s name, who will fill the earth with justice as it had been filled with injustice. The Quran does not mention the Mahdi, and the two Sahih collections do not name him.",
+   "Sahih Muslim does report that when Jesus descends, the Muslims’ commander will invite him to lead the prayer, and Jesus will decline, saying: “some amongst you are commanders over some (amongst you). This is the honour from Allah for this Ummah” (<a href=\"https://sunnah.com/muslim:156\">Sahih Muslim 156</a>). Many scholars identify that commander with the Mahdi."
   ],
-  "misread": "",
+  "misread": "That the Mahdi is the Antichrist of Christian prophecy, or the same figure as the Dajjal.",
   "sources": [
-   "Abu Dawud reports: “The Mahdi will be of my stock… He will fill the earth with equity and justice as it was filled with oppression and tyranny” (<a href=\"https://sunnah.com/abudawud:4285\">Sunan Abi Dawud 4285</a>; see also <a href=\"https://sunnah.com/abudawud:4282\">4282</a> and <a href=\"https://sunnah.com/tirmidhi:2230\">Jami‘ al-Tirmidhi 2230</a>). Many have falsely claimed the title, among them the founder of the Ahmadiyya."
+   "Abu Dawud reports: “The Mahdi will be of my stock… He will fill the earth with equity and justice as it was filled with oppression and tyranny” (<a href=\"https://sunnah.com/abudawud:4285\">Sunan Abi Dawud 4285</a>, graded hasan by al-Albani; see also <a href=\"https://sunnah.com/abudawud:4282\">4282</a>, graded hasan sahih). Al-Tirmidhi grades his own report hasan sahih: “The world shall not pass away until a man from the people of my family rules the Arabs whose name agrees with my name” (<a href=\"https://sunnah.com/tirmidhi:2230\">Jami‘ al-Tirmidhi 2230</a>).",
+   "Ibn Majah adds: “Mahdi is one of us, the people of the Household. Allah will rectify him in a single night” (<a href=\"https://sunnah.com/ibnmajah:4085\">Sunan Ibn Majah 4085</a>, graded hasan by al-Albani). On the strength of these chains Sunni scholars hold that his coming is established, and they treat the many weak reports about him with caution. One such report, “the only Mahdi is ʿĪsā son of Maryam”, is graded very weak (<a href=\"https://sunnah.com/ibnmajah:4039\">Sunan Ibn Majah 4039</a>)."
   ],
   "terms": [
    "isa",
@@ -20,7 +22,8 @@
    "huda"
   ],
   "articles": [
-   "end-of-time"
+   "end-of-time",
+   "is-the-mahdi-the-antichrist"
   ],
   "aliases": [
    "Al-Mahdi"
@@ -35,7 +38,47 @@
      "url": "https://arabiclexicon.hawramani.com/?p=10036#f0b04f"
     }
    ]
-  }
+  },
+  "sections": [
+   {
+    "h": "The Sunni belief",
+    "p": [
+     "Ahl al-Sunna wa al-Jamāʿa hold, on the strength of the reports above, that the Mahdi is a man of the Prophet’s family whose name and father’s name match the Prophet’s, Muhammad ibn ʿAbd Allāh. He will be born and appear in his own time, rule with justice, and lead the Muslims when Jesus descends. The Shia claim that he was born in the ninth century and has lived hidden ever since has no basis in the sound reports, and Sunni scholars reject it."
+    ]
+   },
+   {
+    "h": "False claimants",
+    "p": [
+     "Many men have claimed to be the Mahdi. Muhammad Ahmad declared himself the Mahdi in the Sudan in 1881, and in 1979 the men who seized the Grand Mosque of Mecca proclaimed one of their number, Muhammad ibn Abd Allah al-Qahtani, as the Mahdi.",
+     "The hadith supply the test that each failed. The Mahdi of the reports is a just ruler from the Prophet’s family whose reign fills the earth with justice, and whose time joins the descent of Jesus. A claimant who brings bloodshed, a new prophethood or a sect has already shown he is not the man described, since prophethood ended with Muhammad (peace be upon him), the Seal of the Prophets (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=40\">33:40</a>)."
+    ]
+   },
+   {
+    "h": "The Mahdi and the Antichrist",
+    "p": [
+     "Some Christian writers argue that the Mahdi expected by Muslims is the Antichrist of their scripture. The Muslim sources describe the opposite figure: a just ruler whom Jesus honours, standing with Jesus against the false claimant to divinity. In Islam that claimant is the Dajjal, and it is Jesus who kills him."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is the Mahdi mentioned in the Quran?",
+    "a": "No. The Mahdi is known from hadith in the collections of Abu Dawud, al-Tirmidhi and Ibn Majah, several of them graded hasan or hasan sahih."
+   },
+   {
+    "q": "Is the Mahdi the same person as Jesus?",
+    "a": "No. The report that says “the only Mahdi is ʿĪsā son of Maryam” is graded very weak. The sound reports describe the Mahdi as a man of the Prophet’s family who leads the Muslims when Jesus descends."
+   },
+   {
+    "q": "Is the Mahdi already born?",
+    "a": "Sunni scholars hold that he is not. The reports describe a man of the Prophet’s family who will be born and appear in his own time. The Shia claim of a hidden imam alive since the ninth century has no support in the sound hadith."
+   },
+   {
+    "q": "How will people know the true Mahdi?",
+    "a": "By what the hadith describe: a just ruler from the Prophet’s family, bearing his name, whose rule fills the earth with justice and whose time joins the return of Jesus. Claimants who start sects or claim prophethood fail that description."
+   }
+  ],
+  "title_tag": "Mahdi in Islam: who is the Mahdi?"
  },
  {
   "slug": "manna-and-quails",
