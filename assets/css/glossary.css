@@ -236,19 +236,166 @@
 	color: var(--boi-mute);
 }
 
-.boi-glossary__reset {
-	padding: 0.3rem 0.85rem;
-	font: inherit;
-	font-size: 0.9rem;
-	color: var(--boi-blue);
-	background: none;
-	border: 1px solid var(--boi-blue);
-	border-radius: 999px;
-	cursor: pointer;
+/* The root page: a card for each letter. */
+.boi-gdir,
+.boi-gpager {
+	max-inline-size: none;
 }
 
-.boi-glossary__reset[hidden] {
-	display: none;
+.boi-gdir__item {
+	display: flex;
+}
+
+.boi-gdir__title {
+	margin: 2.5rem 0 0.25rem;
+	font-size: 1.9rem;
+	line-height: 1.2;
+}
+
+.boi-gdir__total {
+	margin: 0 0 1.5rem;
+	color: var(--boi-mute);
+}
+
+.boi-gdir__list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+	gap: 0.75rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.boi-gdir__link {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	grid-template-rows: auto auto;
+	column-gap: 0.85rem;
+	flex: 1;
+	align-items: center;
+	padding: 0.9rem 1rem;
+	color: var(--boi-ink);
+	text-decoration: none;
+	background: var(--boi-base);
+	border: 1px solid var(--boi-rule);
+	border-radius: 10px;
+	transition: border-color 0.15s, background-color 0.15s;
+}
+
+.boi-gdir__link:hover,
+.boi-gdir__link:focus-visible {
+	background: var(--boi-tint);
+	border-color: var(--boi-blue);
+}
+
+.boi-gdir__letter {
+	grid-row: 1 / span 2;
+	min-width: 1.4ch;
+	font-family: var(--wp--preset--font-family--heading, inherit);
+	font-size: 2.4rem;
+	font-weight: 700;
+	line-height: 1;
+	color: var(--boi-blue);
+	text-align: center;
+}
+
+.boi-gdir__n {
+	font-size: 0.85rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.boi-gdir__eg {
+	overflow: hidden;
+	font-size: 0.85rem;
+	color: var(--boi-mute);
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+/* A letter page: the count above, the neighbouring letters below. */
+.boi-glossary__lead {
+	margin: 1.5rem 0 0;
+	color: var(--boi-mute);
+}
+
+.boi-gpager {
+	display: grid;
+	grid-template-columns: 1fr auto 1fr;
+	gap: 0.75rem;
+	align-items: stretch;
+	margin: 1rem 0 2rem;
+}
+
+.boi-gpager a {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 0.75rem 1rem;
+	color: var(--boi-ink);
+	text-decoration: none;
+	border: 1px solid var(--boi-rule);
+	border-radius: 10px;
+}
+
+.boi-gpager a:hover,
+.boi-gpager a:focus-visible {
+	background: var(--boi-tint);
+	border-color: var(--boi-blue);
+}
+
+.boi-gpager__next {
+	align-items: flex-end;
+	text-align: end;
+}
+
+.boi-gpager__all {
+	align-items: center;
+	font-weight: 600;
+}
+
+.boi-gpager__label {
+	font-size: 0.8rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: var(--boi-mute);
+}
+
+.boi-gpager__prev .boi-gpager__label::before {
+	content: "\2190\00a0";
+}
+
+.boi-gpager__next .boi-gpager__label::after {
+	content: "\00a0\2192";
+}
+
+.boi-gpager__letter {
+	font-family: var(--wp--preset--font-family--heading, inherit);
+	font-size: 1.6rem;
+	font-weight: 700;
+	line-height: 1.1;
+	color: var(--boi-blue);
+}
+
+@media (max-width: 600px) {
+	.boi-gdir__list {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.boi-gdir__eg {
+		display: none;
+	}
+
+	.boi-gpager {
+		grid-template-columns: 1fr 1fr;
+	}
+
+	.boi-gpager__all {
+		grid-column: 1 / -1;
+		grid-row: 2;
+	}
 }
 
 .boi-glossary__empty {
@@ -1048,8 +1195,15 @@
 	grid-column: 1 / -1;
 }
 
+/* The Arabic column takes up to 42% of the card. A percentage on the cell
+   itself resolved against its own auto column and squeezed short words to
+   one letter a line. */
+.boi-glossary__item {
+	grid-template-columns: minmax(0, 1fr) fit-content(42%);
+}
+
 .boi-glossary__item .boi-glossary__ar {
-	max-inline-size: 42%;
+	max-inline-size: none;
 	font-size: 1.3rem;
 }
 

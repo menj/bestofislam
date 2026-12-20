@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.223.0
+
+Replace the theme files. If a caching plugin is active, clear its page cache. A full-page cache must key on the query string for the Glossary letter pages (`/glossary/?letter=a`), as every common one does by default. If a security plugin blocks anonymous REST reads, allow `GET /wp-json/bestofislam/v1/glossary-terms`, or the Glossary search box shows no suggestions.
+
 ## Upgrading to 1.222.0
 
 Replace the theme files. If you edited the single post template in the Site Editor, your copy keeps the old order of tags and previous and next links; clear your customisations to the template to take the new one. If a caching plugin is active, clear its page cache.

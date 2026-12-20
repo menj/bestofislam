@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.222.0
+Stable tag: 1.223.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,11 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.223.0 =
+* The Glossary opens on a card for each letter, and each letter has its own page with its own title, so no page carries all 827 entries. Search suggestions load the first time the box is used.
+* Glossary entries get clearer title tags ("Sawm: meaning in Islam") and descriptions that lead with the term, and eight much-searched entries carry their own.
+* On the front page, an Article type added by Rank Math is removed.
 
 = 1.222.0 =
 * The foot of each article is tidier. The tags follow the text as a row of chips, the "Add as preferred source" link sits at the end of the share buttons in the same shape, and the previous and next articles are two labelled cards above "Keep reading".
@@ -777,6 +782,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.223.0 =
+Replace the theme files. If a caching plugin is active, clear its page cache.
 
 = 1.222.0 =
 Replace the theme files. If a caching plugin is active, clear its page cache.

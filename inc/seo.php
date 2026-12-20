@@ -152,6 +152,11 @@ function boi_title_parts( $parts ) {
 		if ( '' !== $short ) {
 			$parts['title'] = $short;
 		}
+	} elseif ( function_exists( 'boi_glossary_current_letter' ) && '' !== boi_glossary_current_letter() ) {
+		// A letter page of the Glossary has its own title, whatever the
+		// Glossary page itself is called in Rank Math.
+		$parts['title'] = boi_glossary_letter_title( boi_glossary_current_letter() );
+		unset( $parts['boi_custom'] );
 	} elseif ( function_exists( 'boi_is_glossary_page' ) && boi_is_glossary_page() ) {
 		// A Glossary entry whose name is too long for a title tag carries a
 		// short form in its "seo_title" field.
@@ -161,13 +166,10 @@ function boi_title_parts( $parts ) {
 			$parts['title'] = $term['seo_title'];
 		}
 
-		// Every title is unique: an entry named like a section or a tag says
-		// it is the definition, so the two pages do not share a title tag.
 		$name = isset( $parts['title'] ) ? wp_strip_all_tags( (string) $parts['title'] ) : '';
 
-		if ( $term && empty( $parts['boi_custom'] ) && '' !== $name && boi_glossary_title_collides( $name ) ) {
-			/* translators: %s: Glossary entry name. */
-			$parts['title'] = sprintf( __( '%s: definition', 'bestofislam' ), $name );
+		if ( $term && empty( $parts['boi_custom'] ) && '' !== $name ) {
+			$parts['title'] = boi_glossary_title_tag( $term, $name, $site );
 		}
 	}
 
@@ -253,6 +255,10 @@ function boi_meta_description() {
 		return sprintf( /* translators: %s: author name. */ __( 'Articles by %s on Best of Islam: objections to Islam answered from the sources.', 'bestofislam' ), $author->display_name );
 	}
 
+	if ( function_exists( 'boi_glossary_current_letter' ) && '' !== boi_glossary_current_letter() ) {
+		return boi_glossary_letter_description( boi_glossary_current_letter() );
+	}
+
 	if ( function_exists( 'boi_is_glossary_page' ) && boi_is_glossary_page() ) {
 		$glossary = boi_glossary_description();
 
@@ -333,13 +339,34 @@ function boi_glossary_description() {
 		return '';
 	}
 
-	$def = rtrim( trim( wp_strip_all_tags( (string) $term['def'] ) ), '.' ) . '.';
+	if ( ! empty( $term['meta_desc'] ) ) {
+		return wp_strip_all_tags( (string) $term['meta_desc'] );
+	}
+
+	$def  = rtrim( trim( wp_strip_all_tags( (string) $term['def'] ) ), '.' ) . '.';
+	$name = wp_strip_all_tags( ! empty( $term['title'] ) ? (string) $term['title'] : get_the_title( $post ) );
+
+	// Lead with the term, as people search for it: "Fitna in Islam: trial,
+	// persecution or turmoil..." (SEO audit of 2026-12-13). The definition's
+	// first letter drops to lower case only after a common opening word, so
+	// a name that opens a definition keeps its capital.
+	$first = strtolower( (string) strtok( $def, " ,;:" ) );
+	$open  = in_array( $first, array( 'a', 'an', 'the', 'to', 'one', 'any', 'each', 'in', 'of', 'on', 'for', 'from', 'literally', 'that', 'what', 'when', 'where', 'who', 'it', 'his', 'her', 'their', 'this', 'these', 'those', 'trial', 'faith', 'fasting', 'glory', 'concealing' ), true );
+	/* translators: 1: term, 2: definition. */
+	$lead  = sprintf( __( '%1$s in Islam: %2$s', 'bestofislam' ), $name, $open ? lcfirst( $def ) : $def );
+
+	if ( mb_strlen( $lead ) <= 160 ) {
+		if ( mb_strlen( $lead ) >= 70 ) {
+			return $lead;
+		}
+
+		/* translators: %s: term and definition. */
+		return sprintf( __( '%s From the Best of Islam glossary.', 'bestofislam' ), $lead );
+	}
 
 	if ( mb_strlen( $def ) >= 70 ) {
 		return $def;
 	}
-
-	$name = wp_strip_all_tags( ! empty( $term['title'] ) ? (string) $term['title'] : get_the_title( $post ) );
 
 	/* translators: 1: definition, 2: term. */
 	$long = sprintf( __( '%1$s The meaning of %2$s in Islam, from the Best of Islam glossary.', 'bestofislam' ), $def, $name );
@@ -350,6 +377,41 @@ function boi_glossary_description() {
 
 	/* translators: %s: definition. */
 	return sprintf( __( '%s From the Best of Islam glossary.', 'bestofislam' ), $def );
+}
+
+/**
+ * The title tag of a Glossary entry, as people search for a term: the
+ * entry's own "title_tag" where it has one ("Jazakallah khair: meaning and
+ * reply"), otherwise "<name>: meaning in Islam" when that fits the budget
+ * (SEO audit of 2026-12-13). A name too long for the suffix stands alone,
+ * and one named like a section or a tag then says it is the definition, so
+ * the two pages never share a title tag.
+ *
+ * @param array  $term Glossary entry.
+ * @param string $name The entry's name, or its short "seo_title".
+ * @param string $site Site name.
+ * @return string
+ */
+function boi_glossary_title_tag( $term, $name, $site ) {
+	if ( ! empty( $term['title_tag'] ) ) {
+		return wp_strip_all_tags( (string) $term['title_tag'] );
+	}
+
+	$budget = boi_title_max_length() - mb_strlen( ' | ' . $site );
+
+	/* translators: %s: Glossary entry name. */
+	$long = sprintf( __( '%s: meaning in Islam', 'bestofislam' ), $name );
+
+	if ( mb_strlen( $long ) <= $budget ) {
+		return $long;
+	}
+
+	if ( boi_glossary_title_collides( $name ) ) {
+		/* translators: %s: Glossary entry name. */
+		return sprintf( __( '%s: definition', 'bestofislam' ), $name );
+	}
+
+	return $name;
 }
 
 /**

@@ -617,7 +617,7 @@ function boi_glossary_letter( $title ) {
  * @return string
  */
 function boi_glossary_sort_key( $title ) {
-	return preg_replace( '/^[\x{02BF}\x{02BE}\x{2018}\x{2019}\x{0027}`\s]+/u', '', wp_strip_all_tags( (string) $title ) );
+	return preg_replace( '/^[\x{02BF}\x{02BE}\x{2018}\x{2019}\x{0027}`\s]+/u', '', html_entity_decode( wp_strip_all_tags( (string) $title ), ENT_QUOTES, 'UTF-8' ) );
 }
 
 /**
@@ -869,6 +869,153 @@ function boi_glossary_letter_id( $letter ) {
 }
 
 /**
+ * The letter in a URL: "a" to "z", or "other" for the entries filed under #.
+ *
+ * @param string $letter A to Z, or #.
+ * @return string
+ */
+function boi_glossary_letter_slug( $letter ) {
+	return '#' === $letter ? 'other' : strtolower( $letter );
+}
+
+/**
+ * The address of the page that lists one letter. A query argument, not a
+ * rewrite rule, so the pages work the moment the theme is updated, with no
+ * rules to flush.
+ *
+ * @param string $letter A to Z, or #.
+ * @return string
+ */
+function boi_glossary_letter_url( $letter ) {
+	$parent = boi_glossary_parent();
+	$base   = $parent ? get_permalink( $parent ) : home_url( '/glossary/' );
+
+	return add_query_arg( 'letter', boi_glossary_letter_slug( $letter ), $base );
+}
+
+/**
+ * Lets WordPress read the letter argument.
+ *
+ * @param string[] $vars Public query variables.
+ * @return string[]
+ */
+function boi_glossary_query_vars( $vars ) {
+	$vars[] = 'letter';
+
+	return $vars;
+}
+add_filter( 'query_vars', 'boi_glossary_query_vars' );
+
+/**
+ * The letter the Glossary page is showing, or an empty string on the root
+ * page, on an entry, or for a letter with no entries.
+ *
+ * @return string A to Z, #, or ''.
+ */
+function boi_glossary_current_letter() {
+	if ( ! boi_is_glossary_page() ) {
+		return '';
+	}
+
+	$post = get_queried_object();
+
+	if ( ! $post instanceof WP_Post || $post->post_parent ) {
+		return '';
+	}
+
+	$slug   = strtolower( sanitize_key( (string) get_query_var( 'letter' ) ) );
+	$letter = 'other' === $slug ? '#' : strtoupper( $slug );
+
+	if ( ! preg_match( '/^([A-Z]|#)$/', $letter ) ) {
+		return '';
+	}
+
+	$groups = boi_glossary_groups();
+
+	return isset( $groups[ $letter ] ) ? $letter : '';
+}
+
+/**
+ * The canonical address of a letter page is the letter page itself, so each
+ * one can be indexed; the root page keeps its own.
+ *
+ * @param string $url Canonical URL.
+ * @return string
+ */
+function boi_glossary_canonical( $url ) {
+	$letter = boi_glossary_current_letter();
+
+	return '' !== $letter ? boi_glossary_letter_url( $letter ) : $url;
+}
+add_filter( 'get_canonical_url', 'boi_glossary_canonical' );
+add_filter( 'rank_math/frontend/canonical', 'boi_glossary_canonical', 20 );
+
+/**
+ * The name of a letter as shown in titles: "A", or "other characters".
+ *
+ * @param string $letter A to Z, or #.
+ * @return string
+ */
+function boi_glossary_letter_label( $letter ) {
+	return '#' === $letter ? __( 'other characters', 'bestofislam' ) : $letter;
+}
+
+/**
+ * The title of a letter page, for the title tag and the schema.
+ *
+ * @param string $letter A to Z, or #.
+ * @return string
+ */
+function boi_glossary_letter_title( $letter ) {
+	return '#' === $letter
+		? __( 'Islamic glossary: other characters', 'bestofislam' )
+		/* translators: %s: a letter. */
+		: sprintf( __( 'Islamic terms starting with %s', 'bestofislam' ), $letter );
+}
+
+/**
+ * The description of a letter page: its count and its first names.
+ *
+ * @param string $letter A to Z, or #.
+ * @return string
+ */
+function boi_glossary_letter_description( $letter ) {
+	$groups = boi_glossary_groups();
+	$rows   = $groups[ $letter ];
+	$count  = count( $rows );
+
+	// As many of the first names as fit in 155 characters, at most three.
+	for ( $take = 3; $take >= 0; $take-- ) {
+		$names = array();
+
+		foreach ( array_slice( $rows, 0, $take ) as $row ) {
+			$names[] = html_entity_decode( wp_strip_all_tags( $row['name'] ), ENT_QUOTES, 'UTF-8' );
+		}
+
+		$text = $names
+			? sprintf(
+				/* translators: 1: number of entries, 2: a letter, 3: names. */
+				__( '%1$s Islamic terms and people under %2$s in the Best of Islam glossary, from %3$s on. Read each meaning now.', 'bestofislam' ),
+				number_format_i18n( $count ),
+				boi_glossary_letter_label( $letter ),
+				implode( '; ', $names )
+			)
+			: sprintf(
+				/* translators: 1: number of entries, 2: a letter. */
+				__( '%1$s Islamic terms and people under %2$s in the Best of Islam glossary, each explained from the sources. Read each meaning now.', 'bestofislam' ),
+				number_format_i18n( $count ),
+				boi_glossary_letter_label( $letter )
+			);
+
+		if ( mb_strlen( $text ) <= 155 ) {
+			return $text;
+		}
+	}
+
+	return $text;
+}
+
+/**
  * Renders the index: a photograph, tiles for each kind of entry that filter
  * the list, then the entries as cards, a group for each letter. The tiles are
  * enabled by assets/js/glossary.js; without it the page is the plain list and
@@ -883,6 +1030,13 @@ function boi_render_glossary_index() {
 		return '';
 	}
 
+	$current = boi_glossary_current_letter();
+
+	if ( '' === $current ) {
+		return boi_render_glossary_directory( $groups );
+	}
+
+	$groups = array( $current => $groups[ $current ] );
 	$types  = boi_glossary_types();
 	$counts = array();
 	$total  = 0;
@@ -981,9 +1135,94 @@ function boi_render_glossary_index() {
 		}
 	}
 
-	// The index opens with its text and the tiles; the photograph that once
-	// headed it (and its caption) is gone. The "hero" record stays as the
-	// photograph of the All tile.
+	$letters = array_keys( boi_glossary_groups() );
+	$at      = array_search( $current, $letters, true );
+	$prev    = $at > 0 ? $letters[ $at - 1 ] : '';
+	$next    = $at < count( $letters ) - 1 ? $letters[ $at + 1 ] : '';
+	$label   = boi_glossary_letter_label( $current );
+
+	$lead = '<p class="boi-glossary__lead">' . sprintf(
+		/* translators: 1: number of entries, 2: a letter, 3: link to every letter. */
+		esc_html__( '%1$s under %2$s. %3$s', 'bestofislam' ),
+		esc_html( sprintf( /* translators: %s: number of entries. */ _n( '%s entry', '%s entries', $total, 'bestofislam' ), number_format_i18n( $total ) ) ),
+		esc_html( $label ),
+		'<a href="' . esc_url( get_permalink( boi_glossary_parent() ) ) . '">' . esc_html__( 'See every letter', 'bestofislam' ) . '</a>'
+	) . '</p>';
+
+	$pager = '<nav class="boi-gpager" aria-label="' . esc_attr__( 'Other letters', 'bestofislam' ) . '">'
+		. ( '' !== $prev ? '<a class="boi-gpager__prev" href="' . esc_url( boi_glossary_letter_url( $prev ) ) . '" rel="prev"><span class="boi-gpager__label">' . esc_html__( 'Previous letter', 'bestofislam' ) . '</span><span class="boi-gpager__letter">' . esc_html( $prev ) . '</span></a>' : '<span></span>' )
+		. '<a class="boi-gpager__all" href="' . esc_url( get_permalink( boi_glossary_parent() ) ) . '">' . esc_html__( 'All letters', 'bestofislam' ) . '</a>'
+		. ( '' !== $next ? '<a class="boi-gpager__next" href="' . esc_url( boi_glossary_letter_url( $next ) ) . '" rel="next"><span class="boi-gpager__label">' . esc_html__( 'Next letter', 'bestofislam' ) . '</span><span class="boi-gpager__letter">' . esc_html( $next ) . '</span></a>' : '<span></span>' )
+		. '</nav>';
+
+	return sprintf(
+		'%1$s<div class="boi-glossary" id="boi-glossary-list" data-total="%2$d" data-letter="%8$s"><div class="boi-glossary__tools" hidden><div class="boi-glossary__types" role="group" aria-label="%3$s">%4$s</div><p class="boi-glossary__count" role="status" aria-live="polite"></p></div>%5$s<p class="boi-glossary__empty" hidden>%6$s</p></div>%7$s',
+		$lead, // phpcs:ignore WordPress.Security.EscapeOutput
+		(int) $total,
+		esc_attr__( 'Filter by kind', 'bestofislam' ),
+		$tiles, // phpcs:ignore WordPress.Security.EscapeOutput
+		$body, // phpcs:ignore WordPress.Security.EscapeOutput
+		esc_html__( 'Nothing of this kind under this letter.', 'bestofislam' ),
+		$pager, // phpcs:ignore WordPress.Security.EscapeOutput
+		esc_attr( boi_glossary_letter_id( $current ) )
+	);
+}
+
+/**
+ * Renders the root of the Glossary: the note on its basis, then a card for
+ * each letter with its count and the first few names, each linking to the
+ * page for that letter. Listing all the entries on one page made it more
+ * than a megabyte.
+ *
+ * @param array[] $groups Letter => rows, from boi_glossary_groups().
+ * @return string
+ */
+function boi_render_glossary_directory( $groups ) {
+	$people_types = array( 'person', 'prophet' );
+	$cards        = '';
+	$total        = 0;
+
+	foreach ( $groups as $letter => $items ) {
+		$terms  = 0;
+		$people = 0;
+		$names  = array();
+
+		foreach ( $items as $row ) {
+			$t = (string) get_post_meta( $row['entry']->ID, '_boi_term_type', true );
+
+			if ( in_array( $t, $people_types, true ) ) {
+				++$people;
+			} else {
+				++$terms;
+				if ( count( $names ) < 4 ) {
+					$names[] = html_entity_decode( wp_strip_all_tags( $row['name'] ), ENT_QUOTES, 'UTF-8' );
+				}
+			}
+		}
+
+		$total += count( $items );
+		$parts  = array();
+
+		if ( $terms ) {
+			/* translators: %s: number of terms. */
+			$parts[] = sprintf( _n( '%s term', '%s terms', $terms, 'bestofislam' ), number_format_i18n( $terms ) );
+		}
+
+		if ( $people ) {
+			/* translators: %s: number of people. */
+			$parts[] = sprintf( _n( '%s person', '%s people', $people, 'bestofislam' ), number_format_i18n( $people ) );
+		}
+
+		$cards .= sprintf(
+			'<li class="boi-gdir__item"><a class="boi-gdir__link" href="%1$s" aria-label="%2$s"><span class="boi-gdir__letter" aria-hidden="true">%3$s</span><span class="boi-gdir__n">%4$s</span><span class="boi-gdir__eg">%5$s</span></a></li>',
+			esc_url( boi_glossary_letter_url( $letter ) ),
+			esc_attr( sprintf( /* translators: 1: a letter, 2: counts. */ __( 'Entries under %1$s: %2$s', 'bestofislam' ), boi_glossary_letter_label( $letter ), implode( ', ', $parts ) ) ),
+			esc_html( $letter ),
+			esc_html( implode( ', ', $parts ) ),
+			esc_html( $names ? implode( ' · ', $names ) . ' …' : '' )
+		);
+	}
+
 	$intro = '<p class="boi-glossary__basis">' . sprintf(
 		/* translators: %s: the scholar's name, linked to his entry. */
 		esc_html__( 'The terms and their Arabic forms follow the lists in %s\'s Toward Islamic English. Each definition is restated here, with the source of the term given on its page.', 'bestofislam' ),
@@ -991,21 +1230,19 @@ function boi_render_glossary_index() {
 	) . '</p>';
 
 	return sprintf(
-		'%1$s<div class="boi-glossary" id="boi-glossary-list" data-total="%2$d"><div class="boi-glossary__tools" hidden><div class="boi-glossary__types" role="group" aria-label="%3$s">%4$s</div><p class="boi-glossary__count" role="status" aria-live="polite"></p><button type="button" class="boi-glossary__reset" hidden>%5$s</button></div>%6$s<p class="boi-glossary__empty" hidden>%7$s</p></div>',
+		'%1$s<nav class="boi-gdir" aria-labelledby="boi-gdir-h"><h2 class="boi-gdir__title" id="boi-gdir-h">%2$s</h2><p class="boi-gdir__total">%3$s</p><ul class="boi-gdir__list">%4$s</ul></nav>',
 		$intro, // phpcs:ignore WordPress.Security.EscapeOutput
-		(int) $total,
-		esc_attr__( 'Filter by kind', 'bestofislam' ),
-		$tiles, // phpcs:ignore WordPress.Security.EscapeOutput
-		esc_html__( 'Show every letter', 'bestofislam' ),
-		$body, // phpcs:ignore WordPress.Security.EscapeOutput
-		esc_html__( 'Nothing matches. Try another spelling, or clear the filters.', 'bestofislam' )
+		esc_html__( 'Browse by letter', 'bestofislam' ),
+		esc_html( sprintf( /* translators: %s: number of entries. */ __( '%s entries, terms and people together. Or find one with the search box above.', 'bestofislam' ), number_format_i18n( $total ) ) ),
+		$cards // phpcs:ignore WordPress.Security.EscapeOutput
 	);
 }
 
 /**
  * Renders the Glossary bar shown on the Glossary and every entry: a way back
  * to the index, a search box that finds a term as you type, and the letters.
- * The terms for the search are printed once as JSON.
+ * The terms for the search come from a REST route the first time the box is
+ * used, so the list of every name is not part of each page.
  *
  * @return string
  */
@@ -1016,50 +1253,115 @@ function boi_render_glossary_bar() {
 		return '';
 	}
 
-	$types = boi_glossary_types();
-	$base  = home_url( '/glossary/' );
-	$az    = '';
-	$data  = array();
+	$base = home_url( '/glossary/' );
+	$az   = '';
+
+	$current = boi_glossary_current_letter();
 
 	foreach ( $groups as $letter => $items ) {
 		$id  = boi_glossary_letter_id( $letter );
 		$n   = count( $items );
-		$az .= sprintf( '<li><a href="%1$s" data-letter="%2$s" title="%3$s">%4$s</a></li>', esc_url( $base . '#' . $id ), esc_attr( $id ), esc_attr( sprintf( /* translators: %d: number of entries. */ _n( '%d entry', '%d entries', $n, 'bestofislam' ), $n ) ), esc_html( $letter ) );
+		$on  = $letter === $current;
+		$az .= sprintf( '<li><a href="%1$s" data-letter="%2$s" title="%3$s"%5$s>%4$s</a></li>', esc_url( boi_glossary_letter_url( $letter ) ), esc_attr( $id ), esc_attr( sprintf( /* translators: %d: number of entries. */ _n( '%d entry', '%d entries', $n, 'bestofislam' ), $n ) ), esc_html( $letter ), $on ? ' class="is-active" aria-current="page"' : '' );
 	}
+
+	// The box is a combobox over the suggestions list on every page.
+	$input_aria = 'role="combobox" aria-autocomplete="list" aria-controls="boi-gresults" aria-expanded="false"';
+
+	return sprintf(
+		'<div class="boi-gbar" role="region" aria-label="%8$s" data-index="%1$s" data-terms="%6$s"><div class="boi-gbar__inner"><a class="boi-gbar__brand" href="%1$s">%2$s</a><div class="boi-gbar__search" role="search"><label class="screen-reader-text" for="boi-gq">%3$s</label><input id="boi-gq" type="search" placeholder="%3$s" autocomplete="off" spellcheck="false" %7$s><ul id="boi-gresults" class="boi-gbar__results" role="listbox" hidden></ul></div><nav class="boi-gbar__az" aria-label="%4$s"><ul>%5$s</ul></nav></div></div>',
+		esc_url( $base ),
+		esc_html__( 'Glossary', 'bestofislam' ),
+		esc_attr__( 'Find a term', 'bestofislam' ),
+		esc_attr__( 'Jump to a letter', 'bestofislam' ),
+		$az,
+		esc_url( add_query_arg( 'v', boi_glossary_terms_version(), rest_url( 'bestofislam/v1/glossary-terms' ) ) ),
+		$input_aria,
+		esc_attr__( 'Glossary tools', 'bestofislam' )
+	);
+}
+
+/**
+ * A short fingerprint of the entries, so a browser fetches the list of names
+ * again only after the Glossary changes.
+ *
+ * @return string
+ */
+function boi_glossary_terms_version() {
+	$latest = '';
+
+	foreach ( boi_glossary_entries() as $entry ) {
+		$latest = max( $latest, (string) $entry->post_modified_gmt );
+	}
+
+	return substr( md5( count( boi_glossary_entries() ) . '|' . $latest . '|' . wp_get_theme()->get( 'Version' ) ), 0, 10 );
+}
+
+/**
+ * Every name the search box can find, each entry under its title and under
+ * each of its other names.
+ *
+ * @return array[] Rows of n (name), u (URL), t (kind), s (the title an other
+ *                 name points to).
+ */
+function boi_glossary_terms_data() {
+	$key  = 'boi_gterms_' . boi_glossary_terms_version();
+	$data = get_transient( $key );
+
+	if ( is_array( $data ) ) {
+		return $data;
+	}
+
+	$types = boi_glossary_types();
+	$data  = array();
 
 	foreach ( boi_glossary_groups( true ) as $items ) {
 		foreach ( $items as $row ) {
 			$entry  = $row['entry'];
 			$type   = (string) get_post_meta( $entry->ID, '_boi_term_type', true );
 			$data[] = array(
-				'n' => wp_strip_all_tags( $row['name'] ),
+				'n' => html_entity_decode( wp_strip_all_tags( $row['name'] ), ENT_QUOTES, 'UTF-8' ),
 				'u' => get_permalink( $entry ),
 				't' => ( isset( $types[ $type ] ) && 'term' !== $type ) ? $types[ $type ] : '',
-				's' => $row['alias'] ? wp_strip_all_tags( get_the_title( $entry ) ) : '',
+				's' => $row['alias'] ? html_entity_decode( wp_strip_all_tags( get_the_title( $entry ) ), ENT_QUOTES, 'UTF-8' ) : '',
 			);
 		}
 	}
 
-	// On the index the box filters the list in place and never opens the
-	// suggestions, so it is a plain search box that controls the list (the
-	// count is announced by the index's own status line). Elsewhere it is a
-	// combobox over the suggestions list.
-	$is_index   = boi_is_glossary_page() && ! get_queried_object()->post_parent;
-	$input_aria = $is_index
-		? 'aria-controls="boi-glossary-list"'
-		: 'role="combobox" aria-autocomplete="list" aria-controls="boi-gresults" aria-expanded="false"';
+	set_transient( $key, $data, WEEK_IN_SECONDS );
 
-	return sprintf(
-		'<div class="boi-gbar" role="region" aria-label="%8$s" data-index="%1$s"><div class="boi-gbar__inner"><a class="boi-gbar__brand" href="%1$s">%2$s</a><div class="boi-gbar__search" role="search"><label class="screen-reader-text" for="boi-gq">%3$s</label><input id="boi-gq" type="search" placeholder="%3$s" autocomplete="off" spellcheck="false" %7$s><ul id="boi-gresults" class="boi-gbar__results" role="listbox" hidden></ul></div><nav class="boi-gbar__az" aria-label="%4$s"><ul>%5$s</ul></nav></div><script type="application/json" id="boi-gterms">%6$s</script></div>',
-		esc_url( $base ),
-		esc_html__( 'Glossary', 'bestofislam' ),
-		esc_attr__( 'Find a term', 'bestofislam' ),
-		esc_attr__( 'Jump to a letter', 'bestofislam' ),
-		$az,
-		wp_json_encode( $data, JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ),
-		$input_aria,
-		esc_attr__( 'Glossary tools', 'bestofislam' )
+	return $data;
+}
+
+/**
+ * Registers the read-only route that serves the names to the search box.
+ *
+ * @return void
+ */
+function boi_glossary_register_terms_route() {
+	register_rest_route(
+		'bestofislam/v1',
+		'/glossary-terms',
+		array(
+			'methods'             => 'GET',
+			'callback'            => 'boi_glossary_terms_response',
+			'permission_callback' => '__return_true',
+		)
 	);
+}
+add_action( 'rest_api_init', 'boi_glossary_register_terms_route' );
+
+/**
+ * The names as JSON, cacheable for a day; the version in the URL changes
+ * when the Glossary does.
+ *
+ * @return WP_REST_Response
+ */
+function boi_glossary_terms_response() {
+	$response = new WP_REST_Response( boi_glossary_terms_data() );
+	$response->header( 'Cache-Control', 'public, max-age=86400' );
+
+	return $response;
 }
 
 /**
@@ -1213,9 +1515,21 @@ function boi_glossary_schema_nodes() {
 	$graph   = array();
 
 	if ( $post->ID === $parent->ID ) {
-		$terms = array();
+		// The root lists no terms (it links to the letters); a letter page
+		// lists the entries it shows.
+		$terms   = array();
+		$letter  = boi_glossary_current_letter();
+		$entries = array();
+		$page_url = '' !== $letter ? boi_glossary_letter_url( $letter ) : $set_url;
+		$page_id  = $page_url . '#webpage';
 
-		foreach ( boi_glossary_entries() as $entry ) {
+		if ( '' !== $letter ) {
+			foreach ( boi_glossary_groups()[ $letter ] as $row ) {
+				$entries[] = $row['entry'];
+			}
+		}
+
+		foreach ( $entries as $entry ) {
 			$node    = array(
 				'@type'            => 'DefinedTerm',
 				'@id'              => get_permalink( $entry ) . '#term',
@@ -1234,12 +1548,16 @@ function boi_glossary_schema_nodes() {
 			$terms[] = $node;
 		}
 
-		$graph[] = $set_ref + array(
-			'description'    => wp_strip_all_tags( $parent->post_excerpt ),
-			'inLanguage'     => get_bloginfo( 'language' ),
-			'hasDefinedTerm' => $terms,
-			'mainEntityOfPage' => array( '@id' => $page_id ),
+		$set = $set_ref + array(
+			'description' => wp_strip_all_tags( $parent->post_excerpt ),
+			'inLanguage'  => get_bloginfo( 'language' ),
 		);
+
+		if ( '' === $letter ) {
+			$set['mainEntityOfPage'] = array( '@id' => $page_id );
+		}
+
+		$graph[] = $set;
 
 		$hero = boi_glossary_image( 'hero' );
 
@@ -1247,15 +1565,36 @@ function boi_glossary_schema_nodes() {
 			$graph[ count( $graph ) - 1 ]['image'] = boi_glossary_image_node( $hero, $set_url . '#hero-image' );
 		}
 
-		$graph[] = array(
+		$collection = array(
 			'@type'      => 'CollectionPage',
 			'@id'        => $page_id,
-			'url'        => $set_url,
-			'name'       => wp_strip_all_tags( get_the_title( $parent ) ),
+			'url'        => $page_url,
+			'name'       => '' !== $letter ? boi_glossary_letter_title( $letter ) : wp_strip_all_tags( get_the_title( $parent ) ),
 			'isPartOf'   => array( '@id' => boi_entity_id( 'website' ) ),
 			'inLanguage' => get_bloginfo( 'language' ),
 			'mainEntity' => array( '@id' => $set_id ),
 		);
+
+		if ( $terms ) {
+			$collection['mainEntity'] = array(
+				'@type'           => 'ItemList',
+				'numberOfItems'   => count( $terms ),
+				'itemListElement' => array_map(
+					function ( $node, $i ) {
+						return array(
+							'@type'    => 'ListItem',
+							'position' => $i + 1,
+							'item'     => $node,
+						);
+					},
+					$terms,
+					array_keys( $terms )
+				),
+			);
+			$collection['about'] = array( '@id' => $set_id );
+		}
+
+		$graph[] = $collection;
 	} else {
 		$url     = get_permalink( $post );
 		$aliases = boi_glossary_schema_aliases( $post );

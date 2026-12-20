@@ -4,6 +4,20 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.223.0] - 2026-12-20
+
+### Changed
+
+- The Glossary index is split by letter. `/glossary/` shows a card for each letter with its counts and first names (`boi_render_glossary_directory()`); `/glossary/?letter=x` lists that letter's terms and people with the kind tiles and previous and next letter links. Each letter page has its own title, description and canonical address (`boi_glossary_canonical()` on `get_canonical_url` and Rank Math's canonical filter), and its own ItemList of DefinedTerms; the root's DefinedTermSet no longer lists all 827 terms. The bar's letters link to the letter pages, and `assets/js/glossary.js` sends old `#letter-x` links there.
+- The Glossary search names moved out of every page into `GET /wp-json/bestofislam/v1/glossary-terms` (`boi_glossary_terms_data()`, a transient keyed by a fingerprint of the entries), fetched on the first use of the box. This took about 250 KB off every Glossary page.
+- Glossary title tags read "<name>: meaning in Islam" where they fit (`boi_glossary_title_tag()`), and descriptions lead "<name> in Islam: <definition>". New optional entry fields `title_tag` and `meta_desc`, set on eight entries from the audit's list of retitles; `bin/check-content.py` checks them.
+- On the front page, article nodes in Rank Math's graph are removed (`boi_rank_math_drop_articles()`).
+
+### Fixed
+
+- Glossary names that begin with a curled apostrophe (‘Abada, ‘Id Mubarak) were filed under "#" because the sort key did not decode the HTML entity; they now sort under their letter. The search suggestions showed the same entities as text.
+- The Arabic on a Glossary card could wrap one letter to a line: its percentage width resolved against its own auto column. The column is now `fit-content(42%)`.
+
 ## [1.222.0] - 2026-12-20
 
 ### Changed

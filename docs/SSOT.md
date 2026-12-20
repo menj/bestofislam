@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.222.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.223.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -783,6 +783,18 @@ each term states what it means to Muslims, the misunderstanding it is often
 given, and the passage or report that answers it, with Quran and hadith
 references that can be checked.
 
+From 1.223.0 the index is split by letter (an SEO audit of 2026-12-13 measured
+the one-page index at 1.2 MB). `/glossary/` shows the basis note and a card
+for each letter; `/glossary/?letter=x` lists one letter, terms then people,
+with the kind tiles and links to the neighbouring letters. The letter is a
+query argument, not a rewrite rule, so the pages work as soon as the theme is
+updated. Each letter page is its own canonical address with its own title
+("Islamic terms starting with M") and description, which override the
+Glossary page's Rank Math fields; the root's DefinedTermSet no longer lists
+every term, and a letter page lists its own terms in an ItemList. The search
+names are served by a read-only REST route and fetched on first use. Old
+links to `/glossary/#letter-x` are sent to the letter's page by the script.
+
 ### D57. Glossary entries may quote the classical word-books
 
 The owner supplied a list of classical Arabic dictionaries and word-books on 2026-11-07 and asked that they be used, especially for the Glossary. An entry may carry a `lexicon` record: the Arabic root and notes of `src` (author, work and date), `ar` (a short excerpt, at most 450 characters), `gloss` (the site's own English paraphrase) and `url` (the entry's permalink on arabiclexicon.hawramani.com). The page shows it as "In the classical dictionaries". Rules: the Arabic is copied from the lexicon page and never retyped; the English is paraphrase and says "he says" where a dictionary is speaking; every note links to its page; no dictionary is presented as the voice of the faith. Prefer al-Raghib's *Mufradat* for Quranic words and Ibn al-Athir's *Nihaya* for words of the hadith. Lane's entries are in English and are cited in articles, not quoted here. Where al-Rāghib has no entry for the word, because it is not Quranic, al-Fayyūmī's *Miṣbāḥ al-munīr* serves for the terms of law and daily life and al-Sharīf al-Jurjānī's *Taʿrīfāt* for technical terms. Persons, prophets, places, books, modern movements and long supplications carry no note, because the word-books treat words. Each excerpt is checked against the page it links to before it ships (1.135.0).
@@ -1006,8 +1018,13 @@ excerpt, often too long or too short) gives way to the theme's description.
 The front page and the other archives have no field of their own and keep
 Rank Math's settings. Every description is cut at a word boundary within 160
 characters, and a Glossary definition under 70 characters gains a line that
-names the term. A Glossary entry named like a section or a tag reads
-"<name>: definition" in its title tag, so no two indexable pages share one.
+names the term. A Glossary entry's title tag reads "<name>: meaning in Islam" where it fits
+the budget, and its description leads "<name> in Islam: <definition>"; an
+entry named like a section or a tag reads "<name>: definition", so no two
+indexable pages share one. An entry may carry `title_tag` and `meta_desc`,
+which win (1.223.0, from the audit's list of retitles). On the front page the
+theme removes any Article node Rank Math adds, since a static front page can
+inherit its Article default.
 A block theme prints its title through `_block_template_render_title_tag()`,
 which Rank Math does not move into its own block as it moves
 `_wp_render_title_tag()`, so every page carried two title tags; the theme

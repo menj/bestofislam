@@ -53,7 +53,7 @@ function remove_action( $hook, $fn ) { unset( $GLOBALS['actions'][ $hook ][ $fn 
 class WP_Post { public $ID = 1; public $post_name = 'sawm'; }
 
 foreach ( array(
-	'inc/seo.php'       => array( 'boi_fit_description', 'boi_glossary_description', 'boi_glossary_title_collides', 'boi_title_parts' ),
+	'inc/seo.php'       => array( 'boi_fit_description', 'boi_glossary_description', 'boi_glossary_title_collides', 'boi_glossary_title_tag', 'boi_title_parts' ),
 	'inc/rank-math.php' => array( 'boi_rank_math_description', 'boi_rank_math_owner_description', 'boi_rank_math_single_title' ),
 ) as $file => $fns ) {
 	$src = (string) file_get_contents( BOI_DIR . '/' . $file );
@@ -86,10 +86,17 @@ check( 'short description untouched', boi_fit_description( "  A  short\n line. "
 
 // Glossary descriptions.
 $GLOBALS['ctx'] = array( 'post' => new WP_Post(), 'term' => array( 'title' => 'Sawm', 'def' => 'Fasting from dawn to sunset in Ramadan, one of the five pillars' ) );
-check( 'short definition names the term', boi_glossary_description(), 'Fasting from dawn to sunset in Ramadan, one of the five pillars. The meaning of Sawm in Islam, from the Best of Islam glossary.' );
+check( 'definition led by the term', boi_glossary_description(), 'Sawm in Islam: fasting from dawn to sunset in Ramadan, one of the five pillars.' );
+$GLOBALS['ctx']['term']['def'] = 'Mecca, the city of the Kaaba';
+check( 'short definition keeps a capital name', boi_glossary_description(), 'Sawm in Islam: Mecca, the city of the Kaaba. From the Best of Islam glossary.' );
+$GLOBALS['ctx']['term']['meta_desc'] = 'Typed for this entry.';
+check( 'entry description kept', boi_glossary_description(), 'Typed for this entry.' );
+unset( $GLOBALS['ctx']['term']['meta_desc'] );
 $full = 'A definition long enough to stand on its own in a results page without any further line added to it.';
 $GLOBALS['ctx']['term']['def'] = $full;
-check( 'full definition stands alone', boi_glossary_description(), $full );
+check( 'full definition led by the term', boi_glossary_description(), 'Sawm in Islam: a definition long enough to stand on its own in a results page without any further line added to it.' );
+$GLOBALS['ctx']['term']['def'] = str_repeat( 'Long definition words ', 7 );
+check( 'too long to lead stands alone', boi_glossary_description(), rtrim( trim( str_repeat( 'Long definition words ', 7 ) ), '.' ) . '.' );
 $index            = new WP_Post();
 $index->post_name = 'glossary';
 $GLOBALS['ctx']['post'] = $index;
@@ -107,9 +114,15 @@ check( 'nothing to offer keeps Rank Math', boi_rank_math_description( 'Excerpt' 
 // Glossary title against a section of the same name.
 $GLOBALS['ctx'] = array( 'glossary' => true, 'post' => new WP_Post(), 'term' => array( 'title' => 'Islamophobia' ) );
 $parts          = boi_title_parts( array( 'title' => 'Islamophobia' ) );
-check( 'colliding entry title', $parts['title'], 'Islamophobia: definition' );
+check( 'entry title as searched', $parts['title'], 'Islamophobia: meaning in Islam' );
 $parts = boi_title_parts( array( 'title' => 'Sawm' ) );
-check( 'unique entry title', $parts['title'], 'Sawm' );
+check( 'unique entry title', $parts['title'], 'Sawm: meaning in Islam' );
+$parts = boi_title_parts( array( 'title' => 'Islamophobia and the long name of a section' ) );
+check( 'long colliding name stands alone', $parts['title'], 'Islamophobia and the long name of a section' );
+$GLOBALS['ctx']['term']['title_tag'] = 'Islamophobia: what the word means';
+$parts = boi_title_parts( array( 'title' => 'Islamophobia' ) );
+check( 'entry title tag kept', $parts['title'], 'Islamophobia: what the word means' );
+unset( $GLOBALS['ctx']['term']['title_tag'] );
 $parts = boi_title_parts( array( 'title' => 'Islamophobia', 'boi_custom' => true ) );
 check( 'owner title kept', $parts['title'], 'Islamophobia' );
 

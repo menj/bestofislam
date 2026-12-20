@@ -132,9 +132,11 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'inc', 'glossary-data', '*.json'
     except json.JSONDecodeError:
         continue
     for t in data:
-        shown = t.get('seo_title') or t.get('title', '')
+        shown = t.get('title_tag') or t.get('seo_title') or t.get('title', '')
         if len(shown) > TITLE_BUDGET:
             errors.append('glossary: "%s" title tag would run %d characters (limit %d); add a shorter seo_title' % (t.get('slug'), len(shown), TITLE_BUDGET))
+        if len(t.get('meta_desc', '')) > 160:
+            errors.append('glossary: "%s" meta_desc runs %d characters (limit 160)' % (t.get('slug'), len(t['meta_desc'])))
 
 for slug in terms:
     if collision_suffix(slug, terms):

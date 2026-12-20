@@ -78,6 +78,13 @@ function boi_rank_math_json_ld( $data, $jsonld = null ) {
 		return $data;
 	}
 
+	// The front page is the site's door, not an article: a static front page
+	// can inherit Rank Math's Article default, which types the homepage as an
+	// Article. Leave the WebPage, WebSite and Organization nodes alone.
+	if ( is_front_page() ) {
+		$data = boi_rank_math_drop_articles( $data );
+	}
+
 	$post = is_singular( 'post' ) ? get_post() : null;
 
 	if ( ! $post ) {
@@ -127,6 +134,23 @@ function boi_rank_math_json_ld( $data, $jsonld = null ) {
 }
 
 /**
+ * Removes the article nodes (Article, BlogPosting, NewsArticle) from Rank
+ * Math's entities.
+ *
+ * @param array $data Rank Math's entities, keyed by name.
+ * @return array
+ */
+function boi_rank_math_drop_articles( $data ) {
+	foreach ( $data as $key => $node ) {
+		if ( is_array( $node ) && isset( $node['@type'] ) && array_intersect( (array) $node['@type'], array( 'Article', 'BlogPosting', 'NewsArticle' ) ) ) {
+			unset( $data[ $key ] );
+		}
+	}
+
+	return $data;
+}
+
+/**
  * Offers the theme's description where Rank Math has none.
  *
  * @param string $description Rank Math's description.
@@ -157,6 +181,12 @@ function boi_rank_math_description( $description ) {
 function boi_rank_math_owner_description() {
 	if ( is_front_page() || is_home() ) {
 		return null;
+	}
+
+	// The Glossary's letter pages share the Glossary page's fields, so its
+	// description would repeat on every letter: each takes the theme's own.
+	if ( function_exists( 'boi_glossary_current_letter' ) && '' !== boi_glossary_current_letter() ) {
+		return false;
 	}
 
 	if ( is_singular() ) {
