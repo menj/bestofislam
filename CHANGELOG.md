@@ -4,6 +4,43 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.224.0] - 2026-12-20
+
+### Added
+
+- Two articles from the SEO audit's content briefs, in Worship & Rituals: `asr-prayer` ("Asr prayer: 5 things to know about the afternoon prayer") and `bismillah` ("Bismillah: 5 things to know about its meaning, Arabic and use"). Each answers its question in the first paragraph, ends its list with "Questions people ask" as FAQ-style Details blocks before "The bottom line", and has a featured image and two inline images, all CC0 from the Cleveland Museum of Art. They sit in the Belief & Practices reading order after `why-five-prayers` and before `funeral-dhikr-dua`.
+- A Glossary entry, Mahram (`/glossary/mahram/`), with sections on who is and is not a mahram, travel and Malay usage, and five questions. The Salah, Salah al-Fard, Bismi Allah al-Rahman al-Rahim, al-Rahman and al-Rahim entries list the new articles. `BOI_GLOSSARY_VERSION` is 37.
+- The `dhikr` tag has a description.
+
+### Fixed
+
+- A Glossary entry's FAQPage now reads the questions from the entry's own content (`boi_glossary_faq_pairs()`), so an entry the owner has edited advertises the questions its page shows, not the bundled ones.
+- The Glossary letter cards and pager use the theme's medium radius token, and the letter cards drop their transition under reduced motion.
+
+## [1.223.0] - 2026-12-20
+
+### Changed
+
+- The Glossary index is split by letter. `/glossary/` shows a card for each letter with its counts and first names (`boi_render_glossary_directory()`); `/glossary/?letter=x` lists that letter's terms and people with the kind tiles and previous and next letter links. Each letter page has its own title, description and canonical address (`boi_glossary_canonical()` on `get_canonical_url` and Rank Math's canonical filter), and its own ItemList of DefinedTerms; the root's DefinedTermSet no longer lists all 827 terms. The bar's letters link to the letter pages, and `assets/js/glossary.js` sends old `#letter-x` links there.
+- The Glossary search names moved out of every page into `GET /wp-json/bestofislam/v1/glossary-terms` (`boi_glossary_terms_data()`, a transient keyed by a fingerprint of the entries), fetched on the first use of the box. This took about 250 KB off every Glossary page.
+- Glossary title tags read "<name>: meaning in Islam" where they fit (`boi_glossary_title_tag()`), and descriptions lead "<name> in Islam: <definition>". New optional entry fields `title_tag` and `meta_desc`, set on seven entries from the audit's list of retitles; `bin/check-content.py` checks them.
+- On the front page, article nodes in Rank Math's graph are removed (`boi_rank_math_drop_articles()`).
+- Glossary entries may carry `sections` (each a heading, paragraphs and an optional list) and `faq` (questions shown as FAQ-style Details blocks under "Questions people ask"), rendered by `boi_glossary_content()`; an entry with questions adds an FAQPage node, part of its page, to the Glossary schema. `bin/check-voice.py` reads both fields. `.boi-ar-line` sets a line of Arabic on its own.
+- Taqiyya, Dajjal, Mahdi, Jazakum Allah Khayr al-Jaza', Begotten, Fitna and Iman are expanded to 620 to 1,010 words, definition first, with four questions each (sources in `docs/CITATIONS.md`). Quotations in Begotten and Fitna that were not A. Yusuf Ali's wording now are. `BOI_GLOSSARY_VERSION` is 36. The Mahdi and Taqiyya entries state the Sunni position on the Shia doctrines of the hidden imam and of concealment.
+- Answer-first openings: "Is Allah the same God as in the Bible?" (`same-god`) and the Paradise article now open with a paragraph that answers the question in its first 100 words. The Paradise article's title tag is "Heaven in Islam and Christianity: 7 facts" and its excerpt leads "Heaven in Islam". The quotation of Quran 29:46 in `same-god` is now A. Yusuf Ali's wording.
+
+### Fixed
+
+- Glossary names that begin with a curled apostrophe (‘Abada, ‘Id Mubarak) were filed under "#" because the sort key did not decode the HTML entity; they now sort under their letter. The search suggestions showed the same entities as text.
+- The Arabic on a Glossary card could wrap one letter to a line: its percentage width resolved against its own auto column. The column is now `fit-content(42%)`.
+
+## [1.222.0] - 2026-12-20
+
+### Changed
+
+- The foot of a post (`templates/single.html`). The tags move up to follow the text and are drawn as chips under a "Tagged" label. The previous and next links move from the very end to just after the author card, as a `nav` of two cards (core `post-navigation-link` with `linkLabel`, labelled "Previous article" and "Next article"), side by side and stacked on phones.
+- The preferred-source link (`boi_render_share()`, `assets/css/listicle.css`) now closes the share row on a post, at the far end on a wide screen and on its own line on a phone. It is the height of the round share buttons, with a light outline in place of the gold leading rule, and turns navy on hover and focus like them.
+
 ## [1.221.1] - 2026-12-19
 
 ### Changed

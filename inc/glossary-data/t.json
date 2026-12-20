@@ -164,16 +164,21 @@
   "title": "Taqiyya",
   "ar": "تقية",
   "tr": "Taqiyya",
-  "def": "Concealing one’s belief to escape persecution or grave harm; a concession, not a licence to deceive.",
+  "def": "Concealing one’s faith in words to escape torture or death: a narrow concession for a believer under real compulsion.",
   "what": [
-   "The Quran allows a believer under compulsion to speak words of disbelief while his heart is at peace in faith (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=106\">16:106</a>), and refers to taking precaution against those who threaten one’s safety (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=28\">3:28</a>). The best-known case is Ammar ibn Yasir, whom the Meccans tortured until he said what they wished.",
-   "Sunni scholars discuss the same permission under the name <em>ruḵṣa</em>, “a concession”."
+   "Taqiyya (from the root <em>w-q-y</em>, “to guard”) is the outward concealment of faith by a Muslim whose life or limb is under real threat. The Quran allows a believer under compulsion to speak words of disbelief while his heart remains firm in faith (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=106\">16:106</a>), and it lets believers take precaution “that ye may Guard yourselves” from those who threaten them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=28\">3:28</a>). The word itself comes from that verse, <em>illā an tattaqū minhum tuqātan</em>.",
+   "The verse on compulsion was revealed about Ammar ibn Yasir. The Meccans tortured him and his parents, Yasir and Sumayya, to make them renounce Islam. Yasir and Sumayya refused and were killed, the first martyrs of Islam. Ammar spoke the words demanded of him and came to the Prophet (peace be upon him) in distress; asked what was in his heart, he said it was at peace in faith, and the Prophet reassured him (<a href=\"https://quran.com/16:106/tafsirs/en-tafsir-maarif-ul-quran\">Maarif al-Quran on 16:106</a>).",
+   "Sunni scholars discuss the same permission as a <em>ruḵṣa</em>, “a concession”, and hold that steadfastness is the better course. Ibn Kathir records their agreement that a believer forced into disbelief may either comply to save his life or refuse, as Bilal refused with a rock laid on his chest, answering only “Alone, Alone”, and that refusing is preferable (<a href=\"https://quran.com/16:106/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on 16:106</a>)."
   ],
   "misread": "That Muslims may lie to non-Muslims to advance Islam.",
   "sources": [
-   "The permission applies to preserving life under real threat, not to ordinary dealings. The Quran commands keeping covenants and oaths (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=91\">16:91</a>), and a hadith in Sahih al-Bukhari names lying in speech as one of the marks of a hypocrite. Claims that taqiyya is a general doctrine of deceiving unbelievers come chiefly from outsiders, not from the sources."
+   "The permission applies to preserving life under real threat, not to ordinary dealings. The Quran commands keeping covenants and oaths (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=91\">16:91</a>), and the Prophet named lying in speech as the first of the signs of a hypocrite (<a href=\"https://sunnah.com/bukhari:33\">Sahih al-Bukhari 33</a>). Claims that taqiyya is a general doctrine of deceiving unbelievers come chiefly from outsiders, not from the sources.",
+   "The Quran’s rule for speech is truth: “cover not Truth with falsehood, nor conceal the Truth when ye know (what it is)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=42\">2:42</a>); “be with those who are true (in word and deed)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=119\">9:119</a>); “(always) say a word directed to the Right” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=70\">33:70</a>). On 3:28, Ibn Kathir explains the precaution as an outward show by believers “who in some areas or times fear for their safety from the disbelievers” (<a href=\"https://quran.com/3:28/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on 3:28</a>)."
   ],
   "terms": [
+   "taqwa",
+   "bilal",
+   "sidq",
    "kafir",
    "sharia",
    "hadith"
@@ -186,7 +191,48 @@
    "Taqiyah",
    "Taqiya",
    "Taqiyyah"
-  ]
+  ],
+  "sections": [
+   {
+    "h": "The conditions the jurists set",
+    "p": [
+     "The jurists call the state that opens the concession <em>ikrāh</em>, compulsion, and they define it tightly. Maarif al-Quran, following the Hanafi books, separates two degrees. Under the lesser degree, where a person is unwilling but still able to refuse, speaking words of disbelief is not permitted at all. The concession applies only under <em>ikrāh mulji’</em>, where refusal means death or the loss of a limb, and only when the one making the threat is able to carry it out and almost certainly will (<a href=\"https://quran.com/16:106/tafsirs/en-tafsir-maarif-ul-quran\">Maarif al-Quran on 16:106</a>).",
+     "Two further limits follow. The concession covers words and leaves belief untouched, since the verse requires the heart to stay “firm in Faith”. It never excuses harm to another person: a believer may not save his own life by killing an innocent one, whatever the threat."
+    ]
+   },
+   {
+    "h": "The Sunni position",
+    "p": [
+     "Sunni scholars keep taqiyya to the limit the Quran sets: words spoken under compulsion, with a heart firm in faith. The Shia sects later widened concealment into a standing doctrine and attributed to Jaʿfar al-Ṣādiq a saying that makes it part of the religion. Sunni scholars reject that widening as a departure from the Quran and the Sunna, and it tells us nothing about what Islam teaches."
+    ]
+   },
+   {
+    "h": "Where the charge comes from",
+    "p": [
+     "The claim that taqiyya lets every Muslim deceive every non-Muslim is a modern polemic. It takes a concession for the tortured and applies it to Muslims living in peace, who on the jurists’ own terms cannot use it, since no one is threatening their lives. The charge also seals itself: if every Muslim who denies it is assumed to be practising taqiyya, no evidence could ever count against it, and a claim that no evidence can test proves nothing.",
+     "Critics also cite a report that permits a limited untruth in battle, in making peace between people, and between husband and wife (<a href=\"https://sunnah.com/muslim:2605\">Sahih Muslim 2605</a>). The list of three cases there is the comment of the narrator Ibn Shihab al-Zuhri; the Prophet’s own words are that one who makes peace between people “and speaks good” is not a liar (<a href=\"https://sunnah.com/bukhari:2692\">Sahih al-Bukhari 2692</a>). Neither concerns concealing faith. “War is deceit” (<a href=\"https://sunnah.com/bukhari:3030\">Sahih al-Bukhari 3030</a>) describes a feint against an enemy army, which every army in history has used. None of these touches treaties, trade or the word given to a neighbour."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is taqiyya allowed in Sunni Islam?",
+    "a": "Yes, as a narrow concession. A Sunni Muslim may hide his faith in words only when his life or a limb is under a real threat, under the verse on compulsion, Quran 16:106. Refusing, as Bilal did, is held to be the better course."
+   },
+   {
+    "q": "Can Muslims lie to non-Muslims under taqiyya?",
+    "a": "No. Taqiyya covers a believer under torture or the threat of death, and it concerns his own faith. The ordinary law of speech forbids lying to anyone, Muslim or not, and the Prophet (peace be upon him) named lying as a sign of the hypocrite."
+   },
+   {
+    "q": "Does taqiyya apply to Muslims living in the West?",
+    "a": "On the jurists’ own terms, it does not. The concession requires a threat of death or mutilation from someone able to carry it out. Muslims living in safety are bound by the ordinary rule: tell the truth, keep promises and honour agreements."
+   },
+   {
+    "q": "What is the difference between taqiyya and taqwa?",
+    "a": "Taqwa is God-consciousness, the guarding against displeasing God that the Quran asks of every believer. The two words share the root w-q-y, “to guard”. Taqiyya is a concession for an emergency; taqwa is the aim of a whole life."
+   }
+  ],
+  "title_tag": "Taqiyya in Islam: meaning and limits"
  },
  {
   "slug": "taqwa",

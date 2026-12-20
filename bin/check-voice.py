@@ -95,6 +95,13 @@ def sources():
                 v = e.get(k)
                 for s in (v if isinstance(v, list) else [v or '']):
                     yield 'glossary:%s:%s' % (e['slug'], k), s
+            for sec in e.get('sections') or []:
+                yield 'glossary:%s:sections' % e['slug'], sec.get('h', '')
+                for s in (sec.get('p') or []) + (sec.get('ul') or []):
+                    yield 'glossary:%s:sections' % e['slug'], s
+            for qa in e.get('faq') or []:
+                yield 'glossary:%s:faq' % e['slug'], qa.get('q', '')
+                yield 'glossary:%s:faq' % e['slug'], qa.get('a', '')
             for n in (e.get('lexicon') or {}).get('notes', []):
                 yield 'glossary:%s:lexicon' % e['slug'], n.get('gloss', '')
     seed = json.load(open(os.path.join(ROOT, 'inc', 'data', 'seed.json'), encoding='utf-8'))

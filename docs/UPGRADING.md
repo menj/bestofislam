@@ -62,6 +62,18 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.224.0
+
+Replace the theme files. Two new articles arrive in this release (`asr-prayer` and `bismillah`); publish them under Theme Options, Content. The Glossary version is now 37, so the first admin visit adds the Mahram entry and updates five others; an entry you have edited keeps your text. If a caching plugin is active, clear its page cache once that has run.
+
+## Upgrading to 1.223.0
+
+Replace the theme files. Two articles changed (`same-god` and `paradise-in-islam-and-christianity`), so Theme Options, Content lists them as differing from this version; update them there. The Glossary version is now 36, so the first admin visit updates the Glossary pages, seven of them much longer; an entry you have edited keeps your text. If a caching plugin is active, clear its page cache once that has run. A full-page cache must key on the query string for the Glossary letter pages (`/glossary/?letter=a`), as every common one does by default. If a security plugin blocks anonymous REST reads, allow `GET /wp-json/bestofislam/v1/glossary-terms`, or the Glossary search box shows no suggestions.
+
+## Upgrading to 1.222.0
+
+Replace the theme files. If you edited the single post template in the Site Editor, your copy keeps the old order of tags and previous and next links; clear your customisations to the template to take the new one. If a caching plugin is active, clear its page cache.
+
 ## Upgrading to 1.221.1
 
 Replace the theme files. The article on Isaiah 7:14 and the virgin birth changed in this release, so Theme Options, Content lists it as differing from this version; update it there. If a caching plugin is active, clear its page cache once that has run.

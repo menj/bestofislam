@@ -526,3 +526,25 @@ Each quotation was read at its source before use; where the original could not b
 - Justin Martyr, *Dialogue with Trypho* 71 and 84, Ante-Nicene Fathers vol. 1, newadvent.org/fathers/01286.htm.
 - Isaiah 7:14–16, 8:3–4, 8:8 and 8:10, Matthew 1:11–25, 2 Samuel 7:12, Numbers 1:18 and Jeremiah 22:28–30 opened on the Bible site.
 - Quran 3:47, 3:59, 6:164, 19:15 and 19:20 in A. Yusuf Ali, read through api.alquran.cloud (en.yusufali) and linked to corpus.quran.com.
+
+## Seven glossary entries expanded (1.223.0, 2026-12-20)
+
+Taqiyya, Dajjal, Mahdi, Jazakum Allah Khayr al-Jaza', Begotten, Fitna and Iman were lengthened to between 620 and 1,010 words each, from an SEO audit of 13 December 2026, with new sections and questions.
+
+- Quran 2:42, 2:177, 2:191, 2:193, 2:217, 2:285, 3:7, 3:28, 3:59, 4:136, 4:171, 6:101, 8:2, 8:25, 8:28, 9:119, 16:91, 16:106, 19:35, 19:88–93, 21:35, 29:2, 33:70, 43:61, 48:4, 49:14, 55:60, 76:9, 85:10 and 112:3 in A. Yusuf Ali, read through the Quran.com API (translation 22) and linked to corpus.quran.com. The quotations already in the Begotten and Fitna entries ("It is not for God to take a son", "fitna is worse than killing", "if they cease, there is no hostility except against the wrongdoers") were not Yusuf Ali's wording and now are.
+- Hadith: Sahih al-Bukhari 33, 50, 832, 1881, 2692, 3030, 3601, 3609 and 7131; Sahih Muslim 8, 34, 35, 118, 156, 588, 809, 2589, 2605, 2934 and 2937; Sunan Abi Dawud 1672, 4282, 4285, 4319 and 4811; Jami' al-Tirmidhi 2035 and 2230; Sunan Ibn Majah 4039 and 4085: each read in fawazahmed0's hadith-api, Muslim by ʿAbd al-Bāqī's numbering, with the grades given in that edition (al-Albani). In Muslim 2605 the three cases of permitted untruth are the comment of Ibn Shihab al-Zuhri, and the entry says so.
+- Ibn Kathir on 3:28 and 16:106 (the abridged English, Quran.com tafsir 169) and Maarif al-Quran on 16:106 (Quran.com tafsir 168), read on 20 December 2026: Ammar ibn Yasir and his parents, Bilal's "Alone, Alone", the scholars' agreement that refusing is better, and the two degrees of compulsion.
+- Thayer's Greek Lexicon, Strong's 3439 (*monogenēs*), on biblehub.com; John 3:16, Hebrews 11:17, Luke 7:12, 1 John 2:18, Exodus 4:22 and Psalm 2:7 opened on the Bible site. The Nicene Creed of 325 ("begotten, not made, consubstantial with the Father") checked in the Wikipedia article's side-by-side text.
+- Kamus Dewan, fourth edition, "fitnah", read on prpm.dbp.gov.my on 20 December 2026.
+- Dates: Muhammad Ahmad's claim in the Sudan in 1881 and the seizure of the Grand Mosque in 1979, as in the Wikipedia articles on each. Quran 33:40 in A. Yusuf Ali.
+- The Iman e Mufassal and Iman e Mujmal are given in their common published form and described as teaching formulas, not hadith.
+- Answer-first openings of `same-god` and `paradise-in-islam-and-christianity`: Quran 29:46, 9:72 and 75:22–23 in A. Yusuf Ali, read through the Quran.com API (translation 22); Matthew 26:29 opened on the Bible site.
+
+## Asr prayer, Bismillah and Mahram (1.224.0, 2026-12-20)
+
+- Quran 1:1, 2:238, 4:22, 4:23, 4:24, 4:103, 6:118, 6:121, 7:156, 9:1, 9:128, 11:41, 17:110, 24:31, 27:30, 33:43, 33:55, 50:39 and 103:1–3 in A. Yusuf Ali, read through the Quran.com API (translation 22) and linked to corpus.quran.com.
+- Hadith, each read in fawazahmed0's hadith-api with the grades it carries: Sahih al-Bukhari 7, 141, 350, 552, 553, 554, 555, 574, 579, 586, 596, 597, 746, 1088, 1090, 1860, 1862, 3006, 3280, 5232, 5239, 5376 and 6000; Sahih Muslim 400a, 452a, 612a, 622, 627a, 628, 634a, 1339a, 2018, 2022a and 2752a; Sunan Abi Dawud 393 (hasan sahih, al-Albani), 788 (sahih), 1271 (hasan), 3767 (sahih) and 4840 (daif, cited as weak); Jami' al-Tirmidhi 149 (hasan sahih), 430 (hasan) and 3086 (daif per al-Albani, cited as weak).
+- Ibn Kathir on 1:1, 2:238 and 9:1 (the abridged English, Quran.com tafsir 169), read on 20 December 2026: the Sunni schools on the basmala as a verse, Ibn Abbas and al-Azrami on al-Rahman and al-Rahim, Musaylima, the majority reading of the middle prayer as asr, and the absence of the basmala from Sura 9 in the copy collected under Uthman.
+- The start of asr: Faraz Rabbani, "The Hanafi Asr Time", and Yusuf Weltch, "Why Does the Hanafi School Differ regarding the Prayer Times?", seekersguidance.org, both read on 20 December 2026.
+- Mahram in Malay: Kamus Dewan, fourth edition, "mahram" and "muhrim", read on prpm.dbp.gov.my on 20 December 2026. Pejabat Mufti Wilayah Persekutuan, al-Kafi 1118 (wudu and skin contact in the Shafiʿi school) and Bayan Li al-Haj 39 (a woman's umrah without a mahram, citing al-Nawawi's commentary on Sahih Muslim), muftiwp.gov.my, read on 20 December 2026.
+- Images: Cleveland Museum of Art open access (CC0), 1924.746, 1933.480.a, 1933.493.a, 2012.184, 2012.194 and 2012.227, records read through its API. The text on 1924.746 (al-Fatiha with the basmala) and 1933.480.a (Sura al-Zumar from 39:42) was read from the images.

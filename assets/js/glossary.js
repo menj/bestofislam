@@ -1,8 +1,8 @@
 /**
- * Glossary: find a term as you type, and filter the index by letter and kind.
+ * Glossary: find a term as you type, and filter a letter page by kind.
  *
- * Without this script the Glossary is the full list and the letters are
- * ordinary links to it, so nothing here is needed to read an entry.
+ * Without this script every letter page still lists all its entries and the
+ * letters are ordinary links, so nothing here is needed to read an entry.
  */
 ( function () {
 	'use strict';
@@ -31,107 +31,69 @@
 	var index = document.querySelector( '.boi-glossary' );
 	var terms = [];
 
-	try {
-		terms = JSON.parse( document.getElementById( 'boi-gterms' ).textContent );
-	} catch ( e ) {}
+	var loading = null;
 
-	terms.forEach( function ( t ) {
-		t.k = norm( t.n );
-	} );
-
-	/* The index page: filter in place. */
-	var state = { letter: '', type: '', q: '' };
-	var items, groups, count, empty, reset, tools;
-
-	if ( index ) {
-		items = Array.prototype.slice.call( index.querySelectorAll( '.boi-glossary__item' ) );
-		groups = Array.prototype.slice.call( index.querySelectorAll( '.boi-glossary__group' ) );
-		count = index.querySelector( '.boi-glossary__count' );
-		empty = index.querySelector( '.boi-glossary__empty' );
-		reset = index.querySelector( '.boi-glossary__reset' );
-		tools = index.querySelector( '.boi-glossary__tools' );
-		items.forEach( function ( li ) {
-			li.setAttribute( 'data-q', norm( li.textContent ) );
-		} );
-		tools.hidden = false;
+	/* The names come from the REST route the first time the box is used. */
+	function load() {
+		if ( ! loading ) {
+			loading = window.fetch ? window.fetch( bar.getAttribute( 'data-terms' ), { credentials: 'omit' } ).then( function ( r ) {
+				return r.ok ? r.json() : [];
+			} ).then( function ( list ) {
+				terms = Array.isArray( list ) ? list : [];
+				terms.forEach( function ( t ) {
+					t.k = norm( t.n );
+				} );
+			} ).catch( function () {
+				loading = null;
+			} ) : { then: function () {} };
+		}
+		return loading;
 	}
 
-	function apply() {
-		var shown = 0;
-		var q = norm( state.q.trim() );
+	/* A letter page: the kind tiles filter the entries under the letter. */
+	if ( index ) {
+		var items = Array.prototype.slice.call( index.querySelectorAll( '.boi-glossary__item' ) );
+		var groups = Array.prototype.slice.call( index.querySelectorAll( '.boi-glossary__group' ) );
+		var count = index.querySelector( '.boi-glossary__count' );
+		var empty = index.querySelector( '.boi-glossary__empty' );
+		var total = +index.getAttribute( 'data-total' );
+		var type = '';
 
-		groups.forEach( function ( g ) {
-			var any = false;
-			var inLetter = ! state.letter || ( g.getAttribute( 'data-letter' ) || g.id ) === state.letter;
+		var apply = function () {
+			var shown = 0;
 
-			Array.prototype.forEach.call( g.querySelectorAll( '.boi-glossary__item' ), function ( li ) {
-				var ok = inLetter && ( ! state.type || li.getAttribute( 'data-type' ) === state.type ) && ( ! q || li.getAttribute( 'data-q' ).indexOf( q ) > -1 );
+			items.forEach( function ( li ) {
+				var ok = ! type || li.getAttribute( 'data-type' ) === type;
 				li.hidden = ! ok;
 				if ( ok ) {
-					any = true;
-					if ( ! li.classList.contains( 'is-alias' ) ) {
-						shown++;
+					shown++;
+				}
+			} );
+
+			groups.forEach( function ( g ) {
+				g.hidden = ! g.querySelector( '.boi-glossary__item:not([hidden])' );
+			} );
+
+			/* Hide a part heading (Terms, People) when nothing under it is shown. */
+			Array.prototype.forEach.call( index.querySelectorAll( '.boi-glossary__part' ), function ( h ) {
+				var el = h.nextElementSibling;
+				var visible = false;
+				while ( el && ! el.classList.contains( 'boi-glossary__part' ) ) {
+					if ( el.classList.contains( 'boi-glossary__group' ) && ! el.hidden ) {
+						visible = true;
 					}
+					el = el.nextElementSibling;
 				}
+				h.hidden = ! visible;
 			} );
 
-			g.hidden = ! any;
-		} );
-
-		// Hide a part heading (Terms, People) when nothing under it is shown.
-		Array.prototype.forEach.call( index.querySelectorAll( '.boi-glossary__part' ), function ( h ) {
-			var el = h.nextElementSibling;
-			var visible = false;
-			while ( el && ! el.classList.contains( 'boi-glossary__part' ) ) {
-				if ( el.classList.contains( 'boi-glossary__group' ) && ! el.hidden ) {
-					visible = true;
-				}
-				el = el.nextElementSibling;
-			}
-			h.hidden = ! visible;
-		} );
-
-		var total = index.getAttribute( 'data-total' );
-		count.textContent = shown === +total ? total + ' entries' : shown + ' of ' + total + ' entries';
-		empty.hidden = shown > 0;
-		reset.hidden = ! state.letter;
-
-		Array.prototype.forEach.call( letters, function ( a ) {
-			var on = a.getAttribute( 'data-letter' ) === state.letter;
-			a.classList.toggle( 'is-active', on );
-			if ( on ) {
-				a.setAttribute( 'aria-current', 'true' );
-			} else {
-				a.removeAttribute( 'aria-current' );
-			}
-		} );
-	}
-
-	function setLetter( id, push ) {
-		state.letter = id;
-		apply();
-		if ( push && window.history.replaceState ) {
-			window.history.replaceState( null, '', id ? '#' + id : window.location.pathname + window.location.search );
-		}
-		if ( id ) {
-			var top = index.getBoundingClientRect().top + window.scrollY - bar.offsetHeight - 40;
-			if ( window.scrollY > top ) {
-				window.scrollTo( 0, top );
-			}
-		}
-	}
-
-	if ( index ) {
-		Array.prototype.forEach.call( letters, function ( a ) {
-			a.addEventListener( 'click', function ( e ) {
-				e.preventDefault();
-				setLetter( state.letter === a.getAttribute( 'data-letter' ) ? '' : a.getAttribute( 'data-letter' ), true );
-			} );
-		} );
+			count.textContent = shown === total ? total + ' entries' : shown + ' of ' + total + ' entries';
+			empty.hidden = shown > 0;
+		};
 
 		Array.prototype.forEach.call( index.querySelectorAll( '.boi-chip' ), function ( chip ) {
 			chip.addEventListener( 'click', function () {
-				state.type = chip.getAttribute( 'data-type' );
+				type = chip.getAttribute( 'data-type' );
 				Array.prototype.forEach.call( index.querySelectorAll( '.boi-chip' ), function ( c ) {
 					var on = c === chip;
 					c.classList.toggle( 'is-active', on );
@@ -141,19 +103,18 @@
 			} );
 		} );
 
-		reset.addEventListener( 'click', function () {
-			setLetter( '', true );
-		} );
-
-		var start = window.location.hash.replace( '#', '' );
-		state.letter = /^letter-/.test( start ) ? start : '';
+		index.querySelector( '.boi-glossary__tools' ).hidden = false;
 		apply();
+	}
 
-		input.addEventListener( 'input', function () {
-			state.q = input.value;
-			apply();
+	/* Links to the old one-page index (#letter-a) go to the letter's page. */
+	var old = /^#(?:people-)?letter-([a-z]|other)$/.exec( window.location.hash );
+	if ( old && document.querySelector( '.boi-gdir' ) ) {
+		Array.prototype.forEach.call( letters, function ( a ) {
+			if ( a.getAttribute( 'data-letter' ) === 'letter-' + old[ 1 ] ) {
+				window.location.replace( a.href );
+			}
 		} );
-		return;
 	}
 
 	/* Everywhere else: a list of matches under the box. */
@@ -221,7 +182,15 @@
 		input.setAttribute( 'aria-activedescendant', opts[ current ].id );
 	}
 
-	input.addEventListener( 'input', render );
+	input.addEventListener( 'focus', load );
+	input.addEventListener( 'input', function () {
+		var p = load();
+		if ( terms.length ) {
+			render();
+		} else if ( p ) {
+			p.then( render );
+		}
+	} );
 	input.addEventListener( 'keydown', function ( e ) {
 		if ( 'ArrowDown' === e.key ) {
 			e.preventDefault();

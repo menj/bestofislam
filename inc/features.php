@@ -250,11 +250,13 @@ function boi_render_share() {
 		);
 	}
 
+	// On a post the preferred-source link closes the same row, so the two
+	// ways of following the site sit together; on a narrow screen it wraps.
 	return sprintf(
-		'<div class="boi-share"><span class="boi-share__label">%1$s</span>%2$s</div>%3$s',
+		'<div class="boi-share"><span class="boi-share__label">%1$s</span>%2$s%3$s</div>',
 		esc_html__( 'Share', 'bestofislam' ),
 		$items,
-		is_singular( 'post' ) ? boi_render_preferred_source() : ''
+		is_singular( 'post' ) ? boi_render_preferred_source( 'boi-psource--share' ) : ''
 	);
 }
 

@@ -118,7 +118,8 @@
    "five-pillars-explained",
    "moon-craters",
    "qibla-change",
-   "relationship-with-god"
+   "relationship-with-god",
+   "asr-prayer"
   ],
   "aliases": [
    "Salat",
@@ -1027,7 +1028,9 @@
    "five-pillars",
    "salla"
   ],
-  "articles": [],
+  "articles": [
+   "asr-prayer"
+  ],
   "type": "worship",
   "aliases": [
    "Salat al-Fard",
@@ -1532,6 +1535,8 @@
  },
  {
   "slug": "shahada",
+  "title_tag": "Shahada: what is the Shahada?",
+  "meta_desc": "What is the Shahada? To bear witness that there is no god but God and that Muhammad is His servant and messenger.",
   "title": "Shahada",
   "ar": "شهد",
   "tr": "Shahida",
@@ -2001,6 +2006,7 @@
  },
  {
   "slug": "subhanahu-wa-taala",
+  "title_tag": "Allah SWT: Subhanahu wa Ta’ala meaning",
   "title": "Subhanahu wa Ta'ala",
   "ar": "سبحانه وتعالى",
   "tr": "Subḥānahu wa taʿālā",

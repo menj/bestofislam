@@ -16,13 +16,13 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.221.1, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.224.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
 | Settings | One option, `boi_settings` (`BOI_OPTION_KEY`); nine tabs under Appearance, Theme Options (`themes.php?page=boi-settings`): Display, Schema, Voting, Content, Search engines, Access, Security, Images, Errors. Contextual Links has its own screen (`boi_cl`) with Domains, Phrases and Rules |
-| Seeded content | 8 sections, 23 categories, 164 tags (lowercase names), 269 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 827 Glossary entries (`inc/glossary-data/`) |
-| Data versions | `BOI_GLOSSARY_VERSION` 35, `BOI_TERMS_VERSION` 4 |
+| Seeded content | 8 sections, 23 categories, 164 tags (lowercase names), 271 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 828 Glossary entries (`inc/glossary-data/`) |
+| Data versions | `BOI_GLOSSARY_VERSION` 37, `BOI_TERMS_VERSION` 4 |
 | Votes table | `{prefix}_boi_votes` |
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
 | Drop-in marker | `Best of Islam error drop-in` (`BOI_ERR_MARKER`); static copies in `wp-content/bestofislam-errors/` |
@@ -754,7 +754,7 @@ for block names, `bestofislam` for the text domain. Package archives follow
 
 ### D53. The article anatomy, with no sales step
 
-The owner approved the article anatomy on 2026-11-05, with every sales prompt removed. A single article carries, in order: the breadcrumbs, the title, the excerpt, the meta row (date, reading time, "Updated", "Reviewed", the author), "In short" with the questions it answers, the contents (three sections up, unless a jump list shows), the text with a next step before its third section, the notes, "Read next" and the related cards. A next step is only ever the notes, the next piece in the reading order or the Contact page. FAQPage markup is emitted only for FAQ-style Details blocks on the page. The author card keeps the WordPress display name; no name was added.
+The owner approved the article anatomy on 2026-11-05, with every sales prompt removed. A single article carries, in order: the breadcrumbs, the title, the excerpt, the meta row (date, reading time, "Updated", "Reviewed", the author), "In short" with the questions it answers, the contents (three sections up, unless a jump list shows), the text with a next step before its third section, the notes, the tags, "Read next", the share row (with the preferred-source link at its end on a post), the author card, the previous and next articles, and the related cards. The tags are a row of chips under a "Tagged" label; the previous and next articles are two cards, each one link with a small label over the title, side by side and stacked on phones (owner's request of 2026-12-20). A next step is only ever the notes, the next piece in the reading order or the Contact page. FAQPage markup is emitted only for FAQ-style Details blocks on the page. The author card keeps the WordPress display name; no name was added.
 
 Each numbered reference with a matching note links to that item under Notes. The renderer uses `note-N` ids where available and preserves existing anchors.
 
@@ -782,6 +782,22 @@ trashed entry is never recreated. Content takes a positive but sourced stance:
 each term states what it means to Muslims, the misunderstanding it is often
 given, and the passage or report that answers it, with Quran and hadith
 references that can be checked.
+
+From 1.223.0 the index is split by letter (an SEO audit of 2026-12-13 measured
+the one-page index at 1.2 MB). `/glossary/` shows the basis note and a card
+for each letter; `/glossary/?letter=x` lists one letter, terms then people,
+with the kind tiles and links to the neighbouring letters. The letter is a
+query argument, not a rewrite rule, so the pages work as soon as the theme is
+updated. Each letter page is its own canonical address with its own title
+("Islamic terms starting with M") and description, which override the
+Glossary page's Rank Math fields; the root's DefinedTermSet no longer lists
+every term, and a letter page lists its own terms in an ItemList. The search
+names are served by a read-only REST route and fetched on first use. Old
+links to `/glossary/#letter-x` are sent to the letter's page by the script.
+An entry may also carry `sections` and `faq` for a fuller treatment; its
+questions are marked up as an FAQPage that is part of the entry's page, read
+from the entry's content as shown (so an edited entry stays true to its page),
+and the DefinedTerm stays the page's main entity.
 
 ### D57. Glossary entries may quote the classical word-books
 
@@ -818,7 +834,7 @@ The contents list in `inc/anatomy.php` is the theme's own (owner, 2026-11-08 and
 
 ### D63. Readers can add the site as a preferred source on Google
 
-The owner asked on 2026-11-22 for Google's "preferred sources" (Google Search Central, last updated 2026-09-18) to be applied natively, in the theme's colours. Google offers three methods: its standard button and its advanced script, which both load `news.google.com/swg/js/v1/publisher.js`, and a deeplink to `https://www.google.com/preferences/source?q=<domain>`. The theme uses the deeplink only, because it loads no remote assets and sends no reader data to a third party until the reader clicks. `boi_render_preferred_source()` in `inc/features.php` prints it as a pill link in the theme's palette (pale blue fill, gold leading rule, azure on hover), led by Google's G on a white disc and worded "Add as preferred source". The owner asked on 2026-11-23 for the G and the shorter wording. The G is drawn inline by `boi_google_g()` as an SVG of four paths, so nothing is fetched from Google. The full wording, "Add Best of Islam as a preferred source on Google", is the link's title, and screen readers hear "Add as preferred source on Google". It appears under the share links of an article and in the Follow band. Only a domain or subdomain can be a preferred source, so `boi_preferred_source_url()` gives no link for a site in a subfolder, on a bare host or at an IP address, and drops `www.`. The `preferred_source` switch on the Display tab turns it off. The link is hidden in print.
+The owner asked on 2026-11-22 for Google's "preferred sources" (Google Search Central, last updated 2026-09-18) to be applied natively, in the theme's colours. Google offers three methods: its standard button and its advanced script, which both load `news.google.com/swg/js/v1/publisher.js`, and a deeplink to `https://www.google.com/preferences/source?q=<domain>`. The theme uses the deeplink only, because it loads no remote assets and sends no reader data to a third party until the reader clicks. `boi_render_preferred_source()` in `inc/features.php` prints it as a pill link in the theme's palette (pale blue fill, a light outline, navy on hover and focus, the height of the round share buttons), led by Google's G on a white disc and worded "Add as preferred source". The owner asked on 2026-11-23 for the G and the shorter wording. The G is drawn inline by `boi_google_g()` as an SVG of four paths, so nothing is fetched from Google. The full wording, "Add Best of Islam as a preferred source on Google", is the link's title, and screen readers hear "Add as preferred source on Google". On an article it closes the share row, at the far end on a wide screen and on its own line on a phone, and it also appears in the Follow band. The owner asked on 2026-12-20 for the gold leading rule to go and for the link to sit with the share buttons. Only a domain or subdomain can be a preferred source, so `boi_preferred_source_url()` gives no link for a site in a subfolder, on a bare host or at an IP address, and drops `www.`. The `preferred_source` switch on the Display tab turns it off. The link is hidden in print.
 
 ### D72. Sectarian questions are written from the Sunni position
 
@@ -1006,8 +1022,13 @@ excerpt, often too long or too short) gives way to the theme's description.
 The front page and the other archives have no field of their own and keep
 Rank Math's settings. Every description is cut at a word boundary within 160
 characters, and a Glossary definition under 70 characters gains a line that
-names the term. A Glossary entry named like a section or a tag reads
-"<name>: definition" in its title tag, so no two indexable pages share one.
+names the term. A Glossary entry's title tag reads "<name>: meaning in Islam" where it fits
+the budget, and its description leads "<name> in Islam: <definition>"; an
+entry named like a section or a tag reads "<name>: definition", so no two
+indexable pages share one. An entry may carry `title_tag` and `meta_desc`,
+which win (1.223.0, from the audit's list of retitles). On the front page the
+theme removes any Article node Rank Math adds, since a static front page can
+inherit its Article default.
 A block theme prints its title through `_block_template_render_title_tag()`,
 which Rank Math does not move into its own block as it moves
 `_wp_render_title_tag()`, so every page carried two title tags; the theme

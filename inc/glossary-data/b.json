@@ -436,23 +436,29 @@
  },
  {
   "slug": "begotten",
+  "title_tag": "Begotten: definition and meaning",
+  "meta_desc": "Begotten definition: the Quran's statement that God neither begets nor is begotten (112:3), against the belief that God has a son.",
   "title": "Begotten",
   "type": "belief",
   "ar": "",
   "tr": "",
-  "def": "The Quran’s statement that God neither begets nor is begotten (112:3), directed at the belief that God has a son in a literal sense.",
+  "def": "Fathered by a parent through generation. The Quran says God neither begets nor is begotten (112:3), denying that He has a son in any sense.",
   "what": [
-   "“He begetteth not, nor is He begotten” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=112&amp;verse=3\">112:3</a>). “It is not for God to take a son; glory be to Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=35\">19:35</a>). “How can He have a son when He hath no consort?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=101\">6:101</a>). Muslims read these as rejecting the idea of a child born to God by generation. The Bible uses “son of God” of Israel (<a href=\"https://thebible.exposed/bible/exodus/4/#v22\">Exodus 4:22</a>), of kings (<a href=\"https://thebible.exposed/bible/psalms/2/#v7\">Psalm 2:7</a>), and of the righteous."
+   "To be begotten is to be fathered: brought into being by a parent who shares his nature with the child. The Quran denies it of God in both directions: “He begetteth not, nor is He begotten” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=112&amp;verse=3\">112:3</a>). God has no parent, because nothing came before Him, and no child, because nothing shares His being.",
+   "Other verses state the same denial: “It is not befitting to (the majesty of) Allah that He should beget a son. Glory be to Him!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=35\">19:35</a>); “How can He have a son when He hath no consort? He created all things” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=101\">6:101</a>). A child continues and shares the nature of a parent; God is the Creator, and everything else is created.",
+   "The Bible uses “son of God” of Israel (<a href=\"https://thebible.exposed/bible/exodus/4/#v22\">Exodus 4:22</a>), of kings, as in “this day have I begotten thee” (<a href=\"https://thebible.exposed/bible/psalms/2/#v7\">Psalm 2:7</a>), and of the righteous. In those passages “son” is the language of honour and nearness, and no one took it to mean that God had fathered Israel or the king."
   ],
-  "misread": "",
+  "misread": "That the Quran attacks a crude idea no Christian holds, and leaves the Christian doctrine untouched.",
   "sources": [
-   "Muslims distinguish this from the language of the prophets, who used “son” as a metaphor of love and nearness. The Quran’s objection is to the claim that the Son shares in God’s own being, a claim it says nothing in creation can fit (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=88\">19:88–93</a>)."
+   "The Quran’s objection reaches the doctrine itself, the claim that the Son shares in God’s own being: “They say: ‘(Allah) Most Gracious has begotten a son!’ Indeed ye have put forth a thing most monstrous!” It adds that “it is not consonant with the majesty of (Allah) Most Gracious that He should beget a son”, since “Not one of the beings in the heavens and the earth but must come to (Allah) Most Gracious as a servant” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=88\">19:88–93</a>).",
+   "It addresses Christians directly: “Christ Jesus the son of Mary was (no more than) a messenger of Allah, and His Word, which He bestowed on Mary, and a spirit proceeding from Him … Glory be to Him: (far exalted is He) above having a son” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>)."
   ],
   "terms": [
    "tawhid",
    "isa",
    "shirk",
-   "god-as-father"
+   "god-as-father",
+   "injil"
   ],
   "articles": [
    "jesus-not-god",
@@ -460,6 +466,40 @@
   ],
   "aliases": [
    "Beget"
+  ],
+  "sections": [
+   {
+    "h": "“Only begotten” in John",
+    "p": [
+     "English readers know the word from the King James Version of <a href=\"https://thebible.exposed/bible/john/3/#v16\">John 3:16</a>, “his only begotten Son”. The Greek word there is <em>monogenēs</em>, from <em>monos</em>, “only”, and <em>genos</em>, “kind”. Thayer’s lexicon defines it as “single of its kind, only”, used “of only sons or daughters (viewed in relation to their parents)” (<a href=\"https://biblehub.com/greek/3439.htm\">Thayer’s Greek Lexicon, 3439</a>). Most modern translations render it “only” or “one and only”.",
+     "The New Testament itself shows the word does not carry the sense the creeds later gave it. <a href=\"https://thebible.exposed/bible/hebrews/11/#v17\">Hebrews 11:17</a> calls Isaac the <em>monogenēs</em> of Abraham, although Abraham had an older son, Ishmael. The word picks out a son who is unique and beloved, the son of the promise. In the same way it describes the widow’s only son at Nain (<a href=\"https://thebible.exposed/bible/luke/7/#v12\">Luke 7:12</a>)."
+    ]
+   },
+   {
+    "h": "The creed and the Quran",
+    "p": [
+     "The creed of the Council of Nicaea in 325 CE took the word into theology. It calls Jesus “begotten of the Father”, “begotten, not made, consubstantial with the Father”. That is the claim the Quran rejects: a Son of the same substance as God, begotten before all creation. The Quran answers that whatever is begotten has a beginning and a parent, and neither can be said of God.",
+     "The Muslim reading of Jesus keeps everything the Gospel (the Injil) gave him and nothing the councils added: a messenger, born of a virgin by God’s command “Be”, a servant of God like Adam, who had neither father nor mother (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=59\">3:59</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does begotten mean?",
+    "a": "Begotten means fathered: brought into being by a parent. To say a son is begotten of God is to say he came from God and shares His nature, which the Quran denies in 112:3."
+   },
+   {
+    "q": "What does “only begotten Son” mean?",
+    "a": "The Greek word in <a href=\"https://thebible.exposed/bible/john/3/#v16\">John 3:16</a> is monogenēs, “single of its kind” or “only”. Most modern translations render it “one and only”. <a href=\"https://thebible.exposed/bible/hebrews/11/#v17\">Hebrews 11:17</a> uses the same word of Isaac, though Abraham had an older son, Ishmael."
+   },
+   {
+    "q": "What does the Quran say about God having a son?",
+    "a": "It denies it plainly: “He begetteth not, nor is He begotten” (112:3), and “It is not befitting to (the majesty of) Allah that He should beget a son” (19:35). Every being in the heavens and the earth comes to God as a servant (19:93)."
+   },
+   {
+    "q": "Do Muslims believe Jesus was born without a father?",
+    "a": "Yes. Muslims believe in the virgin birth: God created Jesus in Mary’s womb by His command, as He created Adam without father or mother (3:59). A miraculous birth makes Jesus a sign of God, and no part of God."
+   }
   ]
  },
  {
@@ -1690,7 +1730,9 @@
    "common-phrases",
    "dhikr"
   ],
-  "articles": [],
+  "articles": [
+   "bismillah"
+  ],
   "type": "worship",
   "aliases": [
    "Basmala",

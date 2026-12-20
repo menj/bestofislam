@@ -12,6 +12,7 @@
         "content\/arabic-words-science.json": "3ad29ac537580a7da00c9f0f906b98a5",
         "content\/are-children-born-sinful.json": "95660670ec94f4e2a8444ccf250a84ee",
         "content\/ask-those-who-read-the-scripture.json": "57db72dd980b6f36ab74819cb73a6694",
+        "content\/asr-prayer.json": "f3bdba8510a9095a202a3bdd30bbb1ec",
         "content\/authority-of-the-sunnah-quran-alone.json": "28f5622d3474e78c39394510e3989188",
         "content\/before-you-convert-apostates-and-lgbt-friends.json": "9e1035f26d681c3bf7052e7541a4a943",
         "content\/before-you-convert-to-islam.json": "0b94fbba6eb04239fb105a753468ab3a",
@@ -21,6 +22,7 @@
         "content\/biblical-anthropomorphism.json": "84a2dee46bc14dd99a4fd403509b435e",
         "content\/bill-warner-political-islam-claims.json": "552aaa30b93fd0fa9789e360a97daa85",
         "content\/birth-of-jesus-in-surah-maryam.json": "f66792550c4d8a5de724f5eaec3c94d4",
+        "content\/bismillah.json": "faf93ec2019b5f6a99346ca38e10eed4",
         "content\/black-stone-and-kissing.json": "654e3dc03ec84dc3b65227c6f40cdea9",
         "content\/blasphemy-and-insults-to-the-prophet.json": "7bccead73ae332a8decfd6a94b25cc58",
         "content\/buraq-and-miracle-stories.json": "70a4781892bd23514e1a2cac0344ed05",
@@ -156,7 +158,7 @@
         "content\/oldest-bible-codices.json": "af6b1a39706c4bd2dbef5ad19f41333f",
         "content\/opposition-to-islam-to-conversion.json": "6bf72cafb6de4bdd35ee4dfc28730c15",
         "content\/original-sin.json": "0f46ebfb8be646d6976fb94d422d5ed1",
-        "content\/paradise-in-islam-and-christianity.json": "a0f0a54c39c4178623fa68f5aff11a68",
+        "content\/paradise-in-islam-and-christianity.json": "bbdbeb8d3d4037d81e83bb2fb9722de2",
         "content\/paul-and-circumcision.json": "182f68171dead123ae3487565baa4417",
         "content\/paul-and-food-offered-to-idols.json": "8328fb406230276f523d126eb69ac3d8",
         "content\/paul-and-the-law.json": "45712b42d24d1e1cc7923fb3dabeb956",
@@ -206,7 +208,7 @@
         "content\/sam-shamoun-against-himself.json": "4fa1c65203d598821fee655afc0dc6ba",
         "content\/sam-shamoun-on-two-podcasts.json": "c338fd2830d842fda885d74a59b4014c",
         "content\/sam-shamoun-under-oath.json": "03e6e61ae959e611e8e04c68dad2e0da",
-        "content\/same-god.json": "9ba6796f123d931dcd3193966e63d5a1",
+        "content\/same-god.json": "e64b5592f945e0435010b628ef8bdf01",
         "content\/satanic-verses-report.json": "5e3c0b0ffdc8bb6c78dfccd2e2169885",
         "content\/saul-of-tarsus-before-conversion.json": "56876009f1628fad5c8b7b78b8803b6d",
         "content\/schacht-isnads-dating-hadith.json": "6c95f74c269f4fd9397288717d1676c5",
@@ -269,8 +271,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "463e3063ebe64f899fa7a22c88db85cd",
         "content\/women-in-the-prophets-life.json": "4496796742e79221d4e054e87f11bd01",
         "content\/women-leading-prayer.json": "7e555aa14f87eb4d5da1da051a4e2e1b",
-        "inc\/data\/seed.json": "2c6388172aef1855dcfd9965b7cd0daf",
+        "inc\/data\/seed.json": "6b705dc41b30e4b7ae313ca5309c96d1",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "30c9c18364122385bd852c25ef832471"
+    "checksum": "4e1a399cf53402bc66a9686d121adb57"
 }

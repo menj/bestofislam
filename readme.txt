@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.221.1
+Stable tag: 1.224.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -14,7 +14,7 @@ The child theme of Twenty Twenty-Five that runs bestofislam.org: numbered object
 
 Best of Islam is a block child theme for one site, bestofislam.org. Each article is a numbered list. An entry states an objection to Islam in the objector's own terms, then answers it.
 
-Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 262 articles, each with a featured image and at least 2 more in its text. A Glossary of 827 Arabic and Islamic terms sits at /glossary/.
+Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 271 articles, each with a featured image and at least 2 more in its text. A Glossary of 828 Arabic and Islamic terms sits at /glossary/.
 
 Twenty Twenty-Five 1.5 or later must stay installed. Best of Islam takes its templates and base styles from it.
 
@@ -25,7 +25,7 @@ Twenty Twenty-Five 1.5 or later must stay installed. Best of Islam takes its tem
 * A section taxonomy (listicle-topic) at /topic/<section>/, with categories and tags on every seeded article.
 * A reading order in 7 parts, with a "Read next" card at the foot of every article.
 * 45 questions with short answers, linked to their articles, on the front page and in a panel on each article.
-* A Glossary of 827 entries with Arabic script, a search box and an A to Z index, linked from the first mention of a term in an article.
+* A Glossary of 828 entries with Arabic script, a search box and an A to Z index, linked from the first mention of a term in an article.
 * Contextual links from phrases in articles to other articles here and to inner pages of other sites, set under Appearance, Contextual Links.
 * Optional visitor voting, rate limited and stored in its own table. It is off by default.
 * A contact form with a nonce, a honeypot and a rate limit, sent with wp_mail().
@@ -165,6 +165,20 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.224.0 =
+* Two new articles: "Asr prayer: 5 things to know about the afternoon prayer" and "Bismillah: 5 things to know about its meaning, Arabic and use", each with questions and answers.
+* A new Glossary entry, Mahram: who counts under Quran 4:23, the rules for travel, and how the word is used in Malaysia.
+
+= 1.223.0 =
+* The Glossary opens on a card for each letter, and each letter has its own page with its own title, so no page carries all 827 entries. Search suggestions load the first time the box is used.
+* Glossary entries get clearer title tags ("Sawm: meaning in Islam") and descriptions that lead with the term, and seven much-searched entries carry their own.
+* On the front page, an Article type added by Rank Math is removed.
+* Two articles, on whether Allah is the same God and on Paradise in Islam and Christianity, now open with a direct answer.
+* Seven Glossary entries are much fuller, each with questions and answers: Taqiyya, Dajjal, Mahdi, Jazakallah khair, Begotten, Fitna and Iman.
+
+= 1.222.0 =
+* The foot of each article is tidier. The tags follow the text as a row of chips, the "Add as preferred source" link sits at the end of the share buttons in the same shape, and the previous and next articles are two labelled cards above "Keep reading".
 
 = 1.221.1 =
 * The article on Isaiah 7:14 and the virgin birth now argues from the Hebrew, the Greek and the Quran alone, under a new title: "Does Isaiah 7:14 predict the virgin birth? 8 answers".
@@ -774,6 +788,15 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.224.0 =
+Replace the theme files, publish the two new articles under Theme Options, Content, then visit the admin once so the Glossary pages update.
+
+= 1.223.0 =
+Replace the theme files, then visit the admin once so the Glossary pages update. If a caching plugin is active, clear its page cache.
+
+= 1.222.0 =
+Replace the theme files. If a caching plugin is active, clear its page cache.
 
 = 1.221.1 =
 Replace the theme files, then update the Isaiah 7:14 article under Theme Options, Content.

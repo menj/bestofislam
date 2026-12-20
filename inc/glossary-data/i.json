@@ -551,17 +551,21 @@
  },
  {
   "slug": "iman",
+  "title_tag": "Iman: meaning and Iman e Mufassal",
   "title": "Iman",
   "type": "belief",
   "ar": "إيمان",
   "tr": "Īmān",
   "def": "Faith: belief in God, His angels, scriptures and messengers, the Last Day and the decree, which the Quran joins with righteous deeds.",
   "what": [
-   "“it is righteousness- to believe in Allah and the Last Day, and the Angels, and the Book, and the Messengers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=177\">2:177</a>). The Quran adds works: “those who believe and do righteous deeds” appears dozens of times. It describes the believers as those whose hearts tremble when God is mentioned and whose faith grows when His verses are recited (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=2\">8:2–4</a>). It distinguishes outward submission (<em>islām</em>) from faith (<em>īmān</em>) in the heart (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=14\">49:14</a>)."
+   "Īmān is faith that settles in the heart and shows in life. The Quran lists its objects: “it is righteousness- to believe in Allah and the Last Day, and the Angels, and the Book, and the Messengers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=177\">2:177</a>), and warns that “Any who denieth Allah, His angels, His Books, His Messengers, and the Day of Judgment, hath gone far, far astray” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=136\">4:136</a>).",
+   "The angel Gabriel asked the Prophet (peace be upon him), “Inform me about Iman”, and he answered: “That you affirm your faith in Allah, in His angels, in His Books, in His Apostles, in the Day of Judgment, and you affirm your faith in the Divine Decree about good and evil” (<a href=\"https://sunnah.com/muslim:8\">Sahih Muslim 8</a>; compare <a href=\"https://sunnah.com/bukhari:50\">Sahih al-Bukhari 50</a>). These six are the pillars of faith, taught in Malaysia and Indonesia as the Rukun Iman.",
+   "The Quran adds works: “those who believe and do righteous deeds” appears dozens of times. It describes believers as those who “when Allah is mentioned, feel a tremor in their hearts, and when they hear His signs rehearsed, find their faith strengthened” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=2\">8:2–4</a>). It distinguishes outward submission (<em>islām</em>) from faith (<em>īmān</em>) in the heart (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=14\">49:14</a>)."
   ],
-  "misread": "",
+  "misread": "That faith in Islam is blind belief, or a set of words with no effect on conduct.",
   "sources": [
-   "The Quran asks Muslims to believe in all revelations: “We make no distinction (they say) between one and another of His messengers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=285\">2:285</a>). That includes the earlier scriptures, and the Quran tells the Prophet (peace be upon him) that if he doubts, he should ask those who have been reading the Book before him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=94\">10:94</a>)."
+   "The Quran asks Muslims to believe in all revelations: “We make no distinction (they say) between one and another of His messengers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=285\">2:285</a>). That includes the earlier scriptures, and the Quran tells the Prophet that if he doubts, he should ask those who have been reading the Book before him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=94\">10:94</a>).",
+   "Faith grows and has parts. God sent down tranquillity into the believers’ hearts “that they may add faith to their faith” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=4\">48:4</a>), and the Prophet said: “Iman has over seventy branches, and modesty is a branch of Iman” (<a href=\"https://sunnah.com/muslim:35\">Sahih Muslim 35</a>). He also said that one “has found the taste of faith (iman) who is content with Allah as his Lord, with Islam as his religion … and with Muhammad … as his Prophet” (<a href=\"https://sunnah.com/muslim:34\">Sahih Muslim 34</a>)."
   ],
   "terms": [
    "ihsan",
@@ -569,7 +573,9 @@
    "kutub",
    "deeds",
    "din",
-   "islam"
+   "islam",
+   "qadar",
+   "akhira"
   ],
   "articles": [],
   "aliases": [
@@ -601,7 +607,43 @@
      "url": "https://arabiclexicon.hawramani.com/?p=248#a8f479"
     }
    ]
-  }
+  },
+  "sections": [
+   {
+    "h": "Iman e Mufassal and Iman e Mujmal",
+    "p": [
+     "Muslim children in South Asia, Malaysia and elsewhere learn the pillars of faith as two short statements. They are teaching formulas drawn from the Gabriel hadith and Quran 4:136, and neither is itself a hadith. <em>Īmān-e-Mufaṣṣal</em>, “faith in detail”, reads:",
+     "<span class=\"boi-ar-line\" lang=\"ar\" dir=\"rtl\">آمَنْتُ بِاللّٰهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ وَالْقَدْرِ خَيْرِهِ وَشَرِّهِ مِنَ اللّٰهِ تَعَالَى وَالْبَعْثِ بَعْدَ الْمَوْتِ</span>",
+     "<em>Āmantu billāhi wa malāʾikatihi wa kutubihi wa rusulihi wal-yawmil-ākhiri wal-qadri khayrihi wa sharrihi mina-llāhi taʿālā wal-baʿthi baʿdal-mawt</em>: “I believe in God, His angels, His books, His messengers, the Last Day, and the decree, its good and its evil, from God Most High, and in the resurrection after death.”",
+     "<em>Īmān-e-Mujmal</em>, “faith in summary”, reads <span lang=\"ar\" dir=\"rtl\">آمَنْتُ بِاللّٰهِ كَمَا هُوَ بِأَسْمَائِهِ وَصِفَاتِهِ وَقَبِلْتُ جَمِيعَ أَحْكَامِهِ</span>, <em>Āmantu billāhi kamā huwa bi-asmāʾihi wa ṣifātihi wa qabiltu jamīʿa aḥkāmih</em>: “I believe in God as He is, with His names and attributes, and I accept all His commands.”"
+    ]
+   },
+   {
+    "h": "Faith and reason",
+    "p": [
+     "The Quran does not ask for faith against the evidence. It points again and again to the signs in creation, the heavens and the earth, the alternation of night and day, and calls on people to reflect. Faith in this sense is assent to what reason and revelation together show to be true, followed by trust and obedience. The deeds that follow are its proof: the Prophet named modesty, and even removing harm from a road, among its branches.",
+     "Sunni scholars differ in wording on how deeds relate to faith. The scholars of hadith define faith as belief in the heart, words on the tongue and deeds of the limbs, increasing and decreasing; the Hanafi school defines it as assent and confession, with deeds as its fruit. Both agree that a believer who sins remains a believer, and that faith without deeds is incomplete."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are the six pillars of iman?",
+    "a": "Belief in God, His angels, His books, His messengers, the Last Day, and the divine decree, its good and its evil. The Prophet (peace be upon him) gave these six in answer to Gabriel, as reported in Sahih Muslim 8."
+   },
+   {
+    "q": "What is Iman e Mufassal?",
+    "a": "Iman e Mufassal, “faith in detail”, is a short Arabic statement of the pillars of faith taught to children: Āmantu billāhi wa malāʾikatihi wa kutubihi wa rusulihi wal-yawmil-ākhiri wal-qadri khayrihi wa sharrihi mina-llāhi taʿālā wal-baʿthi baʿdal-mawt."
+   },
+   {
+    "q": "What is the difference between Islam and iman?",
+    "a": "Islam is outward submission: the testimony, prayer, charity, fasting and pilgrimage. Iman is the faith in the heart behind them. The Quran separates the two in 49:14, and the Gabriel hadith answers them in turn."
+   },
+   {
+    "q": "Can iman increase and decrease?",
+    "a": "The Quran speaks of believers whose faith is strengthened when they hear God’s verses (8:2) and of God adding “faith to their faith” (48:4). Most Sunni scholars hold that faith grows with obedience and weakens with sin."
+   }
+  ]
  },
  {
   "slug": "immaculate-conception",
