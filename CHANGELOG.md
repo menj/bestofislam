@@ -16,6 +16,13 @@ versioning.
 - Combined ten glossary pairs, preserving alternate names and protecting local edits. The glossary now ships 818 entries.
 - Revised seven listicle openings and added a table comparing the published CSPII total with its component figures.
 
+### Editorial pass (owner's brief, section 10)
+
+- Nineteen leading articles no longer announce their purpose with "This article aims to provide context to". Each opening now states its own issue. Twenty excerpts are rewritten with varied endings.
+- The headlines of the jizya article (8 facts) and the relationship-with-God article (6 answers) now match their entries.
+- `docs/CONTENT-REVIEW.csv` records what has and has not been reviewed. `docs/GLOSSARY-REDIRECTS.csv` lists the merged addresses.
+- `.claude/VOICE.md` no longer requires the stock purpose line.
+
 ## [1.224.0] - 2026-12-20
 
 ### Added

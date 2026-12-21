@@ -51,9 +51,7 @@ Leave them as they are. These decisions set no rule for other articles.
 - **Open with the allegation.** Paragraph 1 states the claim being answered,
   cleanly and fairly. For an explanatory article with no opponent, open with the
   question and what is at stake.
-- **Purpose line in paragraph 2 or 3**, once: "This article aims to provide
-  context to [...], insha'Allah." The method is stated there and then enacted,
-  never re-explained.
+- **No announced purpose** (owner's brief, 2026-12-21, section 10). Do not write "This article aims to provide context to". The opening states the issue and moves to the evidence in words that belong to that subject. Vary excerpt endings; do not default to "Read on." Keep insha'Allah where it fits the sentence.
 - **Scare-quotes on contested terms.** A term from the opponent's vocabulary that
   we dispute ("contradiction", "borrowed", "former Muslim", "error") goes in
   quotation marks at its first appearance, and either the article refutes it or
