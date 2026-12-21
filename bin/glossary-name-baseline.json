@@ -35,10 +35,6 @@
   "al-salamu-alaykum-wa-rahmah-allah",
   "common-phrases"
  ],
- "awliya": [
-  "wali",
-  "waliyy"
- ],
  "deeds": [
   "amala",
   "deeds"
@@ -50,10 +46,6 @@
  "falah": [
   "aflaha",
   "falah"
- ],
- "fatihah": [
-  "fatiha",
-  "fatihah-al"
  ],
  "fiqh": [
   "faqaha",
@@ -71,25 +63,9 @@
   "halal-and-haram-food",
   "haram-al"
  ],
- "hejira": [
-  "hijra",
-  "hijrah"
- ],
- "hereafter": [
-  "akhira",
-  "akhirah-al"
- ],
- "hijra": [
-  "hijra",
-  "hijrah"
- ],
  "huda": [
   "hada",
   "huda"
- ],
- "intercession": [
-  "intercession",
-  "shafaah"
  ],
  "jumah": [
   "friday",
@@ -98,10 +74,6 @@
  "kufr": [
   "kafara",
   "kufr"
- ],
- "migration": [
-  "hijra",
-  "hijrah"
  ],
  "muhajir": [
   "hajara",
@@ -168,17 +140,9 @@
   "honorifics",
   "salla-allahu-alayhi-wa-sallam"
  ],
- "shafa'a": [
-  "intercession",
-  "shafaah"
- ],
  "shafaa": [
   "intercession",
   "shafa"
- ],
- "shafaʿa": [
-  "shafa",
-  "shafaah"
  ],
  "shahada": [
   "shahada",
@@ -216,12 +180,8 @@
   "atonement-and-repentance",
   "taba"
  ],
- "umm al-kitab": [
-  "fatiha",
-  "fatihah-al"
- ],
  "urf": [
   "custom",
-  "urf-al"
+  "custom"
  ]
 }

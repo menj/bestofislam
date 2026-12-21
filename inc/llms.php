@@ -55,7 +55,7 @@ function boi_llms_text() {
 
 	$pages = array();
 	$list = array();
-	foreach ( array( 'about', 'faq', 'sources', 'glossary', 'sitemap' ) as $slug ) {
+	foreach ( array( 'about', 'frequently-asked-questions', 'sources-and-standards', 'glossary', 'sitemap' ) as $slug ) {
 		$list[] = get_page_by_path( $slug );
 	}
 	foreach ( array_filter( $list ) as $page ) {

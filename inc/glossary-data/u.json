@@ -158,45 +158,6 @@
   }
  },
  {
-  "slug": "urf-al",
-  "title": "'Urf, al-",
-  "ar": "العرف",
-  "tr": "al-ʿUrf",
-  "def": "The common and approved custom of a people, used in the absence of a contrary ruling as a basis from which law is derived",
-  "what": [
-   "<em>ʿUrf</em> means what is known and approved among people. Jurists accept it as a source of rulings where no text or other source decides the matter. The Quran tells the Prophet (peace be upon him) to “enjoin what is customary and good” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=199\">7:199</a>), and the word there is <em>ʿurf</em>. Custom helps fix matters the texts leave open, such as what counts as reasonable maintenance in a marriage or the usual meaning of a word in a contract. Its limits are clear: a custom that contradicts the Quran or the Sunnah has no force. The legal maxim <em>al-ʿāda muḥakkama</em>, “custom is made a judge”, holds that custom may serve as a basis for judgement."
-  ],
-  "misread": "That custom can override the Quran, when the law accepts custom only where the texts are silent.",
-  "sources": [],
-  "terms": [
-   "custom",
-   "fiqh",
-   "usul-fiqh",
-   "hukm"
-  ],
-  "articles": [],
-  "type": "law",
-  "aliases": [
-   "Al-'Urf",
-   "Urf"
-  ],
-  "faruqi": {
-   "page": 53,
-   "term": "AL 'URF"
-  },
-  "lexicon": {
-   "root": "ع ر ف",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "والعُرْفُ: المَعْرُوفُ من الإحسان، وقال: وَأْمُرْ بِالْعُرْفِ [الأعراف/ 199]",
-     "gloss": "Al-Rāghib defines <em>ʿurf</em> as kindness that is recognised as such, and cites 7:199, \"enjoin what is recognised as good\".",
-     "url": "https://arabiclexicon.hawramani.com/?p=655#1fe06c"
-    }
-   ]
-  }
- },
- {
   "slug": "usul-fiqh",
   "title": "Usul Fiqh",
   "ar": "أصول فقه",

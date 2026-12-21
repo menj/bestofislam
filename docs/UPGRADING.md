@@ -62,6 +62,12 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.225.0
+
+Back up the database and media first. Check on staging with Rank Math Redirections enabled. Allow the Glossary sync to finish version 38, then visit the dashboard as an administrator. The ten spelling pairs in `inc/data/glossary-merges.json` use 301 rules. Unchanged older copies become drafts after the corresponding rule saves. Review any older page that remains published against its destination for edits and missing fingerprints. A missing or unpublished destination prevents that merge.
+
+Check the old paths for a single redirect to a public page. Check that the footer opens the answers below the editorial FAQ, that the old short path reaches the FAQ and that the Faqaha glossary page still works. Clear page caches after verification. A rollback requires the earlier theme and database backup together, including the Rank Math rules.
+
 ## Upgrading to 1.224.0
 
 Replace the theme files. Two new articles arrive in this release (`asr-prayer` and `bismillah`); publish them under Theme Options, Content. The Glossary version is now 37, so the first admin visit adds the Mahram entry and updates five others; an entry you have edited keeps your text. If a caching plugin is active, clear its page cache once that has run.
