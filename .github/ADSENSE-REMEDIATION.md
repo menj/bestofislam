@@ -58,7 +58,7 @@ Read each opening, abstract, numbered argument, conclusion and source list toget
 
 Show the work. For example, examine the source table behind the Bill Warner article, identify its units, reproduce the arithmetic and explain what changes when one category is excluded. Where warranted use an accessible HTML comparison table, a dated sequence of events or parallel primary texts. Do not manufacture a finding to fill a template.
 
-Check relevant overlap with bismikaallahuma.org, abrahamic-religions.com, <a href="https://thebible.exposed/bible/genesis/1/">the Bible reference site</a>, injil.help and compelling-evidence.com. Compare complete passages in context. Preserve quotations and useful cross-references. Give a BOI article its own analysis where it restates another treatment. Do not infer copying from shared subject matter.
+Check relevant overlap with bismikaallahuma.org, abrahamic-religions.com, injil.help and compelling-evidence.com. Compare complete passages in context. Preserve quotations and useful cross-references. Give a BOI article its own analysis where it restates another treatment. Do not infer copying from shared subject matter.
 
 ## 5. Verify sources and repair corrupted text
 
