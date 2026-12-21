@@ -18,6 +18,7 @@ versioning.
 
 ### Editorial pass (owner's brief, section 10)
 
+- Forty further published articles have new openings in place of the stock purpose sentence.
 - Nineteen leading articles no longer announce their purpose with "This article aims to provide context to". Each opening now states its own issue. Twenty excerpts are rewritten with varied endings.
 - The headlines of the jizya article (8 facts) and the relationship-with-God article (6 answers) now match their entries.
 - `docs/CONTENT-REVIEW.csv` records what has and has not been reviewed. `docs/GLOSSARY-REDIRECTS.csv` lists the merged addresses.
