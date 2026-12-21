@@ -13,7 +13,7 @@ versioning.
 
 ### Changed
 
-- Combined nine glossary pairs, preserving alternate names and protecting local edits. The glossary now ships 819 entries.
+- Combined ten glossary pairs, preserving alternate names and protecting local edits. The glossary now ships 818 entries.
 - Revised seven listicle openings and added a table comparing the published CSPII total with its component figures.
 
 ## [1.224.0] - 2026-12-20

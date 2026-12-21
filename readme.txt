@@ -167,7 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.225.0 =
-The questions link opens the full list. Nine pairs of Glossary entries now share definitions. Seven articles have revised introductions or evidence.
+The questions link opens the full list. Ten pairs of Glossary entries now share definitions. Seven articles have revised introductions or evidence.
 
 = 1.224.0 =
 * Two new articles: "Asr prayer: 5 things to know about the afternoon prayer" and "Bismillah: 5 things to know about its meaning, Arabic and use", each with questions and answers.

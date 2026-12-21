@@ -21,7 +21,7 @@ runs a separate theme.
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
 | Settings | One option, `boi_settings` (`BOI_OPTION_KEY`); nine tabs under Appearance, Theme Options (`themes.php?page=boi-settings`): Display, Schema, Voting, Content, Search engines, Access, Security, Images, Errors. Contextual Links has its own screen (`boi_cl`) with Domains, Phrases and Rules |
-| Seeded content | 8 sections, 23 categories, 164 tags (lowercase names), 271 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 819 Glossary entries (`inc/glossary-data/`) |
+| Seeded content | 8 sections, 23 categories, 164 tags (lowercase names), 271 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 818 Glossary entries (`inc/glossary-data/`) |
 | Data versions | `BOI_GLOSSARY_VERSION` 38, `BOI_TERMS_VERSION` 4 |
 | Votes table | `{prefix}_boi_votes` |
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
@@ -772,7 +772,7 @@ The owner asked on 2026-11-05 to "only use this style of layout (not the colours
 
 ### D15. The glossary is pages, not a post type
 
-Version 38 keeps merged spellings in the surviving entry as search aliases. A separate map in `inc/data/glossary-merges.json` keeps these nine pairs out of the historical deletion routine. A successful Rank Math rule precedes archiving an unchanged duplicate as a draft.
+Version 38 keeps merged spellings in the surviving entry as search aliases. A separate map in `inc/data/glossary-merges.json` keeps these ten pairs out of the historical deletion routine. A successful Rank Math rule precedes archiving an unchanged duplicate as a draft.
 
 The Glossary is a page with one child page per term, an index block that lists
 the children, and a related-links block. A custom post type would add an A to Z

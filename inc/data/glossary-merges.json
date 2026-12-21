@@ -34,5 +34,9 @@
 	"shafaah": {
 		"title": "Shafa'ah",
 		"target": "intercession"
+	},
+	"urf-al": {
+		"title": "'Urf, al-",
+		"target": "custom"
 	}
 }
