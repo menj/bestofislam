@@ -10,7 +10,7 @@ for the decisions behind the design, `CHANGELOG.md` for the history,
 
 The full [content review prompt](.github/ADSENSE-REMEDIATION.md) lives in the repository. The release archive omits it.
 
-Glossary version 38 combines nine spelling pairs. `inc/data/glossary-merges.json` records the old names and destinations. After the sync finishes, `boi_glossary_merge_rules()` checks the published destinations and saved fingerprints. Rank Math handles each eligible 301 before `boi_glossary_archive_merge()` moves the older copy to draft. Check the upgrade notes for exceptions. The footer links straight to the questions section. The `render_block_data` filter updates saved copies of that link.
+Glossary version 38 combines ten spelling pairs. `inc/data/glossary-merges.json` records the old names and destinations. After the sync finishes, `boi_glossary_merge_rules()` checks the published destinations and saved fingerprints. Rank Math handles each eligible 301 before `boi_glossary_archive_merge()` moves the older copy to draft. Check the upgrade notes for exceptions. The footer links straight to the questions section. The `render_block_data` filter updates saved copies of that link.
 
 ## What it provides
 
@@ -179,7 +179,7 @@ bestofislam/
 │                        schema-entities.json, supersedes.json (old slug to new,
 │                        ships empty), seed-manifest.json (the checksums the
 │                        content sync trusts). Read, never executed
-├── inc/glossary-data/   a.json to z.json: the 819 Glossary entries
+├── inc/glossary-data/   a.json to z.json: the 818 Glossary entries
 ├── inc/*.json           images-data.json, glossary-images.json, related-articles.json
 ├── content/             The 271 seeded articles as block markup, one JSON file each
 ├── blocks/              abstract, entry, listicle, theme-toggle: block.json and editor scripts

@@ -977,15 +977,17 @@
   "tr": "ʿUrf",
   "def": "Local custom is respected where it agrees with the faith, but the Quran condemns following forefathers blindly.",
   "what": [
+   "<em>ʿUrf</em> means what is known and approved among people. Jurists accept it as a source of rulings where no text or other source decides the matter. The Quran tells the Prophet (peace be upon him) to “enjoin what is customary and good” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=199\">7:199</a>), and the word there is <em>ʿurf</em>. Custom helps fix matters the texts leave open, such as what counts as reasonable maintenance in a marriage or the usual meaning of a word in a contract. Its limits are clear: a custom that contradicts the Quran or the Sunnah has no force. The legal maxim <em>al-ʿāda muḥakkama</em>, “custom is made a judge”, holds that custom may serve as a basis for judgement.",
    "The Quran criticises people who say “we follow what we found our fathers following” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=170\">2:170</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=104\">5:104</a>) and condemns pagan customs (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=138\">6:138</a>). It also tells the Prophet (peace be upon him) to “command what is customary and good” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=199\">7:199</a>). The Hanafi and Maliki schools recognise <em>ʿurf</em> as a basis for rulings when it does not conflict with a text."
   ],
-  "misread": "",
+  "misread": "That custom can override the Quran, when the law accepts custom only where the texts are silent.",
   "sources": [],
   "terms": [
    "fiqh",
    "sharia",
    "ijma",
-   "urf-al"
+   "usul-fiqh",
+   "hukm"
   ],
   "articles": [
    "child-marriage-in-islam",
@@ -993,7 +995,9 @@
   ],
   "aliases": [
    "Customs",
-   "Urf"
+   "Urf",
+   "Al-'Urf",
+   "'Urf, al-"
   ],
   "lexicon": {
    "root": "ع ر ف",
@@ -1005,6 +1009,10 @@
      "url": "https://arabiclexicon.hawramani.com/?p=655#1fe06c"
     }
    ]
+  },
+  "faruqi": {
+   "page": 53,
+   "term": "AL 'URF"
   }
  },
  {
