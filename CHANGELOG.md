@@ -4,6 +4,18 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.225.0] - 2026-12-21
+
+### Fixed
+
+- The footer and article panels link to the published FAQ. Its answers and structured data share the same anchors. The short FAQ address goes to Rank Math when unclaimed.
+- Fixed two numbers containing misplaced era labels and cited the sources for both counts. Corrected links from the hadith and Kaaba questions. Everyday uses of “trust” no longer link to a technical definition.
+
+### Changed
+
+- Combined ten glossary pairs, preserving alternate names and protecting local edits. The glossary now ships 818 entries.
+- Revised seven listicle openings and added a table comparing the published CSPII total with its component figures.
+
 ## [1.224.0] - 2026-12-20
 
 ### Added

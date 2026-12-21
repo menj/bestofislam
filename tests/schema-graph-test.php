@@ -282,7 +282,7 @@ function single_post_title() {
 }
 function get_page_by_path( $path, $o = null, $type = 'page' ) {
 	foreach ( $GLOBALS['t']['posts'] as $post ) {
-		if ( $post->post_type === $type && get_post_path( $post ) === trim( $path, '/' ) ) {
+		if ( in_array( $post->post_type, (array) $type, true ) && get_post_path( $post ) === trim( $path, '/' ) ) {
 			return $post;
 		}
 	}
@@ -522,7 +522,7 @@ foreach ( array_slice( boi_glossary_terms(), 0, 6 ) as $term ) {
 	++$n;
 }
 $about   = boi_t_add( array( 'ID' => 40, 'post_name' => 'about', 'post_type' => 'page', 'post_title' => 'About' ) );
-$faq     = boi_t_add( array( 'ID' => 42, 'post_name' => 'faq', 'post_type' => 'page', 'post_title' => 'Frequently asked questions', 'post_status' => 'publish' ) );
+$faq     = boi_t_add( array( 'ID' => 42, 'post_name' => boi_seed_data( 'pages' )['faq']['slug'], 'post_type' => 'page', 'post_title' => 'Frequently asked questions', 'post_status' => 'publish' ) );
 $contact = boi_t_add( array( 'ID' => 41, 'post_name' => 'contact', 'post_type' => 'page', 'post_title' => 'Contact', 'post_content' => '<!-- wp:bestofislam/contact-form /-->' ) );
 
 global $wp_query;

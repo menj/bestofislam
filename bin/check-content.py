@@ -217,6 +217,32 @@ for n, slugs in sorted(_names.items()):
         if extra:
             errors.append('glossary: the name "%s" is used by %s; give %s its own title or alias' % (n, ', '.join(slugs), ', '.join(extra)))
 
+# An alias has exactly one live definition. Keep the old name searchable.
+try:
+    with open(os.path.join(ROOT, 'inc/data/glossary-merges.json'), encoding='utf-8') as stream:
+        merges = json.load(stream)
+    for old, row in merges.items():
+        new = row['target']
+        if old in terms or new not in terms or new in merges:
+            errors.append(f'glossary: invalid merge {old} -> {new}')
+        if new not in _names.get(row['title'].lower(), []):
+            errors.append(f'glossary: {new} is missing the former name {row["title"]}')
+    with open(os.path.join(ROOT, 'inc/data/questions.json'), encoding='utf-8') as stream:
+        groups = json.load(stream)
+    for group in groups.values():
+        for item in group['items']:
+            if not item['a'].strip() or item['slug'] not in seeds:
+                errors.append('questions: missing answer or article for ' + item['q'])
+except (KeyError, TypeError, OSError, ValueError) as exc:
+    errors.append('glossary merges or questions: %s' % exc)
+
+# A date label must never split a number into two pieces.
+for folder in ('content', 'inc/glossary-data', 'inc/data'):
+    for path in sorted(glob.glob(os.path.join(ROOT, folder, '*.json'))):
+        with open(path, encoding='utf-8') as stream:
+            for broken in re.findall(r'\b\d+\s+(?:CE|BCE|AH|BH)[,.]\d+', stream.read()):
+                errors.append('%s: date marker in number %s' % (os.path.relpath(path, ROOT), broken))
+
 # Article content.
 for path in sorted(glob.glob(os.path.join(ROOT, 'content', '*.json'))):
     rel = os.path.relpath(path, ROOT)

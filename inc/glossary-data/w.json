@@ -66,20 +66,25 @@
   "what": [
    "“God is the wali of those who believe” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=257\">2:257</a>). “Indeed, the friends of God have no fear, nor will they grieve” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=62\">10:62</a>). In the hadith qudsi God says that He loves the servant who draws near with obligatory acts and then with voluntary ones (<a href=\"https://sunnah.com/bukhari:6502\">Sahih al-Bukhari 6502</a>). In law, a wali is also the guardian who acts for a bride."
   ],
-  "misread": "",
-  "sources": [],
+  "misread": "That it means saint in the Christian sense of a canonised person, when Islam has no canonisation.",
+  "sources": [
+   "In <a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=257\">2:257</a> God is the <em>walī</em> of the believers. In <a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=62\">10:62</a> the plural <em>awliyāʾ</em> refers to people close to God. The next verse (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=63\">10:63</a>) describes them by their faith and their consciousness of God. The direction of the relationship tells us which sense to use."
+  ],
   "terms": [
    "sufism",
    "shirk",
    "intercession",
    "baba-rode-shah",
-   "waliyy"
+   "taqwa",
+   "iman"
   ],
   "articles": [],
   "aliases": [
    "Awliya",
    "Saint",
-   "Friend Of God"
+   "Friend Of God",
+   "Waliyy",
+   "Wali Allah"
   ],
   "lexicon": {
    "root": "و ل ي",
@@ -91,6 +96,10 @@
      "url": "https://arabiclexicon.hawramani.com/?p=10720#ef0739"
     }
    ]
+  },
+  "faruqi": {
+   "page": 47,
+   "term": "WALIYY"
   }
  },
  {
@@ -369,45 +378,6 @@
      "ar": "الثاني: يقال في الذي إذا لم يفعل يستحقّ به اللّوم، وذلك ضربان: واجب من جهة العقل، كوجوب معرفة الوحدانيّة، ومعرفة النّبوّة. وواجب من جهة الشّرع كوجوب العبادات الموظّفة.",
      "gloss": "Al-Rāghib says one sense of <em>wājib</em> is what brings blame when it is left undone. It is of two kinds: what reason requires, like knowing God's oneness and knowing prophethood, and what the law requires, like the set acts of worship.",
      "url": "https://arabiclexicon.hawramani.com/?p=6792#27bd72"
-    }
-   ]
-  }
- },
- {
-  "slug": "waliyy",
-  "title": "Waliyy",
-  "ar": "وليّ",
-  "tr": "Waliyy",
-  "def": "Friend, ally or protector; used of one close to Allah and often rendered saint, with the plural awliya",
-  "what": [
-   "<em>Waliyy</em> comes from a root meaning to be near. It means a friend, ally, patron or protector. The Quran says that Allah is the <em>waliyy</em> of the believers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=257\">2:257</a>) and speaks of the <em>awliyāʾ</em> of Allah, on whom there is no fear and who do not grieve (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=62\">10:62</a>). The next verse describes them as those who believe and fear Allah (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=63\">10:63</a>). In English the word is often rendered “saint”, and Muslims use it of pious people believed to be close to Allah. Islam has no process of canonisation and no clergy, and every believer who has faith and <em>taqwā</em> belongs to the <em>awliyāʾ</em>. The word <em>walī</em> is also used for a guardian, as in marriage."
-  ],
-  "misread": "That it means saint in the Christian sense of a canonised person, when Islam has no canonisation.",
-  "sources": [],
-  "terms": [
-   "wali",
-   "sufism",
-   "taqwa",
-   "iman"
-  ],
-  "articles": [],
-  "type": "term",
-  "aliases": [
-   "Wali Allah",
-   "Awliya"
-  ],
-  "faruqi": {
-   "page": 47,
-   "term": "WALIYY"
-  },
-  "lexicon": {
-   "root": "و ل ي",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "الوَلَاءُ والتَّوَالِي: أن يَحْصُلَ شيئان فصاعدا حصولا ليس بينهما ما ليس منهما، ويستعار ذلك للقرب من حيث المكان، ومن حيث النّسبة، ومن حيث الدّين، ومن حيث الصّداقة والنّصرة",
-     "gloss": "Al-Rāghib defines <em>walāʾ</em> as two or more things coming together with nothing foreign between them, and says it is borrowed for nearness in place, in lineage, in religion, and in friendship and support.",
-     "url": "https://arabiclexicon.hawramani.com/?p=10720#ef0739"
     }
    ]
   }

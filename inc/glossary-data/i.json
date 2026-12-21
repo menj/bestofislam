@@ -824,7 +824,6 @@
    "shirk",
    "tawhid",
    "akhira",
-   "shafaah",
    "shafa",
    "wali"
   ],
@@ -835,7 +834,10 @@
   "aliases": [
    "Shafaa",
    "Shafa'a",
-   "Intercessors"
+   "Intercessors",
+   "Shafa'ah",
+   "Shafaah",
+   "Shafāʿa"
   ],
   "lexicon": {
    "root": "ش ف ع",
@@ -847,7 +849,19 @@
      "url": "https://arabiclexicon.hawramani.com/?p=6250#800f67"
     }
    ]
-  }
+  },
+  "faruqi": {
+   "page": 37,
+   "term": "SHAFĀ'AH"
+  },
+  "sections": [
+   {
+    "h": "Who can grant permission?",
+    "p": [
+     "The Quran assigns all intercession to God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=44\">39:44</a>). The condition in <a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=3\">10:3</a> explains how someone else can plead on behalf of another. God must first grant permission. The people criticised in <a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=18\">10:18</a> took the prospect of intercession as a reason to worship others."
+    ]
+   }
+  ]
  },
  {
   "slug": "intoxicants",
@@ -2133,7 +2147,7 @@
    "earth",
    "environment",
    "knowledge",
-   "amanah"
+   "amana"
   ],
   "articles": [],
   "type": "term",

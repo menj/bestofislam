@@ -193,7 +193,6 @@
    "salah",
    "quran",
    "amen",
-   "fatihah-al",
    "audhu-billahi-min-al-shaytan-al-rajim",
    "bismi-allah-al-rahman-al-rahim"
   ],
@@ -205,7 +204,10 @@
   "aliases": [
    "Fatihah",
    "The Opening",
-   "Umm Al-Kitab"
+   "Umm Al-Kitab",
+   "Fatihah, al-",
+   "Al-Fatihah",
+   "Al-Fatiha"
   ],
   "lexicon": {
    "root": "ف ت ح",
@@ -217,7 +219,20 @@
      "url": "https://arabiclexicon.hawramani.com/?p=10034#a5b490"
     }
    ]
-  }
+  },
+  "faruqi": {
+   "page": 42,
+   "term": "AL FĀTIḤAH"
+  },
+  "sections": [
+   {
+    "h": "Why the Opening is repeated",
+    "p": [
+     "The Prophet (peace be upon him) identified the seven oft-repeated verses of <a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=87\">15:87</a> with al-Fātiḥa (<a href=\"https://sunnah.com/bukhari:4474\">Sahih al-Bukhari 4474</a>). The name means “the Opening”. Each time a worshipper stands for another unit of prayer, the recitation begins again.",
+     "The change of address in <a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=5\">1:5</a> explains the place of the surah in prayer. The worshipper begins by praising God, then speaks to Him directly and asks for guidance."
+    ]
+   }
+  ]
  },
  {
   "slug": "fatima",
@@ -513,8 +528,7 @@
    "sunnah",
    "tafsir",
    "ahkam-al-quran",
-   "bidah",
-   "shariah-al"
+   "bidah"
   ],
   "articles": [
    "sharia-and-hudud",
@@ -1394,47 +1408,6 @@
      "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
      "ar": "قُلْ يَوْمَ الْفَتْحِ [السجدة/ 29] ، أي: يوم الحكم",
      "gloss": "On 32:29, \"say: on the day of the <em>fatḥ</em>\", al-Rāghib says the word there means the day of judgement.",
-     "url": "https://arabiclexicon.hawramani.com/?p=10034#a5b490"
-    }
-   ]
-  }
- },
- {
-  "slug": "fatihah-al",
-  "title": "Fatihah, al-",
-  "ar": "الفاتحة",
-  "tr": "al-Fātiḥa",
-  "def": "The opening surah of the Noble Quran.",
-  "what": [
-   "<em>Al-Fātiḥa</em> is the first surah of the Quran, of seven verses. Its name means “the Opening”. It begins with praise of God, Lord of the worlds, and states the pledge “You alone we worship, and from You alone we seek help” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=5\">1:5</a>). It closes with the prayer to be guided on the straight path (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=6\">1:6–7</a>). The Quran refers to “the seven oft-repeated verses” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=87\">15:87</a>), which the Prophet (peace be upon him) identified with it (<a href=\"https://sunnah.com/bukhari:4474\">Sahih al-Bukhari 4474</a>).",
-   "Muslims recite <em>al-Fātiḥa</em> in every <em>rakʿa</em> of the prayer. The Prophet said that there is no prayer for one who does not recite the Opening of the Book (<a href=\"https://sunnah.com/bukhari:756\">Sahih al-Bukhari 756</a>; <a href=\"https://sunnah.com/muslim:394a\">Sahih Muslim 394</a>). It is also recited at many other moments, including the opening of gatherings, and over the sick in supplication. It holds in brief the aims of the whole Quran."
-  ],
-  "misread": "Sometimes called “the Lord’s Prayer of Islam”, which borrows a Christian category; the Muslim term is the Opening of the Book, recited within each prayer.",
-  "sources": [],
-  "terms": [
-   "fatiha",
-   "quran",
-   "salah"
-  ],
-  "articles": [],
-  "type": "scripture",
-  "aliases": [
-   "Al-Fatihah",
-   "Fatihah",
-   "Al-Fatiha",
-   "Umm Al-Kitab"
-  ],
-  "faruqi": {
-   "page": 42,
-   "term": "AL FĀTIḤAH"
-  },
-  "lexicon": {
-   "root": "ف ت ح",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "وفَاتِحَةُ كلّ شيء: مبدؤه الذي يفتح به ما بعده، وبه سمّي فاتحة الكتاب",
-     "gloss": "Al-Rāghib says the <em>fātiḥa</em> of anything is its beginning, by which what follows is opened, and that the Opening of the Book is named for this.",
      "url": "https://arabiclexicon.hawramani.com/?p=10034#a5b490"
     }
    ]

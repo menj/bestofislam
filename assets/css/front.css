@@ -933,6 +933,11 @@
 }
 
 /* The FAQ page: every question, grouped by theme, after the page's text. */
+.boi-faq-questions,
+.boi-faq-questions .boi-objection {
+	scroll-margin-top: 7rem;
+}
+
 .boi-faq-questions {
 	margin-block-start: 2.5rem;
 }
