@@ -20,7 +20,7 @@
         "content\/before-your-first-friday-prayer.json": "1a820c5f84148a5183409a322790ed70",
         "content\/bible-alteration-claim-before-islam.json": "edf643cf389e062fd3d3798ea1049172",
         "content\/biblical-anthropomorphism.json": "84a2dee46bc14dd99a4fd403509b435e",
-        "content\/bill-warner-political-islam-claims.json": "78aad397c86a6c75a9b5988adff632df",
+        "content\/bill-warner-political-islam-claims.json": "74ce570313e90557272f4d17836f250d",
         "content\/birth-of-jesus-in-surah-maryam.json": "f66792550c4d8a5de724f5eaec3c94d4",
         "content\/bismillah.json": "faf93ec2019b5f6a99346ca38e10eed4",
         "content\/black-stone-and-kissing.json": "654e3dc03ec84dc3b65227c6f40cdea9",
@@ -274,5 +274,5 @@
         "inc\/data\/seed.json": "d5b232141f457b33c0c9542f9b5ab15d",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "299cb0ddfcad5e518550dce6367fcbae"
+    "checksum": "826d0f260999256beb1f7b546382d14b"
 }
