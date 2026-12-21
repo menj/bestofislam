@@ -22,7 +22,7 @@
 			},
 			{
 				"q": "Do the Bible's manuscripts match today's text exactly?",
-				"a": "Textual critics, Christian ones included, estimate around 400 CE,000 variants among New Testament manuscripts. Most are trivial. Some are whole passages that modern Bibles bracket, such as the longer ending of Mark.",
+				"a": "No. Peter Gurry estimates about 500,000 variant readings in the Greek New Testament manuscripts, excluding spelling differences. A change in word order and a disputed passage such as the longer ending of Mark both enter the discussion. The number alone tells us little about the effect on meaning.",
 				"slug": "manuscript-transmission",
 				"feat": false
 			}
@@ -33,8 +33,8 @@
 		"items": [
 			{
 				"q": "Why trust hadith written down after the Prophet, when Muslims question the gospels?",
-				"a": "A hadith carries a named chain of transmitters, which Muslim scholars graded, rejecting many reports. The Catholic bishops' own Bible says 2 Peter was probably written in Peter's name by a later author, perhaps a century on. The standard is the chain, applied evenly.",
-				"slug": "second-peter",
+				"a": "The date of a collection tells us when its compiler worked. To date a report, we can compare its chains of transmission and earlier written versions. In Bukhari 113, Abu Hurayra explains that Abdullah ibn Amr wrote down reports while he himself did not.",
+				"slug": "schacht-isnads-dating-hadith",
 				"feat": true
 			},
 			{
@@ -121,8 +121,8 @@
 			},
 			{
 				"q": "Is there evidence a prophet before Muhammad prayed at the Kaaba?",
-				"a": "The account of Abraham and Ishmael raising its foundations comes from the Quran, and Muslims accept it on that basis. There is no archaeological record of Abraham anywhere, Hebron included, so the demand applies to Genesis as much as to the Quran.",
-				"slug": "qibla-change",
+				"a": "The Quran identifies Abraham’s station as a place of prayer (2:125) and describes Abraham and Ishmael raising the foundations of the House (2:127). The article distinguishes that scriptural testimony from the surviving archaeological record.",
+				"slug": "did-abraham-build-the-kaaba",
 				"feat": false
 			}
 		]
@@ -204,7 +204,7 @@
 			},
 			{
 				"q": "Did Islam spread by the sword?",
-				"a": "The Quran forbids compulsion in belief and bounds fighting with a prohibition on transgression. Current data put jihadist violence far below the impression the coverage gives.",
+				"a": "Armies extended Muslim rule. Conversion followed a different timetable. Richard Bulliet traced Muslim names in regional biographical dictionaries and found that conversion continued long after the conquests. His method helps date the change across generations.",
 				"slug": "islam-religion-of-peace",
 				"feat": true
 			},

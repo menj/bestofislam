@@ -1,0 +1,38 @@
+{
+	"amanah": {
+		"title": "Amanah",
+		"target": "amana"
+	},
+	"hijrah": {
+		"title": "Hijrah",
+		"target": "hijra"
+	},
+	"jizyah": {
+		"title": "Jizyah",
+		"target": "jizya"
+	},
+	"akhirah-al": {
+		"title": "Akhirah, al-",
+		"target": "akhira"
+	},
+	"jahiliyyah-al": {
+		"title": "Jahiliyyah, al-",
+		"target": "jahiliyya"
+	},
+	"shariah-al": {
+		"title": "Shari'ah, al-",
+		"target": "sharia"
+	},
+	"fatihah-al": {
+		"title": "Fatihah, al-",
+		"target": "fatiha"
+	},
+	"waliyy": {
+		"title": "Waliyy",
+		"target": "wali"
+	},
+	"shafaah": {
+		"title": "Shafa'ah",
+		"target": "intercession"
+	}
+}

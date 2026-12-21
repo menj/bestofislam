@@ -128,8 +128,9 @@
    "imru-al-qais",
    "abu-jahl",
    "al-kalbi",
-   "jahiliyyah-al",
-   "arabia"
+   "arabia",
+   "hukm",
+   "judgement"
   ],
   "articles": [
    "who-is-allah",
@@ -139,7 +140,11 @@
    "Jahiliya",
    "Age Of Ignorance",
    "Ignorance",
-   "Pre-Islamic Arabia"
+   "Pre-Islamic Arabia",
+   "Jahiliyyah, al-",
+   "Al-Jahiliyyah",
+   "Jahiliyyah",
+   "Al-Jahiliyya"
   ],
   "lexicon": {
    "root": "ج ه ل",
@@ -149,9 +154,28 @@
      "ar": "الجهل على ثلاثة أضرب: - الأول: وهو خلوّ النفس من العلم، هذا هو الأصل، وقد جعل ذلك بعض المتكلمين معنى مقتضيا للأفعال الخارجة عن النظام، كما جعل العلم معنى مقتضيا للأفعال الجارية على النظام. - والثاني: اعتقاد الشيء بخلاف ما هو عليه. - والثالث: فعل الشيء بخلاف ما حقّه أن يفعل",
      "gloss": "Al-Rāghib counts three kinds of <em>jahl</em>: the soul's emptiness of knowledge, believing a thing to be other than it is, and doing a thing other than as it ought to be done.",
      "url": "https://arabiclexicon.hawramani.com/?p=3534#f32c0e"
+    },
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "والثالث: فعل الشيء بخلاف ما حقّه أن يفعل، سواء اعتقد فيه اعتقادا صحيحا أو فاسدا، كمن يترك الصلاة متعمدا",
+     "gloss": "The third kind of <em>jahl</em>, al-Rāghib says, is doing a thing other than as it ought to be done, whether one's belief about it is sound or not, like a person who leaves the prayer on purpose.",
+     "url": "https://arabiclexicon.hawramani.com/?p=3534#f32c0e"
     }
    ]
-  }
+  },
+  "faruqi": {
+   "page": 28,
+   "term": "AL JĀHILIYYAH"
+  },
+  "sections": [
+   {
+    "h": "Four uses in the Quran",
+    "p": [
+     "The word qualifies four different things in the Quran. It describes an assumption about God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=154\">3:154</a>), a judgement (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=50\">5:50</a>), a public display (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=33\">33:33</a>) and the pride that took hold of a group of men (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=26\">48:26</a>).",
+     "The second example explains why al Faruqi also applies the term to a social order that sets aside divine law."
+    ]
+   }
+  ]
  },
  {
   "slug": "jamaat",
@@ -397,7 +421,7 @@
   "tr": "Jizya",
   "def": "A tax paid by non-Muslim adult men under Muslim rule, in return for protection and exemption from military service.",
   "what": [
-   "The Quran mentions it once (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=29\">9:29</a>). In the classical law, women, children, the elderly, the poor and monks were exempt, and the tax was a due in place of the military service and the zakat that Muslims owed. In return the state owed protection of life, property and worship.",
+   "The Quran names the levy once (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=29\">9:29</a>). In <em>Toward Islamic English</em>, al Faruqi notes that its rate varied with time and place. Abu Yusuf lists exemptions in <em>Kitāb al-Kharāj</em>, including women, children, monks devoted to worship and men unable to pay. The amount collected from a town therefore tells us little about its population without the terms of the treaty.",
    "Abu Yusuf’s <em>Kitab al-Kharaj</em> reports that when Muslim forces in Syria could not protect a town, Abu Ubayda returned the tax they had collected, saying that without protection it was not owed."
   ],
   "misread": "That it was a ransom or extortion, “convert or pay”.",
@@ -407,14 +431,15 @@
   "terms": [
    "dhimmi",
    "ahl-al-kitab",
-   "zakat",
-   "jizyah"
+   "zakat"
   ],
   "articles": [
    "jizya"
   ],
   "type": "law",
-  "aliases": [],
+  "aliases": [
+   "Jizyah"
+  ],
   "lexicon": {
    "root": "ج ز ي",
    "notes": [
@@ -425,6 +450,10 @@
      "url": "https://arabiclexicon.hawramani.com/?p=61747#4190a6"
     }
    ]
+  },
+  "faruqi": {
+   "page": 27,
+   "term": "JIZYAH"
   }
  },
  {
@@ -552,7 +581,6 @@
    "akhira",
    "justice",
    "equality",
-   "akhirah-al",
    "amala",
    "hashr-al"
   ],
@@ -705,46 +733,6 @@
      "ar": "فأمّا في وصفه تعالى نحو: الْعَزِيزُ الْجَبَّارُ الْمُتَكَبِّرُ [الحشر/ 23] ، فقد قيل: سمي بذلك من قولهم: جَبَرْتُ الفقير، لأنّه هو الذي يجبر الناس بفائض نعمه، وقيل: لأنه يجبر الناس، أي: يقهرهم على ما يريده",
      "gloss": "Of <em>al-Jabbār</em> said of God, as in 59:23, al-Rāghib reports two views: that it comes from <em>jabartu al-faqīr</em>, \"I set the poor man right\", because He sets people right with His overflowing favour, or that He compels people to what He wills.",
      "url": "https://arabiclexicon.hawramani.com/?p=3312#803375"
-    }
-   ]
-  }
- },
- {
-  "slug": "jahiliyyah-al",
-  "title": "Jahiliyyah, al-",
-  "ar": "الجاهلية",
-  "tr": "al-Jāhiliyya",
-  "def": "The order in which God’s law does not govern; also the Arabia that preceded Islam.",
-  "what": [
-   "<em>Al-jāhiliyya</em> names the condition of a society that does not live under the law of God. The word has a historical meaning, the Arabia before Islam, and Faruqi adds a wider one: any order or regime where God’s law is not in force. The Quran asks, “Is it the judgement of the <em>jāhiliyya</em> they seek? Who is better than God in judgement for people who are certain?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=50\">5:50</a>). The Quran uses the word four times, for the pride of the unbelievers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=26\">48:26</a>), for the display of former times (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=33\">33:33</a>), for wrong thoughts about God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=154\">3:154</a>) and for false judgement (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=50\">5:50</a>). Some modern Muslim writers apply the word to societies of any age that set aside divine guidance."
-  ],
-  "misread": "It is often taken to mean a lack of intelligence or learning, when the word refers to disregard of divine guidance in conduct and law.",
-  "sources": [],
-  "terms": [
-   "jahiliyya",
-   "pre-islamic-arab-deities",
-   "hukm",
-   "judgement"
-  ],
-  "articles": [],
-  "type": "term",
-  "aliases": [
-   "Al-Jahiliyyah",
-   "Jahiliyyah",
-   "Al-Jahiliyya"
-  ],
-  "faruqi": {
-   "page": 28,
-   "term": "AL JĀHILIYYAH"
-  },
-  "lexicon": {
-   "root": "ج ه ل",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "والثالث: فعل الشيء بخلاف ما حقّه أن يفعل، سواء اعتقد فيه اعتقادا صحيحا أو فاسدا، كمن يترك الصلاة متعمدا",
-     "gloss": "The third kind of <em>jahl</em>, al-Rāghib says, is doing a thing other than as it ought to be done, whether one's belief about it is sound or not, like a person who leaves the prayer on purpose.",
-     "url": "https://arabiclexicon.hawramani.com/?p=3534#f32c0e"
     }
    ]
   }
@@ -954,42 +942,6 @@
     "a": "Yes. To one woman the grammatical form is jazāki Allāhu khayran, with -ki in place of -ka. In everyday speech many people use one form for everyone."
    }
   ]
- },
- {
-  "slug": "jizyah",
-  "title": "Jizyah",
-  "ar": "جزية",
-  "tr": "Jizya",
-  "def": "The tax paid by non-Muslim adult men of means in an Islamic state, in place of the zakat required of Muslims.",
-  "what": [
-   "<em>Jizya</em> is the poll tax that the Islamic state took from its non-Muslim citizens who were free, adult, male and able to pay. Faruqi’s definition notes that the rate could differ by year or place, and that it stood in place of the <em>zakāh</em> that every Muslim must pay. The Quran mentions it once (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=29\">9:29</a>). In return for payment the state protected the lives, property and worship of those who paid, and it exempted them from military service. Abu Yusuf, in <em>Kitāb al-Kharāj</em>, records that women, children, monks devoted to worship and those unable to work were exempt. The tax ceased to apply in most modern states, where non-Muslims are citizens with equal duties."
-  ],
-  "misread": "It is often described as a punishment or a payment to avoid conversion. Jurists treated it as a fixed due in return for protection and exemption from service.",
-  "sources": [],
-  "terms": [
-   "jizya",
-   "dhimmi",
-   "zakat",
-   "ahl-al-kitab"
-  ],
-  "articles": [],
-  "type": "law",
-  "aliases": [],
-  "faruqi": {
-   "page": 27,
-   "term": "JIZYAH"
-  },
-  "lexicon": {
-   "root": "ج ز ي",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "والجِزْيَة: ما يؤخذ من أهل الذمة، وتسميتها بذلك للاجتزاء بها عن حقن دمهم",
-     "gloss": "Al-Rāghib defines <em>jizya</em> as what is taken from the protected peoples, so named because it suffices in return for the protection of their lives.",
-     "url": "https://arabiclexicon.hawramani.com/?p=61747#4190a6"
-    }
-   ]
-  }
  },
  {
   "slug": "jubbah",

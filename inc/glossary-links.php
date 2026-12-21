@@ -44,6 +44,9 @@ function boi_gl_stoplist() {
 		'learning', 'literacy', 'mercy', 'messiah', 'murder', 'myths', 'pictures', 'rain', 'reason', 'revelation', 'ruling',
 		'satan', 'study', 'submission', 'surrender', 'water', 'wills', 'wine', 'worship', 'fasting', 'ramadan', 'christ', 'jesus',
 		'gospel', 'gospels', 'fables', 'cartoons', 'handicapped', 'fairness', 'compassion', 'bequests', 'id', 'eid',
+		// These English words also occur as ordinary verbs and nouns.
+		// Keep the Arabic names and deliberate links available to the editor.
+		'trust', 'trusts', 'government', 'religion', 'heart', 'death', 'migration', 'emigration', 'ignorance',
 		// Most often Imam Ahmad ibn Hanbal (Musnad Ahmad), not the Prophet's name.
 		'ahmad', 'aḥmad', 'ahmed',
 		// Everyday words the owner does not want linked (2026-11-23).
@@ -322,6 +325,9 @@ function boi_gl_map() {
 		$pages = get_pages( array( 'child_of' => $parent->ID, 'post_status' => 'publish' ) );
 
 		foreach ( $pages as $page ) {
+			if ( ! empty( $page->post_password ) || boi_is_unlisted( $page ) ) {
+				continue;
+			}
 			$names = array_merge( array( $page->post_title ), (array) get_post_meta( $page->ID, '_boi_term_aliases', true ) );
 
 			foreach ( $names as $name ) {

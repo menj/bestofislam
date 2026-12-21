@@ -10,7 +10,7 @@
 const { chromium } = require( 'playwright' );
 const axeSrc = require( 'fs' ).readFileSync( require.resolve( 'axe-core/axe.min.js' ), 'utf8' );
 const base = process.env.BOI_BASE || 'http://127.0.0.1:8818';
-const paths = process.argv.length > 2 ? process.argv.slice( 2 ) : [ '/', '/glossary/', '/glossary/adoption/', '/faq/', '/about/contact/', '/?s=god', '/nope-xyz/' ];
+const paths = process.argv.length > 2 ? process.argv.slice( 2 ) : [ '/', '/glossary/', '/glossary/adoption/', '/frequently-asked-questions/', '/contact/', '/?s=god', '/nope-xyz/' ];
 ( async () => {
 	const browser = await chromium.launch();
 	let failed = 0;

@@ -722,7 +722,6 @@
    "paradise",
    "forgiveness",
    "adhab",
-   "akhirah-al",
    "jaza"
   ],
   "articles": [
@@ -827,7 +826,7 @@
   "tr": "Hijra",
   "def": "Emigration for the sake of faith, above all the move of the Prophet (peace be upon him) from Mecca to Medina in 622 CE.",
   "what": [
-   "After thirteen years of persecution in Mecca, the Prophet and his followers left for Medina in 622 CE. Under Umar the Islamic calendar was counted from this year. Hijra also means leaving what God forbids, as in the hadith “the emigrant is the one who abandons what God has forbidden” (<a href=\"https://sunnah.com/bukhari:10\">Sahih al-Bukhari 10</a>).",
+   "The <em>hijra</em> is the migration of the Prophet, Muhammad (peace be upon him), from Mecca to Yathrib in 622 CE, after years of persecution. Yathrib became known as <em>Madīnat al-Nabī</em>, “the city of the Prophet”, and then simply as Medina. Many of his Companions had left before him. The Quran praises “those who believed, emigrated and struggled in the way of God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=218\">2:218</a>), and the first emigrants are called the <em>Muhājirūn</em>.",
    "An earlier emigration, around 615 CE, took a group of Muslims across the Red Sea to Abyssinia, where a Christian king, the Negus, gave them refuge."
   ],
   "misread": "That the move was the start of a policy of conquest.",
@@ -840,17 +839,25 @@
    "maryam",
    "al-nadir-banu",
    "badr",
-   "borders"
+   "borders",
+   "hijri-calendar",
+   "ansar",
+   "mecca",
+   "hajara"
   ],
   "articles": [
    "qibla-change",
-   "prophet-died-poisoning"
+   "prophet-died-poisoning",
+   "sira-ibn-ishaq-hisham-tabari",
+   "first-muslims-kept-the-faith"
   ],
-  "type": "term",
+  "type": "event",
   "aliases": [
    "Emigration",
    "Migration",
-   "Hejira"
+   "Hejira",
+   "Hijrah",
+   "Hegira"
   ],
   "lexicon": {
    "root": "ه ج ر",
@@ -862,7 +869,34 @@
      "url": "https://arabiclexicon.hawramani.com/?p=3008#4621a5"
     }
    ]
-  }
+  },
+  "faruqi": {
+   "page": 46,
+   "term": "HIJRAH"
+  },
+  "portrait": {
+   "file": "hijrah.avif",
+   "alt": "The Quba Mosque in Medina at night",
+   "artist": "Diego Delso",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mezquita_de_Quba,_Medina,_Arabia_Saudita,_2025-05-22,_DD_16-18_HDR.jpg",
+   "width": 800,
+   "height": 657
+  },
+  "sections": [
+   {
+    "h": "Why the calendar begins in 622 CE",
+    "p": [
+     "Caliph ʿUmar fixed the beginning of the Muslim era in the year of the <em>hijra</em>, so the lunar calendar is called the <em>hijrī</em> calendar, abbreviated AH. Its first year began with the month of Muharram, which fell in July 622 CE. The event marks the founding of the first Muslim community-state at Medina, and the date is a reminder of the sacrifice made for the faith."
+    ]
+   },
+   {
+    "h": "What a person leaves behind",
+    "p": [
+     "The Prophet (peace be upon him) also spoke of a migration that a person can make without leaving home. In <a href=\"https://sunnah.com/bukhari:10\">Sahih al-Bukhari 10</a>, the emigrant abandons what God has forbidden."
+    ]
+   }
+  ]
  },
  {
   "slug": "hijri-calendar",
@@ -883,7 +917,6 @@
    "hajj",
    "sawm",
    "allahumma-ahillahu-alayna-bil-yumni",
-   "hijrah",
    "muhajir"
   ],
   "articles": [
@@ -1837,7 +1870,6 @@
   "sources": [],
   "terms": [
    "hijra",
-   "hijrah",
    "ansar"
   ],
   "articles": [],
@@ -2271,61 +2303,6 @@
      "url": "https://arabiclexicon.hawramani.com/?p=17729#4585e0"
     }
    ]
-  }
- },
- {
-  "slug": "hijrah",
-  "title": "Hijrah",
-  "ar": "هجرة",
-  "tr": "hijra",
-  "def": "The departure of Muhammad (peace be upon him) from Mecca to Yathrib, later Medina; also the name of the Islamic lunar calendar, counted from July 622 CE.",
-  "what": [
-   "The <em>hijra</em> is the migration of the Prophet, Muhammad (peace be upon him), from Mecca to Yathrib in 622 CE, after years of persecution. Yathrib became known as <em>Madīnat al-Nabī</em>, “the city of the Prophet”, and then simply as Medina. Many of his Companions had left before him. The Quran praises “those who believed, emigrated and struggled in the way of God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=218\">2:218</a>), and the first emigrants are called the <em>Muhājirūn</em>.",
-   "Caliph ʿUmar fixed the beginning of the Muslim era in the year of the <em>hijra</em>, so the lunar calendar is called the <em>hijrī</em> calendar, abbreviated AH. Its first year began with the month of Muharram, which fell in July 622 CE. The event marks the founding of the first Muslim community-state at Medina, and the date is a reminder of the sacrifice made for the faith."
-  ],
-  "misread": "Called “the flight”, which suggests escape; the Arabic names a migration for the sake of faith and the founding of the community.",
-  "sources": [],
-  "terms": [
-   "hijra",
-   "hijri-calendar",
-   "ansar",
-   "mecca",
-   "hajara"
-  ],
-  "articles": [
-   "sira-ibn-ishaq-hisham-tabari",
-   "first-muslims-kept-the-faith"
-  ],
-  "type": "event",
-  "aliases": [
-   "Hijra",
-   "Migration",
-   "Hegira",
-   "Hejira"
-  ],
-  "faruqi": {
-   "page": 46,
-   "term": "HIJRAH"
-  },
-  "lexicon": {
-   "root": "ه ج ر",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "الهَجْرُ والهِجْرَان: مفارقة الإنسان غيره، إمّا بالبدن، أو باللّسان، أو بالقلب",
-     "gloss": "Under the root <em>h-j-r</em> al-Rāghib defines <em>hajr</em> as one person's leaving another, whether by the body, by the tongue or by the heart.",
-     "url": "https://arabiclexicon.hawramani.com/?p=3008#4621a5"
-    }
-   ]
-  },
-  "portrait": {
-   "file": "hijrah.avif",
-   "alt": "The Quba Mosque in Medina at night",
-   "artist": "Diego Delso",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mezquita_de_Quba,_Medina,_Arabia_Saudita,_2025-05-22,_DD_16-18_HDR.jpg",
-   "width": 800,
-   "height": 657
   }
  },
  {

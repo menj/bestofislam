@@ -4,9 +4,13 @@ A child theme of Twenty Twenty-Five (1.5) for bestofislam.org, a publication of
 numbered arguments: each article states the objections to Islam in their own
 terms and answers them from the Quran, the hadith and the historical record.
 
-Version 1.224.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme. The one plugin it works with is Rank Math: its Redirections module carries the theme's moved addresses as 301 rules, and without it those addresses return 404. See `docs/SSOT.md`
+Version 1.225.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme. The one plugin it works with is Rank Math: its Redirections module carries the theme's moved addresses as 301 rules, and without it those addresses return 404. See `docs/SSOT.md`
 for the decisions behind the design, `CHANGELOG.md` for the history,
 `docs/UPGRADING.md` for updates and `docs/CREDITS.md` for credits.
+
+The full [content review prompt](.github/ADSENSE-REMEDIATION.md) lives in the repository. The release archive omits it.
+
+Glossary version 38 combines nine spelling pairs. `inc/data/glossary-merges.json` records the old names and destinations. After the sync finishes, `boi_glossary_merge_rules()` checks the published destinations and saved fingerprints. Rank Math handles each eligible 301 before `boi_glossary_archive_merge()` moves the older copy to draft. Check the upgrade notes for exceptions. The footer links straight to the questions section. The `render_block_data` filter updates saved copies of that link.
 
 ## What it provides
 
@@ -18,7 +22,7 @@ for the decisions behind the design, `CHANGELOG.md` for the history,
 - **Sections.** A hierarchical `listicle-topic` taxonomy at `/topic/<section>/`, with its own template.
 - **Categories and tags.** Each seeded article also carries one WordPress category and 3 to 6 tags, listed in `inc/data/seed.json` (`categories`, `tags`, and `category` and `tags` on each article). Every category mirrors a section; the section archive is canonical, so category archives are noindexed, point their canonical link at the section and stay out of the sitemap. A tag archive with fewer than 2 articles is noindexed too. `bin/check-content.py --summary` prints the counts.
 - **Reading order.** Seven parts told as one story, from whether there is a God to the call to worship one God, with a "Read next" card at the foot of every article (showing the next part's lead sentence where a part begins), a numbered list of the parts in the footer, and the sections sorted into the same arc (`boi_section_order`).
-- **Questions answered.** 45 questions with short answers, each linked to its article: all of them on the FAQ page (`/faq/`) with FAQ markup, 14 of them as a teaser on the front page, and a panel on every article. The front-page band shows a fresh selection on every visit and swaps one closed question every eight seconds (`assets/js/questions-rotate.js`, pool in `data-pool`). The FAQ page lists every question after the page's own text (`boi_questions_page_content()`), and carries the FAQPage markup (`boi_is_questions_page()`).
+- **Questions answered.** 45 questions with short answers, each linked to its article: all of them on the FAQ page (`/frequently-asked-questions/#objections`) with FAQ markup, 14 of them as a teaser on the front page, and a panel on every article. The front-page band shows a fresh selection on every visit and swaps one closed question every eight seconds (`assets/js/questions-rotate.js`, pool in `data-pool`). The FAQ page lists every question after the page's own text (`boi_questions_page_content()`), and carries the FAQPage markup (`boi_is_questions_page()`).
 - **Voting.** Optional, rate-limited visitor voting stored in a dedicated table, with a moderation log. Off by default.
 - **Contact form.** A native form with a nonce, a honeypot and a rate limit, sent through `wp_mail`.
 
@@ -175,7 +179,7 @@ bestofislam/
 │                        schema-entities.json, supersedes.json (old slug to new,
 │                        ships empty), seed-manifest.json (the checksums the
 │                        content sync trusts). Read, never executed
-├── inc/glossary-data/   a.json to z.json: the 828 Glossary entries
+├── inc/glossary-data/   a.json to z.json: the 819 Glossary entries
 ├── inc/*.json           images-data.json, glossary-images.json, related-articles.json
 ├── content/             The 271 seeded articles as block markup, one JSON file each
 ├── blocks/              abstract, entry, listicle, theme-toggle: block.json and editor scripts

@@ -163,7 +163,7 @@
 		{
 			"slug": "islam-religion-of-peace",
 			"title": "6 reasons why Islam is the religion of peace",
-			"excerpt": "6 reasons Islam is called the religion of peace, and the violence done in its name set against its teaching. Read the case.",
+			"excerpt": "Did conquest bring immediate conversion? Examine the historical evidence alongside the Quran’s rules on war and freedom of belief.",
 			"topic": "the-muslim-world",
 			"seo_title": "Is Islam the religion of peace? 6 reasons",
 			"category": "muslim-world",
@@ -553,7 +553,7 @@
 		{
 			"slug": "manuscript-transmission",
 			"title": "Manuscript transmission: 5 differences between the Quran and the New Testament",
-			"excerpt": "How the Quran and the New Testament reached us: 5 differences in transmission that decide the reliability debate. Read them.",
+			"excerpt": "How do recitation and surviving copies help us reconstruct a text? Compare 5 differences between the Quran and the New Testament.",
 			"topic": "comparative-religion",
 			"seo_title": "Quran vs New Testament manuscripts",
 			"category": "bible-text",
@@ -822,7 +822,7 @@
 		{
 			"slug": "second-peter",
 			"title": "Written in Peter's name: 5 things a Catholic Bible says about 2 Peter",
-			"excerpt": "The Catholic bishops' own Bible says 2 Peter was likely written in Peter's name by a later author. 5 admissions. Read them.",
+			"excerpt": "Who wrote 2 Peter? Examine 5 clues in the Catholic bishops’ introduction, including the letter’s use of Jude.",
 			"topic": "comparative-religion",
 			"seo_title": "Who wrote 2 Peter? 5 facts",
 			"category": "bible-text",
@@ -2217,7 +2217,7 @@
 		{
 			"slug": "schacht-isnads-dating-hadith",
 			"title": "Schacht, isnads and the dating of hadith: 8 answers",
-			"excerpt": "Hadith were forged and Muslim scholars said so first, but writing began early, chains were tested and the quoted figures mislead. See the evidence.",
+			"excerpt": "When did Muslims begin writing down hadith? Follow Schacht’s argument through 8 tests, including the case of a transmitter he names.",
 			"topic": "faith-and-reason",
 			"seo_title": "Schacht, isnads and dating hadith",
 			"category": "hadith-sira",
@@ -3627,7 +3627,7 @@
 		{
 			"slug": "did-abraham-build-the-kaaba",
 			"title": "Did Abraham build the Kaaba? 5 points from the Quran, the hadith and Genesis",
-			"excerpt": "The Quran says Abraham and Ishmael raised the Kaaba. Critics say he never came near Arabia. Five points on the evidence. Read on.",
+			"excerpt": "Did Abraham build the Kaaba? Compare the Quran’s account with Genesis, the Meccan tradition and the archaeological evidence.",
 			"topic": "comparative-religion",
 			"seo_title": "Did Abraham build the Kaaba? 5 points",
 			"category": "prophets-both-scriptures",
@@ -3949,7 +3949,7 @@
 		{
 			"slug": "bill-warner-political-islam-claims",
 			"title": "Bill Warner's political Islam: 9 claims checked against the sources",
-			"excerpt": "Bill Warner's political Islam sells books on Islam. Nine of its claims, from 51 percent to slavery, checked against the sources. Read them.",
+			"excerpt": "Bill Warner puts political Islam at 51%. Add the rows in his own table and see where 9,000 words went missing.",
 			"topic": "islamophobia",
 			"seo_title": "Bill Warner's political Islam: 9 claims",
 			"category": "islamophobia",
@@ -4084,6 +4084,7 @@
 			]
 		},
 		"faq": {
+			"slug": "frequently-asked-questions",
 			"title": "Frequently asked questions",
 			"blocks": [
 				[

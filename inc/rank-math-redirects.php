@@ -64,6 +64,20 @@ function boi_theme_redirect_rules() {
 		}
 	}
 
+	if ( function_exists( 'boi_glossary_merge_rules' ) ) {
+		$rules = array_merge( $rules, boi_glossary_merge_rules() );
+	}
+
+	// The old footer used the seed key as a path. Do not take over a
+	// real page or post that owns the short address.
+	if ( function_exists( 'boi_questions_page' ) && boi_questions_page() && ! get_page_by_path( 'faq', OBJECT, array( 'page', 'post' ) ) ) {
+		$rules[] = array(
+			'from'       => 'faq',
+			'to'         => boi_questions_url(),
+			'comparison' => 'exact',
+		);
+	}
+
 	// The old dated permalinks, /YYYY/MM/DD/<slug>/, go to /<slug>/. A slug
 	// renamed since then takes a second hop through its own rule above.
 	$rules[] = array(
@@ -132,7 +146,7 @@ function boi_rank_math_push_redirects() {
 			)
 		);
 
-		if ( $redirection->save() ) {
+		if ( $redirection->save() && ( ! function_exists( 'boi_glossary_archive_merge' ) || boi_glossary_archive_merge( $rule ) ) ) {
 			++$done;
 		} else {
 			++$failed;

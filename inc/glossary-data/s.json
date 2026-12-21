@@ -307,8 +307,8 @@
    "sunnah",
    "naskh",
    "bidah",
-   "shariah-al",
-   "adultery"
+   "adultery",
+   "sharaa"
   ],
   "articles": [
    "apostasy-in-islam",
@@ -319,7 +319,15 @@
    "is-islam-political-islam-percentage"
   ],
   "type": "law",
-  "aliases": [],
+  "aliases": [
+   "Shari'ah, al-",
+   "Al-Shariah",
+   "Al-Shari'a",
+   "Shariʿa",
+   "Shari'ah",
+   "Shariah",
+   "Sharia Law"
+  ],
   "lexicon": {
    "root": "ش ر ع",
    "notes": [
@@ -328,9 +336,27 @@
      "ar": "الشَّرْعُ: نهج الطّريق الواضح. يقال: شَرَعْتُ له طريقا، والشَّرْعُ: مصدر، ثم جعل اسما للطريق النّهج فقيل له: شِرْعٌ، وشَرْعٌ، وشَرِيعَةٌ، واستعير ذلك للطريقة الإلهيّة",
      "gloss": "Al-Rāghib says that <em>shar</em>ʿ is the making of a clear road. The word came to name the road itself (<em>shirʿ</em>, <em>sharʿ</em>, <em>sharīʿa</em>) and was then used by extension for the divine way. He cites 5:48, where God says that to each community He prescribed a <em>shirʿa</em> and a <em>minhāj</em>.",
      "url": "https://arabiclexicon.hawramani.com/?p=6245#644c61"
+    },
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "قال بعضهم: سمّيت الشَّرِيعَةُ شَرِيعَةً تشبيها بشريعة الماء من حيث إنّ من شرع فيها على الحقيقة المصدوقة روي وتطهّر",
+     "gloss": "One scholar al-Rāghib cites says the <em>sharīʿa</em> is named after the <em>sharīʿa</em> of water, the place where people go down to drink, because whoever truly enters it is quenched and made pure.",
+     "url": "https://arabiclexicon.hawramani.com/?p=6245#644c61"
     }
    ]
-  }
+  },
+  "faruqi": {
+   "page": 36,
+   "term": "AL SHARĪ'AH"
+  },
+  "sections": [
+   {
+    "h": "How jurists classify an act",
+    "p": [
+     "Al Faruqi includes worship, ethics and legal duties under <em>sharīʿa</em>. Jurists distinguish five rulings on an act. It can be required, recommended, permitted, disliked or forbidden. Calling an act permissible tells us how much choice a person has. It says nothing by itself about whether a court has a role."
+    ]
+   }
+  ]
  },
  {
   "slug": "shirk",
@@ -1418,7 +1444,6 @@
    "The Prophet is reported to have said that each prophet had a prayer that was answered, and that he had kept his in reserve as intercession for his community on the Day of Judgement (<a href=\"https://sunnah.com/bukhari:6304\">Sahih al-Bukhari 6304</a>; <a href=\"https://sunnah.com/muslim:199a\">Sahih Muslim 199</a>). This is the basis of belief in his great intercession, described in <a href=\"https://sunnah.com/bukhari:4712\">Sahih al-Bukhari 4712</a>."
   ],
   "terms": [
-   "shafaah",
    "intercession",
    "akhira",
    "muhammad"
@@ -1441,50 +1466,6 @@
      "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
      "ar": "الشَّفْعُ: ضمّ الشيء إلى مثله، ويقال لِلْمَشْفُوعِ: شَفْعٌ",
      "gloss": "Al-Rāghib defines <em>shafʿ</em> as joining a thing to its like, and says the thing so joined is also called <em>shafʿ</em>.",
-     "url": "https://arabiclexicon.hawramani.com/?p=6250#800f67"
-    }
-   ]
-  }
- },
- {
-  "slug": "shafaah",
-  "title": "Shafa'ah",
-  "ar": "شفاعة",
-  "tr": "Shafāʿa",
-  "def": "Intercession with God: a plea made on behalf of another, which on the Day of Judgement is possible only with God’s permission.",
-  "what": [
-   "<em>Shafāʿa</em> is the noun for intercession, the act of pleading with God for another person. Faruqi defines it simply as intercession with God. The Quran treats it as something that belongs wholly to God: “Say, ‘To God belongs all intercession’” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=44\">39:44</a>), and no one can intercede “except after His permission” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=3\">10:3</a>). Muslims believe the Prophet Muhammad (peace be upon him)",
-   "will be granted the right to intercede on the Day of Judgement. Scholars also hold that others whom God permits, such as prophets, the righteous and martyrs, may intercede. Intercession differs from the idea of a priest or saint who stands between a worshipper and God. In this life every believer addresses God directly, and the Quran says that He is near and answers (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=186\">2:186</a>)."
-  ],
-  "misread": "Intercession is often compared with the Christian idea of a mediator, although in Islam no one acts as a mediator in this life and every act of intercession in the next depends on God’s leave.",
-  "sources": [
-   "The Quran rejects the claim of the idolaters who worshipped others in the hope of intercession, and says that those they invoke have no power to intercede (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=18\">10:18</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=43\">39:43</a>). The hadith reports on intercession are many, and scholars of the main schools affirm it as part of belief, while they disagree about who will receive it."
-  ],
-  "terms": [
-   "shafa",
-   "intercession",
-   "akhira",
-   "shirk"
-  ],
-  "articles": [],
-  "type": "belief",
-  "aliases": [
-   "Shafaah",
-   "Shafaʿa",
-   "Shafa'a",
-   "Intercession"
-  ],
-  "faruqi": {
-   "page": 37,
-   "term": "SHAFĀ'AH"
-  },
-  "lexicon": {
-   "root": "ش ف ع",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "والشَّفَاعَةُ: الانضمام إلى آخر ناصرا له وسائلا عنه",
-     "gloss": "Al-Rāghib defines <em>shafāʿa</em> as joining oneself to another to support him and plead on his behalf.",
      "url": "https://arabiclexicon.hawramani.com/?p=6250#800f67"
     }
    ]
@@ -1678,7 +1659,6 @@
    "Jurists call the revealed rulings <em>aḥkām sharʿiyya</em> and distinguish them from rules fixed by custom or reason. They treat the ruler’s regulations as valid only when they fall within the limits God has set."
   ],
   "terms": [
-   "shariah-al",
    "sharia",
    "hukm",
    "fiqh"
@@ -1702,51 +1682,6 @@
      "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
      "ar": "الشَّرْعُ: نهج الطّريق الواضح. يقال: شَرَعْتُ له طريقا، والشَّرْعُ: مصدر، ثم جعل اسما للطريق النّهج فقيل له: شِرْعٌ، وشَرْعٌ، وشَرِيعَةٌ، واستعير ذلك للطريقة الإلهيّة",
      "gloss": "Al-Rāghib defines <em>sharʿ</em> as opening a clear road. The word became the name of the road itself, <em>shirʿ</em>, <em>sharʿ</em> and <em>sharīʿa</em>, and was borrowed for the way God has laid down.",
-     "url": "https://arabiclexicon.hawramani.com/?p=6245#644c61"
-    }
-   ]
-  }
- },
- {
-  "slug": "shariah-al",
-  "title": "Shari'ah, al-",
-  "ar": "الشريعة",
-  "tr": "al-Sharīʿa",
-  "def": "The whole body of God’s law in Islam: its worship and ritual, its ethics, and its legal rules.",
-  "what": [
-   "<em>Al-Sharīʿa</em> originally meant the path to a watering place. The Quran uses it of the way God sets for a community: “Then We put you on a clear way (<em>sharīʿa</em>) of the matter, so follow it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=45&amp;verse=18\">45:18</a>). Faruqi defines it as the collective name for all the laws of Islam, including its religious and liturgical, ethical and legal systems. The sharia is therefore wider than a penal code. It covers prayer, fasting and charity, family life, business, and conduct toward neighbours, and each act is placed in one of five classes: required, recommended, permitted, disliked or forbidden."
-  ],
-  "misread": "In popular English “sharia” is reduced to harsh punishments, although criminal penalties form a small part of a system that is mainly about worship, ethics and daily dealings.",
-  "sources": [
-   "Al-Ghazali and al-Shatibi summed up the general aims of the law as protecting religion, life, intellect, lineage and property. The details of rulings vary by school and by period."
-  ],
-  "terms": [
-   "sharia",
-   "fiqh",
-   "sunnah",
-   "sharaa"
-  ],
-  "articles": [],
-  "type": "law",
-  "aliases": [
-   "Al-Shariah",
-   "Al-Shari'a",
-   "Shariʿa",
-   "Shari'ah",
-   "Shariah",
-   "Sharia Law"
-  ],
-  "faruqi": {
-   "page": 36,
-   "term": "AL SHARĪ'AH"
-  },
-  "lexicon": {
-   "root": "ش ر ع",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "قال بعضهم: سمّيت الشَّرِيعَةُ شَرِيعَةً تشبيها بشريعة الماء من حيث إنّ من شرع فيها على الحقيقة المصدوقة روي وتطهّر",
-     "gloss": "One scholar al-Rāghib cites says the <em>sharīʿa</em> is named after the <em>sharīʿa</em> of water, the place where people go down to drink, because whoever truly enters it is quenched and made pure.",
      "url": "https://arabiclexicon.hawramani.com/?p=6245#644c61"
     }
    ]

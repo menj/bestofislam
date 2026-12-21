@@ -1460,15 +1460,17 @@
   "tr": "Ākhira",
   "def": "The Hereafter: the life after death, judgement, and the abode of reward or punishment.",
   "what": [
+   "<em>Al-ākhira</em> means “the last” or “the later”. The Quran pairs it with <em>al-dunyā</em>, this present life. It describes certainty about the Hereafter (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=4\">2:4</a>) and explains why it deserves priority (<a href=\"https://corpus.quran.com/translation.jsp?chapter=87&amp;verse=17\">87:17</a>).",
    "Belief in the Last Day is one of the six articles of faith. The Quran says that “the life of this world is only play and amusement, but the home of the Hereafter is the real life” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=64\">29:64</a>). It describes resurrection, the weighing of deeds (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=47\">21:47</a>), and Paradise and Hell."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The image of the scales in <a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=47\">21:47</a> explains why the Hereafter matters to a decision made today. Even a deed the weight of a mustard seed enters the reckoning."
+  ],
   "terms": [
    "paradise",
    "hell",
    "judgement",
-   "akhirah-al",
    "jaza",
    "people-of-the-heights"
   ],
@@ -1477,7 +1479,10 @@
   ],
   "aliases": [
    "Akhirah",
-   "Hereafter"
+   "Hereafter",
+   "Akhirah, al-",
+   "Al-Akhirah",
+   "Al-Akhira"
   ],
   "lexicon": {
    "root": "أ خ ر",
@@ -1487,8 +1492,18 @@
      "ar": "ويعبّر بالدار الآخرة عن النشأة الثانية، كما يعبّر بالدار الدنيا عن النشأة الأولى نحو: وَإِنَّ الدَّارَ الْآخِرَةَ لَهِيَ الْحَيَوانُ [العنكبوت/ 64]",
      "gloss": "Al-Rāghib says \"the last abode\" (<em>al-dār al-ākhira</em>) names the second coming-into-being, as \"the near abode\" (<em>al-dār al-dunyā</em>) names the first. He cites 29:64.",
      "url": "https://arabiclexicon.hawramani.com/?p=90#e8c150"
+    },
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "وربما ترك ذكر الدار نحو قوله تعالى: أُولئِكَ الَّذِينَ لَيْسَ لَهُمْ فِي الْآخِرَةِ إِلَّا النَّارُ [هود/ 16]",
+     "gloss": "Al-Rāghib notes that the word \"abode\" is often left out, so that <em>al-ākhira</em> stands alone for the hereafter, as in 11:16.",
+     "url": "https://arabiclexicon.hawramani.com/?p=90#e8c150"
     }
    ]
+  },
+  "faruqi": {
+   "page": 23,
+   "term": "AL ĀKHIRAH"
   }
  },
  {
@@ -2004,25 +2019,32 @@
   "type": "ethics",
   "ar": "أمانة",
   "tr": "amāna",
-  "def": "Trust: a responsibility entrusted by God, and honesty in keeping what is entrusted.",
+  "def": "A responsibility entrusted to someone, and the duty to discharge it faithfully.",
   "what": [
-   "“We did indeed offer the Trust to the Heavens and the Earth and the Mountains; but they refused to undertake it, being afraid thereof: but man undertook it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=72\">33:72</a>). “Allah doth command you to render back your Trusts to those to whom they are due” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=58\">4:58</a>). The Prophet (peace be upon him) was known as al-Amin, and listed the signs of a hypocrite: when trusted he betrays."
+   "A person leaves money in your keeping. A friend tells you a secret. Each has placed an <em>amāna</em> in your hands. In the first case you must return the money. In the second you must keep silent.",
+   "The Quran orders people to return trusts to their rightful owners (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=58\">4:58</a>). The same verse directs those who judge between people to judge fairly. An office that gives one person authority over another also carries a trust."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The trust in <a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=72\">33:72</a> has a wider scope. The heavens, the earth and the mountains decline to bear it, and man accepts it. Al-Rāghib records several readings of the verse in the passage below.",
+   "The Prophet (peace be upon him), known as al-Amin, counted betrayal of a trust among the signs of hypocrisy (<a href=\"https://sunnah.com/bukhari:33\">Sahih al-Bukhari 33</a>)."
+  ],
   "terms": [
    "hypocrites",
    "justice",
-   "trade-and-business"
+   "trade-and-business",
+   "taqwa",
+   "ihsan",
+   "astawdi-allah-dinaka",
+   "ahd-al",
+   "istimar"
   ],
   "articles": [
-   "second-peter",
-   "quranic-ethics",
-   "end-of-time",
-   "hajj-rites-explained"
+   "quranic-ethics"
   ],
   "aliases": [
-   "Trust"
+   "Trust",
+   "Amanah"
   ],
   "lexicon": {
    "root": "أ م ن",
@@ -2032,34 +2054,7 @@
      "ar": "وقوله: إِنَّا عَرَضْنَا الْأَمانَةَ عَلَى السَّماواتِ وَالْأَرْضِ [الأحزاب/ 72] قيل: هي كلمة التوحيد، وقيل: العدالة ، وقيل: حروف التهجي، وقيل: العقل، وهو صحيح فإنّ العقل هو الذي بحصوله يتحصل معرفة التوحيد",
      "gloss": "On the trust offered to the heavens and the earth (33:72), al-Rāghib lists the readings: the word of <em>tawḥīd</em>, justice, the letters of the alphabet, and reason. He accepts reason, because through reason the knowledge of <em>tawḥīd</em> is gained.",
      "url": "https://arabiclexicon.hawramani.com/?p=248#a8f479"
-    }
-   ]
-  }
- },
- {
-  "slug": "amanah",
-  "title": "Amanah",
-  "type": "ethics",
-  "ar": "أمانة",
-  "tr": "Amāna",
-  "def": "A trust: what has been entrusted to a person, whether property, a secret or a duty.",
-  "what": [
-   "“God commands you to render trusts to those to whom they are due” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=58\">4:58</a>). The Quran also says that God offered the trust to the heavens, the earth and the mountains, and they refused to bear it, and the human being took it up (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=72\">33:72</a>). The Prophet (peace be upon him) said that “there is no faith in one who has no trustworthiness” (Ahmad)."
-  ],
-  "misread": "",
-  "sources": [],
-  "terms": [
-   "taqwa",
-   "ihsan",
-   "astawdi-allah-dinaka",
-   "ahd-al",
-   "istimar"
-  ],
-  "articles": [],
-  "aliases": [],
-  "lexicon": {
-   "root": "أ م ن",
-   "notes": [
+    },
     {
      "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
      "ar": "والأَمْنُ والأَمَانَةُ والأَمَانُ في الأصل مصادر، ويجعل الأمان تارة اسما للحالة التي يكون عليها الإنسان في الأمن، وتارة اسما لما يؤمن عليه الإنسان، نحو قوله تعالى: وَتَخُونُوا أَماناتِكُمْ [الأنفال/ 27] ، أي: ما ائتمنتم عليه",
@@ -2354,7 +2349,6 @@
    "companions-of-the-prophet",
    "muhajir",
    "hajara",
-   "hijrah",
    "radiya-allahu-anhu"
   ],
   "articles": [
@@ -3708,7 +3702,7 @@
   "sources": [],
   "terms": [
    "covenant",
-   "amanah",
+   "amana",
    "tawhid"
   ],
   "articles": [],
@@ -4011,46 +4005,6 @@
      "ar": "الْأَخُ لَامُهُ مَحْذُوفَةٌ وَهِيَ وَاوٌ وَتُرَدُّ فِي التَّثْنِيَةِ عَلَى الْأَشْهَرِ فَيُقَالُ أَخَوَانِ. وَفِي لُغَةٍ يُسْتَعْمَلُ مَنْقُوصًا فَيُقَالُ أَخَانَ وَجَمْعُهُ إخْوَةٌ وَإِخْوَانٌ",
      "gloss": "Al-Fayyūmī notes that <em>akh</em>, brother, has lost its final <em>w</em>, which returns in the dual <em>akhawān</em>, and that its plurals are <em>ikhwa</em> and <em>ikhwān</em>.",
      "url": "https://arabiclexicon.hawramani.com/?p=22571#ec4038"
-    }
-   ]
-  }
- },
- {
-  "slug": "akhirah-al",
-  "title": "Akhirah, al-",
-  "ar": "الآخرة",
-  "tr": "al-Ākhira",
-  "def": "The hereafter: the judgement, and the eternal consummation of that judgement in Paradise or Hell.",
-  "what": [
-   "<em>Al-Ākhira</em> means “the last” or “the later”, and it is the counterpart of <em>al-dunyā</em>, this present life. Belief in it is one of the articles of Islamic faith. It includes the resurrection, the reckoning of deeds, and the eternal outcome in Paradise or Hell. The Quran describes the believers as those who are certain of the hereafter (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=4\">2:4</a>) and says, “The hereafter is better and more lasting” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=87&amp;verse=17\">87:17</a>). Awareness of the <em>ākhira</em> shapes conduct in this life, because deeds are weighed and judged by God, who is both just and merciful."
-  ],
-  "misread": "Rendered “afterlife”, it suggests a mere continuation of life, while the <em>ākhira</em> is a judgement that gives moral weight to conduct now.",
-  "sources": [],
-  "terms": [
-   "akhira",
-   "paradise",
-   "hell",
-   "judgement"
-  ],
-  "articles": [],
-  "type": "belief",
-  "aliases": [
-   "Al-Akhirah",
-   "Al-Akhira",
-   "Hereafter"
-  ],
-  "faruqi": {
-   "page": 23,
-   "term": "AL ĀKHIRAH"
-  },
-  "lexicon": {
-   "root": "أ خ ر",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "وربما ترك ذكر الدار نحو قوله تعالى: أُولئِكَ الَّذِينَ لَيْسَ لَهُمْ فِي الْآخِرَةِ إِلَّا النَّارُ [هود/ 16]",
-     "gloss": "Al-Rāghib notes that the word \"abode\" is often left out, so that <em>al-ākhira</em> stands alone for the hereafter, as in 11:16.",
-     "url": "https://arabiclexicon.hawramani.com/?p=90#e8c150"
     }
    ]
   }
@@ -5292,7 +5246,7 @@
   "sources": [],
   "terms": [
    "dua",
-   "amanah",
+   "amana",
    "common-phrases",
    "ihsan"
   ],

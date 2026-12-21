@@ -4,7 +4,7 @@
  *
  * One list of the questions put to Muslims, each with a short answer and the
  * article that argues it in full. The list feeds three places: the FAQ page
- * (/faq/), which holds every question with its anchor; the questions band on
+ * (/frequently-asked-questions/), which holds every question with its anchor; the questions band on
  * the front page, a teaser of the featured questions that links to it; and a
  * panel at the head of each article naming the questions it answers. The list is data, in inc/data/questions.json;
  * editing a question there changes it everywhere.
@@ -75,7 +75,7 @@ function boi_question_post( $item ) {
 
 	if ( ! array_key_exists( $item['slug'], $cache ) ) {
 		$post                   = get_page_by_path( $item['slug'], OBJECT, 'post' );
-		$cache[ $item['slug'] ] = ( $post && 'publish' === $post->post_status && ! boi_is_unlisted( $post ) ) ? $post : null;
+		$cache[ $item['slug'] ] = ( $post && 'publish' === $post->post_status && empty( $post->post_password ) && ! boi_is_unlisted( $post ) ) ? $post : null;
 	}
 
 	return $cache[ $item['slug'] ];
@@ -87,9 +87,10 @@ function boi_question_post( $item ) {
  * @return WP_Post|null
  */
 function boi_questions_page() {
-	$page = get_page_by_path( 'faq' );
+	$slug = boi_seed_data( 'pages' )['faq']['slug'] ?? 'frequently-asked-questions';
+	$page = get_page_by_path( $slug, OBJECT, array( 'page' ) );
 
-	return ( $page instanceof WP_Post && 'publish' === $page->post_status ) ? $page : null;
+	return ( $page instanceof WP_Post && 'publish' === $page->post_status && empty( $page->post_password ) && ! boi_is_unlisted( $page ) ) ? $page : null;
 }
 
 /**
@@ -114,12 +115,23 @@ function boi_questions_url( $anchor = '' ) {
 	$page = boi_questions_page();
 	$base = $page ? get_permalink( $page ) : home_url( '/' );
 
-	if ( '' === $anchor ) {
-		return $page ? $base : $base . '#objections';
+	return $base . '#' . ( '' === $anchor ? 'objections' : $anchor );
+}
+
+/**
+ * Keep saved copies of the footer and subdirectory installations pointing
+ * at the published list. Leave other custom navigation links alone.
+ */
+function boi_questions_nav_link( $block ) {
+	if ( 'core/navigation-link' === ( $block['blockName'] ?? '' )
+		&& 'Questions answered' === ( $block['attrs']['label'] ?? '' )
+		&& in_array( $block['attrs']['url'] ?? '', array( '/faq/', '/frequently-asked-questions/#objections' ), true ) ) {
+		$block['attrs']['url'] = boi_questions_url();
 	}
 
-	return $base . '#' . $anchor;
+	return $block;
 }
+add_filter( 'render_block_data', 'boi_questions_nav_link' );
 
 /**
  * Registers the question blocks.
@@ -267,7 +279,7 @@ function boi_render_question_groups( $rest_only = false, $rest = 0 ) {
 	}
 
 	if ( '' === $groups || ! $rest_only ) {
-		return '' === $groups ? '' : '<div class="boi-faq-questions">' . $groups . '</div>';
+		return '' === $groups ? '' : '<div id="objections" class="boi-faq-questions">' . $groups . '</div>';
 	}
 
 	return sprintf(
@@ -295,7 +307,7 @@ add_filter( 'the_content', 'boi_questions_page_content', 20 );
 
 /**
  * The panel at the head of an article, naming the questions it answers and
- * linking each to its answer on the front page.
+ * linking each to its answer in the questions list.
  *
  * @return string
  */

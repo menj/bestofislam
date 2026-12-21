@@ -15,7 +15,7 @@ defined( 'ABSPATH' ) || exit;
 
 require_once BOI_DIR . '/inc/glossary-data.php';
 
-const BOI_GLOSSARY_VERSION = '37';
+const BOI_GLOSSARY_VERSION = '38';
 
 /** Entries created or refreshed per request, so a large glossary seeds in steps. */
 const BOI_GLOSSARY_BATCH = 30;
@@ -393,6 +393,67 @@ add_action( 'boi_glossary_continue', 'boi_glossary_sync' );
  */
 function boi_glossary_fingerprint( $post ) {
 	return boi_content_fingerprint( $post->post_content . "\n" . $post->post_excerpt );
+}
+
+/**
+ * A spelling merge is reversible. Never send these entries through the old
+ * slug migration, which permanently deletes a duplicate. Wait until the
+ * entire batch has finished and the destination holds the merged text.
+ */
+function boi_glossary_merge_rules() {
+	$progress = get_option( 'boi_glossary_progress', array() );
+	if ( BOI_GLOSSARY_VERSION !== ( $progress['version'] ?? '' ) || empty( $progress['complete'] ) || ! empty( $progress['failed'] ) ) {
+		return array();
+	}
+
+	$rules  = array();
+	$hashes = get_option( 'boi_glossary_hashes', array() );
+	foreach ( boi_read_data( 'glossary-merges' ) as $old => $merge ) {
+		$new    = $merge['target'];
+		$term   = boi_glossary_term_by_slug( $new );
+		$target = get_page_by_path( 'glossary/' . $new, OBJECT, array( 'page' ) );
+		if ( ! $term || ! $target || 'publish' !== $target->post_status || ! empty( $target->post_password )
+			|| boi_is_unlisted( $target ) || $term['title'] !== $target->post_title
+			|| ( $hashes[ $new ] ?? '' ) !== boi_glossary_fingerprint( $target ) ) {
+			continue;
+		}
+
+		$source = get_page_by_path( 'glossary/' . $old, OBJECT, array( 'page' ) );
+		if ( $source && ( ! in_array( $source->post_status, array( 'publish', 'draft' ), true )
+			|| $source->post_title !== $merge['title'] || ! empty( $source->post_password )
+			|| ( $hashes[ $old ] ?? '' ) !== boi_glossary_fingerprint( $source ) ) ) {
+			continue;
+		}
+
+		$rules[] = array(
+			'from'       => 'glossary/' . $old,
+			'to'         => '/glossary/' . $new . '/',
+			'comparison' => 'exact',
+		);
+	}
+	return $rules;
+}
+
+/**
+ * A successful Rank Math save must precede withdrawal of the old page.
+ * Recheck the fingerprint in case an editor changed it during the save.
+ */
+function boi_glossary_archive_merge( $rule ) {
+	$old   = substr( $rule['from'], strlen( 'glossary/' ) );
+	$merge = boi_read_data( 'glossary-merges' )[ $old ] ?? null;
+	if ( ! $merge || 'glossary/' . $old !== $rule['from'] || '/glossary/' . $merge['target'] . '/' !== $rule['to'] ) {
+		return true;
+	}
+	$page = get_page_by_path( $rule['from'], OBJECT, array( 'page' ) );
+	if ( ! $page || 'draft' === $page->post_status ) {
+		return true;
+	}
+	if ( 'publish' !== $page->post_status || $page->post_title !== $merge['title'] || ! empty( $page->post_password )
+		|| ( get_option( 'boi_glossary_hashes', array() )[ $old ] ?? '' ) !== boi_glossary_fingerprint( $page ) ) {
+		return false;
+	}
+	$result = boi_update_post( array( 'ID' => $page->ID, 'post_status' => 'draft' ) );
+	return $result && ! is_wp_error( $result );
 }
 
 /**
@@ -1463,7 +1524,7 @@ function boi_render_term_related( $attributes ) {
 	foreach ( (array) $attributes['terms'] as $slug ) {
 		$page = get_page_by_path( 'glossary/' . sanitize_title( $slug ), OBJECT, 'page' );
 
-		if ( $page && 'publish' === $page->post_status ) {
+		if ( $page && 'publish' === $page->post_status && empty( $page->post_password ) && ! boi_is_unlisted( $page ) ) {
 			$terms .= sprintf( '<li><a href="%1$s">%2$s</a></li>', esc_url( get_permalink( $page ) ), esc_html( get_the_title( $page ) ) );
 		}
 	}
