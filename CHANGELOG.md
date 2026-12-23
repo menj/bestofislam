@@ -18,10 +18,7 @@ versioning.
 
 ### Editorial pass (owner's brief, section 10)
 
-- Fifty-six more published articles have new openings. The five articles of the Yahweh series are left unchanged until a decision on the series.
-- Fifty more published articles have new openings.
-- Forty further published articles have new openings in place of the stock purpose sentence.
-- Nineteen leading articles no longer announce their purpose with "This article aims to provide context to". Each opening now states its own issue. Twenty excerpts are rewritten with varied endings.
+- All 260 articles that carried the stock sentence "This article aims to provide context to" now open with a sentence written for their own subject: 19 leading articles first (with 20 new excerpts), then 241 more, including the five Yahweh articles and the 40 scheduled articles. Only the opening sentence changed. Facts, entries and links are unchanged.
 - The headlines of the jizya article (8 facts) and the relationship-with-God article (6 answers) now match their entries.
 - `docs/CONTENT-REVIEW.csv` records what has and has not been reviewed. `docs/GLOSSARY-REDIRECTS.csv` lists the merged addresses.
 - `.claude/VOICE.md` no longer requires the stock purpose line.
