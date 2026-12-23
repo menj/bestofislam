@@ -18,7 +18,7 @@ versioning.
 
 ### Editorial pass (owner's brief, section 10)
 
-- Fifty more published articles have new openings. The five articles of the Yahweh series are left unchanged until a decision on the series.
+- Fifty-six more published articles have new openings. The five articles of the Yahweh series are left unchanged until a decision on the series.
 - Fifty more published articles have new openings.
 - Forty further published articles have new openings in place of the stock purpose sentence.
 - Nineteen leading articles no longer announce their purpose with "This article aims to provide context to". Each opening now states its own issue. Twenty excerpts are rewritten with varied endings.
