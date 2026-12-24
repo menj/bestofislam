@@ -11,6 +11,19 @@ versioning.
 - Note 2 of `quran-passages-in-christian-missions` links Quran 10:94 to its verse. The note named the surah "Jonah", which the Bible link check read as an unlinked Bible reference.
 - `readme.txt` gives the Glossary's current count, 818 entries, and the release command in `README.md` names the current version.
 
+### Glossary links in running text
+
+- About 130 ordinary English words and shared first names no longer link to a Glossary entry: "dates" the verb, "works", "burden", "right", "home", "arguments", "danger", "fall", "universe", and "John" (which linked "John Leslie" to Yahya). Arabic names, specialist terms and editorial links still link.
+- New test `tests/glossary-ambiguity-test.php` fails if one of those words is allowed to link again, or if a new single-word alias that reads as ordinary English is added without review.
+- The home page no longer says each section is "built to hold dozens of pieces".
+
+### Editorial pass (owner's brief, section 10)
+
+- All 260 articles that carried the stock sentence "This article aims to provide context to" now open with a sentence written for their own subject: 19 leading articles first (with 20 new excerpts), then 241 more, including the five Yahweh articles and the 40 scheduled articles. Only the opening sentence changed. Facts, entries and links are unchanged.
+- The headlines of the jizya article (8 facts) and the relationship-with-God article (6 answers) now match their entries.
+- `docs/CONTENT-REVIEW.csv` records what has and has not been reviewed. `docs/GLOSSARY-REDIRECTS.csv` lists the merged addresses.
+- `.claude/VOICE.md` no longer requires the stock purpose line.
+
 ## [1.225.0] - 2026-12-21
 
 ### Fixed

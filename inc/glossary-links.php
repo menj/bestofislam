@@ -53,6 +53,24 @@ function boi_gl_stoplist() {
 		'arab', 'arabs', 'anatomy', 'history', 'christian', 'christians',
 		// Most often Imam Muslim (Sahih Muslim, "Bukhari and Muslim"), and too common otherwise.
 		'muslim', 'muslims',
+		// Ordinary English words, and first names shared by several people, that
+		// linked to the wrong entry in running text ("dates" the verb, "works",
+		// "burden", "John Leslie"). Reviewed 2026-12-24 against every article.
+		// The Arabic names of these entries and editorial links still work.
+		'abbas', 'abdullah', 'afternoon', 'analogy', 'angel', 'anger', 'arguments', 'association', 'atonement', 'attacks',
+		'authority', 'beasts', 'best', 'birds', 'birth', 'blood', 'brother', 'builders', 'burden', 'business', 'calendar',
+		'camel', 'captives', 'cattle', 'charity', 'child', 'chronology', 'churches', 'clothing', 'conception',
+		'conspiracy', 'consultation', 'contracts', 'corruption', 'covenant', 'creation', 'creatures', 'credit',
+		'criterion', 'custom', 'customs', 'danger', 'dates', 'day', 'dead', 'debt', 'declaration', 'deed', 'deeds',
+		'defence', 'demonic', 'demons', 'dignity', 'diversity', 'divine', 'doctrine', 'donkeys', 'earth', 'east',
+		'enemies', 'evil', 'fabricated', 'fall', 'future', 'father', 'fighting', 'fire', 'five', 'food', 'forgetting', 'forgiveness',
+		'freedom', 'friends', 'gardens', 'golden', 'good', 'grain', 'grave', 'guardians', 'guidance', 'hair', 'hate',
+		'helpers', 'home', 'horses', 'housing', 'human', 'humankind', 'husbands', 'immoral', 'immorality', 'indecency',
+		'interest', 'john', 'judgment', 'lesser', 'monasteries', 'mothers', 'natural', 'opening', 'palm', 'pardon',
+		'patience', 'pilgrimage', 'plants', 'privacy', 'remembrance', 'repentance', 'resemblance', 'resurrection',
+		'retaliation', 'right', 'righteous', 'saul', 'schools', 'seven', 'soul', 'spirit', 'successors', 'sword',
+		'synagogues', 'the', 'timeline', 'tomb', 'traditions', 'treaty', 'truth', 'universe', 'wisdom', 'wives', 'works',
+		'worlds',
 	);
 
 	return array_map( 'strtolower', (array) apply_filters( 'boi_gl_stoplist', $words ) );
@@ -309,7 +327,7 @@ function boi_gl_part_of_name( $tok, $start, $end, $name = true ) {
  * @return array
  */
 function boi_gl_map() {
-	$key = 'boi_gl_map_n2_' . BOI_GLOSSARY_VERSION;
+	$key = 'boi_gl_map_n3_' . BOI_GLOSSARY_VERSION;
 	$map = get_transient( $key );
 
 	if ( is_array( $map ) ) {
@@ -362,7 +380,7 @@ function boi_gl_map() {
 
 /** Forget the map when a Glossary page changes. */
 function boi_gl_flush( $post_id = 0 ) {
-	delete_transient( 'boi_gl_map_n2_' . BOI_GLOSSARY_VERSION );
+	delete_transient( 'boi_gl_map_n3_' . BOI_GLOSSARY_VERSION );
 }
 add_action( 'save_post_page', 'boi_gl_flush' );
 add_action( 'trashed_post', 'boi_gl_flush' );
