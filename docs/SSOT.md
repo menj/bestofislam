@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.227.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.227.1, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -642,7 +642,8 @@ its post. From 1.207.0 the theme sends no redirect itself (D80): the map in
 `inc/renamed-slugs.php`, a regular-expression rule for the dated addresses
 of the old permalinks (`/YYYY/MM/DD/<slug>/` to `/<slug>/`), and the
 supersedes pairs are handed to Rank Math's Redirections module as 301 rules
-by `inc/rank-math-redirects.php`. The renames run from `boi_seed_renames()`
+by `inc/rank-math-redirects.php`. A pattern carries no backslash, since Rank
+Math strips them before matching. The renames run from `boi_seed_renames()`
 and `boi_glossary_retired_slugs()`. Old addresses stay in the map for good.
 
 The owner's rule of 19 November 2026, on merged Glossary entries: "must delete dupes auto". When an entry is merged into another, the sync deletes the duplicate's page automatically, edited or not and whatever the surviving entry's status, and its address redirects to the surviving entry.

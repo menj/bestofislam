@@ -6,6 +6,12 @@ versioning.
 
 ## [Unreleased]
 
+## [1.227.1] - 2026-12-24
+
+### Fixed
+
+- The old dated addresses, `/YYYY/MM/DD/<slug>/`, answered 404 on the live site, 37 of them in the Search Console export. The theme's rule wrote its digits as `\d`, and Rank Math strips backslashes from a pattern before matching. The rule now uses `[0-9]`, and `tests/slugs-test.php` matches it the way Rank Math does.
+
 ## [1.227.0] - 2026-12-24
 
 ### Added
