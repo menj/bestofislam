@@ -183,7 +183,7 @@
         "content\/quran-iblis-fallen-angels-borrowing.json": "151b62add48693f1cd225b4276d1566b",
         "content\/quran-mysteries-in-the-stories.json": "f3aebe3911be7aa18157e21334df26c6",
         "content\/quran-on-christians.json": "ec7acad5338e8abc366c91603ee6f5d7",
-        "content\/quran-passages-in-christian-missions.json": "9556327d00128c49258807f03987682b",
+        "content\/quran-passages-in-christian-missions.json": "2c8a7a6e488afc4da4018765928b1393",
         "content\/quran-preservation-reddit.json": "1446b6afe8de1088e838d1bf7706dc22",
         "content\/quran-pronoun-shifts-iltifat.json": "e9a7cb2d92b63007d88e9e9b8dff1ba0",
         "content\/quran-science-claims-graded.json": "1e4d0ff07262dc67f0e565c37dcc4b9d",
@@ -274,5 +274,5 @@
         "inc\/data\/seed.json": "07d9c834d2423eb422097430b25ad851",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "fa782060be775e869d694afbb9e87c9b"
+    "checksum": "5d0121708b77dd82f76f1279b2d285cd"
 }
