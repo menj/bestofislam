@@ -6,6 +6,12 @@ versioning.
 
 ## [Unreleased]
 
+## [1.226.0] - 2026-12-24
+
+### Added
+
+- Two listicles in Comparative Religion. `did-jews-before-jesus-believe-in-the-trinity` reads Sirach, the Wisdom of Solomon, the Targum of Isaiah, Philo and Acts 19 on the claim that the Trinity was Jewish first, and puts the same test to tawhid. `did-muhammad-say-the-torah-was-uncorrupted` reads Quran 66:12, the letter to Khaybar, the reply to four Jews of Medina and al-Bukhari's chapter heading to the end. Each has three images (CC0), an abstract and a place in the reading order. The theme ships 273 articles.
+
 ### Fixed
 
 - Note 2 of `quran-passages-in-christian-missions` links Quran 10:94 to its verse. The note named the surah "Jonah", which the Bible link check read as an unlinked Bible reference.

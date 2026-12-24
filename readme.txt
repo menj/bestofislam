@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.225.0
+Stable tag: 1.226.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -14,7 +14,7 @@ The child theme of Twenty Twenty-Five that runs bestofislam.org: numbered object
 
 Best of Islam is a block child theme for one site, bestofislam.org. Each article is a numbered list. An entry states an objection to Islam in the objector's own terms, then answers it.
 
-Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 271 articles, each with a featured image and at least 2 more in its text. A Glossary of 818 Arabic and Islamic terms sits at /glossary/.
+Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 273 articles, each with a featured image and at least 2 more in its text. A Glossary of 818 Arabic and Islamic terms sits at /glossary/.
 
 Twenty Twenty-Five 1.5 or later must stay installed. Best of Islam takes its templates and base styles from it.
 
@@ -165,6 +165,11 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.226.0 =
+* Two new articles: "Did Jews before Jesus believe in the Trinity? 7 answers" and "Did Muhammad say the Torah was uncorrupted? 6 answers".
+* 260 articles open with a sentence written for their own subject, and some have new excerpts.
+* Everyday words such as "dates", "works" and "John" no longer link to unrelated Glossary entries.
 
 = 1.225.0 =
 The questions link opens the full list. Ten pairs of Glossary entries now share definitions. Seven articles have revised introductions or evidence.
@@ -791,6 +796,9 @@ The questions link opens the full list. Ten pairs of Glossary entries now share 
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.226.0 =
+Back up the database, replace the theme files, then open any admin page so the articles update. Articles you edited keep your text.
 
 = 1.225.0 =
 Back up the database. Once the Glossary update finishes, visit the dashboard with Rank Math Redirections active. Check old addresses and any entries you edited.

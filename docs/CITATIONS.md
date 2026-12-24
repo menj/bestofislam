@@ -548,3 +548,20 @@ Taqiyya, Dajjal, Mahdi, Jazakum Allah Khayr al-Jaza', Begotten, Fitna and Iman w
 - The start of asr: Faraz Rabbani, "The Hanafi Asr Time", and Yusuf Weltch, "Why Does the Hanafi School Differ regarding the Prayer Times?", seekersguidance.org, both read on 20 December 2026.
 - Mahram in Malay: Kamus Dewan, fourth edition, "mahram" and "muhrim", read on prpm.dbp.gov.my on 20 December 2026. Pejabat Mufti Wilayah Persekutuan, al-Kafi 1118 (wudu and skin contact in the Shafiʿi school) and Bayan Li al-Haj 39 (a woman's umrah without a mahram, citing al-Nawawi's commentary on Sahih Muslim), muftiwp.gov.my, read on 20 December 2026.
 - Images: Cleveland Museum of Art open access (CC0), 1924.746, 1933.480.a, 1933.493.a, 2012.184, 2012.194 and 2012.227, records read through its API. The text on 1924.746 (al-Fatiha with the basmala) and 1933.480.a (Sura al-Zumar from 39:42) was read from the images.
+
+## Jews before Jesus and the Trinity; Muhammad and the Torah (1.226.0, 2026-12-24)
+
+Every quotation was read in the source on 24 December 2026.
+
+- Quran 2:79, 2:256, 3:67, 3:113, 3:187, 4:171, 5:15, 5:43, 5:48, 5:66, 5:68, 7:157, 21:25, 42:13, 66:12, 85:21-22, 112:1 and 112:4 in A. Yusuf Ali, read through the Quran.com API (translation 22).
+- Sirach 24:4, 24:8-9 and 24:23, Wisdom 9:1-2, 9:17 and 18:15-16 (King James Version) opened on the Bible site. Sirach 24:24 was left out of the argument, since its place in the Greek text was not checked. Isaiah 42:1 and 46:9, Malachi 2:10, Mark 12:28-34, Luke 3:16 and Acts 19:1-7 in the World English Bible; the Hebrew of Isaiah 46:9 and Malachi 2:10 on Sefaria; the Greek of Acts 19:2 in the SBL Greek New Testament.
+- Targum Jonathan on Isaiah 42:1, London 1871 translation, on Sefaria.
+- Philo in Yonge's translation, earlychristianwritings.com: *Questions on Genesis* 2.62, *Who Is the Heir* 205-206, *On Dreams* 1.227-230, *On Abraham* 119-122, *On the Decalogue* 65. Each read with its surrounding paragraph.
+- Josephus, *Against Apion* 2.17 and 2.24 (Whiston), Project Gutenberg.
+- Hostile witnesses, read in context: Tertullian, *Against Praxeas* 3 and 31, and Gregory of Nazianzus, *Oration* 31.26, newadvent.org. Both defend the Trinity and hold that the older books hint at it, and the article says so.
+- Segal, *Two Powers in Heaven*, p. 7, read in the scan at archive.org. Works by Sommer and Schafer on the same subject were not available to read and are not cited.
+- Ibn Hisham, *al-Sira*, 1:544-545 and 1:567-568 (Arabic, OpenITI), with Guillaume, pp. 256 and 268. Guillaume's "sinned" renders *ahdathtum*, "you have introduced new things".
+- Al-Tabari on 5:68, report 12284 (Shakir 10:473-474), which gives the chain through Muhammad ibn Abi Muhammad, and on 66:12, through the Quran.com API. Ibn Hajar, *Taqrib al-Tahdhib* 6276, *majhul* (OpenITI).
+- Ibn Hajar, *Fath al-Bari* 13:522-524 (Arabic, OpenITI), on the heading before al-Bukhari 7553.
+- Sahih al-Bukhari 2685, 4485, 7363, 7523, 7553 and 7554, Arabic and English, in fawazahmed0's hadith-api.
+- Images: Cleveland Museum of Art open access (CC0), 1927.101, 1927.107, 1927.110, 1927.120, 1933.494.a and 2012.197, records read through its API. None is used elsewhere on the site.

@@ -48,7 +48,9 @@
         "content\/did-abraham-build-the-kaaba.json": "7bd5a8eae7af459de0b6f2e724931684",
         "content\/did-jesus-fast.json": "7a5dbea85935e8aee128462a73517cbf",
         "content\/did-jesus-pray-to-whom.json": "4cea611a2cfecd1dd3c6579980d1a007",
+        "content\/did-jews-before-jesus-believe-in-the-trinity.json": "abbeb29961d6d4997dcfc5cf0d870622",
         "content\/did-muhammad-perform-miracles.json": "8ff76cc946f091ff6b7b28721c74ff96",
+        "content\/did-muhammad-say-the-torah-was-uncorrupted.json": "68f7217ace8fab3ee5920538ab5d6456",
         "content\/did-paul-receive-his-gospel-from-jesus.json": "8954b4f64529d3fe4ba8711fa76c752c",
         "content\/did-the-quran-say-muhammad-sinned.json": "6aa3e17d2b643b18afa7e49a25272b98",
         "content\/disputed-books-of-the-new-testament.json": "08566f89b2d1fd68c84bde9e5f3b6d98",
@@ -271,8 +273,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "185f5dbf175c25f362c0e4578a9526d8",
         "content\/women-in-the-prophets-life.json": "af0a388ef68e42523ce37be9dfc7b41c",
         "content\/women-leading-prayer.json": "8441bb1395e85fb7e3b6f68f56ecf725",
-        "inc\/data\/seed.json": "55ffeba0eeffd2acb5d6a456478df2b9",
+        "inc\/data\/seed.json": "55defc057390ff1ff440a65383ab45f5",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "9b151637f0f1b34a8628afe1eb84ac2e"
+    "checksum": "732795359bbb6da45ee47595c218fadf"
 }

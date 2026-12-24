@@ -74,6 +74,8 @@ PINS = {
     'seal-of-the-prophets': ['revelatory-exegesis', 'covenant-of-the-prophets', 'nabi-and-rasul', 'islamic-dilemma'],
     'covenant-of-the-prophets': ['seal-of-the-prophets', 'ask-those-who-read-the-scripture', 'quran-verses-on-torah-and-gospel', 'deuteronomy-prophecy-and-the-paraclete'],
     'ask-those-who-read-the-scripture': ['torah-on-the-cushion-hadith', 'covenant-of-the-prophets', 'islamic-dilemma', 'quran-verses-on-torah-and-gospel'],
+    'did-jews-before-jesus-believe-in-the-trinity': ['trinity-in-the-hebrew-bible-tested', 'who-is-the-holy-spirit', 'jesus-the-word-of-god-in-the-quran', 'septuagint'],
+    'did-muhammad-say-the-torah-was-uncorrupted': ['torah-on-the-cushion-hadith', 'does-islam-teach-the-bible-was-corrupted', 'quran-verses-on-torah-and-gospel', 'islamic-dilemma'],
     'torah-on-the-cushion-hadith': ['ask-those-who-read-the-scripture', 'does-islam-teach-the-bible-was-corrupted', 'who-changed-the-bible', 'quran-verses-on-torah-and-gospel'],
     'who-changed-the-bible': ['does-islam-teach-the-bible-was-corrupted', 'bible-alteration-claim-before-islam', 'muhammad-never-wrote-it-down', 'manuscript-transmission'],
     'muhammad-never-wrote-it-down': ['who-changed-the-bible', 'uthman-copies', 'was-muhammad-illiterate-ummi', 'schacht-isnads-dating-hadith'],
