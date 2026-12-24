@@ -4,6 +4,16 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [1.225.1] - 2026-12-24
+
+### Changed
+
+- `islamic-dilemma`: the "Further reading on the Islamic dilemma" box lists islamicdilemma.info, linked to its full Muslim reply at `/muslim-response/`. The bottom line adds a sentence linking to the same page.
+
+### Fixed
+
+- `quran-passages-in-christian-missions`: a note named Quran 10:94 as "Surah Jonah". It now reads Surah Yunus, so the Bible linker no longer takes it for the book of Jonah, and `bible-links-test.php` passes again.
+
 ## [1.225.0] - 2026-12-21
 
 ### Fixed
