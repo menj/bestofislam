@@ -6,6 +6,12 @@ versioning.
 
 ## [Unreleased]
 
+## [1.226.1] - 2026-12-24
+
+### Fixed
+
+- The Privacy page said "There is no advertising on the site" while the site loads Google AdSense. It now has an Advertising section with the disclosures Google asks publishers for: that Google and other vendors use cookies to serve ads based on earlier visits, and where to turn off personalised ads. The Cookies section names analytics and advertising cookies. The earlier text is kept under `previous`, so an unedited page updates itself.
+
 ## [1.226.0] - 2026-12-24
 
 ### Added

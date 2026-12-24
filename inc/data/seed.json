@@ -4517,8 +4517,16 @@
 					"Analytics and outside scripts"
 				],
 				[
-					"p",
-					"We count visits with Google’s tag, loaded by Google’s Site Kit plugin, and Google News loads a script on our pages. Google runs both under its own privacy policy and may set cookies for them. There is no advertising on the site. The share links are plain links, and nothing loads from those services until you click."
+					"html",
+					"<!-- wp:paragraph -->\n<p>We count visits with Google’s tag, loaded by Google’s Site Kit plugin, and Google News loads a script on our pages. Google runs both under <a href=\"https://policies.google.com/privacy\">its own privacy policy</a> and may set cookies for them. The share links are plain links, and nothing loads from those services until you click.</p>\n<!-- /wp:paragraph -->\n\n"
+				],
+				[
+					"h",
+					"Advertising"
+				],
+				[
+					"html",
+					"<!-- wp:paragraph -->\n<p>Our pages carry the code for Google AdSense, and Google may show advertisements on them. Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to this site or to other sites. Google’s advertising cookies let Google and its partners do this.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>You can turn off personalised advertising from Google in <a href=\"https://adssettings.google.com/\">Ads Settings</a>, and from other vendors that take part at <a href=\"https://www.aboutads.info/\">aboutads.info</a>. You will still see ads, but they will not be chosen from your earlier visits. Google explains <a href=\"https://policies.google.com/technologies/partner-sites\">how it uses information from sites that use its services</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Google’s systems choose the advertisements. An advertisement on a page is no endorsement by Best of Islam.</p>\n<!-- /wp:paragraph -->\n\n"
 				],
 				[
 					"h",
@@ -4526,10 +4534,40 @@
 				],
 				[
 					"p",
-					"One setting, your choice of light or dark appearance, is kept in your browser and never sent anywhere. WordPress sets its own cookies if you log in or comment, and Google may set its own as described above."
+					"One setting, your choice of light or dark appearance, is kept in your browser and never sent anywhere. WordPress sets its own cookies if you log in or comment, and Google may set cookies for analytics and advertising as described above. You can delete or block cookies in your browser’s settings, and the articles will still open."
 				]
 			],
 			"previous": [
+				[
+					[
+						"p",
+						"We keep as little about you as we can."
+					],
+					[
+						"h",
+						"What is collected"
+					],
+					[
+						"p",
+						"The contact form sends your name, email address and message to the editor by email, and nothing is stored on the site. Comments store the name, email address and text you submit, as WordPress does. Voting, where it is switched on, stores a one-way hash of your address so that no one can vote twice; the hash cannot be turned back into an address."
+					],
+					[
+						"h",
+						"Analytics and outside scripts"
+					],
+					[
+						"p",
+						"We count visits with Google’s tag, loaded by Google’s Site Kit plugin, and Google News loads a script on our pages. Google runs both under its own privacy policy and may set cookies for them. There is no advertising on the site. The share links are plain links, and nothing loads from those services until you click."
+					],
+					[
+						"h",
+						"Cookies"
+					],
+					[
+						"p",
+						"One setting, your choice of light or dark appearance, is kept in your browser and never sent anywhere. WordPress sets its own cookies if you log in or comment, and Google may set its own as described above."
+					]
+				],
 				[
 					[
 						"p",
