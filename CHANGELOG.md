@@ -32,6 +32,7 @@ versioning.
 - `docs/CONTENT-REVIEW.csv` records what has and has not been reviewed. `docs/GLOSSARY-REDIRECTS.csv` lists the merged addresses.
 - `.claude/VOICE.md` no longer requires the stock purpose line.
 - The 164 excerpts that ended "Read on." now end with a line written for the article. Two of them, on Badr and on the war verses, no longer speak of concessions to critics.
+- `docs/CITATION-REVIEW.csv` logs the 395 notes of the 20 leading articles. Every Quran and hadith reference in them was read at source. Bible verses were matched to the verse map, and books and other works are marked "not consulted". Note 18 of `slavery-in-islam` gains Bukhari 4469 for the command given to Usama.
 
 ## [1.225.0] - 2026-12-21
 

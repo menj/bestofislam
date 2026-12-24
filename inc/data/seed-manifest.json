@@ -230,7 +230,7 @@
         "content\/sira-ibn-ishaq-hisham-tabari.json": "1a2ddb6dd161fbeb08b2c8155c46ad9e",
         "content\/six-articles-of-faith.json": "9363c6528c573becc3fa0d79c93d4be3",
         "content\/slander-against-mary.json": "db18756469f79f1102924bd3c5e52489",
-        "content\/slavery-in-islam.json": "114da1b3bf9bb494c6e3a4e324e102af",
+        "content\/slavery-in-islam.json": "3a0dc7409f60fbdd61048322a030de9b",
         "content\/song-of-solomon-mahamaddim-muhammad.json": "01fe0927bd200844cab6df65d27b12a1",
         "content\/sons-of-god-in-the-bible.json": "5a6265f9232583e4112a534a3030fa74",
         "content\/sun-muddy-spring-and-fixed-earth.json": "cbd67675f4a4faa7d5fec89c2de27dd3",
@@ -278,5 +278,5 @@
         "inc\/data\/seed.json": "ad35558b7c3d373259914da995b2fdef",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "a3b22a8ccfefb0c40a6d4b9f033cfb21"
+    "checksum": "e0eb8c3989fdd47d0907a94f7268714b"
 }
