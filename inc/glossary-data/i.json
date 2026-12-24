@@ -2007,11 +2007,12 @@
   "tr": "Istakbara",
   "def": "To be arrogant by falsely supposing oneself greater than others, and above God’s command.",
   "what": [
-   "<em>Istakbara</em> means to consider oneself great and to behave accordingly. Faruqi defines it as falsely assuming that one is the greater. The Quran uses the verb of Iblis, who refused to bow to Adam: “he refused and was haughty: He was of those who reject Faith” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=34\">2:34</a>). It uses it also for Pharaoh and his hosts, who “arrogant and insolent in the land, beyond reason” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=39\">28:39</a>). The Quran treats arrogance as a root of rejecting the truth, because it keeps a person from accepting guidance. The related noun <em>istikbār</em> names the condition. In Islamic teaching only God is truly great (<em>al-Kabīr</em>), and anyone who claims greatness for himself takes a position that belongs to God alone."
+   "<em>Istakbara</em> means to count oneself great and to behave accordingly. Faruqi defines it as falsely assuming that one is the greater. The Quran uses the verb of Iblis when he would not bow to Adam: “he refused and was haughty: He was of those who reject Faith” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=34\">2:34</a>). It uses it of Pharaoh, who “was arrogant and insolent in the land, beyond reason,- He and his hosts” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=39\">28:39</a>).",
+   "Arrogance closes the mind before any proof is heard. God turns away from His signs “those who behave arrogantly on the earth in defiance of right”, so that “if they see the way of right conduct, they will not adopt it as the way” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=146\">7:146</a>). Its last form is to be “too arrogant to serve Me” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=40&amp;verse=60\">40:60</a>). The noun is <em>istikbār</em>, and the arrogant are <em>mustakbirūn</em>. Greatness belongs to God, who is <em>al-Kabīr</em>, and whoever claims it takes what is His."
   ],
   "misread": "",
   "sources": [
-   "A hadith in Sahih Muslim says that no one with an atom’s weight of arrogance in his heart will enter paradise."
+   "The Prophet Muhammad (peace be upon him) said that no one with the weight of a mustard seed of pride in his heart will enter Paradise. A man asked about one who likes fine clothes and fine shoes. He answered, “Allah is Graceful and He loves Grace. Pride is disdaining the truth (out of self-conceit) and contempt for the people” (<a href=\"https://sunnah.com/muslim:91a\">Sahih Muslim 91</a>). Good clothes are no sin. The sin is to reject the truth and look down on others."
   ],
   "terms": [
    "iblis",
@@ -2021,7 +2022,11 @@
   ],
   "articles": [],
   "type": "ethics",
-  "aliases": [],
+  "aliases": [
+   "Istakbar",
+   "Mustakbir",
+   "Mustakbirun"
+  ],
   "faruqi": {
    "page": 45,
    "term": "ISTAKBARA"
@@ -2036,7 +2041,19 @@
      "url": "https://arabiclexicon.hawramani.com/?p=3773#d9f6fc"
     }
    ]
-  }
+  },
+  "title_tag": "Istakbara: meaning in the Quran (استكبر)",
+  "meta_desc": "Istakbara (استكبر) means to be arrogant: to think oneself too great to obey God. The Quran uses it of Iblis and of Pharaoh. Its noun is istikbar.",
+  "faq": [
+   {
+    "q": "What is the difference between istakbara and takabbara?",
+    "a": "Both come from the root k-b-r, “great”, and both describe arrogance. Istakbara has the sense of claiming a greatness one does not have, and takabbara of making a show of it. The arrogant person is mustakbir or mutakabbir."
+   },
+   {
+    "q": "Who was the first to be arrogant in the Quran?",
+    "a": "Iblis, who said that he was better than Adam and refused God’s command to bow (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=12\">7:12</a>)."
+   }
+  ]
  },
  {
   "slug": "istawu-yarhamukum-allah",

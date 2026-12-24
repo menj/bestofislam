@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.228.0
+Stable tag: 1.229.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -14,7 +14,7 @@ The child theme of Twenty Twenty-Five that runs bestofislam.org: numbered object
 
 Best of Islam is a block child theme for one site, bestofislam.org. Each article is a numbered list. An entry states an objection to Islam in the objector's own terms, then answers it.
 
-Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 277 articles, each with a featured image and at least 2 more in its text. A Glossary of 818 Arabic and Islamic terms sits at /glossary/.
+Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 277 articles, each with a featured image and at least 2 more in its text. A Glossary of 806 Arabic and Islamic terms sits at /glossary/.
 
 Twenty Twenty-Five 1.5 or later must stay installed. Best of Islam takes its templates and base styles from it.
 
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.229.0 =
+Nineteen Glossary entries that readers already find through Google are rewritten to answer what they search for, with numbered sources.
 
 = 1.228.0 =
 Twelve Glossary entries that repeated another are merged into it. The old addresses redirect.
@@ -811,6 +814,9 @@ The questions link opens the full list. Ten pairs of Glossary entries now share 
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.229.0 =
+Back up the database, replace the theme files, then open any admin page. Nineteen Glossary entries update. Entries you edited keep your text.
 
 = 1.228.0 =
 Back up the database. Once the Glossary update finishes, open the dashboard as an administrator with Rank Math Redirections active, then check one old address.

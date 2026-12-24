@@ -1531,19 +1531,24 @@
   "tr": "al-Azhar",
   "def": "A mosque and university in Cairo, founded about 970 CE, and the best-known centre of Sunni learning.",
   "what": [
-   "Founded by the Fatimid dynasty in 970–972 CE, Al-Azhar became a Sunni institution after the Ayyubids took Egypt in 1171 CE. It trains scholars from across the Muslim world. Its rulings are advisory, and Muslims differ over how far they accept them."
+   "Al-Azhar is a mosque in Cairo and the university that grew from it. Jawhar al-Siqilli, the general who took Egypt for the Fatimids, began the building in 970 CE, and the first Friday prayer was held in it in 972 CE. The name means “the most radiant”.",
+   "The Fatimids used it to teach the Ismaʿili doctrine. After Saladin ended their rule in 1171 CE it passed to the Sunnis, and in the centuries that followed it became the best-known centre of Sunni learning, with students from across the Muslim world."
   ],
   "misread": "",
   "sources": [
-   "Positions attributed to it, such as one on apostasy, are those of particular scholars or of an Egyptian law, and should be read as such. Its leaders have also condemned terrorism in strong terms."
+   "Al-Azhar issues opinions through its scholars, and its rulings are advisory. Islam has no pope and no council whose word binds every believer, and the Quran directs Muslims to ask “those who possess the Message” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=43\">16:43</a>), the people of knowledge wherever they are. A position attributed to al-Azhar, such as one on apostasy, is that of particular scholars or of an Egyptian law and should be read as such. Its leaders have condemned terrorism in strong terms."
   ],
   "terms": [
    "apostasy",
-   "fiqh"
+   "fiqh",
+   "education",
+   "egypt"
   ],
   "articles": [],
   "aliases": [
-   "Al-Azhar, University Of"
+   "Al-Azhar, University Of",
+   "Azhar",
+   "Al-Azhar University"
   ],
   "portrait": {
    "file": "al-azhar.avif",
@@ -1553,7 +1558,32 @@
    "source": "https://commons.wikimedia.org/wiki/File:Architectural_views_and_courtyard_details_of_the_Al-Azhar_Mosque_in_Cairo_from_2026_01.jpg",
    "width": 800,
    "height": 1422
-  }
+  },
+  "title_tag": "Al-Azhar: mosque, university and history",
+  "meta_desc": "Al-Azhar is a mosque and university in Cairo, begun in 970 CE. Its Fatimid founding, its place in Sunni learning and what its fatwas mean.",
+  "sections": [
+   {
+    "h": "From mosque to modern university",
+    "p": [
+     "For most of its history a student sat with a teacher by a pillar of the mosque and received a certificate for each book he had mastered. The later stages are dated:"
+    ],
+    "ul": [
+     "1930: a reform law under Shaykh Muhammad al-Ahmadi al-Zawahiri set up colleges of theology, Islamic law and Arabic.",
+     "1961: under Shaykh Mahmud Shaltut a new campus opened with medicine and other sciences.",
+     "1962: the government decreed the opening of the first of its colleges for women."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is al-Azhar Sunni or Shia?",
+    "a": "Sunni. The Shia Fatimids founded it, and it has been Sunni since their rule ended in 1171 CE."
+   },
+   {
+    "q": "Is a fatwa from al-Azhar binding?",
+    "a": "No. It is a learned opinion. It carries the weight of the scholars and evidence behind it."
+   }
+  ]
  },
  {
   "slug": "al-aziz",
@@ -1987,12 +2017,15 @@
   "type": "topic",
   "ar": "",
   "tr": "",
-  "def": "The Greek letters that Revelation uses for “the first and the last”, a title the Quran also gives to God alone (57:3).",
+  "def": "The first and last letters of the Greek alphabet, used in Revelation for “the first and the last”. The Quran gives that title to God alone (57:3).",
   "what": [
-   "<a href=\"https://thebible.exposed/bible/revelation/1/#v8\">Revelation 1:8</a> and <a href=\"https://thebible.exposed/bible/revelation/21/#v6\">21:6</a> use “the Alpha and the Omega” for the Lord God. The Quran has a parallel for God: “He is the First and the Last, the Manifest and the Hidden” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=3\">57:3</a>). The Muslim position is that this describes God alone, and that Jesus, who is a created being and a messenger, is not the First and the Last."
+   "Alpha opens the Greek alphabet and omega closes it, so “the Alpha and the Omega” means the beginning and the end of everything. The phrase occurs in one book of the Bible, Revelation, at <a href=\"https://thebible.exposed/bible/revelation/1/#v8\">1:8</a>, <a href=\"https://thebible.exposed/bible/revelation/21/#v6\">21:6</a> and <a href=\"https://thebible.exposed/bible/revelation/22/#v13\">22:13</a>. The first of these names its speaker: “‘I am the Alpha and the Omega,’ says the Lord God”.",
+   "The Quran states the truth behind the phrase plainly: “He is the First and the Last, the Evident and the Immanent: and He has full knowledge of all things” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=3\">57:3</a>). God was before all things and remains after them, and no creature shares the title."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet Muhammad (peace be upon him) explained the verse in a prayer for the night: “Thou art the First, there is naught before Thee, and Thou art the Last and there is naught after Thee, and Thou art Evident and there is nothing above Thee, and Thou art Innermost and there is nothing beyond Thee” (<a href=\"https://sunnah.com/muslim:2713a\">Sahih Muslim 2713</a>)."
+  ],
   "terms": [
    "abad",
    "isa",
@@ -2001,7 +2034,10 @@
   "articles": [
    "jesus-not-god"
   ],
-  "aliases": [],
+  "aliases": [
+   "Omega and Alpha",
+   "The First and the Last"
+  ],
   "portrait": {
    "file": "alpha-and-omega.avif",
    "alt": "A page of Revelation in Papyrus 47, a third-century Greek manuscript",
@@ -2010,7 +2046,28 @@
    "source": "https://commons.wikimedia.org/wiki/File:Dublin,_Chester_Beatty_Ms_Chester_Beatty_III_Papyrus_47_fol._7r_Rev_13,16-14.jpg",
    "width": 800,
    "height": 1161
-  }
+  },
+  "title_tag": "Alpha and Omega: meaning, and the Quran",
+  "meta_desc": "Alpha and Omega means “the first and the last”, from the first and last Greek letters. Who holds the title in Revelation, and what the Quran says (57:3).",
+  "sections": [
+   {
+    "h": "Is Jesus the Alpha and the Omega?",
+    "p": [
+     "Christians who say so point to <a href=\"https://thebible.exposed/bible/revelation/22/#v13\">Revelation 22:13</a>, where the voice changes from an angel to another speaker without a name being given. The same book settles the matter. In <a href=\"https://thebible.exposed/bible/revelation/3/#v12\">Revelation 3:12</a> Jesus says “my God” four times: “the temple of my God”, “the name of my God”, “the city of my God”, “from my God”. One who has a God above him is a servant of that God.",
+     "Jesus, son of Mary, was born and ate food and prayed. Islam honours him as a messenger and the Messiah, and gives the names the First and the Last to the One who sent him."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does “omega and alpha” mean?",
+    "a": "The same as “Alpha and Omega”: the last and the first, the whole from end to end. Omega is the last letter of the Greek alphabet and alpha the first."
+   },
+   {
+    "q": "Is there an Islamic equivalent?",
+    "a": "Yes. Al-Awwal, the First, and al-Akhir, the Last, are names of God in Quran 57:3."
+   }
+  ]
  },
  {
   "slug": "amana",
@@ -3615,23 +3672,29 @@
   "title": "ʿAdhab",
   "ar": "عذاب",
   "tr": "ʿAdhāb",
-  "def": "Punishment, pain and suffering in this world or the next, which God inflicts on humans who violate His Shariah.",
+  "def": "Punishment, pain and suffering in this world or the next, which God inflicts on humans who violate His Shariah. Also spelled azab.",
   "what": [
-   "<em>ʿAdhāb</em> is the pain or suffering that follows from breaking the law of God, whether it falls in this world or in the next. The Quran warns of it often, and it also sets it beside mercy: “With My punishment I visit whom I will; but My mercy extendeth to all things” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=156\">7:156</a>). It asks, “What can Allah gain by your punishment, if ye are grateful and ye believe?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=147\">4:147</a>), which shows that gratitude and faith lie within the reach of every person. Scholars of the law treat <em>ʿadhāb</em> as the just consequence of disobedience after warning has been given, and the door of repentance remains open until death."
+   "<em>ʿAdhāb</em> is the penalty that follows from breaking the law of God, in this world or in the next. The Quran warns of it often and sets mercy beside it: “With My punishment I visit whom I will; but My mercy extendeth to all things” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=156\">7:156</a>). Two verses put the pair together as one message: “Tell My servants that I am indeed the Oft-forgiving, Most Merciful; And that My Penalty will be indeed the most grievous Penalty” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=49\">15:49–50</a>).",
+   "It never comes without warning: “nor would We visit with Our Wrath until We had sent an messenger (to give warning)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=15\">17:15</a>). A penalty in this life can itself be a mercy, sent “in order that they may (repent and) return” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=32&amp;verse=21\">32:21</a>). And the Quran asks, “What can Allah gain by your punishment, if ye are grateful and ye believe?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=147\">4:147</a>)."
   ],
   "misread": "Rendered “torment” or “wrath”, it can suggest cruelty for its own sake, while the Quran presents it as the just consequence of breaking God’s law after warning.",
-  "sources": [],
+  "sources": [
+   "The Prophet Muhammad (peace be upon him) said that when God completed the creation He wrote in His Book, “My Mercy overpowers My Anger” (<a href=\"https://sunnah.com/bukhari:3194\">Sahih al-Bukhari 3194</a>). He also taught his people to seek refuge in God from the punishment of the grave, <em>ʿadhāb al-qabr</em>, and did so himself in his prayer (<a href=\"https://sunnah.com/bukhari:832\">Sahih al-Bukhari 832</a>).",
+   "The door stays open: “Despair not of the Mercy of Allah: for Allah forgives all sins” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=53\">39:53</a>)."
+  ],
   "terms": [
    "sharia",
    "akhira",
    "hell",
-   "forgiveness"
+   "forgiveness",
+   "rahman-al"
   ],
   "articles": [],
   "type": "belief",
   "aliases": [
-   "Adhab",
-   "Azab"
+   "Azab",
+   "Al-Adhab",
+   "Adhab al-Qabr"
   ],
   "faruqi": {
    "page": 39,
@@ -3647,7 +3710,19 @@
      "url": "https://arabiclexicon.hawramani.com/?p=309#4920d1"
     }
    ]
-  }
+  },
+  "title_tag": "Adhab: meaning in Islam (azab, عذاب)",
+  "meta_desc": "Adhab (عذاب), also spelled azab, means punishment: the penalty for breaking God’s law, here or in the hereafter. How the Quran sets it beside mercy.",
+  "faq": [
+   {
+    "q": "What is the difference between adhab and adab?",
+    "a": "They are unrelated words. ʿAdhab (عذاب) is punishment. Adab (أدب) is good manners and refinement."
+   },
+   {
+    "q": "What does azab mean?",
+    "a": "It is the Malay, Indonesian, Turkish and Urdu form of adhab, with the same meaning."
+   }
+  ]
  },
  {
   "slug": "aflaha",
@@ -3823,11 +3898,15 @@
   "tr": "Aḥṣana",
   "def": "To keep oneself pure from illegitimate sexual contact; muḥṣin and muḥṣana name a man or woman who guards chastity.",
   "what": [
-   "The root <em>ḥ-ṣ-n</em> gives the idea of a fortress, and <em>aḥṣana</em> means to protect oneself within one, here against illegitimate sexual contact. The derived forms are <em>muḥṣin</em> (plural <em>muḥṣinūn</em>) for a man and <em>muḥṣana</em> (plural <em>muḥṣanāt</em>) for a woman. The Quran uses <em>muḥṣanāt</em> for chaste women, as in the verse on those who accuse them falsely (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>), and for married women (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=24\">4:24</a>). In the law of <em>zinā</em> the status of <em>iḥṣān</em> affects the ruling, and jurists set out its conditions in detail."
+   "The root <em>ḥ-ṣ-n</em> gives the idea of a fortress, and <em>aḥṣana</em> means to guard oneself as within one, here against sexual contact outside marriage. The guarded man is <em>muḥṣan</em> or <em>muḥṣin</em>, and the guarded woman <em>muḥṣana</em> (plural <em>muḥṣanāt</em>). The Quran says of Mary that she “guarded her chastity”, <em>aḥṣanat farjahā</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=66&amp;verse=12\">66:12</a>).",
+   "<em>Muḥṣanāt</em> has several uses in the Quran. It means chaste women in the verse on those who accuse them without four witnesses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>), married women in the list of those a man may not marry (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=24\">4:24</a>), and free women in the verse that follows (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=25\">4:25</a>). In the law of <em>zinā</em> the state of <em>iḥṣān</em>, having been lawfully married, affects the ruling, and jurists set out its conditions in detail."
   ],
   "misread": "It is often rendered simply as “chaste” or “married”. The Arabic covers both as forms of protecting one’s purity.",
-  "sources": [],
+  "sources": [
+   "The Quran guards a woman’s name as it asks her to guard herself. Whoever accuses a chaste woman and cannot produce four witnesses is flogged, and his testimony is refused ever after (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>). The Prophet Muhammad (peace be upon him) counted the slander of chaste women among the seven sins that destroy a person (<a href=\"https://sunnah.com/bukhari:2766\">Sahih al-Bukhari 2766</a>)."
+  ],
   "terms": [
+   "ihsan",
    "adultery",
    "marriage",
    "modesty-and-dress",
@@ -3855,7 +3934,23 @@
      "url": "https://arabiclexicon.hawramani.com/?p=1568#6e73ce"
     }
    ]
-  }
+  },
+  "title_tag": "Ahsana: meaning in Arabic (أحصن and أحسن)",
+  "meta_desc": "Ahsana can be two Arabic verbs: aḥṣana (أحصن), to guard one’s chastity, and aḥsana (أحسن), to do good. Both meanings, with verses from the Quran.",
+  "sections": [
+   {
+    "h": "Aḥsana with a sīn: to do good",
+    "p": [
+     "Many who look up <em>ahsana</em> want a different verb, <em>aḥsana</em> (أحسن), from the root <em>ḥ-s-n</em>, “good, beautiful”. It means to do good, or to do a thing well: “do thou good, as Allah has been good to thee” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=77\">28:77</a>). Its noun is <em>iḥsān</em>, excellence, and its doer is the <em>muḥsin</em>. <em>Aḥsan</em>, “best”, is from the same root. The two verbs differ by one letter, ṣād in the first and sīn in the second, and English spelling hides the difference."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between muhsin and muhsan?",
+    "a": "A muhsin (محسن) does good. A muhsan (محصن) is guarded by marriage and chastity. The Arabic roots are different."
+   }
+  ]
  },
  {
   "slug": "ajal",
@@ -4873,24 +4968,30 @@
   "title": "ʿAmala",
   "ar": "عمل",
   "tr": "ʿAmala",
-  "def": "To do good or evil works in an active, participatory life, fully engaged with the processes of history.",
+  "def": "To work or to act: to do good or evil deeds in an active life, taking part in the making of history. The noun is ʿamal, a deed.",
   "what": [
-   "The verb <em>ʿamila</em> and its noun <em>ʿamal</em> cover deeds of every kind, good or evil, done by a person who takes part actively in the life of the world and its history. The Quran joins faith to action again and again, in the phrase “those who believe and do righteous deeds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=103&amp;verse=3\">103:3</a>), and it says that whoever does an atom’s weight of good will see it, and whoever does an atom’s weight of evil will see it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=99&amp;verse=7\">99:7–8</a>). Islam therefore asks the believer to engage in the affairs of this life with faith and responsibility, since every deed is recorded and will be judged."
+   "<em>ʿAmal</em> (plural <em>aʿmāl</em>) is a deed done with intent, good or evil, and the verb is <em>ʿamila</em>. Faruqi enters it as a word for active life in the world. The Quran seldom speaks of faith without it: salvation belongs to those who “have Faith, and do righteous deeds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=103&amp;verse=3\">103:3</a>). The good deed is <em>ʿamal ṣāliḥ</em>.",
+   "Life itself is the test of it. God “created Death and Life, that He may try which of you is best in deed” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=67&amp;verse=2\">67:2</a>). The promise is the same for both sexes: “Whoever works righteousness, man or woman, and has Faith, verily, to him will We give a new Life, a life that is good and pure” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=97\">16:97</a>). Nothing is too small to count: “anyone who has done an atom’s weight of good” will see it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=99&amp;verse=7\">99:7</a>)."
   ],
   "misread": "Rendered “to work”, it loses the sense that every deed, good or evil, carries moral weight before God.",
-  "sources": [],
+  "sources": [
+   "The Prophet Muhammad (peace be upon him) said that deeds are judged by intentions (<a href=\"https://sunnah.com/bukhari:1\">Sahih al-Bukhari 1</a>), and that “the most beloved deed to Allah is the most regular and constant even if it were little” (<a href=\"https://sunnah.com/bukhari:6464\">Sahih al-Bukhari 6464</a>). In the same hadith he says that deeds alone bring no one into Paradise, so the believer works and hopes in God’s mercy.",
+   "He also said that when a man dies his deeds end except three: “recurring charity, or knowledge (by which people) benefit, or a pious son, who prays for him” (<a href=\"https://sunnah.com/muslim:1631\">Sahih Muslim 1631</a>)."
+  ],
   "terms": [
+   "deeds",
    "iman",
    "akhira",
    "judgement",
    "ethics-and-conduct",
-   "aazza"
+   "ikhlas"
   ],
   "articles": [],
   "type": "ethics",
   "aliases": [
    "Amal",
-   "Deeds"
+   "Amila",
+   "Amal Salih"
   ],
   "faruqi": {
    "page": 41,
@@ -4906,7 +5007,27 @@
      "url": "https://arabiclexicon.hawramani.com/?p=764#b1a33e"
     }
    ]
-  }
+  },
+  "title_tag": "Amala and amal: meaning in Arabic and Islam",
+  "meta_desc": "Amal (عمل) means a deed or work done with intent, and ʿamila is the verb. Why the Quran joins amal to faith, and what makes a deed accepted.",
+  "sections": [
+   {
+    "h": "Work as worship",
+    "p": [
+     "“Work (righteousness): Soon will Allah observe your work, and His Messenger, and the Believers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=105\">9:105</a>). Islam knows no line between a sacred part of life and a worldly part. Tilling a field, teaching a child and governing a city are <em>ʿamal</em>, and each can be an act of worship when it is lawful and done for God."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the meaning of amal in Islam?",
+    "a": "A deed done with intent. Good deeds, amal salih, are the proof and fruit of faith."
+   },
+   {
+    "q": "Is Amal the same word as the girl’s name?",
+    "a": "No. The name Amal is usually أمل, “hope”, written with a different first letter from عمل, “deed”."
+   }
+  ]
  },
  {
   "slug": "amara",

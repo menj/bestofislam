@@ -472,12 +472,16 @@
   "title": "Qist",
   "ar": "قسط",
   "tr": "Qisṭ",
-  "def": "Justice, equity and uprightness in all dealings; the verbal noun of aqsaṭa.",
+  "def": "Justice and equity: giving each person a fair share, in judgement, in trade and at home. The one who does it is a muqsit.",
   "what": [
-   "<em>Qisṭ</em> means justice, equity and uprightness in dealing with all matters. It is the verbal noun of the verb <em>aqsaṭa</em>, to act justly, and the one who acts justly is the <em>muqsiṭ</em>. It stresses even-handed fairness in weight, judgement and treatment of others. The Quran commands believers to stand firmly for justice (<em>qisṭ</em>), as witnesses for God, even against themselves or their kin (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=135\">4:135</a>; see also <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=8\">5:8</a>). It says that God loves the just (<em>al-muqsiṭīn</em>) (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=9\">49:9</a>), and that He sent His messengers with the Book and the balance so that people may uphold justice (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=25\">57:25</a>)."
+   "<em>Qisṭ</em> means justice that can be seen and measured: a fair share, a true weight, an even-handed judgement. The Quran uses it for the scales, “So establish weight with justice and fall not short in the balance” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=9\">55:9</a>), and for the reason messengers were sent at all, “that men may stand forth in justice” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=25\">57:25</a>).",
+   "It binds the believer against his own side: “stand out firmly for justice, as witnesses to Allah, even as against yourselves, or your parents, or your kin” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=135\">4:135</a>). It protects those outside the faith as well. God does not forbid Muslims to deal “kindly and justly” with people who have not fought them over religion or driven them from their homes, “for Allah loveth those who are just” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=60&amp;verse=8\">60:8</a>)."
   ],
   "misread": "That it is only a legal term, when the Quran treats it as a standing duty in every dealing.",
-  "sources": [],
+  "sources": [
+   "The Prophet Muhammad (peace be upon him) said that the just, <em>al-muqsiṭīn</em>, will be “seated on the pulpits of light beside God”, and he explained who they are: “those who do justice in their rules, in matters relating to their families and in all that they undertake to do” (<a href=\"https://sunnah.com/muslim:1827\">Sahih Muslim 1827</a>).",
+   "On the Day of Judgement God Himself sets up “scales of justice”, so that no soul is wronged by the weight of a mustard seed (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=47\">21:47</a>)."
+  ],
   "terms": [
    "justice",
    "taqwa",
@@ -486,7 +490,8 @@
   "articles": [],
   "type": "ethics",
   "aliases": [
-   "Qist"
+   "Muqsit",
+   "Al-Qist"
   ],
   "faruqi": {
    "page": 44,
@@ -502,7 +507,28 @@
      "url": "https://arabiclexicon.hawramani.com/?p=5139#2b2679"
     }
    ]
-  }
+  },
+  "title_tag": "Qist: meaning in Islam and in the Quran",
+  "meta_desc": "Qist (قسط) means justice and equity: giving each their fair share. What the Quran says of qist, who the muqsitun are, and how qist differs from adl.",
+  "sections": [
+   {
+    "h": "Qist and ʿadl",
+    "p": [
+     "Both words are translated “justice”, and the Quran sets them side by side when two groups of believers fight: “make peace between them with justice (<em>ʿadl</em>), and be fair (<em>aqsiṭū</em>)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=9\">49:9</a>). <em>ʿAdl</em> is the wider word, for balance and uprightness. <em>Qisṭ</em> is justice in the share each party receives.",
+     "One letter reverses the sense. <em>Aqsaṭa</em> is to act justly, and its doer is the <em>muqsiṭ</em>. The bare verb <em>qasaṭa</em> is to deviate, and its doers are the <em>qāsiṭūn</em>, “those who swerve”, whom the Quran warns of the Fire (<a href=\"https://corpus.quran.com/translation.jsp?chapter=72&amp;verse=15\">72:15</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the meaning of qist in English?",
+    "a": "Justice, equity or fairness, above all in giving each person what is due."
+   },
+   {
+    "q": "What is Al-Muqsit?",
+    "a": "A name of God in the well-known list of ninety-nine: the One who acts with justice."
+   }
+  ]
  },
  {
   "slug": "quran-al-karim-al",

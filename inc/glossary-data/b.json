@@ -532,20 +532,25 @@
   "type": "book",
   "ar": "",
   "tr": "",
-  "def": "A Hindu text some Muslim writers cite as foretelling Muhammad (peace be upon him); the passage is in a section that also names Akbar and British rule in India.",
+  "def": "A Hindu text some Muslim writers cite as foretelling Muhammad (peace be upon him). The passage is in a section written in the eighteenth and nineteenth centuries.",
   "what": [
-   "A passage in the <em>Bhaviṣya Purāṇa</em> speaks of a teacher from the desert whom some Muslims have identified with Muhammad. It is in the Pratisargaparvan, which, as Ludo Rocher notes, speaks of Timur, Nadir Shah and Akbar and knows British rule in India; R. C. Hazra called that section “practically a new work” (Rocher, <em>The Purāṇas</em>, 1986, pp. 152–153)."
+   "The <em>Bhaviṣya Purāṇa</em>, “the ancient book of the future”, is one of the Hindu Puranas. Its printed text has four parts: the Brahmaparvan, the Madhyamaparvan, the Pratisargaparvan and the Uttaraparvan. They come from different hands and different centuries.",
+   "A passage in the third part, the Pratisargaparvan, speaks of a teacher among the foreigners called Mahamada, whom some Muslims have identified with Muhammad. The same part speaks of Timur, Nadir Shah and Akbar and knows British rule in India. R. C. Hazra called it “practically a new work” (Ludo Rocher, <em>The Purāṇas</em>, 1986, pp. 152–153)."
   ],
   "misread": "",
   "sources": [
-   "We do not rely on it. Islam’s own evidence of the Prophet is the Quran and the record of his life, and the Quran’s claim that earlier scriptures foretold him refers to the Torah and Gospel (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=157\">7:157</a>), not to other texts."
+   "We do not rely on it. Muslims have no need of a late text to prove the Prophet. His evidence is the Quran, which no one has matched, and the open record of his life. When the Quran says that earlier scripture foretold him, it names the books it means: “in the law and the Gospel” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=157\">7:157</a>), the Torah and the Injil that God revealed to Moses and Jesus."
   ],
   "terms": [
    "ahmad",
-   "kutub"
+   "kutub",
+   "injil"
   ],
   "articles": [],
-  "aliases": [],
+  "aliases": [
+   "Bhavishya Puran",
+   "Pratisarga Parva"
+  ],
   "portrait": {
    "file": "bhavishya-purana.avif",
    "alt": "A Sanskrit Purana manuscript in Devanagari script, copied in 1674",
@@ -554,7 +559,28 @@
    "source": "https://commons.wikimedia.org/wiki/File:1674_CE_Prayag_Snana_Vidhi,_Puranas_manuscript,_Sanskrit,_Devanagari_sample_iii.jpg",
    "width": 800,
    "height": 302
-  }
+  },
+  "title_tag": "Bhavishya Purana: when was it written?",
+  "meta_desc": "When was the Bhavishya Purana written? The prophecy section names Nadir Shah and Calcutta, so it belongs to the eighteenth and nineteenth centuries.",
+  "sections": [
+   {
+    "h": "When was the Bhavishya Purana written?",
+    "p": [
+     "There is no single date. The first part shares verses with the law book of Manu, and the parts were joined over many centuries. The Pratisargaparvan, with the prophecies, is late. Alf Hiltebeitel takes 1739, the year of Nadir Shah’s invasion, as the earliest date for its history of the Mughals, and he finds references to Queen Victoria’s Calcutta that bring other parts into the middle or late nineteenth century (<em>Rethinking India’s Oral and Classical Epics</em>, 1999, pp. 276–277).",
+     "A “prophecy” of the seventh century first written down in the eighteenth foretells nothing."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does the Bhavishya Purana mention Muhammad?",
+    "a": "It has a passage about a figure called Mahamada. The section was written more than a thousand years after the Prophet, so it is a later comment on Islam and no evidence of a prophecy."
+   },
+   {
+    "q": "Should Muslims quote it in dawah?",
+    "a": "No. An argument for the truth has to be true at every step, and the Quran forbids following what one has no knowledge of (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=36\">17:36</a>)."
+   }
+  ]
  },
  {
   "slug": "bible",
@@ -851,19 +877,41 @@
   "tr": "",
   "def": "A Coptic priest known for satellite television programmes in Arabic that are critical of Islam.",
   "what": [
-   "Zakaria Botros is an Egyptian-born Coptic priest whose Arabic-language broadcasts attack Islamic beliefs. The Quran’s answer to such criticism is argument “in the way that is best” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=125\">16:125</a>).",
-   "Born in Kafr El Dawwar in 1934, he became widely known in 2003 through programmes on the evangelical al-Hayat channel, which dropped his show in 2010. In 2011 he opened his own channel, al-Fady."
+   "Zakaria Botros is a Coptic priest, born in Egypt in 1934, whose Arabic broadcasts attack Islam. He became widely known in 2003 through programmes on the evangelical al-Hayat channel, which dropped his show in 2010. In 2011 he opened his own channel, al-Fady.",
+   "In an interview of June 2009 he stated his aim as the conversion of Muslims, and he described his method: material taken from the Quran, the hadith and the books of commentary, put before viewers as a scandal (<a href=\"https://www.catholic.org/news/international/middle_east/story.php?id=33761\">FrontPage interview, republished by Catholic Online</a>). The method depends on viewers who will not open the page he quotes from."
   ],
   "misread": "",
   "sources": [
-   "His method is to read Islamic texts out of context and in the worst light, a method the Quran answers in <a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=46\">29:46</a>: “dispute ye not with the People of the Book, except with means better”. See <em>apologetics</em>."
+   "In that interview he says that Muslims who are asked hard questions reply with a verse, which he gives as “Do not ask questions of things that will hurt you.” The verse is <a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=101\">5:101</a>, and he stops halfway through it. It goes on: “But if ye ask about things when the Qur’an is being revealed, they will be made plain to you, Allah will forgive those”. It told the Companions to leave off needless questions while revelation was still coming down, and it promised an answer to those who asked. Elsewhere the Quran orders the opposite of silence: “ask of those who possess the Message” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=43\">16:43</a>).",
+   "He also says that Islam spread by the sword. The Quran says, “Let there be no compulsion in religion” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=256\">2:256</a>), and the communities of Copts, Jews and Syriac Christians that lived on for centuries under Muslim rule, his own among them, are the evidence that the rule was kept.",
+   "The Quran tells Muslims how to meet such a man: “argue with them in ways that are best and most gracious” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=125\">16:125</a>), and “dispute ye not with the People of the Book, except with means better” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=46\">29:46</a>). That means the full text, its context and its source, set beside the claim."
   ],
   "terms": [
-   "apologetics"
+   "apologetics",
+   "isa",
+   "quran"
   ],
-  "articles": [],
+  "articles": [
+   "no-compulsion-in-religion",
+   "camel-urine-hadith",
+   "abrogation-and-the-sword-verse"
+  ],
   "aliases": [
-   "Zakaria Boutros"
+   "Zakaria Boutros",
+   "Zakaria Botros",
+   "Father Zakaria"
+  ],
+  "title_tag": "Zakaria Botros: who he is and an answer",
+  "meta_desc": "Zakaria Botros is a Coptic priest known for Arabic television programmes against Islam. Who he is, how he uses the sources, and the answer from the Quran.",
+  "faq": [
+   {
+    "q": "Has anyone answered Zakaria Botros?",
+    "a": "Yes. The claims he repeats are older than his programmes, and the articles listed on this page answer several of them from the texts he cites."
+   },
+   {
+    "q": "Is it Zakaria Botros or Zakaria Boutros?",
+    "a": "Both spell the same Arabic name, زكريا بطرس. Botros is the Arabic form of Peter."
+   }
   ]
  },
  {

@@ -60,14 +60,15 @@
   "type": "group",
   "ar": "جديدية",
   "tr": "Jadīdiyya",
-  "def": "A reform movement among Muslims of the Russian Empire in the late nineteenth century.",
+  "def": "A reform movement among Muslims of the Russian Empire, from the 1880s to the early Soviet years, named after its “new method” schools.",
   "what": [
-   "The Jadids, led by figures such as Ismail Gasprinski (1851–1914), set up “new method” schools that taught reading by sound, along with science, geography and languages, in place of rote learning only. They also printed newspapers and argued that Islam, rightly understood, calls for learning.",
-   "The name comes from <em>uṣūl-i jadīd</em>, the “new method” of teaching in the Qur’an schools. Its supporters called themselves progressives, intellectuals or simply the youth, and spread their ideas through newspapers and journals."
+   "The Arabic word <em>jadīd</em> means “new”. The movement took its name from <em>uṣūl-i jadīd</em>, the “new method” of teaching children to read by the sounds of the letters. Those who kept to the old schools were called <em>qadīm</em>, “old”.",
+   "Its leading figure was Ismail Gasprinski (1851–1914), a Crimean Tatar. He began the newspaper <em>Terjüman</em>, “The Interpreter”, in 1883 and opened the first new-method school at Bakhchisaray in 1884. The schools spread among the Tatars and then in Central Asia. They taught science, geography and languages beside the Quran."
   ],
   "misread": "",
   "sources": [
-   "The Jadids held that the Muslims of the empire had fallen into decline and that a return to the sources of Islam, joined to modern learning, would restore them. Under Soviet rule they were denounced as the voice of the bourgeoisie and fell in the same purges as the religious scholars they had argued with."
+   "The Jadids held that the Muslims of the empire had fallen into decline, and that a return to the sources of Islam, joined to modern learning, would restore them. The Quran’s first revealed verses, which honour reading and the pen (<a href=\"https://corpus.quran.com/translation.jsp?chapter=96&amp;verse=4\">96:4</a>), and its question “Are those equal, those who know and those who do not know?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=9\">39:9</a>) stand behind that appeal.",
+   "Under Soviet rule they were denounced as the voice of the bourgeoisie, and they fell in the same purges as the religious scholars they had argued with. Adeeb Khalid tells their history in <em>The Politics of Muslim Cultural Reform: Jadidism in Central Asia</em> (1998)."
   ],
   "terms": [
    "ijtihad",
@@ -75,7 +76,9 @@
   ],
   "articles": [],
   "aliases": [
-   "Jadid"
+   "Jadid",
+   "Jadids",
+   "Usul-i Jadid"
   ],
   "portrait": {
    "file": "jadidism.avif",
@@ -85,7 +88,19 @@
    "source": "https://commons.wikimedia.org/wiki/File:Azimov_Mosque_(2023-04-15)_08.jpg",
    "width": 800,
    "height": 600
-  }
+  },
+  "title_tag": "Jadidism: meaning, schools and history",
+  "meta_desc": "Jadidism was a Muslim reform movement in the Russian Empire, named from jadid, “new”, after its new-method schools. Founder, aims and end.",
+  "faq": [
+   {
+    "q": "What does jadid mean in English?",
+    "a": "New. In Arabic, Persian, Urdu and Turkish it is an ordinary adjective, and a Jadid is a follower of the new-method movement."
+   },
+   {
+    "q": "Who founded Jadidism?",
+    "a": "Ismail Gasprinski, a Crimean Tatar teacher and newspaper editor, is counted as its founder."
+   }
+  ]
  },
  {
   "slug": "jafar-al-sadiq",

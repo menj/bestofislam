@@ -387,12 +387,17 @@
   "title": "Wuquf",
   "ar": "وقوف",
   "tr": "Wuqūf",
-  "def": "Standing upright in the salah; the same word names the standing at Arafat in the Hajj",
+  "def": "Standing: in the Hajj, the standing at Arafat on the ninth of Dhu al-Hijjah, its central rite; in the salah, the upright posture.",
   "what": [
-   "<em>Wuqūf</em> means standing. In the account given by Ismail al Faruqi it is the standing in <em>ṣalāh</em>, an act that stands among the postures of the prayer. More usually this posture is called <em>qiyām</em>, and the Quran commands the believers to stand before Allah in devotion (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=238\">2:238</a>). A worshipper who cannot stand may pray sitting, and one who cannot sit may pray lying on his side, as reported in Sahih al-Bukhari. The same word <em>wuqūf</em> is used for the standing at Arafat on the ninth day of Dhu’l-Hijjah, which is the central rite of the Hajj. The context shows which sense is meant."
+   "<em>Wuqūf</em> means standing or stopping. Its best-known use is <em>wuqūf ʿArafa</em>, the standing at Arafat. On the ninth day of Dhu al-Hijjah the pilgrims gather on the plain outside Mecca and spend the time from midday to sunset in prayer, remembrance and asking forgiveness. The Quran mentions the departure that follows: “when ye pour down from (Mount) Arafat, celebrate the praises of Allah at the Sacred Monument” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=198\">2:198</a>).",
+   "Ismail al Faruqi gives the word for the standing in <em>ṣalāh</em>. That posture is more often called <em>qiyām</em>, and the Quran commands it: “stand before Allah in a devout (frame of mind)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=238\">2:238</a>). The context shows which sense is meant."
   ],
-  "misread": "That it is a bodily posture alone, when standing in the salah is an act of worship before Allah.",
-  "sources": [],
+  "misread": "It is sometimes taken for bodily standing and no more. At Arafat a pilgrim who sits, rides or lies ill has made the wuquf, because the rite is to be present there before God.",
+  "sources": [
+   "The Prophet Muhammad (peace be upon him) had it proclaimed at Arafat: “The Hajj is Arafah. Whoever came to Jam during the night, before the time of Fajr, then he has attended the Hajj” (<a href=\"https://sunnah.com/tirmidhi:889\">Jamiʿ al-Tirmidhi 889</a>). Jam is Muzdalifa. A pilgrim who misses the standing has missed the Hajj of that year.",
+   "He also said, “There is no day when God sets free more servants from Hell than the Day of ‘Arafa” (<a href=\"https://sunnah.com/muslim:1348\">Sahih Muslim 1348</a>).",
+   "On the standing in prayer he told a sick man, “Pray while standing and if you can’t, pray while sitting and if you cannot do even that, then pray Lying on your side” (<a href=\"https://sunnah.com/bukhari:1117\">Sahih al-Bukhari 1117</a>)."
+  ],
   "terms": [
    "salah",
    "arafat",
@@ -402,7 +407,9 @@
   "articles": [],
   "type": "worship",
   "aliases": [
-   "Qiyam"
+   "Qiyam",
+   "Wuquf Arafah",
+   "Wukuf"
   ],
   "faruqi": {
    "page": 54,
@@ -418,6 +425,18 @@
      "url": "https://arabiclexicon.hawramani.com/?p=7007#b6d9e9"
     }
    ]
-  }
+  },
+  "title_tag": "Wuquf: meaning, and the standing at Arafat",
+  "meta_desc": "Wuquf (وقوف) means standing. In the Hajj it is the standing at Arafat on 9 Dhu al-Hijjah, without which there is no Hajj. In prayer it is the upright posture.",
+  "faq": [
+   {
+    "q": "When is the wuquf at Arafat?",
+    "a": "On the ninth of Dhu al-Hijjah, from midday. The time runs until dawn on the tenth, so a pilgrim who arrives during the night has still caught the Hajj."
+   },
+   {
+    "q": "Must a pilgrim stand the whole time?",
+    "a": "No. Being present on the plain of Arafat within the time is what counts. A pilgrim may sit, rest or ride."
+   }
+  ]
  }
 ]

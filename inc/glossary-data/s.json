@@ -931,13 +931,15 @@
   "title": "Sabir",
   "ar": "صابر",
   "tr": "Ṣābir",
-  "def": "One who keeps firm against evil and hardship and holds to Islam under pressure; the plural is sabirun.",
+  "def": "Patient and steadfast: one who keeps firm against evil and hardship and holds to Islam under pressure. The plural is sabirun, or sabirin.",
   "what": [
-   "A <em>ṣābir</em> is a person who practises <em>ṣabr</em>, the steady endurance that holds to obedience, refrains from sin and meets hardship without giving way. The word covers resisting evil or tragedy and also keeping a commitment to Islam when that is difficult. The plural is <em>ṣābirūn</em> or, in the accusative, <em>ṣābirīn</em>. The Quran says, “God is with the patient” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=153\">2:153</a>), and promises that the patient will be given their reward “without measure” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=10\">39:10</a>). Prophets such as Job and Jacob are presented as examples. The usual English word “patient” suggests passive waiting. The Arabic describes an active and persistent firmness."
+   "A <em>ṣābir</em> is a person who practises <em>ṣabr</em>, the endurance that holds to obedience, keeps away from sin and meets hardship without giving way. The feminine is <em>ṣābira</em>. The plural is <em>ṣābirūn</em> or, in the accusative and genitive, <em>ṣābirīn</em>, the form most readers know from “Allah is with those who patiently persevere” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=153\">2:153</a>), where the Arabic says <em>maʿa al-ṣābirīn</em>.",
+   "The Quran gives the word to a prophet. Of Job it says, “Truly We found him full of patience and constancy. How excellent in Our service!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=44\">38:44</a>). Ishmael, Idris and Dhu al-Kifl are named together as “men of constancy and patience” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=85\">21:85</a>). Each of them acted under trial, and none of them sat and waited."
   ],
   "misread": "The English rendering “patient” suggests passive waiting, while the Arabic describes active and persistent resistance and loyalty.",
   "sources": [
-   "The Quran links patience with prayer as the two supports of the believer (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=45\">2:45</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=153\">2:153</a>) and praises those who remain patient in poverty, illness and in times of danger (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=177\">2:177</a>). Scholars divide <em>ṣabr</em> into patience in obeying God, patience in avoiding what He forbids, and patience in what He decrees."
+   "The reward of the <em>ṣābirūn</em> has no stated limit: “those who patiently persevere will truly receive a reward without measure” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=10\">39:10</a>). The Quran promises them good tidings when they lose wealth, lives or crops, and gives the words they say: “To Allah We belong, and to Him is our return” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=155\">2:155–156</a>).",
+   "The Prophet Muhammad (peace be upon him) said, “Nobody can be given a blessing better and greater than patience” (<a href=\"https://sunnah.com/bukhari:1469\">Sahih al-Bukhari 1469</a>). To a woman weeping at a grave he said that true patience is “at the first stroke of a calamity” (<a href=\"https://sunnah.com/bukhari:1283\">Sahih al-Bukhari 1283</a>). He said of the believer that if he has cause for joy he thanks God, and if trouble comes he endures it, and there is good for him in both (<a href=\"https://sunnah.com/muslim:2999\">Sahih Muslim 2999</a>)."
   ],
   "terms": [
    "adversity",
@@ -948,10 +950,10 @@
   "articles": [],
   "type": "term",
   "aliases": [
-   "Sabir",
    "Sabirun",
    "Sabirin",
-   "Sabirin"
+   "Sabira",
+   "Saber"
   ],
   "faruqi": {
    "page": 35,
@@ -967,7 +969,36 @@
      "url": "https://arabiclexicon.hawramani.com/?p=8961#784157"
     }
    ]
-  }
+  },
+  "title_tag": "Sabir: meaning in Islam and in the Quran",
+  "meta_desc": "Sabir (صابر) means one who is patient and steadfast. The plural is sabirun or sabirin. What the Quran and hadith say of the sabirin, and Sabir as a name.",
+  "sections": [
+   {
+    "h": "Three kinds of patience",
+    "p": [
+     "<em>Ṣabr</em> is needed in three places, and a <em>ṣābir</em> is firm in all of them:"
+    ],
+    "ul": [
+     "In obeying God, as in rising for the dawn prayer or completing a fast.",
+     "In keeping away from what He forbids when desire or company pulls towards it.",
+     "In bearing what He decrees, such as illness, poverty and bereavement."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does sabirin mean?",
+    "a": "“The patient ones”. It is the plural of sabir in the form Arabic uses after a verb or a preposition, as in <a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=153\">2:153</a>. The form sabirun is the subject of a sentence, as in <a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=10\">39:10</a>."
+   },
+   {
+    "q": "Is Sabir a Muslim name?",
+    "a": "Yes. Sabir is a man’s name and Sabira a woman’s, and both mean patient and steadfast. The spelling Saber is the same name."
+   },
+   {
+    "q": "What is the difference between sabr and sabir?",
+    "a": "Sabr is the quality, patience. A sabir is the person who has it."
+   }
+  ]
  },
  {
   "slug": "sajada",
@@ -2073,16 +2104,19 @@
   "tr": "al-Sunna al-Taqrīriyya",
   "def": "The sunna of approval: reports that the Prophet approved or disapproved of conduct done in his presence or brought to his notice.",
   "what": [
-   "<em>Al-sunna al-taqrīriyya</em> is the third kind of prophetic example, after his words and his deeds. The word <em>taqrīr</em> means confirming or approving. It covers occasions when a Companion did or said something in the presence of the Prophet Muhammad (peace be upon him), or when it was reported to him, and he either approved it or disapproved. Faruqi describes it as the hadith reports in which the Prophet approved or disapproved, praised or condemned, certain kinds of conduct. His silence in front of an act that he could have forbidden was taken as approval, since a prophet does not leave wrongdoing unchallenged."
+   "<em>Al-sunna al-taqrīriyya</em> is the third kind of prophetic example, after his words and his deeds. The word <em>taqrīr</em> means confirming a thing in its place. It covers what a Companion did or said in the presence of the Prophet Muhammad (peace be upon him), or what was reported to him, and how he received it. Faruqi describes it as the hadith reports in which the Prophet approved or disapproved, praised or condemned, certain kinds of conduct.",
+   "His silence before an act that he could have forbidden counts as approval, because a prophet does not leave wrongdoing unchallenged."
   ],
   "misread": "Silence is sometimes assumed to mean indifference, but in this category the Prophet’s silence is read as approval of the act because of his duty to correct what is wrong.",
   "sources": [
-   "This sunna applies only when the act was done with the Prophet’s knowledge and he was able to object. They also hold that it shows what is permitted and does not make an act obligatory, unless other evidence says so."
+   "The approval stands when the act was done with the Prophet’s knowledge and he was free to object. It shows that the act is permitted. It does not make the act obligatory, unless other evidence says so."
   ],
   "terms": [
    "sunnah",
    "sunnah-al-qawliyyah-al",
-   "sunnah-al-filiyyah-al"
+   "sunnah-al-filiyyah-al",
+   "hadith",
+   "ijtihad"
   ],
   "articles": [],
   "type": "scripture",
@@ -2107,7 +2141,24 @@
      "url": "https://arabiclexicon.hawramani.com/?p=10528#97d91e"
     }
    ]
-  }
+  },
+  "title_tag": "Sunnah taqririyyah: meaning and examples",
+  "meta_desc": "Sunnah taqririyyah is the sunnah of approval: what a Companion did or said with the Prophet’s knowledge and he let stand. Two examples from Bukhari.",
+  "sections": [
+   {
+    "h": "Examples of the sunnah of approval",
+    "p": [
+     "Roasted lizard was served in the house of Maymuna. The Prophet drew back his hand, and Khalid ibn al-Walid asked him whether it was unlawful. He said, “No, but it is not found in the land of my people, so I do not like it.” Khalid pulled the dish over and ate “while Allah’s Messenger was looking at me” (<a href=\"https://sunnah.com/bukhari:5391\">Sahih al-Bukhari 5391</a>). The meat is lawful by this report, though the Prophet never ate it.",
+     "After the battle of the Trench he told his Companions that none should pray the afternoon prayer except at Banu Qurayza. The time came while they were on the road. Some prayed there and then, and others waited until they arrived. When he was told, “he did not blame anyone of them” (<a href=\"https://sunnah.com/bukhari:946\">Sahih al-Bukhari 946</a>). Jurists cite the report for the standing of honest <em>ijtihād</em>, where two sincere readings of one command were both let stand."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are the three types of sunnah?",
+    "a": "The sunnah of words (qawliyyah), the sunnah of deeds (fiʿliyyah) and the sunnah of approval (taqririyyah)."
+   }
+  ]
  },
  {
   "slug": "shafii-al",

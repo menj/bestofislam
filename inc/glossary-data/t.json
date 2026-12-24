@@ -529,11 +529,13 @@
   "tr": "Taʿāwanū ʿalā al-birri wa al-taqwā wa lā taʿāwanū ʿalā al-ithmi wa al-ʿudwān",
   "def": "Help ye one another in righteousness and piety, but help ye not one another in sin and rancour: a Quranic command (5:2) used as a rule for joint action.",
   "what": [
-   "These words are part of Quran 5:2: “Help ye one another in righteousness and piety, but help ye not one another in sin and rancour.” The first half commands help toward <em>birr</em>, which means goodness and dutiful kindness, and <em>taqwā</em>, awareness of God that guards a person from wrong. The second half forbids joining in <em>ithm</em>, sin, and <em>ʿudwān</em>, transgression against others. Muslims quote the verse as a guide for working with others, whether in a charity, in business or in public life. The test is the purpose of the act and not the identity of the partner. Faruqi lists it among the Quranic expressions that serve as a standing rule for the community."
+   "These words are part of the second verse of Surat al-Maʾida: “Help ye one another in righteousness and piety, but help ye not one another in sin and rancour: fear Allah: for Allah is strict in punishment” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=2\">5:2</a>). The first half commands help towards <em>birr</em>, goodness and dutiful kindness, and <em>taqwā</em>, the awareness of God that guards a person from wrong. The second half forbids joining in <em>ithm</em>, sin, and <em>ʿudwān</em>, aggression against others.",
+   "Muslims quote the verse as a guide for working with others, in a charity, in business or in public life. The test it sets is the purpose of the work. Faruqi lists it among the Quranic expressions that serve as a standing rule for the community."
   ],
   "misread": "The verse is sometimes read as limiting cooperation to Muslims. It sets a moral test on the aim of the joint work.",
   "sources": [
-   "Commentators, including al-Tabari, took the verse to command mutual help in all that pleases God and to forbid helping a wrongdoer. A hadith in Sahih al-Bukhari has the Prophet Muhammad (peace be upon him) say that one should help a brother, whether he is the wrongdoer or the wronged, and he explained that helping the wrongdoer means restraining him."
+   "The words just before the command show how far it reaches. The pagans of Mecca had barred the Muslims from the Sacred Mosque, and the verse says, “let not the hatred of some people in (once) shutting you out of the Sacred Mosque lead you to transgression”. The rule of helping only in good was laid down while the memory of an injury was fresh, and it bound the injured side.",
+   "The Prophet Muhammad (peace be upon him) said, “Help your brother, whether he is an oppressor or he is an oppressed one.” Asked how one helps an oppressor, he answered, “By preventing him from oppressing others” (<a href=\"https://sunnah.com/bukhari:2444\">Sahih al-Bukhari 2444</a>). He said too that God helps a servant for as long as the servant helps his brother (<a href=\"https://sunnah.com/muslim:2699a\">Sahih Muslim 2699</a>), and that whoever guides another to something good has a reward like that of the one who does it (<a href=\"https://sunnah.com/muslim:1893a\">Sahih Muslim 1893</a>)."
   ],
   "terms": [
    "taqwa",
@@ -552,7 +554,33 @@
    "page": 63,
    "term": "TA‘ĀWANŪ ‘ALĀ AL BIRRI WA AL TAQWĀ WA LĀ TA‘ĀWANŪ ‘ALĀ AL ITHMI WA'L ‘UDWĀN."
   },
-  "quran_ref": "5:2"
+  "quran_ref": "5:2",
+  "title_tag": "Ta’awanu alal birri wat taqwa (Quran 5:2)",
+  "meta_desc": "Wa ta’awanu alal birri wat taqwa: “Help ye one another in righteousness and piety” (Quran 5:2). Meaning, context and how Muslims apply the verse.",
+  "sections": [
+   {
+    "h": "The words one by one",
+    "p": [
+     "The phrase is recited and quoted in Arabic, so its parts are worth knowing:"
+    ],
+    "ul": [
+     "<em>wa taʿāwanū</em>: and help one another",
+     "<em>ʿalā al-birri wa al-taqwā</em>: in righteousness and piety",
+     "<em>wa lā taʿāwanū</em>: and do not help one another",
+     "<em>ʿalā al-ithmi wa al-ʿudwān</em>: in sin and aggression"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Which surah is “ta’awanu alal birri wat taqwa” in?",
+    "a": "Surat al-Ma’ida, the fifth surah, verse 2."
+   },
+   {
+    "q": "Can Muslims work with non-Muslims under this verse?",
+    "a": "Yes, where the work is good. The verse names the aim of the work and says nothing of the partner’s religion, and <a href=\"https://corpus.quran.com/translation.jsp?chapter=60&amp;verse=8\">60:8</a> praises kindness and justice towards those who live in peace with Muslims."
+   }
+  ]
  },
  {
   "slug": "taba",
@@ -1483,7 +1511,8 @@
   "tr": "tawātur",
   "def": "Mass transmission: a report passed on by so many people at every stage that agreement on a falsehood is ruled out.",
   "what": [
-   "A report with <em>tawātur</em> is called <em>mutawātir</em>. Al-Khatib al-Baghdadi, in <em>al-Kifāya</em>, holds that such a report yields certain knowledge, a higher grade than the soundest report passed on by a few.",
+   "<em>Tawātur</em> comes from a root for things that follow one after another. A report with <em>tawātur</em> is called <em>mutawātir</em>: many people passed it on at every stage, from independent places, so that they could not have agreed on a falsehood. Al-Khatib al-Baghdadi, in <em>al-Kifāya</em>, holds that such a report yields certain knowledge, a higher grade than the soundest report passed on by a few.",
+   "Everyone relies on this kind of knowledge. A person who has never seen Mecca is sure that it exists, because too many have been there and said so.",
    "The Quran is the leading case: in every generation, from the Companions on, it was recited by multitudes in many lands, so that its text never rested on one chain."
   ],
   "misread": "",
@@ -1503,6 +1532,32 @@
   "aliases": [
    "Mutawatir",
    "Mutawātir"
+  ],
+  "title_tag": "Tawatur: meaning of mutawatir in Islam",
+  "meta_desc": "Tawatur (تواتر) is mass transmission: a report passed on by so many at every stage that invention is ruled out. The Quran and mutawatir hadith.",
+  "sections": [
+   {
+    "h": "A mutawatir hadith",
+    "p": [
+     "The Prophet Muhammad (peace be upon him) said, “Whoever tells a lie against me intentionally, then (surely) let him occupy his seat in Hell-fire.” Al-Bukhari alone gives it in one place from five Companions, one after another: Ali, al-Zubayr, Anas, Salama and Abu Hurayra (<a href=\"https://sunnah.com/bukhari:106\">Sahih al-Bukhari 106</a> to <a href=\"https://sunnah.com/bukhari:110\">110</a>). The warning against inventing hadith is itself among the best attested of all hadith."
+    ]
+   },
+   {
+    "h": "Mutawatir and ahad",
+    "p": [
+     "A report that falls short of <em>tawātur</em> at any stage is called <em>āḥād</em>. The name describes the number of its narrators and is no mark of weakness. An <em>āḥād</em> hadith may be sound, and most of the rulings on daily worship rest on sound hadith of this kind."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between lafzi and maʿnawi tawatur?",
+    "a": "In lafzi tawatur the wording itself is passed on by the many. In maʿnawi tawatur the reports differ in wording and detail, and the meaning they share is passed on by the many."
+   },
+   {
+    "q": "How many narrators make a report mutawatir?",
+    "a": "No fixed number is agreed on. The test is whether the number and spread of the narrators rule out agreement on a lie."
+   }
   ]
  },
  {
