@@ -171,6 +171,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * 260 articles open with a sentence written for their own subject, and the 164 excerpts that ended "Read on." now end with a line written for the article.
 * Everyday words such as "dates", "works" and "John" no longer link to unrelated Glossary entries.
 
+= 1.225.1 =
+The Islamic dilemma article links to the full Muslim reply on islamicdilemma.info.
+
 = 1.225.0 =
 The questions link opens the full list. Ten pairs of Glossary entries now share definitions. Seven articles have revised introductions or evidence.
 
@@ -799,6 +802,9 @@ Earlier releases are in CHANGELOG.md.
 
 = 1.226.0 =
 Back up the database, replace the theme files, then open any admin page so the articles update. Articles you edited keep your text.
+
+= 1.225.1 =
+Replace the theme files. One article gains two links on the next sync.
 
 = 1.225.0 =
 Back up the database. Once the Glossary update finishes, visit the dashboard with Rank Math Redirections active. Check old addresses and any entries you edited.

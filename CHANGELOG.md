@@ -34,6 +34,16 @@ versioning.
 - The 164 excerpts that ended "Read on." now end with a line written for the article. Two of them, on Badr and on the war verses, no longer speak of concessions to critics.
 - `docs/CITATION-REVIEW.csv` logs the 395 notes of the 20 leading articles. Every Quran and hadith reference in them was read at source. Bible verses were matched to the verse map, and books and other works are marked "not consulted". Note 18 of `slavery-in-islam` gains Bukhari 4469 for the command given to Usama.
 
+## [1.225.1] - 2026-12-24
+
+### Changed
+
+- `islamic-dilemma`: the "Further reading on the Islamic dilemma" box lists islamicdilemma.info, linked to its full Muslim reply at `/muslim-response/`. The bottom line adds a sentence linking to the same page.
+
+### Fixed
+
+- `quran-passages-in-christian-missions`: a note named Quran 10:94 as "Surah Jonah". It now reads Surah Yunus, so the Bible linker no longer takes it for the book of Jonah, and `bible-links-test.php` passes again.
+
 ## [1.225.0] - 2026-12-21
 
 ### Fixed
