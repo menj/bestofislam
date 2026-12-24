@@ -65,7 +65,7 @@ function boi_gl_stoplist() {
 		'defence', 'demonic', 'demons', 'dignity', 'diversity', 'divine', 'doctrine', 'donkeys', 'earth', 'east',
 		'enemies', 'evil', 'fabricated', 'fall', 'future', 'father', 'fighting', 'fire', 'five', 'food', 'forgetting', 'forgiveness',
 		'freedom', 'friends', 'gardens', 'golden', 'good', 'grain', 'grave', 'guardians', 'guidance', 'hair', 'hate',
-		'helpers', 'home', 'horses', 'housing', 'human', 'humankind', 'husbands', 'immoral', 'immorality', 'indecency',
+		'helpers', 'home', 'horses', 'housing', 'human', 'humankind', 'humility', 'husbands', 'immoral', 'immorality', 'indecency',
 		'interest', 'john', 'judgment', 'lesser', 'monasteries', 'mothers', 'natural', 'opening', 'palm', 'pardon',
 		'patience', 'pilgrimage', 'plants', 'privacy', 'remembrance', 'repentance', 'resemblance', 'resurrection',
 		'retaliation', 'right', 'righteous', 'saul', 'schools', 'seven', 'soul', 'spirit', 'successors', 'sword',

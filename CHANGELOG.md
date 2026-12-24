@@ -6,6 +6,22 @@ versioning.
 
 ## [Unreleased]
 
+## [1.227.0] - 2026-12-24
+
+### Added
+
+- Every article carries one pullquote: a sentence of its own, chosen by hand, in WordPress's Pullquote block. No quotation carries a number, a note or a critic's claim.
+- `assets/css/pullquote.css` sets the pullquote as a tinted card with a thin azure and gold frame, open at two corners for the quotation marks. It uses the palette tokens, so Night and any other palette recolour it. It loads only where a pullquote is used, and in the block editor.
+- `bin/check-content.py` fails when an article has no pullquote.
+
+### Changed
+
+- `article.css` no longer styles pullquotes as plain quotations.
+
+### Fixed
+
+- "Humility" in running text no longer links to the entry on dhilla, humiliation.
+
 ## [1.226.1] - 2026-12-24
 
 ### Fixed

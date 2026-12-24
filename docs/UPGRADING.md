@@ -62,6 +62,12 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.227.0
+
+Back up the database, replace the theme files and open any admin page. The content sync adds a pullquote to all 277 articles. An article you have edited stays as it is and is listed on the Content tab: add a Pullquote block to it by hand. Clear page caches afterwards.
+
+If you come from an earlier version, follow the notes below as well.
+
 ## Upgrading to 1.226.1
 
 Replace the theme files and open any admin page. The Privacy page takes its new text. A copy you have edited stays as it is: compare it with `pages.privacy` in `inc/data/seed.json` and add the Advertising section by hand. Clear page caches, then check `/privacy/`.

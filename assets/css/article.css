@@ -170,7 +170,8 @@
 }
 
 /* Quotations: a gold rule and an italic serif. */
-.boi-article .wp-block-post-content :is(blockquote, .wp-block-quote, .wp-block-pullquote) {
+/* Pullquotes have their own frame, in pullquote.css. */
+.boi-article .wp-block-post-content :is(blockquote, .wp-block-quote):not(:where(.wp-block-pullquote *)) {
 	box-sizing: border-box;
 	margin-block: 2rem;
 	padding-block: 0.25rem;
@@ -203,12 +204,12 @@
 	max-width: 100%;
 }
 
-.boi-article .wp-block-post-content blockquote p {
+.boi-article .wp-block-post-content blockquote:not(:where(.wp-block-pullquote *)) p {
 	margin-block: 0;
 	text-align: start;
 }
 
-.boi-article .wp-block-post-content :is(blockquote, .wp-block-quote) cite {
+.boi-article .wp-block-post-content :is(blockquote, .wp-block-quote):not(:where(.wp-block-pullquote *)) cite {
 	display: block;
 	margin-block-start: 0.6rem;
 	font-family: var(--wp--preset--font-family--ysabeau-office, sans-serif);

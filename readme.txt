@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.226.1
+Stable tag: 1.227.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.227.0 =
+Every article carries a pullquote, in a new framed design that follows the site colours.
 
 = 1.226.1 =
 The Privacy page describes Google AdSense, its cookies and how to turn off personalised ads.
@@ -802,6 +805,9 @@ The questions link opens the full list. Ten pairs of Glossary entries now share 
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.227.0 =
+Back up the database, replace the theme files, then open any admin page. All 277 articles update. Articles you edited keep your text.
 
 = 1.226.1 =
 Replace the theme files, then open any admin page. The Privacy page updates unless you have edited it.
