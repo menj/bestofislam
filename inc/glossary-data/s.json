@@ -103,15 +103,19 @@
   "what": [
    "“Establish prayer; indeed prayer prevents shameful and wrong deeds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=45\">29:45</a>). The five prayers at dawn, noon, afternoon, sunset and night (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=114\">11:114</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=78\">17:78</a>) are said facing the Kaaba, with standing, bowing and prostration, after washing (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=6\">5:6</a>). The Prophet (peace be upon him) likened them to a river at one’s door in which one bathes five times a day (<a href=\"https://sunnah.com/muslim:667\">Sahih Muslim 667</a>)."
   ],
-  "misread": "",
-  "sources": [],
+  "misread": "The English verb “to pray” covers any request addressed to God, while <em>ṣallā</em> names one specific act of worship with a set form and set times.",
+  "sources": [
+   "Jurists rely on the prophetic practice for the details of the prayer. The Prophet told his Companions, “Pray as you have seen me pray” (<a href=\"https://sunnah.com/bukhari:631\">Sahih al-Bukhari 631</a>)."
+  ],
   "terms": [
    "sawm",
    "hajj",
    "kaaba",
    "five-pillars",
    "ibadah",
-   "east-and-west"
+   "east-and-west",
+   "salah-al-fard",
+   "ablutions"
   ],
   "articles": [
    "why-five-prayers",
@@ -125,12 +129,18 @@
    "Salat",
    "Prayer",
    "Namaz",
-   "Five Daily Prayers"
+   "Five Daily Prayers",
+   "Salla",
+   "Sala"
   ],
   "faruqi": [
    {
     "page": 36,
     "term": "ṢALĀH"
+   },
+   {
+    "page": 36,
+    "term": "ṢALLĀ"
    }
   ],
   "lexicon": {
@@ -141,9 +151,24 @@
      "ar": "والصَّلَاةُ التي هي العبادة المخصوصة، أصلها: الدّعاء، وسمّيت هذه العبادة بها كتسمية الشيء باسم بعض ما يتضمّنه، والصَّلَاةُ من العبادات التي لم تنفكّ شريعة منها، وإن اختلفت صورها بحسب شرع فشرع",
      "gloss": "Al-Rāghib says the prayer that is the particular act of worship is at root supplication, named after part of what it contains. It is one of the acts of worship that no revealed law has been without, though its forms differ from one law to the next.",
      "url": "https://arabiclexicon.hawramani.com/?p=9123#c7ba50"
+    },
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "والصَّلاةُ، قال كثير من أهل اللّغة: هي الدّعاء، والتّبريك والتّمجيد ، يقال: صَلَّيْتُ عليه، أي: دعوت له وزكّيت",
+     "gloss": "Al-Rāghib reports that for many lexicographers <em>ṣalāh</em> means supplication, blessing and glorifying: <em>ṣallaytu ʿalayhi</em> means \"I prayed for him and called down good on him\".",
+     "url": "https://arabiclexicon.hawramani.com/?p=9123#c7ba50"
     }
    ]
-  }
+  },
+  "sections": [
+   {
+    "h": "The verb ṣallā",
+    "p": [
+     "<em>Ṣallā</em> means to perform the <em>ṣalāh</em>, and the plural of the noun is <em>ṣalawāt</em>. Every adult Muslim of sound mind must offer the prayer, and at set hours: “For such prayers are enjoined on believers at stated times” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=103\">4:103</a>). Faruqi lists the verb as a term to be kept in its Arabic form, because “to pray” in English covers any petition.",
+     "The same verb is used of God and the angels: “Allah and His angels send blessings on the Prophet” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=56\">33:56</a>). There it means mercy and blessing."
+    ]
+   }
+  ]
  },
  {
   "slug": "salman-al-farisi",
@@ -1051,8 +1076,7 @@
    "salah",
    "salah-al-nafilah",
    "salah-al-sunnah",
-   "five-pillars",
-   "salla"
+   "five-pillars"
   ],
   "articles": [
    "asr-prayer"
@@ -1299,49 +1323,6 @@
   }
  },
  {
-  "slug": "salla",
-  "title": "Salla",
-  "ar": "صلّى",
-  "tr": "Ṣallā",
-  "def": "To perform the ritual prayer of Islam, which every adult Muslim must offer five times a day at set hours.",
-  "what": [
-   "The verb <em>ṣallā</em> means to perform the <em>ṣalāh</em>, the ritual prayer of Islam. It has a fixed form of standing, recitation, bowing, prostration and sitting, and it is performed at five set times: dawn, midday, afternoon, sunset and night. Every adult Muslim who is of sound mind must offer it, and it is the second pillar of Islam. The Quran commands, “Establish the prayer”",
-   "(<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=43\">2:43</a>), and says that prayer is prescribed at fixed times (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=103\">4:103</a>). The noun is <em>ṣalāh</em>, the plural <em>ṣalawāt</em>. The word is also used when God and the angels “send blessings” on the Prophet (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=56\">33:56</a>), where it means mercy and blessing. Faruqi lists it as a term to be kept in Arabic form, because “to pray” in English covers any petition."
-  ],
-  "misread": "The English verb “to pray” covers any request addressed to God, while ṣallā names one specific act of worship with a set form and set times.",
-  "sources": [
-   "Jurists rely on the prophetic practice for the details of the prayer. The Prophet Muhammad (peace be upon him) told his Companions, “Pray as you have seen me pray” (<a href=\"https://sunnah.com/bukhari:631\">Sahih al-Bukhari 631</a>)."
-  ],
-  "terms": [
-   "salah",
-   "salah-al-fard",
-   "five-pillars",
-   "ablutions"
-  ],
-  "articles": [],
-  "type": "worship",
-  "aliases": [
-   "Salla",
-   "Salat",
-   "Sala"
-  ],
-  "faruqi": {
-   "page": 36,
-   "term": "ṢALLĀ"
-  },
-  "lexicon": {
-   "root": "ص ل و",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "والصَّلاةُ، قال كثير من أهل اللّغة: هي الدّعاء، والتّبريك والتّمجيد ، يقال: صَلَّيْتُ عليه، أي: دعوت له وزكّيت",
-     "gloss": "Al-Rāghib reports that for many lexicographers <em>ṣalāh</em> means supplication, blessing and glorifying: <em>ṣallaytu ʿalayhi</em> means \"I prayed for him and called down good on him\".",
-     "url": "https://arabiclexicon.hawramani.com/?p=9123#c7ba50"
-    }
-   ]
-  }
- },
- {
   "slug": "salla-allahu-alayhi-wa-sallam",
   "title": "Salla Allahu 'Alayhi wa Sallam",
   "ar": "صلى الله عليه وسلم",
@@ -1515,50 +1496,6 @@
   }
  },
  {
-  "slug": "shahada",
-  "title_tag": "Shahada: what is the Shahada?",
-  "meta_desc": "What is the Shahada? To bear witness that there is no god but God and that Muhammad is His servant and messenger.",
-  "title": "Shahada",
-  "ar": "شهد",
-  "tr": "Shahida",
-  "def": "To bear witness that there is no god but God and that Muhammad is His servant and messenger.",
-  "what": [
-   "The verb <em>shahida</em> means to witness, to testify to what one knows and has seen. Faruqi gives it, in the religious sense, as to bear witness that there is no God but God and that Muhammad (peace be upon him) is His prophet, servant and messenger. The Quran uses it of God Himself (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=18\">3:18</a>). The same root yields <em>shahāda</em>, the declaration of faith; <em>shāhid</em>, a witness; and <em>shahīd</em>, one who dies bearing witness to the truth. In the declaration the verb is in the first person, <em>ashhadu</em>, “I bear witness”, so the believer takes part in the act."
-  ],
-  "misread": "The English “witness” may suggest only a spectator, while the Arabic verb carries the duty of a person who testifies to the truth with full knowledge and commitment.",
-  "sources": [
-   "The Quran calls the Muslim community a witness over mankind (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=143\">2:143</a>). The first of the five pillars is the <em>shahāda</em>, which the Prophet Muhammad (peace be upon him) placed first when he said that Islam is built on five, and the first of these is the witnessing that there is no god but God and that Muhammad is the Messenger of God (<a href=\"https://sunnah.com/bukhari:8\">Sahih al-Bukhari 8</a>; <a href=\"https://sunnah.com/muslim:16a\">Sahih Muslim 16</a>)."
-  ],
-  "terms": [
-   "shahadah-al",
-   "five-pillars",
-   "tawhid",
-   "iman"
-  ],
-  "articles": [],
-  "type": "belief",
-  "aliases": [
-   "Shahada",
-   "Shahida",
-   "Shahid"
-  ],
-  "faruqi": {
-   "page": 37,
-   "term": "SHAHADA"
-  },
-  "lexicon": {
-   "root": "ش ه د",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "الشُّهُودُ والشَّهَادَةُ: الحضور مع المشاهدة، إمّا بالبصر، أو بالبصيرة",
-     "gloss": "Al-Rāghib defines <em>shuhūd</em> and <em>shahāda</em> as presence together with witnessing, whether by sight or by insight.",
-     "url": "https://arabiclexicon.hawramani.com/?p=6117#761d5c"
-    }
-   ]
-  }
- },
- {
   "slug": "shahadah-al",
   "title": "Shahadah, al-",
   "ar": "الشهادة",
@@ -1570,13 +1507,14 @@
   ],
   "misread": "The shahada is sometimes called a creed to be recited, although it is a personal act of witnessing that carries commitment.",
   "sources": [
-   "The Prophet Muhammad (peace be upon him) is reported to have said that whoever says <em>lā ilāha illā Allāh</em> sincerely will enter Paradise (Musnad Ahmad). Scholars add that the statement has conditions of knowledge, sincerity and truthfulness, so that it is expressed in deeds as well as words."
+   "The Prophet Muhammad (peace be upon him) is reported to have said that whoever says <em>lā ilāha illā Allāh</em> sincerely will enter Paradise (Musnad Ahmad). Scholars add that the statement has conditions of knowledge, sincerity and truthfulness, so that it is expressed in deeds as well as words.",
+   "The Quran calls the Muslim community “witnesses over the nations” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=143\">2:143</a>). The Prophet placed the <em>shahāda</em> first when he named the five things on which Islam is built (<a href=\"https://sunnah.com/bukhari:8\">Sahih al-Bukhari 8</a>; <a href=\"https://sunnah.com/muslim:16a\">Sahih Muslim 16</a>)."
   ],
   "terms": [
-   "shahada",
    "tawhid",
    "five-pillars",
-   "adhan"
+   "adhan",
+   "iman"
   ],
   "articles": [],
   "type": "belief",
@@ -1585,12 +1523,19 @@
    "Shahadah",
    "Shahada",
    "Kalimat Al-Shahada",
-   "Declaration Of Faith"
+   "Declaration Of Faith",
+   "Shahida"
   ],
-  "faruqi": {
-   "page": 37,
-   "term": "AL SHAHĀDAH"
-  },
+  "faruqi": [
+   {
+    "page": 37,
+    "term": "AL SHAHĀDAH"
+   },
+   {
+    "page": 37,
+    "term": "SHAHADA"
+   }
+  ],
   "lexicon": {
    "root": "ش ه د",
    "notes": [
@@ -1599,9 +1544,26 @@
      "ar": "فشهادة الله تعالى بوحدانيّته هي إيجاد ما يدلّ على وحدانيّته في العالم، وفي نفوسنا",
      "gloss": "On 3:18, \"God bears witness that there is no god but He\", al-Rāghib says God's witness to His oneness is His bringing into being what points to His oneness, in the world and in our own selves.",
      "url": "https://arabiclexicon.hawramani.com/?p=6117#761d5c"
+    },
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "الشُّهُودُ والشَّهَادَةُ: الحضور مع المشاهدة، إمّا بالبصر، أو بالبصيرة",
+     "gloss": "Al-Rāghib defines <em>shuhūd</em> and <em>shahāda</em> as presence together with witnessing, whether by sight or by insight.",
+     "url": "https://arabiclexicon.hawramani.com/?p=6117#761d5c"
     }
    ]
-  }
+  },
+  "title_tag": "Shahada: what is the Shahada?",
+  "meta_desc": "What is the Shahada? The declaration that there is no god but God and that Muhammad is His servant and messenger, its words and what it asks of a Muslim.",
+  "sections": [
+   {
+    "h": "The verb shahida",
+    "p": [
+     "<em>Shahida</em> means to witness, to testify to what one knows and has seen. The Quran uses it of God Himself: “There is no god but He: That is the witness of Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=18\">3:18</a>). The same root gives <em>shāhid</em>, a witness, and <em>shahīd</em>, one who dies bearing witness to the truth.",
+     "In the declaration the verb stands in the first person, <em>ashhadu</em>, “I bear witness”, so the believer takes part in the act. The English “witness” may suggest only a spectator, while the Arabic carries the duty of a person who testifies with full knowledge and commitment."
+    ]
+   }
+  ]
  },
  {
   "slug": "shakur-al",

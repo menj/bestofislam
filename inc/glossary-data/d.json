@@ -1198,27 +1198,41 @@
  {
   "slug": "dalal",
   "title": "Dalal",
-  "ar": "ضلال",
-  "tr": "Ḍalāl",
+  "ar": "ضلال / ضلّ / ضال",
+  "tr": "Ḍalāl; verb Ḍalla; participle Ḍāll",
   "def": "The verbal noun of <em>ḍalla</em>: error, going astray from God’s guidance.",
   "what": [
    "<em>Ḍalāl</em> is the noun for the act of <em>ḍalla</em>, to go astray. Faruqi lists it simply as the verbal noun of that verb. It names the state of someone who has strayed from the straight path that God has shown. The Quran uses it in several settings. It warns those who turn away from God’s message, and in the Fatiha the believers ask to be guided to the straight path, not that of those who have gone astray (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=7\">1:7</a>). The word is therefore tied to the main petition of every prayer. In ordinary Arabic it can mean being lost in a literal sense, and the Quran uses it of both senses."
   ],
-  "misread": "That it means only “sin” in the sense of a moral lapse, when it describes losing the way altogether.",
-  "sources": [],
+  "misread": "That it means only “sin” in the sense of a moral lapse, when it describes losing the way altogether, or that it names a permanent state, when the Quran treats going astray as something a person can turn from.",
+  "sources": [
+   "A hadith in al-Tirmidhi (2954) relates the two groups in <a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=7\">1:7</a> to Jews and Christians, and the words themselves describe two general types of error."
+  ],
   "terms": [
-   "dalla",
-   "dall",
    "fatiha",
-   "kufr"
+   "kufr",
+   "atonement-and-repentance"
   ],
   "articles": [],
   "type": "belief",
-  "aliases": [],
-  "faruqi": {
-   "page": 36,
-   "term": "ḌALĀL"
-  },
+  "aliases": [
+   "Dall",
+   "Dalla"
+  ],
+  "faruqi": [
+   {
+    "page": 36,
+    "term": "ḌALĀL"
+   },
+   {
+    "page": 36,
+    "term": "ḌĀLL"
+   },
+   {
+    "page": 36,
+    "term": "ḌALLA"
+   }
+  ],
   "lexicon": {
    "root": "ض ل ل",
    "notes": [
@@ -1227,76 +1241,13 @@
      "ar": "ويقال الضَّلَالُ لكلّ عدولٍ عن المنهج، عمدا كان أو سهوا، يسيرا كان أو كثيرا، فإنّ الطّريق المستقيم الذي هو المرتضى صعب جدا",
      "gloss": "Al-Rāghib says <em>ḍalāl</em> is said of every turning aside from the road, deliberate or by oversight, small or great, because the straight road that is pleasing to God is very hard to keep.",
      "url": "https://arabiclexicon.hawramani.com/?p=10737#babc1a"
-    }
-   ]
-  }
- },
- {
-  "slug": "dall",
-  "title": "Dall",
-  "ar": "ضال",
-  "tr": "Ḍāll",
-  "def": "A person who errs and strays from God’s straight path, especially in the course of history; plural <em>ḍāllūn</em>.",
-  "what": [
-   "<em>Ḍāll</em> is the active participle of <em>ḍalla</em>: one who has gone astray. Faruqi describes him as a person who strays from the straight path of God, especially as that falls within human history. The plural is <em>ḍāllūn</em>, which takes the form <em>ḍāllīn</em> when it follows a preposition or is the object. The word is a general description of error and carries no claim about any one group.",
-   "The word occurs in the last verse of the Fatiha, where Muslims ask to be guided to the straight path and not the path of those who have earned anger or of those who have gone astray (<em>al-ḍāllīn</em>) (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=7\">1:7</a>). Since the chapter is recited in every cycle of prayer, every Muslim repeats this petition many times a day. Interpreters differ on whom the phrase singles out, and many read it as a warning against all error."
-  ],
-  "misread": "That the word is an insult for non-Muslims, when it names a condition of straying that anyone can fall into.",
-  "sources": [
-   "A hadith in al-Tirmidhi (2954) relates the two groups in <a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=7\">1:7</a> to Jews and Christians, and the words themselves describe two general types of error."
-  ],
-  "terms": [
-   "dalla",
-   "dalal",
-   "fatiha",
-   "kufr"
-  ],
-  "articles": [],
-  "type": "belief",
-  "aliases": [],
-  "faruqi": {
-   "page": 36,
-   "term": "ḌĀLL"
-  },
-  "lexicon": {
-   "root": "ض ل ل",
-   "notes": [
+    },
     {
      "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
      "ar": "وإذا كان الضَّلَالُ تركَ الطّريق المستقيم عمدا كان أو سهوا، قليلا كان أو كثيرا، صحّ أن يستعمل لفظ الضَّلَالِ ممّن يكون منه خطأ ما، ولذلك نسب الضَّلَالُ إلى الأنبياء، وإلى الكفّار، وإن كان بين الضَّلَالَيْنِ بون بعيد",
      "gloss": "Since <em>ḍalāl</em> covers any leaving of the straight road, al-Rāghib says, the word can be used of anyone who makes some mistake. That is why it is said both of prophets and of disbelievers, though the distance between the two is vast.",
      "url": "https://arabiclexicon.hawramani.com/?p=10737#babc1a"
-    }
-   ]
-  }
- },
- {
-  "slug": "dalla",
-  "title": "Dalla",
-  "ar": "ضل",
-  "tr": "Ḍalla",
-  "def": "To err and stray from the straight path of God revealed to the Prophet Muhammad (peace be upon him).",
-  "what": [
-   "<em>Ḍalla</em> means to lose the way, and so to err and stray. Faruqi uses it for straying from the straight path of God that was revealed to the Prophet Muhammad (peace be upon him). The related noun is <em>ḍalāl</em> and the participle is <em>ḍāll</em>. The Quran uses the verb in both literal and moral senses. It says that whoever follows guidance does so for his own good, and whoever goes astray does so to his own loss (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=15\">17:15</a>). The verse adds that no soul bears the burden of another. The word thus sets individual responsibility next to guidance: each person chooses whether to follow or to stray."
-  ],
-  "misread": "That it names a permanent state, when the Quran treats going astray as something a person can turn from.",
-  "sources": [],
-  "terms": [
-   "dalal",
-   "dall",
-   "fatiha",
-   "atonement-and-repentance"
-  ],
-  "articles": [],
-  "type": "belief",
-  "aliases": [],
-  "faruqi": {
-   "page": 36,
-   "term": "ḌALLA"
-  },
-  "lexicon": {
-   "root": "ض ل ل",
-   "notes": [
+    },
     {
      "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
      "ar": "وقال بعض الحكماء: كوننا مصيبين من وجه وكوننا ضَالِّينَ من وجوه كثيرة، فإنّ الاستقامة والصّواب يجري مجرى المقرطس من المرمى، وما عداه من الجوانب كلّها ضَلَالٌ.",
@@ -1304,7 +1255,22 @@
      "url": "https://arabiclexicon.hawramani.com/?p=10737#babc1a"
     }
    ]
-  }
+  },
+  "sections": [
+   {
+    "h": "Ḍalla, to go astray",
+    "p": [
+     "The verb <em>ḍalla</em> means to lose the way, and so to err and stray. Faruqi uses it for straying from the straight path of God that was revealed to the Prophet Muhammad (peace be upon him). The Quran sets individual responsibility next to guidance: “Who receiveth guidance, receiveth it for his own benefit: who goeth astray doth so to his own loss: No bearer of burdens can bear the burden of another” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=15\">17:15</a>)."
+    ]
+   },
+   {
+    "h": "Ḍāll, one who strays",
+    "p": [
+     "<em>Ḍāll</em> is the active participle: one who has gone astray, especially, Faruqi adds, as that falls within human history. The plural is <em>ḍāllūn</em>, which takes the form <em>ḍāllīn</em> when it follows a preposition or is the object. That is the form in the last verse of the Fatiha, which every Muslim repeats in each cycle of prayer.",
+     "The word is sometimes taken as an insult for non-Muslims. It names a condition of straying that anyone can fall into, and many interpreters read the verse as a warning against all error."
+    ]
+   }
+  ]
  },
  {
   "slug": "dirayah-al-hadith",

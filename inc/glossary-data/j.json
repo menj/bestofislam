@@ -989,24 +989,35 @@
   "tr": "al-Jumuʿa",
   "def": "Friday congregational worship, held at noon with a sermon, and the name of the day itself.",
   "what": [
-   "<em>Al-Jumuʿa</em> is the congregational prayer that Muslims perform on Friday just after midday, and the name of the day. Faruqi calls it the supreme act of worship of the Muslim congregation. The Quran commands: “O ye who believe! When the call is proclaimed to prayer on Friday (the Day of Assembly), hasten earnestly to the Remembrance of Allah, and leave off business (and traffic)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=62&amp;verse=9\">62:9</a>). The service has two parts: a sermon (<em>khuṭba</em>) given by the imam, and a prayer of two units. It is required of Muslim men who are resident and able, and women may attend. After the prayer, people disperse to seek God’s bounty (<a href=\"https://corpus.quran.com/translation.jsp?chapter=62&amp;verse=10\">62:10</a>). A hadith in Sahih Muslim calls Friday the best day on which the sun rises."
+   "<em>Al-Jumuʿa</em> is the congregational prayer that Muslims perform on Friday just after midday, and the name of the day. Faruqi calls it the supreme act of worship of the Muslim congregation. The Quran commands: “O ye who believe! When the call is proclaimed to prayer on Friday (the Day of Assembly), hasten earnestly to the Remembrance of Allah, and leave off business (and traffic)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=62&amp;verse=9\">62:9</a>). The service has two parts: a sermon (<em>khuṭba</em>) given by the imam, and a prayer of two units. It is required of Muslim men who are resident and able, and women may attend. After the prayer, people disperse to seek God’s bounty (<a href=\"https://corpus.quran.com/translation.jsp?chapter=62&amp;verse=10\">62:10</a>). The Prophet (peace be upon him) called Friday the best day on which the sun rises (<a href=\"https://sunnah.com/muslim:854a\">Sahih Muslim 854</a>)."
   ],
   "misread": "It is sometimes called the “Muslim Sabbath”, but Friday is not a day of mandatory rest, since the Quran permits work after the prayer.",
-  "sources": [],
+  "sources": [
+   "The Prophet taught that God diverted earlier communities from Friday, so that the Jews kept Saturday and the Christians Sunday, and that He guided the Muslims to it (<a href=\"https://sunnah.com/muslim:856a\">Sahih Muslim 856</a>)."
+  ],
   "terms": [
-   "friday",
    "salah",
    "jamaat",
-   "imam"
+   "imam",
+   "adhan",
+   "iqamah",
+   "mosque",
+   "inni-dain-fa-amminu",
+   "istawu-yarhamukum-allah"
   ],
-  "articles": [],
+  "articles": [
+   "before-your-first-friday-prayer"
+  ],
   "type": "worship",
   "aliases": [
    "Al-Jumu'ah",
    "Jumua",
    "Jumah",
    "Jummah",
-   "Jumuʿa"
+   "Jumuʿa",
+   "Friday",
+   "Juma'Ah",
+   "Friday Prayer"
   ],
   "faruqi": {
    "page": 27,

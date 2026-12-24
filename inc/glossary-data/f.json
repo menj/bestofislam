@@ -32,13 +32,14 @@
   "slug": "fahisha",
   "title": "Fahisha",
   "type": "ethics",
-  "ar": "فاحشة",
-  "tr": "fāḥisha",
+  "ar": "فاحشة / الفحشاء",
+  "tr": "fāḥisha, al-faḥshāʾ",
   "def": "Shameful and indecent conduct, and especially unlawful sexual relations, which the Quran forbids.",
   "what": [
-   "God forbids “shameful deeds, whether open or hidden” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=33\">7:33</a>), and prayer “prevents shameful and wrong deeds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=45\">29:45</a>). For adultery the Quran requires proof by four eyewitnesses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=15\">4:15</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>) and punishes the one who accuses without proof with eighty lashes (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>). Repentance and amendment are accepted (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=5\">24:5</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=16\">4:16</a>)."
+   "God forbids “shameful deeds, whether open or hidden” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=33\">7:33</a>), and prayer “prevents shameful and wrong deeds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=45\">29:45</a>). For adultery the Quran requires proof by four eyewitnesses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=15\">4:15</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>) and punishes the one who accuses without proof with eighty lashes (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>). Repentance and amendment are accepted (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=5\">24:5</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=16\">4:16</a>).",
+   "The Quran uses the word for adultery: “Nor come nigh to adultery: for it is a shameful (deed) and an evil, opening the road (to other evils)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=32\">17:32</a>). The related noun <em>al-faḥshāʾ</em> has the same sense, and the plural <em>fawāḥish</em> covers such deeds in general. Scholars read them as major sins, some with a fixed penalty and others under strong moral censure."
   ],
-  "misread": "",
+  "misread": "Translated as “immorality” or “lewdness”, which can suggest a matter of taste; the Arabic names an act of grave sin that God has forbidden.",
   "sources": [
    "The verses on punishment in <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=15\">4:15–16</a> and <a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=2\">24:2</a> are read by jurists as stages of the law, and the very high standard of proof means that in practice conviction on witnesses alone is rare. The Prophet (peace be upon him) told people to conceal what they could, and to avoid suspicion."
   ],
@@ -57,7 +58,12 @@
    "Immorality",
    "Immoral",
    "Lewdness",
-   "Indecency"
+   "Indecency",
+   "Fahishah, al-",
+   "Al-Fahishah",
+   "Al-Fahsha'",
+   "Fahsha",
+   "Al-Fahisha"
   ],
   "lexicon": {
    "root": "ف ح ش",
@@ -67,9 +73,21 @@
      "ar": "الفُحْشُ والفَحْشَاءُ والفَاحِشَةُ: ما عظم قبحه من الأفعال والأقوال، وقال: إِنَّ اللَّهَ لا يَأْمُرُ بِالْفَحْشاءِ [الأعراف/ 28]",
      "gloss": "Al-Rāghib defines <em>fuḥsh</em>, <em>faḥshāʾ</em> and <em>fāḥisha</em> as deeds and words of great ugliness, and cites 7:28, \"God does not command indecency\".",
      "url": "https://arabiclexicon.hawramani.com/?p=7646#94322c"
+    },
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "إِلَّا أَنْ يَأْتِينَ بِفاحِشَةٍ مُبَيِّنَةٍ [النساء/ 19] ، كناية عن الزّنا",
+     "gloss": "In 4:19, \"unless they commit a clear <em>fāḥisha</em>\", al-Rāghib says the word is a veiled term for unlawful intercourse.",
+     "url": "https://arabiclexicon.hawramani.com/?p=7646#94322c"
     }
    ]
-  }
+  },
+  "faruqi": [
+   {
+    "page": 43,
+    "term": "AL FĀḤISHAH, AL FAḤSHĀ'"
+   }
+  ]
  },
  {
   "slug": "fal-and-istikhara",
@@ -126,7 +144,7 @@
    "marriage",
    "houses-and-homes",
    "kindness",
-   "muminah"
+   "mumin"
   ],
   "articles": [],
   "aliases": [
@@ -745,8 +763,7 @@
    "zakat",
    "sawm",
    "hajj",
-   "salah-al-fard",
-   "salla"
+   "salah-al-fard"
   ],
   "articles": [],
   "aliases": [
@@ -891,48 +908,6 @@
   }
  },
  {
-  "slug": "friday",
-  "title": "Friday",
-  "type": "worship",
-  "ar": "جمعة",
-  "tr": "Jumʿa",
-  "def": "The day of congregational prayer, which the Quran says should interrupt trade for a time and then allow people to disperse for their work (62:9–10).",
-  "what": [
-   "“O ye who believe! When the call is proclaimed to prayer on Friday (the Day of Assembly), hasten earnestly to the Remembrance of Allah, and leave off business (and traffic): That is best for you… And when the Prayer is finished, then may ye disperse through the land, and seek of the Bounty of Allah: and celebrate the Praises of Allah often” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=62&amp;verse=9\">62:9–10</a>). The Friday prayer has a sermon and two units. The Prophet (peace be upon him) said that Friday is the best day on which the sun rises (<a href=\"https://sunnah.com/muslim:854a\">Sahih Muslim 854</a>)."
-  ],
-  "misread": "",
-  "sources": [
-   "Friday is not a day of rest: the Quran says to resume work after the prayer. A hadith in Sahih Muslim says that God led earlier communities away from Friday, giving the Jews the Sabbath and the Christians Sunday, and guided the Muslims to it."
-  ],
-  "terms": [
-   "salah",
-   "adhan",
-   "iqamah",
-   "mosque",
-   "inni-dain-fa-amminu",
-   "istawu-yarhamukum-allah"
-  ],
-  "articles": [
-   "before-your-first-friday-prayer"
-  ],
-  "aliases": [
-   "Jumah",
-   "Juma'Ah",
-   "Friday Prayer"
-  ],
-  "lexicon": {
-   "root": "ج م ع",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "وقولهم: يوم الجمعة، لاجتماع الناس للصلاة، قال تعالى: إِذا نُودِيَ لِلصَّلاةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلى ذِكْرِ اللَّهِ [الجمعة/ 9]",
-     "gloss": "Al-Rāghib says Friday is called <em>yawm al-jumuʿa</em> because people gather on it for the prayer, and cites 62:9, \"When the call is proclaimed to prayer on Friday (the Day of Assembly), hasten earnestly to the Remembrance of Allah\".",
-     "url": "https://arabiclexicon.hawramani.com/?p=3462#8d0c5f"
-    }
-   ]
-  }
- },
- {
   "slug": "funeral",
   "title": "Funeral",
   "type": "worship",
@@ -1012,47 +987,6 @@
   }
  },
  {
-  "slug": "fahishah-al",
-  "title": "Fahishah, al-",
-  "ar": "الفاحشة / الفحشاء",
-  "tr": "al-Fāḥisha, al-Faḥshāʾ",
-  "def": "A grave and shameful sin, such as adultery.",
-  "what": [
-   "<em>Al-fāḥisha</em> and <em>al-faḥshāʾ</em> name an act so gross that it offends both revelation and decency. The Quran uses the word for adultery: “Do not approach adultery; it is an indecency and an evil way” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=32\">17:32</a>). It also says that God has forbidden “shameful deeds, whether open or hidden” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=33\">7:33</a>), which shows that the term covers private wrongs as well as public ones.",
-   "Scholars read it as a class of major sins with a fixed penalty or a strong moral censure, and adultery is the clearest case. The Quran links prayer with the restraint of such conduct: “Prayer keeps one away from indecency and what is wrong” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=45\">29:45</a>). The plural <em>fawāḥish</em> is used for these deeds in general. The word is therefore a standing warning against the gravest moral failings."
-  ],
-  "misread": "Translated as “immorality” or “lewdness”, which can suggest a matter of taste; the Arabic names an act of grave sin that God has forbidden.",
-  "sources": [],
-  "terms": [
-   "adultery",
-   "fasaqa"
-  ],
-  "articles": [],
-  "type": "ethics",
-  "aliases": [
-   "Al-Fahishah",
-   "Al-Fahsha'",
-   "Fahisha",
-   "Fahsha",
-   "Al-Fahisha"
-  ],
-  "faruqi": {
-   "page": 43,
-   "term": "AL FĀḤISHAH, AL FAḤSHĀ'"
-  },
-  "lexicon": {
-   "root": "ف ح ش",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "إِلَّا أَنْ يَأْتِينَ بِفاحِشَةٍ مُبَيِّنَةٍ [النساء/ 19] ، كناية عن الزّنا",
-     "gloss": "In 4:19, \"unless they commit a clear <em>fāḥisha</em>\", al-Rāghib says the word is a veiled term for unlawful intercourse.",
-     "url": "https://arabiclexicon.hawramani.com/?p=7646#94322c"
-    }
-   ]
-  }
- },
- {
   "slug": "fakkara",
   "title": "Fakkara",
   "ar": "فكّر",
@@ -1066,7 +1000,7 @@
   "sources": [],
   "terms": [
    "fikr",
-   "knowledge",
+   "ilm-al",
    "reason-and-faith"
   ],
   "articles": [],
@@ -1144,7 +1078,7 @@
   "terms": [
    "fiqh",
    "faqih",
-   "knowledge"
+   "ilm-al"
   ],
   "articles": [],
   "type": "term",
@@ -1222,8 +1156,7 @@
   "terms": [
    "kufr",
    "fahisha",
-   "kafir",
-   "fahishah-al"
+   "kafir"
   ],
   "articles": [],
   "type": "ethics",
@@ -1468,7 +1401,7 @@
   "terms": [
    "fakkara",
    "reason-and-faith",
-   "knowledge"
+   "ilm-al"
   ],
   "articles": [],
   "type": "term",

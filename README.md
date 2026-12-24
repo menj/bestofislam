@@ -4,13 +4,13 @@ A child theme of Twenty Twenty-Five (1.5) for bestofislam.org, a publication of
 numbered arguments: each article states the objections to Islam in their own
 terms and answers them from the Quran, the hadith and the historical record.
 
-Version 1.227.1. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme. The one plugin it works with is Rank Math: its Redirections module carries the theme's moved addresses as 301 rules, and without it those addresses return 404. See `docs/SSOT.md`
+Version 1.228.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme. The one plugin it works with is Rank Math: its Redirections module carries the theme's moved addresses as 301 rules, and without it those addresses return 404. See `docs/SSOT.md`
 for the decisions behind the design, `CHANGELOG.md` for the history,
 `docs/UPGRADING.md` for updates and `docs/CREDITS.md` for credits.
 
 The full [content review prompt](.github/ADSENSE-REMEDIATION.md) lives in the repository. The release archive omits it.
 
-Glossary version 38 combines ten spelling pairs. `inc/data/glossary-merges.json` records the old names and destinations. After the sync finishes, `boi_glossary_merge_rules()` checks the published destinations and saved fingerprints. Rank Math handles each eligible 301 before `boi_glossary_archive_merge()` moves the older copy to draft. Check the upgrade notes for exceptions. The footer links straight to the questions section. The `render_block_data` filter updates saved copies of that link.
+The Glossary folds 22 duplicate entries into the entry each one repeated, ten in version 38 and twelve in version 39. `inc/data/glossary-merges.json` records the old names and destinations. After the sync finishes, `boi_glossary_merge_rules()` checks the published destinations and saved fingerprints. Rank Math handles each eligible 301 before `boi_glossary_archive_merge()` moves the older copy to draft. Check the upgrade notes for exceptions. The footer links straight to the questions section. The `render_block_data` filter updates saved copies of that link.
 
 ## What it provides
 
@@ -181,7 +181,7 @@ bestofislam/
 │                        schema-entities.json, supersedes.json (old slug to new,
 │                        ships empty), seed-manifest.json (the checksums the
 │                        content sync trusts). Read, never executed
-├── inc/glossary-data/   a.json to z.json: the 818 Glossary entries
+├── inc/glossary-data/   a.json to z.json: the 806 Glossary entries
 ├── inc/*.json           images-data.json, glossary-images.json, related-articles.json
 ├── content/             The 277 seeded articles as block markup, one JSON file each
 ├── blocks/              abstract, entry, listicle, theme-toggle: block.json and editor scripts
@@ -399,7 +399,7 @@ python3 bin/build-related.py                         # rebuild inc/related-artic
 python3 bin/convert-images.py                        # every image to AVIF
 python3 bin/commons-api.py info "File:Name.jpg"      # a Commons file's licence and author
 sh bin/install-hooks.sh                              # run the image scripts before each commit
-git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.227.1.zip HEAD   # the committed files: commit the release first
+git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.228.0.zip HEAD   # the committed files: commit the release first
 ```
 
 Every PHP script in `tests/` and `bin/` exits unless PHP runs it from the command line. CI runs `checks.yml` (content checks and PHP syntax), `images.yml` (Commons swaps and AVIF conversion, committed back) and `package.yml` on GitHub. The release zip is the one `package.yml` builds: it copies the checkout with `rsync`, leaving out `.git`, `.github`, `.githooks`, `/.claude`, `/.gitattributes`, `/.gitignore`, `/.editorconfig`, `bin`, `tests` and `dist`, then zips `dist/bestofislam`. The `git archive` line above gives the same files for a clean checkout, since `.gitattributes` export-ignores the same paths. `.gitattributes` keeps `.github`, `.githooks`, `.gitattributes`, `.gitignore`, `.editorconfig`, `bin`, `tests` and `.claude` out of the zip.
