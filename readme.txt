@@ -168,7 +168,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 
 = 1.226.0 =
 * Four new articles: "Did Jews before Jesus believe in the Trinity? 7 answers", "Did Muhammad say the Torah was uncorrupted? 6 answers", "Does the Quran intercede on Judgement Day? 7 answers" and "Where is the altar in Islam? 7 answers on sacrifice".
-* 260 articles open with a sentence written for their own subject, and some have new excerpts.
+* 260 articles open with a sentence written for their own subject, and the 164 excerpts that ended "Read on." now end with a line written for the article.
 * Everyday words such as "dates", "works" and "John" no longer link to unrelated Glossary entries.
 
 = 1.225.0 =

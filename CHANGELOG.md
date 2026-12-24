@@ -31,6 +31,7 @@ versioning.
 - The headlines of the jizya article (8 facts) and the relationship-with-God article (6 answers) now match their entries.
 - `docs/CONTENT-REVIEW.csv` records what has and has not been reviewed. `docs/GLOSSARY-REDIRECTS.csv` lists the merged addresses.
 - `.claude/VOICE.md` no longer requires the stock purpose line.
+- The 164 excerpts that ended "Read on." now end with a line written for the article. Two of them, on Badr and on the war verses, no longer speak of concessions to critics.
 
 ## [1.225.0] - 2026-12-21
 
