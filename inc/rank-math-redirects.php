@@ -80,8 +80,10 @@ function boi_theme_redirect_rules() {
 
 	// The old dated permalinks, /YYYY/MM/DD/<slug>/, go to /<slug>/. A slug
 	// renamed since then takes a second hop through its own rule above.
+	// No backslash in the pattern: Rank Math runs stripslashes() on it before
+	// matching, which turned \d into the letter d.
 	$rules[] = array(
-		'from'       => '^\d{4}/\d{2}/\d{2}/([a-z0-9][a-z0-9_-]*)/?$',
+		'from'       => '^[0-9]{4}/[0-9]{2}/[0-9]{2}/([a-z0-9][a-z0-9_-]*)/?$',
 		'to'         => '/$1/',
 		'comparison' => 'regex',
 	);

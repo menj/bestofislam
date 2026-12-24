@@ -106,7 +106,10 @@ $rules = boi_theme_redirect_rules();
 check( 4 === count( $rules ), 'renamed, dated and superseded rules: ' . count( $rules ) );
 check( 'quran-4-34' === $rules[0]['from'] && '/does-the-quran-allow-wife-beating/' === $rules[0]['to'], 'renamed article rule' );
 check( 'regex' === $rules[2]['comparison'] && false !== @preg_match( '@' . $rules[2]['from'] . '@', '' ), 'dated rule is a valid regex' );
-check( '/my-slug/' === preg_replace( '@' . $rules[2]['from'] . '@', $rules[2]['to'], '2019/05/01/my-slug' ), 'dated rule maps to the slug' );
+// Rank Math matches against '@' . stripslashes( $pattern ) . '@'.
+$dated = '@' . stripslashes( $rules[2]['from'] ) . '@';
+check( '/my-slug/' === preg_replace( $dated, $rules[2]['to'], '2019/05/01/my-slug' ), 'dated rule maps to the slug once Rank Math strips its backslashes' );
+check( 0 === preg_match( $dated, 'glossary/my-slug' ) && 0 === preg_match( $dated, '2019/05/01' ), 'dated rule leaves other addresses alone' );
 $GLOBALS['t_fail_save'] = true;
 check( 0 === boi_rank_math_push_redirects() && false === get_option( BOI_RM_REDIRECTS_OPTION ), 'a failed save leaves the list unrecorded' );
 $GLOBALS['t_fail_save'] = false;

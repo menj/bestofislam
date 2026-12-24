@@ -62,6 +62,10 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.227.1
+
+Replace the theme files and open the dashboard once as an administrator, with Rank Math's Redirections module active. The theme hands over a corrected rule for the old dated addresses. The earlier rule, whose source begins `^\d{4}`, never matched and can be deleted under Rank Math, Redirections. Clear page caches, then check that `/2026/09/18/who-is-allah/` reaches the article.
+
 ## Upgrading to 1.227.0
 
 Back up the database, replace the theme files and open any admin page. The content sync adds a pullquote to all 277 articles. An article you have edited stays as it is and is listed on the Content tab: add a Pullquote block to it by hand. Clear page caches afterwards.
