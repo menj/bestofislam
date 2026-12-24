@@ -255,6 +255,10 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'content', '*.json'))):
         errors.append('%s: unbalanced entry blocks' % rel)
     if c.count('<!-- wp:paragraph') != c.count('<!-- /wp:paragraph -->'):
         errors.append('%s: unbalanced paragraph blocks' % rel)
+    if '<!-- wp:pullquote' not in c:
+        errors.append('%s: no pullquote (every article carries at least one; see .claude/VOICE.md)' % rel)
+    if c.count('<!-- wp:pullquote') != c.count('<!-- /wp:pullquote -->'):
+        errors.append('%s: unbalanced pullquote blocks' % rel)
     markers = re.findall(r'<sup(?:\s[^>]*)?>((?:\[\d+\]\s*)+)</sup>', c, re.IGNORECASE)
     sups = sorted({int(n) for n in re.findall(r'\[(\d+)\]', ''.join(markers))})
     notes = None

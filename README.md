@@ -4,7 +4,7 @@ A child theme of Twenty Twenty-Five (1.5) for bestofislam.org, a publication of
 numbered arguments: each article states the objections to Islam in their own
 terms and answers them from the Quran, the hadith and the historical record.
 
-Version 1.226.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme. The one plugin it works with is Rank Math: its Redirections module carries the theme's moved addresses as 301 rules, and without it those addresses return 404. See `docs/SSOT.md`
+Version 1.227.0. Licensed GNU GPL v3 or later; the full text is in `LICENSE`. Every feature lives in the theme. The one plugin it works with is Rank Math: its Redirections module carries the theme's moved addresses as 301 rules, and without it those addresses return 404. See `docs/SSOT.md`
 for the decisions behind the design, `CHANGELOG.md` for the history,
 `docs/UPGRADING.md` for updates and `docs/CREDITS.md` for credits.
 
@@ -27,6 +27,8 @@ Glossary version 38 combines ten spelling pairs. `inc/data/glossary-merges.json`
 - **Contact form.** A native form with a nonce, a honeypot and a rate limit, sent through `wp_mail`.
 
 ### Reading
+
+- **Pullquotes.** Every seeded article carries one, in the core Pullquote block. `assets/css/pullquote.css` draws the tinted card and the open frame from the palette tokens, on the site and in the editor. `bin/check-content.py` requires one per article.
 
 - **Honorific guard.** `inc/honorific-guard.php` runs last on `the_content` and `the_excerpt` and removes an Arabic honorific that a plugin adds after a surname in a case name, such as "In re Marriage of Gabriel".
 - **Front page.** Nine full-width bands that tell one story (`docs/SSOT.md`, D51): the hero, whose numbered cards and background cycle every seven seconds through up to eight articles, each with its own featured image and credit (`boi_hero_stack_sets()` in `inc/front.php`, cached an hour as `boi_hero_sets_v2`; `assets/js/hero-stack.js`, paused on hover and focus, still under reduced motion); a strip of four facts of the faith, each linked to the page that explains it (`boi_render_stats()`); then six numbered steps, the questions, the editor's picks, the newest article, the latest articles, a three-step start and the sections; and the mission. The hero background is preloaded, at the largest rendition up to 1536 pixels on wide screens and up to 768 on phones, AVIF wherever one exists (`boi_hero_rendition()`). The featured card farther down lazy-loads its photo and uses the hero rendition when both show the same article.
@@ -397,7 +399,7 @@ python3 bin/build-related.py                         # rebuild inc/related-artic
 python3 bin/convert-images.py                        # every image to AVIF
 python3 bin/commons-api.py info "File:Name.jpg"      # a Commons file's licence and author
 sh bin/install-hooks.sh                              # run the image scripts before each commit
-git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.226.0.zip HEAD   # the committed files: commit the release first
+git archive --format=zip --prefix=bestofislam/ -o bestofislam-1.227.0.zip HEAD   # the committed files: commit the release first
 ```
 
 Every PHP script in `tests/` and `bin/` exits unless PHP runs it from the command line. CI runs `checks.yml` (content checks and PHP syntax), `images.yml` (Commons swaps and AVIF conversion, committed back) and `package.yml` on GitHub. The release zip is the one `package.yml` builds: it copies the checkout with `rsync`, leaving out `.git`, `.github`, `.githooks`, `/.claude`, `/.gitattributes`, `/.gitignore`, `/.editorconfig`, `bin`, `tests` and `dist`, then zips `dist/bestofislam`. The `git archive` line above gives the same files for a clean checkout, since `.gitattributes` export-ignores the same paths. `.gitattributes` keeps `.github`, `.githooks`, `.gitattributes`, `.gitignore`, `.editorconfig`, `bin`, `tests` and `.claude` out of the zip.

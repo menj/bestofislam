@@ -131,6 +131,10 @@ The owner set this on 2026-11-23: the Excerpt and the Abstract are different tex
 
 Never copy one into the other. `tests/abstract-test.php` checks both limits.
 
+### The pullquote
+
+Every article carries at least one pullquote (owner's rule, 2026-12-24), in WordPress's Pullquote block. It is a sentence of the article's own, word for word, of about 9 to 33 words, that states our point and can be understood alone. Never pull a critic's claim, a sentence that leans on the one before it, or one with a note number. Place it between two paragraphs of the entry it comes from, never beside an image. `bin/check-content.py` fails an article without one.
+
 ## 7. Bible references link to thebible.exposed
 
 The owner set this on 2026-11-26, and restated it more strictly the same day, as a permanent, mandatory, project-wide rule until the owner amends or revokes it:

@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BOI_VERSION', '1.226.0' );
+define( 'BOI_VERSION', '1.227.0' );
 define( 'BOI_DIR', get_stylesheet_directory() );
 define( 'BOI_URI', get_stylesheet_directory_uri() );
 
@@ -358,6 +358,15 @@ function boi_enqueue_assets() {
 			array( 'boi-listicle' ),
 			boi_asset_version( '/assets/css/article.css' )
 		);
+
+		if ( has_block( 'core/pullquote' ) ) {
+			wp_enqueue_style(
+				'boi-pullquote',
+				BOI_URI . '/assets/css/pullquote.css',
+				array( 'boi-article' ),
+				boi_asset_version( '/assets/css/pullquote.css' )
+			);
+		}
 	}
 
 	if ( function_exists( 'boi_is_glossary_page' ) && boi_is_glossary_page() ) {
@@ -501,7 +510,7 @@ add_action( 'after_setup_theme', 'boi_theme_setup' );
  * @return void
  */
 function boi_editor_style() {
-	add_editor_style( array( 'assets/css/scripts.css', 'assets/css/theme-toggle.css', 'assets/css/navigation.css', 'assets/css/editor-listicle.css', 'assets/css/editor-typography.css' ) );
+	add_editor_style( array( 'assets/css/scripts.css', 'assets/css/theme-toggle.css', 'assets/css/navigation.css', 'assets/css/editor-listicle.css', 'assets/css/editor-typography.css', 'assets/css/pullquote.css' ) );
 }
 add_action( 'after_setup_theme', 'boi_editor_style' );
 

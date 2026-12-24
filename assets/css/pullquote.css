@@ -1,0 +1,134 @@
+/**
+ * Pullquotes: a card with a thin frame, open at two corners, where the
+ * quotation marks sit.
+ *
+ * Loaded on the site after article.css and in the block editor. Every colour is
+ * a palette token, so the Night variation, the reader's toggle and any palette
+ * set in the Styles screen recolour it. The frame is drawn with four
+ * backgrounds, since a border cannot stop short of a corner. The class is
+ * doubled to outrank WordPress's own pullquote rules.
+ */
+
+.wp-block-pullquote.wp-block-pullquote {
+	--boi-pq-accent: var(--wp--preset--color--accent-2, #E8B33C);
+	--boi-pq-line: var(--wp--preset--color--accent-1, #1D6AC3);
+	--boi-pq-ink: var(--wp--preset--color--contrast, #0D2B4E);
+	--boi-pq-ground: var(--wp--preset--color--accent-3, #EAF2FB);
+	--boi-pq-inset: clamp(0.75rem, 3vw, 1.75rem);
+	--boi-pq-gap: 3rem;
+	position: relative;
+	box-sizing: border-box;
+	margin: 2.5rem 0;
+	padding: calc(var(--boi-pq-inset) + 3rem) calc(var(--boi-pq-inset) + clamp(1rem, 5vw, 3rem));
+	border: 0;
+	background: var(--boi-pq-ground);
+	color: var(--boi-pq-ink);
+	font-size: 1em;
+	text-align: center;
+}
+
+/* The frame: top and left stop short of the opening mark, right and bottom of
+   the closing one. */
+.wp-block-pullquote.wp-block-pullquote::before {
+	content: "";
+	position: absolute;
+	inset: var(--boi-pq-inset);
+	background-image:
+		linear-gradient(var(--boi-pq-line), var(--boi-pq-line)),
+		linear-gradient(var(--boi-pq-accent), var(--boi-pq-accent)),
+		linear-gradient(var(--boi-pq-line), var(--boi-pq-line)),
+		linear-gradient(var(--boi-pq-accent), var(--boi-pq-accent));
+	background-repeat: no-repeat;
+	background-position: right top, right top, left bottom, left bottom;
+	background-size:
+		calc(100% - var(--boi-pq-gap)) 1px,
+		1px calc(100% - var(--boi-pq-gap)),
+		calc(100% - var(--boi-pq-gap)) 1px,
+		1px calc(100% - var(--boi-pq-gap));
+	pointer-events: none;
+}
+
+.wp-block-pullquote.wp-block-pullquote blockquote {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font: inherit;
+	color: inherit;
+}
+
+/* The marks are drawn as shapes, so they look the same in every font. */
+.wp-block-pullquote.wp-block-pullquote blockquote::before,
+.wp-block-pullquote.wp-block-pullquote blockquote::after {
+	content: "";
+	position: absolute;
+	width: 1.75rem;
+	height: 1.4rem;
+	background: var(--boi-pq-accent);
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 32'%3E%3Cpath d='M16 0C6 3 0 11 0 21v11h16V17H8c0-6 3-10 8-12zM40 0C30 3 24 11 24 21v11h16V17h-8c0-6 3-10 8-12z'/%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 32'%3E%3Cpath d='M16 0C6 3 0 11 0 21v11h16V17H8c0-6 3-10 8-12zM40 0C30 3 24 11 24 21v11h16V17h-8c0-6 3-10 8-12z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.wp-block-pullquote.wp-block-pullquote blockquote::before {
+	top: var(--boi-pq-inset);
+	left: var(--boi-pq-inset);
+}
+
+.wp-block-pullquote.wp-block-pullquote blockquote::after {
+	right: var(--boi-pq-inset);
+	bottom: var(--boi-pq-inset);
+	transform: rotate(180deg);
+}
+
+.wp-block-pullquote.wp-block-pullquote p {
+	margin: 0;
+	font-family: var(--wp--preset--font-family--ysabeau-office, sans-serif);
+	font-size: clamp(1.2rem, 1.05rem + 0.6vw, 1.4rem);
+	font-style: normal;
+	font-weight: 500;
+	line-height: 1.55;
+	text-align: center;
+	text-wrap: balance;
+	hyphens: manual;
+	color: inherit;
+}
+
+.wp-block-pullquote.wp-block-pullquote p + p {
+	margin-block-start: 0.75em;
+}
+
+.wp-block-pullquote.wp-block-pullquote strong {
+	font-weight: 700;
+}
+
+.wp-block-pullquote.wp-block-pullquote cite {
+	display: block;
+	margin-block-start: 1rem;
+	font-family: var(--wp--preset--font-family--ysabeau-office, sans-serif);
+	font-size: 0.875rem;
+	font-style: normal;
+	letter-spacing: 0.04em;
+	text-transform: none;
+	color: var(--wp--preset--color--accent-5, #4A5A6E);
+}
+
+/* High contrast mode and print drop backgrounds, so a plain border stands in. */
+@media (forced-colors: active) {
+	.wp-block-pullquote.wp-block-pullquote {
+		border: 1px solid CanvasText;
+	}
+}
+
+@media print {
+	.wp-block-pullquote.wp-block-pullquote {
+		padding: 1em;
+		border: 1px solid #999;
+		background: none;
+		break-inside: avoid;
+	}
+
+	.wp-block-pullquote.wp-block-pullquote::before,
+	.wp-block-pullquote.wp-block-pullquote blockquote::before,
+	.wp-block-pullquote.wp-block-pullquote blockquote::after {
+		content: none;
+	}
+}

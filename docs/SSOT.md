@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.226.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.227.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -1040,6 +1040,10 @@ drops the block theme's one whenever Rank Math prints its own.
 ### D87. Tag names are lowercase
 
 The owner asked on 2026-12-19 that tags be lowercase, chosen for search and six at most to a post, and chose on the same day to keep the existing names rather than recast them as search phrases. Every name in the tag list of `inc/data/seed.json` is lowercase, and so is every article's list; slugs were lowercase already, so no address changes. `bin/check-content.py` fails a capitalised tag in the list or on an article, and keeps its rule of three to six tags. Seeding matches a tag term by its slug, and `boi_ensure_seed_terms()` in `inc/setup.php` now renames a term whose name differs from the list only in capitals. `BOI_TERMS_VERSION` is 4 (and `terms_version` in the seed), so the term migration runs once more on a site seeded before 1.219.0 and its tags take the lowercase names; any other name the owner has given a tag is left alone.
+
+### D88. Every article carries a pullquote
+
+The owner asked on 2026-12-24 for framed pullquotes in the theme's colours and at least one in every article. The quotation is stored in the content as a core `pullquote` block, so it can be edited like any other block, and is a sentence of the article itself. The filters that add Glossary links, contextual links and the endmark already skip `blockquote`, so a pullquote gets none of them. The rule for choosing one is in `.claude/VOICE.md`, section 6.
 
 ### D86. Bible links are checked against the Bible site's own source
 
