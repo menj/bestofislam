@@ -62,6 +62,12 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.229.0
+
+Back up the database, replace the theme files and open any admin page. The Glossary sync reaches version 40 and updates nineteen entries. An entry you have edited in WordPress keeps your text; compare it with the file under `inc/glossary-data/` if you want the new wording. Clear page caches afterwards. No address changes.
+
+If you come from an earlier version, follow the notes below as well.
+
 ## Upgrading to 1.228.0
 
 Back up the database, replace the theme files and let the Glossary sync reach version 39. Then open the dashboard as an administrator with Rank Math's Redirections module active. Twelve old addresses, listed at the end of `docs/GLOSSARY-REDIRECTS.csv`, redirect to the entry that replaced them, and each unedited old page becomes a draft once its rule is saved. If you edited one of the 23 entries, or its page has no saved fingerprint, that merge waits: compare the two pages, copy what you want into the surviving entry, then unpublish the other and add its redirect by hand. Clear page caches and check that `/glossary/friday/` reaches the Jumu'ah entry.

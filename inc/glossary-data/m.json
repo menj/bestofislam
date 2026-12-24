@@ -844,20 +844,28 @@
   "tr": "al-Mandūb",
   "def": "In Islamic law, an act that is recommended and rewarded but not required; also called mustaḥabb or sunnah.",
   "what": [
-   "<em>Al-mandūb</em> is the recommended act, one of the five legal categories into which jurists grade human acts. The person who does it receives a reward, and the person who omits it is not blamed. The word comes from a root meaning to call or to urge. Other names for it are <em>mustaḥabb</em> and, in some usages, <em>sunnah</em> or <em>nāfilah</em>. Examples include the voluntary prayers offered besides the five required ones and the voluntary fasts. The category recognises that a good deal of religious life lies in what is encouraged and not demanded, and it gives room for the believer to go beyond the minimum."
+   "<em>Al-mandūb</em> is the recommended act, one of the five values that jurists give to human deeds. The person who does it is rewarded, and the person who leaves it is not blamed. The word comes from a root meaning to call or to urge: the Lawgiver has invited the believer to the act. Other names for it are <em>mustaḥabb</em>, <em>nafl</em> and, in some usages, <em>sunnah</em>."
   ],
   "misread": "Translating it as “optional” suggests an act of no consequence, when it is a recommended act that earns reward.",
-  "sources": [],
+  "sources": [
+   "The Prophet Muhammad (peace be upon him) reported that God said, “My slave keeps on coming closer to Me through performing Nawafil (praying or doing extra deeds besides what is obligatory) till I love him” (<a href=\"https://sunnah.com/bukhari:6502\">Sahih al-Bukhari 6502</a>). The hadith sets the order as well: what God has made obligatory comes first and is dearest to Him, and the recommended act builds on it."
+  ],
   "terms": [
+   "wajib-al",
    "makruh-al",
    "mubah-al",
+   "haram-al",
    "fiqh",
    "sunnah"
   ],
   "articles": [],
   "type": "law",
   "aliases": [
-   "Al-Mandub"
+   "Mandub",
+   "Mustahabb",
+   "Mustahab",
+   "Nafl",
+   "Nawafil"
   ],
   "faruqi": {
    "page": 53,
@@ -873,7 +881,47 @@
      "url": "https://arabiclexicon.hawramani.com/?p=4430#090db2"
     }
    ]
-  }
+  },
+  "title_tag": "Mandub: meaning in Islam, with examples",
+  "meta_desc": "Mandub (مندوب) is a recommended act in Islamic law: rewarded if done, no sin if left. Examples, its other names, and how it differs from wajib.",
+  "sections": [
+   {
+    "h": "Examples",
+    "p": [
+     "Acts that jurists class as recommended include:"
+    ],
+    "ul": [
+     "the voluntary prayers offered before and after the five daily prayers, and the night prayer",
+     "fasting on days outside Ramadan, such as Mondays and Thursdays",
+     "charity beyond the zakat",
+     "using the tooth-stick before prayer",
+     "greeting others first with <em>salām</em>"
+    ]
+   },
+   {
+    "h": "Mandub among the five rulings",
+    "p": [
+     "The five values run from what God requires to what He forbids:"
+    ],
+    "ul": [
+     "<em>Wājib</em> or <em>farḍ</em>: required. Doing it is rewarded and leaving it is a sin.",
+     "<em>Mandūb</em>: recommended. Doing it is rewarded and leaving it is no sin.",
+     "<em>Mubāḥ</em>: permitted, with neither reward nor sin in the act itself.",
+     "<em>Makrūh</em>: disliked. Leaving it is rewarded.",
+     "<em>Ḥarām</em>: forbidden. Doing it is a sin and leaving it for God’s sake is rewarded."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is mandub the same as sunnah?",
+    "a": "In the language of law the two often overlap, since the Prophet’s regular practice is recommended to every Muslim. Some schools grade the terms, with the confirmed sunnah above the general recommendation."
+   },
+   {
+    "q": "Is it a sin to leave a mandub act?",
+    "a": "No. A person who leaves it loses the reward."
+   }
+  ]
  },
  {
   "slug": "mansukh-al",
@@ -1609,13 +1657,18 @@
   "title": "Mukhlis",
   "ar": "مخلص",
   "tr": "Mukhliṣ",
-  "def": "The active participle of ikhlāṣ: a person who is sincere in devotion to God; the plural is mukhliṣūn.",
+  "def": "Sincere: one who worships and acts for God alone, with ikhlas. The plural is mukhlisun, or mukhlisin.",
   "what": [
-   "<em>Mukhliṣ</em> is the person who acts with <em>ikhlāṣ</em>, sincerity, which means doing a deed purely for God. The Quran commands, “Worship God, making your religion sincere to Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=2\">39:2</a>), and it describes those who call on God in distress as “making their devotion sincerely (and exclusively) to Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=65\">29:65</a>). The word names the person who directs worship to God alone, with no show and no partner. The passive form, <em>mukhlaṣ</em>, means one chosen and purified by God. It is used of Joseph (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=24\">12:24</a>) and of prophets and servants whom Satan cannot lead astray (<a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=40\">15:40</a>). The 112th surah is called <em>al-Ikhlāṣ</em>, since it declares God’s oneness."
+   "<em>Mukhliṣ</em> is the person who acts with <em>ikhlāṣ</em>, sincerity, which means doing a deed purely for God. The Quran commands it in these words: “serve Allah, offering Him sincere devotion” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=2\">39:2</a>). It makes the same thing the sum of what earlier communities were asked: “they have been commanded no more than this: To worship Allah, offering Him sincere devotion” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=98&amp;verse=5\">98:5</a>).",
+   "Danger shows what sincerity is. People at sea in a storm “call on Allah, making their devotion sincerely (and exclusively) to Him”, and when they reach land they give Him partners again (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=65\">29:65</a>). The <em>mukhliṣ</em> keeps on dry land the devotion that others find only in the storm."
   ],
   "misread": "It is sometimes read as a social virtue of honesty, when in the Quran it concerns directing worship to God alone.",
-  "sources": [],
+  "sources": [
+   "The Prophet Muhammad (peace be upon him) said, “The reward of deeds depends upon the intentions” (<a href=\"https://sunnah.com/bukhari:1\">Sahih al-Bukhari 1</a>), and “Allah does not look to your faces and your wealth but He looks to your heart and to your deeds” (<a href=\"https://sunnah.com/muslim:2564c\">Sahih Muslim 2564</a>). When a man asked about one who fights for both reward and fame, he answered that such a man has nothing, and that “Allah does not accept any deed, except that which is purely for Him” (<a href=\"https://sunnah.com/nasai:3140\">Sunan al-Nasaʾi 3140</a>).",
+   "He told Abu Hurayra that those with the best claim to his intercession are those who say “There is no god but Allah” “sincerely from the bottom of his heart” (<a href=\"https://sunnah.com/bukhari:99\">Sahih al-Bukhari 99</a>)."
+  ],
   "terms": [
+   "ikhlas",
    "iman",
    "ihsan",
    "tawhid",
@@ -1623,7 +1676,12 @@
   ],
   "articles": [],
   "type": "term",
-  "aliases": [],
+  "aliases": [
+   "Mukhlisun",
+   "Mukhlisin",
+   "Mukhlas",
+   "Mukhlisa"
+  ],
   "faruqi": {
    "page": 31,
    "term": "MUKHLIṢ"
@@ -1638,7 +1696,27 @@
      "url": "https://arabiclexicon.hawramani.com/?p=8707#dc0d0d"
     }
    ]
-  }
+  },
+  "title_tag": "Mukhlis: meaning in English and in Islam",
+  "meta_desc": "Mukhlis (مخلص) means sincere: one who does a deed for God alone. The Quran on the mukhlisun, the difference from mukhlas, and Mukhlis as a name.",
+  "sections": [
+   {
+    "h": "Mukhliṣ and mukhlaṣ",
+    "p": [
+     "One vowel separates two words. <em>Mukhliṣ</em>, with an <em>i</em>, is the person who makes his devotion pure. <em>Mukhlaṣ</em>, with an <em>a</em>, is the person whom God has made pure and chosen. The Quran calls Joseph “one of Our servants, sincere and purified” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=24\">12:24</a>), and Satan himself admits that he has no power over such servants (<a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=40\">15:40</a>; <a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=83\">38:83</a>). The reciters differ over the vowel in some of these verses, and both readings are true of the prophets."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does Mukhlis mean in English?",
+    "a": "Sincere, loyal or devoted. In Islamic use it means sincere towards God, with no wish to be seen by people."
+   },
+   {
+    "q": "Is Mukhlis a name?",
+    "a": "Yes. It is a man’s name across the Muslim world, from Turkey to Indonesia, and Mukhlisa is the feminine."
+   }
+  ]
  },
  {
   "slug": "mukhtalaf-al-hadith",

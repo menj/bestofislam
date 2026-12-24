@@ -673,13 +673,14 @@
   "type": "term",
   "ar": "حضرة",
   "tr": "Ḥaḍra",
-  "def": "A title of respect, mostly in South Asia, for men of high standing in the religion.",
+  "def": "A title of respect, from the Arabic for “presence”, put before the names of prophets, Companions and scholars, mostly in South Asia, Iran and Turkey.",
   "what": [
-   "<em>Ḥaḍrat</em> (“presence”) is used before the names of prophets, Companions and respected scholars and saints, as in “Hazrat Ali”. It is not a rank conferred by any authority, and has no resemblance to the formal canonisation of saints in the Catholic Church."
+   "<em>Hazrat</em> is the Persian and Urdu form of the Arabic <em>ḥaḍra</em>, “presence”. To say “Hazrat Ali” is close to saying “the honoured Ali”, much as English once spoke of a king’s presence in place of the king. Turkish writes it <em>hazret</em>, and Malay and Indonesian <em>hazrat</em> or <em>hadrat</em>.",
+   "It is a courtesy of speech. No authority confers it, it marks no rank in the religion, and it has no resemblance to the formal canonisation of saints in the Catholic Church. Arabic speakers seldom use it this way and say <em>sayyidunā</em>, “our master”, before the same names."
   ],
   "misread": "",
   "sources": [
-   "The Arabic <em>ḥaḍra</em> means presence. Persian, Urdu and Turkish took it as a form of address for the great, and South Asian Muslims put it before the names of prophets, as in “Hazrat Isa” for Jesus, and of Companions and scholars."
+   "The title sits beside the prayers that Muslims say after the names of the honoured: “peace be upon him” for the prophets and “may God be pleased with him” for the Companions. Those prayers have their ground in the Quran, which commands the believers to send blessings on the Prophet (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=56\">33:56</a>). The title before the name is custom."
   ],
   "terms": [
    "honorifics",
@@ -688,7 +689,7 @@
   "articles": [],
   "aliases": [
    "Hadrat",
-   "Hadrat",
+   "Hazret",
    "Honorifics South Asia"
   ],
   "lexicon": {
@@ -701,7 +702,33 @@
      "url": "https://arabiclexicon.hawramani.com/?p=1292#359be7"
     }
    ]
-  }
+  },
+  "title_tag": "Hazrat: meaning and use in Islam",
+  "meta_desc": "Hazrat (حضرت) is a title of respect meaning “presence”, put before the names of prophets, Companions and scholars, as in Hazrat Ali and Hazrat Isa.",
+  "sections": [
+   {
+    "h": "Who is called Hazrat",
+    "p": [
+     "The title goes before a name, so the full name follows it:"
+    ],
+    "ul": [
+     "Prophets: Hazrat Isa is Jesus, Hazrat Musa is Moses, Hazrat Ibrahim is Abraham.",
+     "Companions: Hazrat Abu Bakr, Hazrat Umar, Hazrat Usman, and Hazrat Ali, whose full name is Ali ibn Abi Talib.",
+     "Women of the first generation: Hazrat Khadijah, Hazrat Aisha and Hazrat Fatima. The title does not change for a woman.",
+     "Later scholars and saints, by the custom of their students."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Hazrat a name?",
+    "a": "It is a title in most uses. In South and Central Asia it is also given as a man’s first name."
+   },
+   {
+    "q": "Can Hazrat be used for any Muslim?",
+    "a": "Custom keeps it for the honoured dead and for elders and scholars. No text of the Sharia restricts it or requires it."
+   }
+  ]
  },
  {
   "slug": "hell",
@@ -2430,12 +2457,15 @@
   "title": "Hujjah",
   "ar": "حجة",
   "tr": "Ḥujjah",
-  "def": "Conclusive proof: the unanswerable evidence of God’s work, revelation or purpose.",
+  "def": "Proof, or conclusive argument: the unanswerable evidence of God’s work, revelation or purpose. Also written hujja or hujjat.",
   "what": [
-   "<em>Ḥujjah</em> means an argument or proof that settles a matter. In the Quran it is God’s proof against which no excuse stands: “Say: with God is the conclusive argument” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=149\">6:149</a>). The Quran also says that messengers were sent so that people would have no argument against God after them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=165\">4:165</a>). Revelation and the signs in creation are the proofs referred to. In later scholarship the word came to serve as a title of honour for eminent authorities, as in <em>Ḥujjat al-Islām</em>, the title given to al-Ghazali."
+   "<em>Ḥujjah</em> is an argument that settles a matter. In the Quran it is God’s proof, against which no excuse stands: “With Allah is the argument that reaches home” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=149\">6:149</a>). He sent messengers with good news and warning “that mankind, after (the coming) of the messengers, should have no plea against Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=165\">4:165</a>). The word translated “plea” there is <em>ḥujjah</em>.",
+   "God holds no one to account before the proof has come: “nor would We visit with Our Wrath until We had sent an messenger (to give warning)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=15\">17:15</a>). Revelation and the signs in creation are the proofs meant, and reason is the faculty that reads them."
   ],
   "misread": "It is sometimes read only as a legal or debating term for an argument in court, while in the Quran it means the proof God has already given to every people.",
-  "sources": [],
+  "sources": [
+   "The Prophet Muhammad (peace be upon him) said, “the Holy Qur’an is a proof on your behalf or against you” (<a href=\"https://sunnah.com/muslim:223\">Sahih Muslim 223</a>): for the one who lives by it, and against the one who knows it and turns away. He used the same root of a case in court, where one party may be “more eloquent and persuasive in presenting their argument”, and he warned that a right won by clever speech is “a piece of fire” (<a href=\"https://sunnah.com/bukhari:2680\">Sahih al-Bukhari 2680</a>)."
+  ],
   "terms": [
    "quran",
    "wahy",
@@ -2444,7 +2474,11 @@
   ],
   "articles": [],
   "type": "term",
-  "aliases": [],
+  "aliases": [
+   "Hujja",
+   "Hujjat",
+   "Hujjatullah"
+  ],
   "faruqi": {
    "page": 28,
    "term": "ḤUJJAH"
@@ -2459,7 +2493,28 @@
      "url": "https://arabiclexicon.hawramani.com/?p=10332#d5a6ea"
     }
    ]
-  }
+  },
+  "title_tag": "Hujjah: meaning in Islam (hujja, hujjat)",
+  "meta_desc": "Hujjah (حجة) means proof or conclusive argument. In the Quran it is the proof God has given to mankind. Hujjah, hujja, hujjat and Hujjat al-Islam explained.",
+  "sections": [
+   {
+    "h": "Hujjah in scholarship and as a title",
+    "p": [
+     "In the study of law and hadith, to call a source a <em>ḥujjah</em> is to say that a ruling may rest on it. The Quran and the sound Sunnah are <em>ḥujjah</em> for every Muslim.",
+     "<em>Ḥujjat al-Islām</em>, “the Proof of Islam”, is the title by which al-Ghazali (d. 1111 CE) is known. Among Twelver Shia it is also a rank of cleric, and <em>al-Ḥujja</em> is one of the titles of their twelfth imam. <em>Ḥujjat</em> is the Persian and Urdu spelling."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is hujjah the same as hajj?",
+    "a": "They share the root ḥ-j-j, which has the sense of making for a goal. Hajj makes for the House of God, and hujjah is the argument that reaches its mark."
+   },
+   {
+    "q": "What is Hujjatullah?",
+    "a": "“The proof of God”. It is used of revelation, of the prophets and, in Shia usage, of the imams."
+   }
+  ]
  },
  {
   "slug": "husna-al",

@@ -6,6 +6,18 @@ versioning.
 
 ## [Unreleased]
 
+## [1.229.0] - 2026-12-24
+
+### Changed
+
+- Nineteen Glossary entries that Google already shows on its first three pages are rewritten: Sabir, Botros (Zakaria), Hazrat, Qist, Ta'awanu 'ala al-Birri wal-Taqwa, Mukhlis, Bhavishya Purana, Alpha and Omega, Mandub, ʿAmala, Ahsana, Hujjah, Istakbara, Sunnah al-Taqririyyah, ʿAdhab, Jadidism, Al-Azhar, Tawatur and Wuquf. Each opens with the meaning people search for, and carries a search title, a description and a "Questions people ask" section. `BOI_GLOSSARY_VERSION` is 40.
+- Quran quotations in them are in Yusuf Ali's wording, and every hadith carries its number.
+- The entry on Zakaria Botros answers his claims about Quran 5:101 and conversion by force.
+
+### Fixed
+
+- Repeated aliases in five of these entries, and a broken quotation of Quran 28:39 in Istakbara.
+
 ## [1.228.0] - 2026-12-24
 
 ### Changed
