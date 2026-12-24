@@ -4,6 +4,13 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [Unreleased]
+
+### Fixed
+
+- Note 2 of `quran-passages-in-christian-missions` links Quran 10:94 to its verse. The note named the surah "Jonah", which the Bible link check read as an unlinked Bible reference.
+- `readme.txt` gives the Glossary's current count, 818 entries, and the release command in `README.md` names the current version.
+
 ## [1.225.0] - 2026-12-21
 
 ### Fixed
