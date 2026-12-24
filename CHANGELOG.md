@@ -4,6 +4,37 @@ All notable changes to the Best of Islam child theme are recorded here. The
 format follows Keep a Changelog, and the project adheres to semantic
 versioning.
 
+## [Unreleased]
+
+## [1.226.0] - 2026-12-24
+
+### Added
+
+- Two listicles in Comparative Religion. `did-jews-before-jesus-believe-in-the-trinity` reads Sirach, the Wisdom of Solomon, the Targum of Isaiah, Philo and Acts 19 on the claim that the Trinity was Jewish first, and puts the same test to tawhid. `did-muhammad-say-the-torah-was-uncorrupted` reads Quran 66:12, the letter to Khaybar, the reply to four Jews of Medina and al-Bukhari's chapter heading to the end.
+- `quran-intercedes-on-judgement-day`, in Belief & Practices, reads the hadith in which the Quran and fasting plead for the believer, with the replies of Abu Ubayd, Ahmad ibn Hanbal, Ibn Qutayba and al-Tirmidhi. `altar-in-islam`, in Comparative Religion, follows sacrifice from Genesis to the Hajj and the feast.
+- `test-of-a-prophet-in-deuteronomy`, in Comparative Religion, puts the message of Muhammad to the test of Deuteronomy 13 and 1 John 2:22, with Maimonides and the Talmud. `justin-martyr-missing-verses`, beside it, follows the verses Justin said had been cut through Irenaeus, Lactantius and the notes of his own edition.
+- Each of the six has three images (CC0), an abstract, a place in the reading order and pinned related articles. The theme ships 277 articles.
+
+### Fixed
+
+- Note 2 of `quran-passages-in-christian-missions` links Quran 10:94 to its verse. The note named the surah "Jonah", which the Bible link check read as an unlinked Bible reference.
+- `readme.txt` gives the Glossary's current count, 818 entries, and the release command in `README.md` names the current version.
+
+### Glossary links in running text
+
+- About 130 ordinary English words and shared first names no longer link to a Glossary entry: "dates" the verb, "works", "burden", "right", "home", "arguments", "danger", "fall", "universe", and "John" (which linked "John Leslie" to Yahya). Arabic names, specialist terms and editorial links still link.
+- New test `tests/glossary-ambiguity-test.php` fails if one of those words is allowed to link again, or if a new single-word alias that reads as ordinary English is added without review.
+- The home page no longer says each section is "built to hold dozens of pieces".
+
+### Editorial pass (owner's brief, section 10)
+
+- All 260 articles that carried the stock sentence "This article aims to provide context to" now open with a sentence written for their own subject: 19 leading articles first (with 20 new excerpts), then 241 more, including the five Yahweh articles and the 40 scheduled articles. Only the opening sentence changed. Facts, entries and links are unchanged.
+- The headlines of the jizya article (8 facts) and the relationship-with-God article (6 answers) now match their entries.
+- `docs/CONTENT-REVIEW.csv` records what has and has not been reviewed. `docs/GLOSSARY-REDIRECTS.csv` lists the merged addresses.
+- `.claude/VOICE.md` no longer requires the stock purpose line.
+- The 164 excerpts that ended "Read on." now end with a line written for the article. Two of them, on Badr and on the war verses, no longer speak of concessions to critics.
+- `docs/CITATION-REVIEW.csv` logs the 395 notes of the 20 leading articles. Every Quran and hadith reference in them was read at source. Bible verses were matched to the verse map, and books and other works are marked "not consulted". Note 18 of `slavery-in-islam` gains Bukhari 4469 for the command given to Usama.
+
 ## [1.225.1] - 2026-12-24
 
 ### Changed

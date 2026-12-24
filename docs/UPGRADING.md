@@ -62,6 +62,12 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.226.0
+
+Back up the database, then replace the theme files and open any admin page. The content sync rewrites the opening of 260 articles and the last line of 164 excerpts, and leaves an article you have edited as it is; Theme Options, Content lists those. Six new articles arrive (`did-jews-before-jesus-believe-in-the-trinity`, `did-muhammad-say-the-torah-was-uncorrupted`, `quran-intercedes-on-judgement-day`, `altar-in-islam`, `test-of-a-prophet-in-deuteronomy` and `justin-martyr-missing-verses`). They are created and published on that first load, so read them before you deploy. The Glossary version stays at 38, and the link map is rebuilt under a new key, so everyday words lose their links without a further step. Clear page caches afterwards.
+
+If you have not yet installed 1.225.0, follow its notes below as well.
+
 ## Upgrading to 1.225.1
 
 Replace the theme files. The content sync updates the Islamic dilemma article (`islamic-dilemma`). A copy you have edited stays as it is and is listed on the Content tab. Clear page caches once it has run.

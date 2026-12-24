@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.225.1
+Stable tag: 1.226.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -14,7 +14,7 @@ The child theme of Twenty Twenty-Five that runs bestofislam.org: numbered object
 
 Best of Islam is a block child theme for one site, bestofislam.org. Each article is a numbered list. An entry states an objection to Islam in the objector's own terms, then answers it.
 
-Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 271 articles, each with a featured image and at least 2 more in its text. A Glossary of 828 Arabic and Islamic terms sits at /glossary/.
+Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 277 articles, each with a featured image and at least 2 more in its text. A Glossary of 818 Arabic and Islamic terms sits at /glossary/.
 
 Twenty Twenty-Five 1.5 or later must stay installed. Best of Islam takes its templates and base styles from it.
 
@@ -25,7 +25,7 @@ Twenty Twenty-Five 1.5 or later must stay installed. Best of Islam takes its tem
 * A section taxonomy (listicle-topic) at /topic/<section>/, with categories and tags on every seeded article.
 * A reading order in 7 parts, with a "Read next" card at the foot of every article.
 * 45 questions with short answers, linked to their articles, on the front page and in a panel on each article.
-* A Glossary of 828 entries with Arabic script, a search box and an A to Z index, linked from the first mention of a term in an article.
+* A Glossary of 818 entries with Arabic script, a search box and an A to Z index, linked from the first mention of a term in an article.
 * Contextual links from phrases in articles to other articles here and to inner pages of other sites, set under Appearance, Contextual Links.
 * Optional visitor voting, rate limited and stored in its own table. It is off by default.
 * A contact form with a nonce, a honeypot and a rate limit, sent with wp_mail().
@@ -165,6 +165,11 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.226.0 =
+* Six new articles: "Did Jews before Jesus believe in the Trinity? 7 answers", "Did Muhammad say the Torah was uncorrupted? 6 answers", "Does the Quran intercede on Judgement Day? 7 answers", "Where is the altar in Islam? 7 answers on sacrifice", "Deuteronomy 13 and the test of a prophet: 7 answers" and "Justin Martyr and the missing verses: 7 answers on preservation".
+* 260 articles open with a sentence written for their own subject, and the 164 excerpts that ended "Read on." now end with a line written for the article.
+* Everyday words such as "dates", "works" and "John" no longer link to unrelated Glossary entries.
 
 = 1.225.1 =
 The Islamic dilemma article links to the full Muslim reply on islamicdilemma.info.
@@ -794,6 +799,9 @@ The questions link opens the full list. Ten pairs of Glossary entries now share 
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.226.0 =
+Back up the database, replace the theme files, then open any admin page so the articles update. Articles you edited keep your text.
 
 = 1.225.1 =
 Replace the theme files. One article gains two links on the next sync.

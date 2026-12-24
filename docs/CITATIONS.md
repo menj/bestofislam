@@ -548,3 +548,45 @@ Taqiyya, Dajjal, Mahdi, Jazakum Allah Khayr al-Jaza', Begotten, Fitna and Iman w
 - The start of asr: Faraz Rabbani, "The Hanafi Asr Time", and Yusuf Weltch, "Why Does the Hanafi School Differ regarding the Prayer Times?", seekersguidance.org, both read on 20 December 2026.
 - Mahram in Malay: Kamus Dewan, fourth edition, "mahram" and "muhrim", read on prpm.dbp.gov.my on 20 December 2026. Pejabat Mufti Wilayah Persekutuan, al-Kafi 1118 (wudu and skin contact in the Shafiʿi school) and Bayan Li al-Haj 39 (a woman's umrah without a mahram, citing al-Nawawi's commentary on Sahih Muslim), muftiwp.gov.my, read on 20 December 2026.
 - Images: Cleveland Museum of Art open access (CC0), 1924.746, 1933.480.a, 1933.493.a, 2012.184, 2012.194 and 2012.227, records read through its API. The text on 1924.746 (al-Fatiha with the basmala) and 1933.480.a (Sura al-Zumar from 39:42) was read from the images.
+
+## Jews before Jesus and the Trinity; Muhammad and the Torah (1.226.0, 2026-12-24)
+
+Every quotation was read in the source on 24 December 2026.
+
+- Quran 2:79, 2:256, 3:67, 3:113, 3:187, 4:171, 5:15, 5:43, 5:48, 5:66, 5:68, 7:157, 21:25, 42:13, 66:12, 85:21-22, 112:1 and 112:4 in A. Yusuf Ali, read through the Quran.com API (translation 22).
+- Sirach 24:4, 24:8-9 and 24:23, Wisdom 9:1-2, 9:17 and 18:15-16 (King James Version) opened on the Bible site. Sirach 24:24 was left out of the argument, since its place in the Greek text was not checked. Isaiah 42:1 and 46:9, Malachi 2:10, Mark 12:28-34, Luke 3:16 and Acts 19:1-7 in the World English Bible; the Hebrew of Isaiah 46:9 and Malachi 2:10 on Sefaria; the Greek of Acts 19:2 in the SBL Greek New Testament.
+- Targum Jonathan on Isaiah 42:1, London 1871 translation, on Sefaria.
+- Philo in Yonge's translation, earlychristianwritings.com: *Questions on Genesis* 2.62, *Who Is the Heir* 205-206, *On Dreams* 1.227-230, *On Abraham* 119-122, *On the Decalogue* 65. Each read with its surrounding paragraph.
+- Josephus, *Against Apion* 2.17 and 2.24 (Whiston), Project Gutenberg.
+- Hostile witnesses, read in context: Tertullian, *Against Praxeas* 3 and 31, and Gregory of Nazianzus, *Oration* 31.26, newadvent.org. Both defend the Trinity and hold that the older books hint at it, and the article says so.
+- Segal, *Two Powers in Heaven*, p. 7, read in the scan at archive.org. Works by Sommer and Schafer on the same subject were not available to read and are not cited.
+- Ibn Hisham, *al-Sira*, 1:544-545 and 1:567-568 (Arabic, OpenITI), with Guillaume, pp. 256 and 268. Guillaume's "sinned" renders *ahdathtum*, "you have introduced new things".
+- Al-Tabari on 5:68, report 12284 (Shakir 10:473-474), which gives the chain through Muhammad ibn Abi Muhammad, and on 66:12, through the Quran.com API. Ibn Hajar, *Taqrib al-Tahdhib* 6276, *majhul* (OpenITI).
+- Ibn Hajar, *Fath al-Bari* 13:522-524 (Arabic, OpenITI), on the heading before al-Bukhari 7553.
+- Sahih al-Bukhari 2685, 4485, 7363, 7523, 7553 and 7554, Arabic and English, in fawazahmed0's hadith-api.
+- Images: Cleveland Museum of Art open access (CC0), 1927.101, 1927.107, 1927.110, 1927.120, 1933.494.a and 2012.197, records read through its API. None is used elsewhere on the site.
+
+## The Quran's intercession; the altar in Islam (1.226.0, 2026-12-24)
+
+Every quotation was read in the source on 24 December 2026. Renderings marked "our translation" in the notes were made from the Arabic.
+
+- Quran 2:127, 2:144, 2:255, 5:3, 5:48, 6:162, 20:109, 22:26, 22:28, 22:33, 22:34, 22:36, 22:37, 36:65, 37:107, 39:44, 41:21 and 99:7 in A. Yusuf Ali, read through the Quran.com API (translation 22).
+- Sahih Muslim 804a and 1218a; Sahih al-Bukhari 335, 1717, 4730 and 5558; Sunan Abi Dawud 1937; Jami' al-Tirmidhi 961, 2883, 2891 and 2915; Sunan Ibn Majah 3781 (weak per al-Albani, chain hasan per Zubair Ali Zai): English, and Arabic where wording is argued from, in fawazahmed0's hadith-api, with the grades it carries. The note under al-Tirmidhi 2883 on the reward of recitation is al-Tirmidhi's own and is absent from the English edition.
+- Musnad Ahmad 6626 (fasting and the Quran), 18534 (the good deed in the grave) and 22950 (the pale man), Arabic, OpenITI.
+- Abu Ubayd, *Fada'il al-Quran*, pp. 84 and 234-235; Ahmad ibn Hanbal, *al-Radd ala al-Jahmiyya*, p. 166; Ibn Qutayba, *Ta'wil Mukhtalif al-Hadith*, pp. 375-377: Arabic, OpenITI. The treatise of Ahmad is cited as transmitted from him.
+- Genesis 4:10, 22:9-13, 25:13, 28:17-22, 33:20 and 35:7, Exodus 20:24-25, Numbers 6:13-14, Joshua 24:27, 1 Kings 8:46-50, Psalm 50:12-14, Proverbs 6:22, Isaiah 56:7 and 60:7, Ezekiel 43:18-19, Daniel 6:10, 9:17-19 and 9:26-27, John 12:47-49, Acts 21:20-26, Romans 8:34, Hebrews 10:18, 12:24 and 13:10-16 and 1 John 2:1 in the World English Bible; each destination opened on the Bible site or checked against its verse map.
+- New American Bible, Revised Edition, notes on Daniel 9:26-27 and Hebrews 13:10, bible.usccb.org. Hostile witness: the note on Hebrews 13:10 refers the altar to the sacrifice of Christ, and the article quotes that in full.
+- Images: Cleveland Museum of Art open access (CC0), 1924.822.4, 1927.74, 1927.139, 1993.39.1, 1993.39.2 and 2012.246, records read through its API. None is used elsewhere on the site.
+
+## Deuteronomy 13; Justin Martyr's missing verses (1.226.0, 2026-12-24)
+
+Every quotation was read in the source on 24 December 2026.
+
+- Quran 2:79, 2:133, 3:45, 3:144, 4:157, 5:48, 5:72, 5:75, 12:108, 15:9, 38:5, 53:23 and 112:3 in A. Yusuf Ali, read through the Quran.com API (translation 22).
+- Sahih al-Bukhari 1882, 4287 and 7372 and Sunan Abi Dawud 4324 (sahih per al-Albani and al-Arna'ut) in fawazahmed0's hadith-api.
+- Genesis 14:19, Exodus 6:3, Deuteronomy 13:1-8 and 34:5, 2 Kings 2:11, Psalm 96:10, Jeremiah 11:19, Mark 12:29, John 17:3 and 1 John 2:18-24 and 4:2-3 in the World English Bible. New American Bible, Revised Edition, introduction and notes to 1 John, bible.usccb.org.
+- Maimonides, *Mishneh Torah*, Forbidden Foods 11:7 and Foundations of the Torah 9:1 (Touger), and Babylonian Talmud, Sanhedrin 43a (William Davidson edition), through the Sefaria API. The sentence calling Christians idolaters is the uncensored reading reported in Touger's note. The article says so and gives the Rama's milder ruling.
+- Justin, *Dialogue with Trypho* 69, 71-73 and 120 and *First Apology* 1 and 41, with the notes of the Ante-Nicene Fathers, ccel.org. Otto's note that a Christian added "from the wood" carries an American editor's bracket, "A statement not proved", which the article quotes.
+- Irenaeus, *Against Heresies* 3.20.4, 4.22.1, 4.33.12 and 5.31.1; Lactantius, *Divine Institutes* 4.18; Tertullian, *Against Marcion* 3.19: newadvent.org.
+- Rahlfs, *Septuaginta*, on Psalm 95:10, rests on the check already recorded for `early-christians-charged-others-with-corrupting-scripture`.
+- Images: Cleveland Museum of Art open access (CC0), 1927.80, 1933.482, 1943.264, 1943.270, 2006.178 and 2012.258, records read through its API. None is used elsewhere on the site.
