@@ -14,7 +14,7 @@ The child theme of Twenty Twenty-Five that runs bestofislam.org: numbered object
 
 Best of Islam is a block child theme for one site, bestofislam.org. Each article is a numbered list. An entry states an objection to Islam in the objector's own terms, then answers it.
 
-Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 275 articles, each with a featured image and at least 2 more in its text. A Glossary of 818 Arabic and Islamic terms sits at /glossary/.
+Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 277 articles, each with a featured image and at least 2 more in its text. A Glossary of 818 Arabic and Islamic terms sits at /glossary/.
 
 Twenty Twenty-Five 1.5 or later must stay installed. Best of Islam takes its templates and base styles from it.
 
@@ -167,7 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.226.0 =
-* Four new articles: "Did Jews before Jesus believe in the Trinity? 7 answers", "Did Muhammad say the Torah was uncorrupted? 6 answers", "Does the Quran intercede on Judgement Day? 7 answers" and "Where is the altar in Islam? 7 answers on sacrifice".
+* Six new articles: "Did Jews before Jesus believe in the Trinity? 7 answers", "Did Muhammad say the Torah was uncorrupted? 6 answers", "Does the Quran intercede on Judgement Day? 7 answers", "Where is the altar in Islam? 7 answers on sacrifice", "Deuteronomy 13 and the test of a prophet: 7 answers" and "Justin Martyr and the missing verses: 7 answers on preservation".
 * 260 articles open with a sentence written for their own subject, and the 164 excerpts that ended "Read on." now end with a line written for the article.
 * Everyday words such as "dates", "works" and "John" no longer link to unrelated Glossary entries.
 

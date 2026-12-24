@@ -8861,5 +8861,61 @@
     "source": "https://clevelandart.org/art/1927.74"
    }
   ]
+ },
+ "test-of-a-prophet-in-deuteronomy": {
+  "featured": {
+   "file": "test-of-a-prophet-in-deuteronomy.avif",
+   "alt": "Cairo seen from above a city gate, with domes, minarets and the citadel in the distance.",
+   "caption": "Cairo from one of its gates, a lithograph by Louis Haghe after David Roberts, 1849 (Cleveland Museum of Art). Maimonides, whose code lists the Arabs among peoples free of idolatry, lived beside this city at Fustat.",
+   "artist": "Louis Haghe after David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/2012.258"
+  },
+  "inline": [
+   {
+    "file": "test-of-a-prophet-in-deuteronomy-1.avif",
+    "alt": "A worn parchment leaf of the Quran in brown Kufic script with red vowel dots.",
+    "caption": "A Quran leaf in Kufic script, probably from Egypt, 800s to 900s, with verses from 9:12 to 9:17 (Cleveland Museum of Art). The last of them bars idolaters from the care of God's mosques.",
+    "artist": "Unknown calligrapher, probably Egypt, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1933.482"
+   },
+   {
+    "file": "test-of-a-prophet-in-deuteronomy-2.avif",
+    "alt": "A walled town on the shore of the Sea of Galilee, seen from the hills above it.",
+    "caption": "Tiberias on the Sea of Galilee, a print after David Roberts, 1839 (Cleveland Museum of Art). The gospels place much of the preaching of Jesus around this lake.",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.80"
+   }
+  ]
+ },
+ "justin-martyr-missing-verses": {
+  "featured": {
+   "file": "justin-martyr-missing-verses.avif",
+   "alt": "A drawing of the Roman Forum as an open field with an avenue of trees and buildings on both sides.",
+   "caption": "The Roman Forum, a drawing by Lievin Cruyl, 1665 (Cleveland Museum of Art). Justin addressed his First Apology to the emperor Antoninus Pius in Rome.",
+   "artist": "Lievin Cruyl, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1943.270"
+  },
+  "inline": [
+   {
+    "file": "justin-martyr-missing-verses-1.avif",
+    "alt": "A large red and blue letter B opening the first Psalm in Latin, in black Gothic type.",
+    "caption": "The opening of the first Psalm in Latin, a lithograph by Alois Senefelder, 1818 to 1819 (Cleveland Museum of Art). Justin quotes Psalm 96 twice, and the two quotations differ.",
+    "artist": "Alois Senefelder, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/2006.178"
+   },
+   {
+    "file": "justin-martyr-missing-verses-2.avif",
+    "alt": "A drawing of two broad stairways climbing to the buildings on the Capitoline Hill in Rome.",
+    "caption": "The Capitol in Rome, a drawing by Lievin Cruyl, 1665 (Cleveland Museum of Art). Justin set his disputed verse before the emperor as the words of David.",
+    "artist": "Lievin Cruyl, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1943.264"
+   }
+  ]
  }
 }

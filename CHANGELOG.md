@@ -12,7 +12,8 @@ versioning.
 
 - Two listicles in Comparative Religion. `did-jews-before-jesus-believe-in-the-trinity` reads Sirach, the Wisdom of Solomon, the Targum of Isaiah, Philo and Acts 19 on the claim that the Trinity was Jewish first, and puts the same test to tawhid. `did-muhammad-say-the-torah-was-uncorrupted` reads Quran 66:12, the letter to Khaybar, the reply to four Jews of Medina and al-Bukhari's chapter heading to the end.
 - `quran-intercedes-on-judgement-day`, in Belief & Practices, reads the hadith in which the Quran and fasting plead for the believer, with the replies of Abu Ubayd, Ahmad ibn Hanbal, Ibn Qutayba and al-Tirmidhi. `altar-in-islam`, in Comparative Religion, follows sacrifice from Genesis to the Hajj and the feast.
-- Each of the four has three images (CC0), an abstract, a place in the reading order and pinned related articles. The theme ships 275 articles.
+- `test-of-a-prophet-in-deuteronomy`, in Comparative Religion, puts the message of Muhammad to the test of Deuteronomy 13 and 1 John 2:22, with Maimonides and the Talmud. `justin-martyr-missing-verses`, beside it, follows the verses Justin said had been cut through Irenaeus, Lactantius and the notes of his own edition.
+- Each of the six has three images (CC0), an abstract, a place in the reading order and pinned related articles. The theme ships 277 articles.
 
 ### Fixed
 

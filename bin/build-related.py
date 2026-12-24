@@ -78,6 +78,8 @@ PINS = {
     'did-muhammad-say-the-torah-was-uncorrupted': ['torah-on-the-cushion-hadith', 'does-islam-teach-the-bible-was-corrupted', 'quran-verses-on-torah-and-gospel', 'islamic-dilemma'],
     'quran-intercedes-on-judgement-day': ['uncreated-quran-and-the-logos', 'black-stone-and-kissing', 'end-of-time', 'jesus-the-word-of-god-in-the-quran'],
     'altar-in-islam': ['does-god-require-blood-to-forgive', 'hajj-rites-explained', 'did-abraham-build-the-kaaba', 'islamic-repentance-and-christian-atonement'],
+    'test-of-a-prophet-in-deuteronomy': ['prophet-like-moses-from-israel', 'muhammad-false-prophet-claim', 'is-the-mahdi-the-antichrist', 'what-the-talmud-says-about-jesus'],
+    'justin-martyr-missing-verses': ['early-christians-charged-others-with-corrupting-scripture', 'septuagint', 'bible-alteration-claim-before-islam', 'who-changed-the-bible'],
     'torah-on-the-cushion-hadith': ['ask-those-who-read-the-scripture', 'does-islam-teach-the-bible-was-corrupted', 'who-changed-the-bible', 'quran-verses-on-torah-and-gospel'],
     'who-changed-the-bible': ['does-islam-teach-the-bible-was-corrupted', 'bible-alteration-claim-before-islam', 'muhammad-never-wrote-it-down', 'manuscript-transmission'],
     'muhammad-never-wrote-it-down': ['who-changed-the-bible', 'uthman-copies', 'was-muhammad-illiterate-ummi', 'schacht-isnads-dating-hadith'],

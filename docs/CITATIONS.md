@@ -577,3 +577,16 @@ Every quotation was read in the source on 24 December 2026. Renderings marked "o
 - Genesis 4:10, 22:9-13, 25:13, 28:17-22, 33:20 and 35:7, Exodus 20:24-25, Numbers 6:13-14, Joshua 24:27, 1 Kings 8:46-50, Psalm 50:12-14, Proverbs 6:22, Isaiah 56:7 and 60:7, Ezekiel 43:18-19, Daniel 6:10, 9:17-19 and 9:26-27, John 12:47-49, Acts 21:20-26, Romans 8:34, Hebrews 10:18, 12:24 and 13:10-16 and 1 John 2:1 in the World English Bible; each destination opened on the Bible site or checked against its verse map.
 - New American Bible, Revised Edition, notes on Daniel 9:26-27 and Hebrews 13:10, bible.usccb.org. Hostile witness: the note on Hebrews 13:10 refers the altar to the sacrifice of Christ, and the article quotes that in full.
 - Images: Cleveland Museum of Art open access (CC0), 1924.822.4, 1927.74, 1927.139, 1993.39.1, 1993.39.2 and 2012.246, records read through its API. None is used elsewhere on the site.
+
+## Deuteronomy 13; Justin Martyr's missing verses (1.226.0, 2026-12-24)
+
+Every quotation was read in the source on 24 December 2026.
+
+- Quran 2:79, 2:133, 3:45, 3:144, 4:157, 5:48, 5:72, 5:75, 12:108, 15:9, 38:5, 53:23 and 112:3 in A. Yusuf Ali, read through the Quran.com API (translation 22).
+- Sahih al-Bukhari 1882, 4287 and 7372 and Sunan Abi Dawud 4324 (sahih per al-Albani and al-Arna'ut) in fawazahmed0's hadith-api.
+- Genesis 14:19, Exodus 6:3, Deuteronomy 13:1-8 and 34:5, 2 Kings 2:11, Psalm 96:10, Jeremiah 11:19, Mark 12:29, John 17:3 and 1 John 2:18-24 and 4:2-3 in the World English Bible. New American Bible, Revised Edition, introduction and notes to 1 John, bible.usccb.org.
+- Maimonides, *Mishneh Torah*, Forbidden Foods 11:7 and Foundations of the Torah 9:1 (Touger), and Babylonian Talmud, Sanhedrin 43a (William Davidson edition), through the Sefaria API. The sentence calling Christians idolaters is the uncensored reading reported in Touger's note. The article says so and gives the Rama's milder ruling.
+- Justin, *Dialogue with Trypho* 69, 71-73 and 120 and *First Apology* 1 and 41, with the notes of the Ante-Nicene Fathers, ccel.org. Otto's note that a Christian added "from the wood" carries an American editor's bracket, "A statement not proved", which the article quotes.
+- Irenaeus, *Against Heresies* 3.20.4, 4.22.1, 4.33.12 and 5.31.1; Lactantius, *Divine Institutes* 4.18; Tertullian, *Against Marcion* 3.19: newadvent.org.
+- Rahlfs, *Septuaginta*, on Psalm 95:10, rests on the check already recorded for `early-christians-charged-others-with-corrupting-scripture`.
+- Images: Cleveland Museum of Art open access (CC0), 1927.80, 1933.482, 1943.264, 1943.270, 2006.178 and 2012.258, records read through its API. None is used elsewhere on the site.

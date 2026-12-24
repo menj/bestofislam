@@ -130,6 +130,7 @@
         "content\/jihad-killed-millions-claim.json": "311fb613c0cfe76743272daf939381b1",
         "content\/jihad-meaning-quran-hadith-jurists.json": "f5f0b8791b39b534f7f855f3cb4ddcdc",
         "content\/jizya.json": "d37b4541f76b24f9b259a5f9a3aafc07",
+        "content\/justin-martyr-missing-verses.json": "6faf2fda9e3664414fb4096cf186d58d",
         "content\/kaab-ibn-al-ashraf-and-the-poets.json": "db0a9204cebbeb20d9f720cbf0f273a2",
         "content\/kaaba-witnesses.json": "75b5b8a7b5fb5420e78772af64cc6779",
         "content\/kharijites-and-takfir.json": "7e6d3b3ac26c0b7c60fb308b0251ba1e",
@@ -239,6 +240,7 @@
         "content\/taqiyya-myths.json": "3170d3e6b4c3ea41f7345b66f2febab4",
         "content\/temporary-marriage-mutah.json": "c43952fcdc39081bdbb1e9272cd7bf47",
         "content\/terrorism-and-muslims-the-data.json": "aee7a721831e564ba2b8b290f17a3c55",
+        "content\/test-of-a-prophet-in-deuteronomy.json": "8a58bb45b781b7f875f6f7c5b97cae26",
         "content\/three-divorces-and-the-one-night-marriage.json": "9adfda2a30ee178ea1cba1f894460e63",
         "content\/torah-on-the-cushion-hadith.json": "38256039a1ce79d8db68387123c0b4ca",
         "content\/trinity-in-the-hebrew-bible-tested.json": "3fe52a4568ef73976514933f1ff96683",
@@ -275,8 +277,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "185f5dbf175c25f362c0e4578a9526d8",
         "content\/women-in-the-prophets-life.json": "af0a388ef68e42523ce37be9dfc7b41c",
         "content\/women-leading-prayer.json": "8441bb1395e85fb7e3b6f68f56ecf725",
-        "inc\/data\/seed.json": "ad35558b7c3d373259914da995b2fdef",
+        "inc\/data\/seed.json": "a5d02c668b0bd7c8488cf0e15b6a8de5",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "333fb452515aa301f4c90641d57fb7a0"
+    "checksum": "7462d54b7c2eeec496b83779eecb5700"
 }
