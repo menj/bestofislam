@@ -485,7 +485,7 @@
   "sources": [],
   "terms": [
    "salah",
-   "friday",
+   "jumuah-al",
    "itikaf",
    "mihrab",
    "qiblah",
@@ -1668,28 +1668,36 @@
  {
   "slug": "mumin",
   "title": "Mu'min",
-  "ar": "مؤمن",
-  "tr": "Muʾmin",
-  "def": "A man who has iman, faith; the plural is muʾminūn.",
+  "ar": "مؤمن / مؤمنة",
+  "tr": "Muʾmin, fem. Muʾminah",
+  "def": "A person who has iman, faith; the feminine is muʾminah, and the plurals are muʾminūn and muʾmināt.",
   "what": [
-   "<em>Muʾmin</em> is a man who holds <em>īmān</em>, faith, meaning belief in God, His angels, His books, His messengers, the Last Day and the divine decree. The Quran says, “Only those are Believers who have believed in Allah and His Messenger, and have never since doubted” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=15\">49:15</a>). <em>Al-Muʾmin</em> is also one of the names of God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=23\">59:23</a>). The Quran distinguishes it from <em>muslim</em>. In one passage the desert Arabs say, “We believe”, and the Quran replies that they should say, “We have submitted”, since faith has not yet entered their hearts (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=14\">49:14</a>). The word <em>muʾmin</em> thus names a faith held inwardly and shown in action."
+   "<em>Muʾmin</em> is one who holds <em>īmān</em>, faith, meaning belief in God, His angels, His books, His messengers, the Last Day and the divine decree. The Quran says, “Only those are Believers who have believed in Allah and His Messenger, and have never since doubted” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=15\">49:15</a>). <em>Al-Muʾmin</em> is also one of the names of God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=23\">59:23</a>). The Quran distinguishes it from <em>muslim</em>. In one passage the desert Arabs say, “We believe”, and the Quran replies that they should say, “We have submitted”, since faith has not yet entered their hearts (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=14\">49:14</a>). The word <em>muʾmin</em> thus names a faith held inwardly and shown in action."
   ],
   "misread": "Translating it as “believer” is acceptable, but “faithful” alone can lose that the word means a person with settled inner faith as well as outward practice.",
   "sources": [],
   "terms": [
    "iman",
-   "muminah",
    "islam",
    "kafir",
-   "muflih"
+   "muflih",
+   "family"
   ],
   "articles": [],
   "type": "belief",
-  "aliases": [],
-  "faruqi": {
-   "page": 23,
-   "term": "MU'MIN"
-  },
+  "aliases": [
+   "Mu'minah"
+  ],
+  "faruqi": [
+   {
+    "page": 23,
+    "term": "MU'MIN"
+   },
+   {
+    "page": 24,
+    "term": "MU'MINAH"
+   }
+  ],
   "lexicon": {
    "root": "أ م ن",
    "notes": [
@@ -1698,37 +1706,7 @@
      "ar": "وَما أَنْتَ بِمُؤْمِنٍ لَنا وَلَوْ كُنَّا صادِقِينَ [يوسف/ 17] قيل: معناه: بمصدق لنا، إلا أنّ الإيمان هو التصديق الذي معه أمن",
      "gloss": "On 12:17, \"thou wilt never believe us\", al-Rāghib notes that <em>muʾmin</em> there is taken to mean one who accepts what is said as true. <em>Īmān</em>, he adds, is assent that brings security with it.",
      "url": "https://arabiclexicon.hawramani.com/?p=248#a8f479"
-    }
-   ]
-  }
- },
- {
-  "slug": "muminah",
-  "title": "Mu'minah",
-  "ar": "مؤمنة",
-  "tr": "Muʾminah",
-  "def": "A woman who has iman, faith; the plural is muʾmināt.",
-  "what": [
-   "<em>Muʾminah</em> is the feminine of <em>muʾmin</em>: a woman who holds <em>īmān</em>, faith. The Quran addresses women and men together, with the same standing before God. One verse lists them side by side: the Muslim men and women, the believing men and women, and so on through the qualities of devotion, truthfulness, patience, humility and remembrance, and it promises forgiveness and a great reward to them all (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=35\">33:35</a>). Another verse says that the believing men and women are protectors of one another, enjoining what is right and forbidding what is wrong (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=71\">9:71</a>). The plural, <em>muʾmināt</em>, is used for believing women as a group."
-  ],
-  "misread": "The Quran’s address to “the believing men and women” is sometimes missed in translations that render the masculine plural alone.",
-  "sources": [],
-  "terms": [
-   "mumin",
-   "iman",
-   "islam",
-   "family"
-  ],
-  "articles": [],
-  "type": "belief",
-  "aliases": [],
-  "faruqi": {
-   "page": 24,
-   "term": "MU'MINAH"
-  },
-  "lexicon": {
-   "root": "أ م ن",
-   "notes": [
+    },
     {
      "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
      "ar": "والإِيمان يستعمل تارة اسما للشريعة التي جاء بها محمّد عليه الصلاة والسلام، وعلى ذلك: الَّذِينَ آمَنُوا وَالَّذِينَ هادُوا وَالصَّابِئُونَ [المائدة/ 69] ، ويوصف به كلّ من دخل في شريعته مقرّا بالله وبنبوته. قيل: وعلى هذا قال تعالى: وَما يُؤْمِنُ أَكْثَرُهُمْ بِاللَّهِ إِلَّا وَهُمْ مُشْرِكُونَ [يوسف/ 106] . وتارة يستعمل على سبيل المدح، ويراد به إذعان النفس للحق على سبيل التصديق",
@@ -1736,7 +1714,16 @@
      "url": "https://arabiclexicon.hawramani.com/?p=248#a8f479"
     }
    ]
-  }
+  },
+  "sections": [
+   {
+    "h": "Muʾminah, the believing woman",
+    "p": [
+     "<em>Muʾminah</em> is the feminine, and <em>muʾmināt</em> is used for believing women as a group. The Quran addresses women and men together, with the same standing before God. One verse names them side by side through the qualities of devotion, truthfulness, patience, humility, charity, fasting, chastity and remembrance, and ends, “for them has Allah prepared forgiveness and great reward” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=35\">33:35</a>). Another says, “The Believers, men and women, are protectors one of another: they enjoin what is just, and forbid what is evil” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=71\">9:71</a>).",
+     "Translations that render the masculine plural alone can hide this address to “the believing men and women”."
+    ]
+   }
+  ]
  },
  {
   "slug": "munkar-al",

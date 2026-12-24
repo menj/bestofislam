@@ -38,5 +38,53 @@
 	"urf-al": {
 		"title": "'Urf, al-",
 		"target": "custom"
+	},
+	"fahishah-al": {
+		"title": "Fahishah, al-",
+		"target": "fahisha"
+	},
+	"salla": {
+		"title": "Salla",
+		"target": "salah"
+	},
+	"shahada": {
+		"title": "Shahada",
+		"target": "shahadah-al"
+	},
+	"friday": {
+		"title": "Friday",
+		"target": "jumuah-al"
+	},
+	"taghiyah": {
+		"title": "Taghiyah",
+		"target": "tagha"
+	},
+	"muminah": {
+		"title": "Mu'minah",
+		"target": "mumin"
+	},
+	"khabithah-al": {
+		"title": "Khabithah, al-",
+		"target": "khabith-al"
+	},
+	"al-hamdu-lillahi": {
+		"title": "Al-Hamdu Lillahi",
+		"target": "al-hamdu-lillah"
+	},
+	"dall": {
+		"title": "Dall",
+		"target": "dalal"
+	},
+	"dalla": {
+		"title": "Dalla",
+		"target": "dalal"
+	},
+	"knowledge": {
+		"title": "Knowledge",
+		"target": "ilm-al"
+	},
+	"istaghfara": {
+		"title": "Istaghfara",
+		"target": "istighfar"
 	}
 }

@@ -6,6 +6,14 @@ versioning.
 
 ## [Unreleased]
 
+## [1.228.0] - 2026-12-24
+
+### Changed
+
+- Twelve Glossary entries are merged into the eleven they repeated, leaving 806: Fahishah into Fahisha, Salla into Salah, Shahada into Shahadah, Friday into Jumu'ah, Taghiyah into Tagha, Mu'minah into Mu'min, Khabithah into Khabith, Al-Hamdu Lillahi into Al-Hamdu Lillah, Dall and Dalla into Dalal, Knowledge into ʿIlm, Istaghfara into Istighfar. Each surviving entry takes in what the other said, its dictionary notes, its Faruqi reference and its names. `BOI_GLOSSARY_VERSION` is 39.
+- The old addresses redirect through Rank Math, and the unedited old pages become drafts, by the same steps as in 1.225.0.
+- Quran quotations brought into the merged text are in Yusuf Ali's wording, and four hadith there gain their numbers (Sahih Muslim 223, 854, 856 and 2734).
+
 ## [1.227.1] - 2026-12-24
 
 ### Fixed

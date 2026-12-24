@@ -16,13 +16,13 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.227.1, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.228.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
 | Settings | One option, `boi_settings` (`BOI_OPTION_KEY`); nine tabs under Appearance, Theme Options (`themes.php?page=boi-settings`): Display, Schema, Voting, Content, Search engines, Access, Security, Images, Errors. Contextual Links has its own screen (`boi_cl`) with Domains, Phrases and Rules |
-| Seeded content | 8 sections, 23 categories, 164 tags (lowercase names), 277 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 818 Glossary entries (`inc/glossary-data/`) |
-| Data versions | `BOI_GLOSSARY_VERSION` 38, `BOI_TERMS_VERSION` 4 |
+| Seeded content | 8 sections, 23 categories, 164 tags (lowercase names), 277 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 806 Glossary entries (`inc/glossary-data/`) |
+| Data versions | `BOI_GLOSSARY_VERSION` 39, `BOI_TERMS_VERSION` 4 |
 | Votes table | `{prefix}_boi_votes` |
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
 | Drop-in marker | `Best of Islam error drop-in` (`BOI_ERR_MARKER`); static copies in `wp-content/bestofislam-errors/` |
@@ -773,7 +773,7 @@ The owner asked on 2026-11-05 to "only use this style of layout (not the colours
 
 ### D15. The glossary is pages, not a post type
 
-Version 38 keeps merged spellings in the surviving entry as search aliases. A separate map in `inc/data/glossary-merges.json` keeps these ten pairs out of the historical deletion routine. A successful Rank Math rule precedes archiving an unchanged duplicate as a draft.
+Versions 38 and 39 keep merged names in the surviving entry as search aliases, and version 39 also carries over what each merged entry said that the survivor did not. A separate map in `inc/data/glossary-merges.json` keeps these 22 pairs out of the historical deletion routine. A successful Rank Math rule precedes archiving an unchanged duplicate as a draft.
 
 The Glossary is a page with one child page per term, an index block that lists
 the children, and a related-links block. A custom post type would add an A to Z

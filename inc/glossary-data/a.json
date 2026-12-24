@@ -460,7 +460,6 @@
    "taqwa",
    "qiraat",
    "janabah-al",
-   "salla",
    "taharah"
   ],
   "articles": [],
@@ -1803,7 +1802,7 @@
    "faqih",
    "education",
    "alim-al",
-   "knowledge"
+   "ilm-al"
   ],
   "articles": [
    "indonesia"
@@ -4175,29 +4174,40 @@
   "tr": "al-Ḥamdu li-llāh",
   "def": "“All praise and thanksgiving be to Allah”: said after finishing eating, drinking or any other activity.",
   "what": [
-   "The words mean that praise and thanks belong to God. They open the Fatiha, “Praise be to God, Lord of the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=2\">1:2</a>), and they come to the lips of a Muslim after a meal, after a drink, after sneezing, on good news, on safe arrival and at the close of any task. A hadith in Sahih Muslim, reported by Anas, says that God is pleased with the servant who eats a morsel or drinks a draught and praises Him for it. The phrase is also the ordinary answer to the question “How are you?”, and it keeps the thought of God close in daily speech."
+   "The words mean that praise and thanks belong to God. They open the Fatiha, “Praise be to Allah, the Cherisher and Sustainer of the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=2\">1:2</a>), and they come to the lips of a Muslim after a meal, after a drink, after sneezing, on good news, on safe arrival and at the close of any task. A hadith in Sahih Muslim, reported by Anas, says that God is pleased with the servant who eats a morsel or drinks a draught and praises Him for it (<a href=\"https://sunnah.com/muslim:2734a\">Sahih Muslim 2734</a>). The phrase is also the ordinary answer to the question “How are you?”, and it keeps the thought of God close in daily speech."
   ],
   "misread": "Rendered “thank God”, it captures the gratitude but leaves out the praise that <em>ḥamd</em> includes.",
-  "sources": [],
+  "sources": [
+   "The Prophet (peace be upon him) said that <em>al-ḥamdu li-llāh</em> fills the scale of deeds (<a href=\"https://sunnah.com/muslim:223\">Sahih Muslim 223</a>)."
+  ],
   "terms": [
-   "al-hamdu-lillahi",
    "dhikr",
    "dua",
    "common-phrases",
    "al-hamdu-lillah-alladhi-atamana",
-   "al-hamdu-lillah-rabb-al-alamin-rahimakum-allah-ajmain"
+   "al-hamdu-lillah-rabb-al-alamin-rahimakum-allah-ajmain",
+   "fatiha",
+   "alamin-al"
   ],
   "articles": [],
   "type": "worship",
   "aliases": [
    "Alhamdulillah",
    "Alhamdu Lillah",
-   "Hamdala"
+   "Hamdala",
+   "Al-Hamdu Lillahi",
+   "Alhamdulillah Rabb Al-Alamin"
   ],
-  "faruqi": {
-   "page": 61,
-   "term": "AL ḤAMDU LILLAH."
-  },
+  "faruqi": [
+   {
+    "page": 61,
+    "term": "AL ḤAMDU LILLAH."
+   },
+   {
+    "page": 56,
+    "term": "AL ḤAMDU LILLAHI or AL ḤAMDU LILLAHI RABB AL ‘ĀLAMĪN"
+   }
+  ],
   "lexicon": {
    "root": "ح م د",
    "notes": [
@@ -4208,7 +4218,15 @@
      "url": "https://arabiclexicon.hawramani.com/?p=1263#ae66ae"
     }
    ]
-  }
+  },
+  "sections": [
+   {
+    "h": "The longer form",
+    "p": [
+     "<em>Al-ḥamdu li-llāhi rabbi l-ʿālamīn</em> is the second verse of the Fatiha. The Quran gives the same words as the close of the prayer of those in Paradise (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=10\">10:10</a>) and as the cry on all sides after the judgement (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=75\">39:75</a>). Muslims therefore use them to end a task, a speech or a prayer, ascribing every success to God."
+    ]
+   }
+  ]
  },
  {
   "slug": "al-hamdu-lillah-alladhi-atamana",
@@ -4292,35 +4310,6 @@
   "faruqi": {
    "page": 63,
    "term": "AL ḤAMDU LILLAH RABB AL ‘ĀLAMĪN... RAḤIMAKUM ALLAH... AJMA‘ĪN."
-  }
- },
- {
-  "slug": "al-hamdu-lillahi",
-  "title": "Al-Hamdu Lillahi",
-  "ar": "الحمد لله / الحمد لله رب العالمين",
-  "tr": "al-Ḥamdu li-llāhi / al-Ḥamdu li-llāhi rabbi l-ʿālamīn",
-  "def": "Praise and thanksgiving to Allah, Lord of the universe, said at the end of any activity.",
-  "what": [
-   "The longer form is the second verse of the Fatiha, “Praise be to God, Lord of the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=1&amp;verse=2\">1:2</a>). The Quran says that the last prayer of those in Paradise will be “Praise be to God, Lord of the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=10\">10:10</a>), and the same words close the account of the judgement (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=75\">39:75</a>). Muslims therefore use them to end a task, a speech or a prayer. The phrase unites praise and gratitude and ascribes every success to God. It is among the most frequent words on Muslim lips."
-  ],
-  "misread": "",
-  "sources": [
-   "A hadith in Sahih Muslim, reported by Abu Malik al-Ashʿarī, says that <em>al-ḥamdu li-llāh</em> fills the scale of deeds."
-  ],
-  "terms": [
-   "al-hamdu-lillah",
-   "fatiha",
-   "alamin-al",
-   "dhikr"
-  ],
-  "articles": [],
-  "type": "worship",
-  "aliases": [
-   "Alhamdulillah Rabb Al-Alamin"
-  ],
-  "faruqi": {
-   "page": 56,
-   "term": "AL ḤAMDU LILLAHI or AL ḤAMDU LILLAHI RABB AL ‘ĀLAMĪN"
   }
  },
  {
@@ -4552,7 +4541,7 @@
    "allah",
    "creation",
    "fatiha",
-   "al-hamdu-lillahi"
+   "al-hamdu-lillah"
   ],
   "articles": [],
   "type": "belief",
@@ -5009,7 +4998,7 @@
   ],
   "terms": [
    "aqil",
-   "knowledge",
+   "ilm-al",
    "reason-and-faith"
   ],
   "articles": [],
@@ -5081,7 +5070,7 @@
   ],
   "terms": [
    "aqala",
-   "knowledge",
+   "ilm-al",
    "reason-and-faith",
    "age-of-responsibility"
   ],
@@ -5221,7 +5210,7 @@
   "sources": [],
   "terms": [
    "istighfar",
-   "friday",
+   "jumuah-al",
    "eid",
    "imam"
   ],
@@ -5391,7 +5380,7 @@
    "tafsir",
    "dreams",
    "quran",
-   "knowledge"
+   "ilm-al"
   ],
   "articles": [],
   "type": "term",

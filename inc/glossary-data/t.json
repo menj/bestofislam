@@ -857,24 +857,32 @@
   "tr": "Ṭaghā",
   "def": "To exceed all limits by seizing illegitimate power or by enforcing rules that violate the Shariah",
   "what": [
-   "The verb <em>ṭaghā</em> carries the sense of overflowing a boundary. The Quran uses it of water that rose beyond its bounds (<a href=\"https://corpus.quran.com/translation.jsp?chapter=69&amp;verse=11\">69:11</a>) and of Pharaoh, who is told to go to the one who “has transgressed” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=24\">20:24</a>). It also warns that a person becomes <em>yaṭghā</em> when he sees himself as self-sufficient (<a href=\"https://corpus.quran.com/translation.jsp?chapter=96&amp;verse=6\">96:6</a>). In the sense given by Ismail al Faruqi, the word names the abuse of power: a ruler or authority assumes a right that belongs to Allah alone, or imposes prescriptions that contradict the divine law. Related words are <em>ṭāghiyah</em>, a tyrant, and its plural <em>ṭughāh</em>."
+   "The verb <em>ṭaghā</em> carries the sense of overflowing a boundary. The Quran uses it of water that rose beyond its bounds (<a href=\"https://corpus.quran.com/translation.jsp?chapter=69&amp;verse=11\">69:11</a>) and of Pharaoh, who is told to go to the one who “has transgressed” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=24\">20:24</a>). It also warns that a person becomes <em>yaṭghā</em> when he sees himself as self-sufficient (<a href=\"https://corpus.quran.com/translation.jsp?chapter=96&amp;verse=6\">96:6</a>). In the sense given by Ismail al Faruqi, the word names the abuse of power: a ruler or authority assumes a right that belongs to Allah alone, or imposes prescriptions that contradict the divine law."
   ],
-  "misread": "That it is a general word for any wrongdoing, when it names the overstepping of limits by someone who holds power.",
+  "misread": "That it is a general word for any wrongdoing, or a purely political word for a dictator. The root describes any exceeding of the bounds set by God, and the abuse of power is its clearest case.",
   "sources": [],
   "terms": [
-   "taghiyah",
    "zulm",
    "sharia",
    "pharaoh",
-   "zalim"
+   "zalim",
+   "thamud"
   ],
   "articles": [],
   "type": "term",
-  "aliases": [],
-  "faruqi": {
-   "page": 38,
-   "term": "ṬAGHĀ"
-  },
+  "aliases": [
+   "Taghiyah"
+  ],
+  "faruqi": [
+   {
+    "page": 38,
+    "term": "ṬAGHĀ"
+   },
+   {
+    "page": 38,
+    "term": "ṬAGHĪYAH"
+   }
+  ],
   "lexicon": {
    "root": "ط غ ي",
    "notes": [
@@ -883,9 +891,23 @@
      "ar": "طَغَوْتُ وطَغَيْتُ طَغَوَاناً وطُغْيَاناً، وأَطْغَاهُ كذا: حمله على الطُّغْيَانِ، وذلك تجاوز الحدّ في العصيان. قال تعالى: اذْهَبْ إِلى فِرْعَوْنَ إِنَّهُ طَغى [النازعات/ 17]",
      "gloss": "Al-Rāghib defines <em>ṭughyān</em> as passing the limit in disobedience, and cites 79:17, \"Go to Pharaoh, he has transgressed\".",
      "url": "https://arabiclexicon.hawramani.com/?p=61784#b78440"
+    },
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "وقوله: إِنَّا لَمَّا طَغَى الْماءُ [الحاقة/ 11] ، فاستعير الطُّغْيَانُ فيه لتجاوز الماء الحدّ، وقوله: فَأُهْلِكُوا بِالطَّاغِيَةِ [الحاقة/ 5] ، فإشارة إلى الطّوفان",
+     "gloss": "Al-Rāghib says <em>ṭughyān</em> is borrowed in 69:11 for water passing its bounds, and that <em>al-ṭāghiya</em> in 69:5, \"they were destroyed by the <em>ṭāghiya</em>\", points to the flood.",
+     "url": "https://arabiclexicon.hawramani.com/?p=61784#b78440"
     }
    ]
-  }
+  },
+  "sections": [
+   {
+    "h": "Ṭāghiyah, the noun",
+    "p": [
+     "<em>Ṭāghiyah</em> is formed from the verb. Faruqi lists it as a verbal noun, with the plural <em>ṭughāh</em>. In Arabic it can name the act of transgression and also the person who commits it, a tyrant who rules without regard for any bound. The Quran says that Thamud were destroyed by the <em>ṭāghiyah</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=69&amp;verse=5\">69:5</a>), which Mujahid explained as their sins and Ibn Zayd as their transgression (<em>Jāmiʿ al-bayān</em>, vol. 23, p. 571). Because the word concerns power used without limit, it is closely linked with <em>ẓulm</em>, injustice."
+    ]
+   }
+  ]
  },
  {
   "slug": "taghammada-allah-al-faqid-bi-rahmatih",
@@ -911,42 +933,6 @@
   "faruqi": {
    "page": 60,
    "term": "TAGHAMMADA ALLAH AL FAQĪD BI RAḤMATIH WA ASKANAHU JANNATAH WA ALHAMAKUM AL ṢABRA WA'L AZĀ’."
-  }
- },
- {
-  "slug": "taghiyah",
-  "title": "Taghiyah",
-  "ar": "طاغية",
-  "tr": "Ṭāghiyah",
-  "def": "Noun from the verb tagha, naming the overstepping of all limits and used for a tyrant; the plural is tughah",
-  "what": [
-   "<em>Ṭāghiyah</em> is formed from the verb <em>ṭaghā</em>, to exceed every limit. Ismail al Faruqi lists it as a verbal noun, with the plural <em>ṭughāh</em>. In Arabic it can name the act of transgression and also the person who commits it, a tyrant who rules without regard for any bound. The Quran uses the word in the account of Thamud, who were destroyed by the <em>ṭāghiyah</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=69&amp;verse=5\">69:5</a>), a term Mujahid explained as their sins and Ibn Zayd as their transgression (<em>Jāmiʿ al-bayān</em>, vol. 23, p. 571). Because the word concerns power used without limit, it is closely linked with <em>zulm</em>, injustice."
-  ],
-  "misread": "That it is a purely political word for a dictator, when the root describes any exceeding of the bounds set by Allah.",
-  "sources": [],
-  "terms": [
-   "tagha",
-   "zulm",
-   "zalim",
-   "thamud"
-  ],
-  "articles": [],
-  "type": "term",
-  "aliases": [],
-  "faruqi": {
-   "page": 38,
-   "term": "ṬAGHĪYAH"
-  },
-  "lexicon": {
-   "root": "ط غ ي",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "وقوله: إِنَّا لَمَّا طَغَى الْماءُ [الحاقة/ 11] ، فاستعير الطُّغْيَانُ فيه لتجاوز الماء الحدّ، وقوله: فَأُهْلِكُوا بِالطَّاغِيَةِ [الحاقة/ 5] ، فإشارة إلى الطّوفان",
-     "gloss": "Al-Rāghib says <em>ṭughyān</em> is borrowed in 69:11 for water passing its bounds, and that <em>al-ṭāghiya</em> in 69:5, \"they were destroyed by the <em>ṭāghiya</em>\", points to the flood.",
-     "url": "https://arabiclexicon.hawramani.com/?p=61784#b78440"
-    }
-   ]
   }
  },
  {
@@ -1130,7 +1116,7 @@
    "creation",
    "earth",
    "environment",
-   "knowledge"
+   "ilm-al"
   ],
   "articles": [],
   "type": "term",

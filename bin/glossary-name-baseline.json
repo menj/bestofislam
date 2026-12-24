@@ -39,10 +39,6 @@
   "amala",
   "deeds"
  ],
- "fahisha": [
-  "fahisha",
-  "fahishah-al"
- ],
  "falah": [
   "aflaha",
   "falah"
@@ -66,10 +62,6 @@
  "huda": [
   "hada",
   "huda"
- ],
- "jumah": [
-  "friday",
-  "jumuah-al"
  ],
  "kufr": [
   "kafara",
@@ -131,10 +123,6 @@
   "al-salamu-alaykum-wa-rahmah-allah",
   "salam"
  ],
- "salat": [
-  "salah",
-  "salla"
- ],
  "salawat": [
   "al-salatu-wal-salamu-ala-sayyidina-muhammad",
   "honorifics",
@@ -143,14 +131,6 @@
  "shafaa": [
   "intercession",
   "shafa"
- ],
- "shahada": [
-  "shahada",
-  "shahadah-al"
- ],
- "shahid": [
-  "martyrdom-and-the-dead",
-  "shahada"
  ],
  "subhan allah": [
   "common-phrases",

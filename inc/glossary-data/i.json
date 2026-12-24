@@ -1324,11 +1324,12 @@
   "slug": "istighfar",
   "title": "Istighfar",
   "type": "worship",
-  "ar": "استغفار",
-  "tr": "Istighfār",
+  "ar": "استغفار / استغفر",
+  "tr": "Istighfār; verb Istaghfara",
   "def": "Asking God’s forgiveness, which the Quran urges and links with blessing and relief.",
   "what": [
-   "“Seek forgiveness from your Lord; He is ever Forgiving; He will send down rain upon you in abundance” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=71&amp;verse=10\">71:10–11</a>). The Prophet (peace be upon him) is reported to have sought God’s forgiveness more than seventy times a day (<a href=\"https://sunnah.com/bukhari:6307\">Sahih al-Bukhari 6307</a>). “Astaghfir Allah” is said after the prayer."
+   "<em>Istighfār</em> is the noun of <em>istaghfara</em>, to ask for forgiveness (<em>maghfira</em>), and in Islamic usage to ask God to cover and pardon one’s sins. Noah told his people, “Ask forgiveness from your Lord; for He is Oft-Forgiving; He will send rain to you in abundance” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=71&amp;verse=10\">71:10–11</a>). The Quran describes the God-conscious as those who, when they have done wrong, “earnestly bring Allah to mind, and ask for forgiveness for their sins” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=135\">3:135</a>).",
+   "The Prophet (peace be upon him) is reported to have sought God’s forgiveness more than seventy times a day (<a href=\"https://sunnah.com/bukhari:6307\">Sahih al-Bukhari 6307</a>), so the practice belongs to the best of people as well as to sinners. Muslims say <em>astaghfir Allāh</em>, “I seek God’s forgiveness”, after the prayer and in daily life."
   ],
   "misread": "",
   "sources": [],
@@ -1336,14 +1337,14 @@
    "dua",
    "atonement-and-repentance",
    "common-phrases",
-   "istaghfara",
    "forgiveness",
    "jonah"
   ],
   "articles": [],
   "aliases": [
    "Astaghfirullah",
-   "Astagfirullah"
+   "Astagfirullah",
+   "Istaghfara"
   ],
   "lexicon": {
    "root": "غ ف ر",
@@ -1353,9 +1354,21 @@
      "ar": "والاسْتِغْفَارُ: طلب ذلك بالمقال والفعال، وقوله: اسْتَغْفِرُوا رَبَّكُمْ إِنَّهُ كانَ غَفَّاراً [نوح/ 10] ، لم يؤمروا بأن يسألوه ذلك باللّسان فقط بل باللّسان وبالفعال",
      "gloss": "Al-Rāghib defines <em>istighfār</em> as asking for forgiveness in word and in deed. On 71:10, \"Ask forgiveness from your Lord\", he says they were told to ask with the tongue and with their actions together.",
      "url": "https://arabiclexicon.hawramani.com/?p=2755#59becf"
+    },
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "فقد قيل: الِاسْتِغْفَارُ باللّسان من دون ذلك بالفعال فعل الكذّابين",
+     "gloss": "Asking forgiveness with the tongue alone, without deeds, al-Rāghib reports, has been called the act of liars.",
+     "url": "https://arabiclexicon.hawramani.com/?p=2755#59becf"
     }
    ]
-  }
+  },
+  "faruqi": [
+   {
+    "page": 41,
+    "term": "ISTAGHFARA"
+   }
+  ]
  },
  {
   "slug": "itikaf",
@@ -1634,18 +1647,25 @@
    "The Quran says that those who truly fear God among His servants are the people of knowledge (<a href=\"https://corpus.quran.com/translation.jsp?chapter=35&amp;verse=28\">35:28</a>). In the classical period the word was carried into medicine, astronomy, mathematics and other fields."
   ],
   "terms": [
-   "knowledge",
    "education",
    "reason-and-faith",
    "philosophy",
-   "khabir-al"
+   "khabir-al",
+   "quran",
+   "alim",
+   "aqala",
+   "aqil"
   ],
   "articles": [],
   "type": "term",
   "aliases": [
    "Al-ʿIlm",
    "Ilm",
-   "Al-Ilm"
+   "Al-Ilm",
+   "Knowledge",
+   "Learning",
+   "Study",
+   "Literacy"
   ],
   "faruqi": {
    "page": 39,
@@ -1659,9 +1679,23 @@
      "ar": "العِلْمُ: إدراك الشيء بحقيقته",
      "gloss": "Al-Rāghib defines <em>ʿilm</em> as grasping a thing as it truly is. He then divides it into grasping the thing itself and judging that something is, or is not, true of it.",
      "url": "https://arabiclexicon.hawramani.com/?p=812#777d82"
+    },
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "والعِلْمُ من وجه ضربان: نظريّ وعمليّ.فالنّظريّ: ما إذا علم فقد كمل، نحو: العلم بموجودات العالَم.والعمليّ: ما لا يتمّ إلا بأن يعمل كالعلم بالعبادات",
+     "gloss": "Al-Rāghib divides knowledge into the theoretical, which is complete once known, such as knowledge of what exists in the world, and the practical, which is complete only when acted on, such as knowledge of worship.",
+     "url": "https://arabiclexicon.hawramani.com/?p=812#777d82"
     }
    ]
-  }
+  },
+  "sections": [
+   {
+    "h": "The duty to seek knowledge",
+    "p": [
+     "The first revelation was “Proclaim! (or read!) in the name of thy Lord and Cherisher, Who created” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=96&amp;verse=1\">96:1</a>), and it goes on to speak of the pen and of teaching man what he did not know (<a href=\"https://corpus.quran.com/translation.jsp?chapter=96&amp;verse=4\">96:4–5</a>). The Prophet (peace be upon him) said that seeking knowledge is a duty on every Muslim (<a href=\"https://sunnah.com/ibnmajah:224\">Ibn Majah 224</a>), and that God eases the way to Paradise for one who travels in search of it (<a href=\"https://sunnah.com/muslim:2699a\">Sahih Muslim 2699</a>). The Quran asks people to study creation (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=190\">3:190–191</a>) and to travel and see how God began it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=20\">29:20</a>)."
+    ]
+   }
+  ]
  },
  {
   "slug": "immah",
@@ -1762,7 +1796,7 @@
    "muhammad",
    "honorifics",
    "angels",
-   "friday"
+   "jumuah-al"
   ],
   "articles": [],
   "type": "worship",
@@ -1826,7 +1860,7 @@
   "terms": [
    "amen",
    "dua",
-   "friday",
+   "jumuah-al",
    "salah"
   ],
   "articles": [],
@@ -1851,7 +1885,7 @@
   "terms": [
    "adhan",
    "salah",
-   "friday",
+   "jumuah-al",
    "imam"
   ],
   "articles": [],
@@ -1967,42 +2001,6 @@
   }
  },
  {
-  "slug": "istaghfara",
-  "title": "Istaghfara",
-  "ar": "استغفر",
-  "tr": "Istaghfara",
-  "def": "To seek God’s forgiveness by asking Him to cover and pardon one’s sins.",
-  "what": [
-   "<em>Istaghfara</em> means to ask for forgiveness (<em>maghfira</em>), and in Islamic usage to ask God to pardon one’s sins. The Quran presents it as a path open to all: “Seek forgiveness of your Lord; He is ever Forgiving” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=71&amp;verse=10\">71:10</a>), and it describes the God-conscious as those who remember God and seek forgiveness for their sins when they err (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=135\">3:135</a>). Muslims say <em>astaghfir Allāh</em>, “I seek God’s forgiveness”, after prayers and in daily life. The Prophet (peace be upon him) himself sought forgiveness more than seventy times a day, according to Sahih al-Bukhari, which shows that the practice belongs to the best of people as well as to sinners. The noun is <em>istighfār</em>."
-  ],
-  "misread": "",
-  "sources": [],
-  "terms": [
-   "istighfar",
-   "forgiveness",
-   "atonement-and-repentance",
-   "dua"
-  ],
-  "articles": [],
-  "type": "worship",
-  "aliases": [],
-  "faruqi": {
-   "page": 41,
-   "term": "ISTAGHFARA"
-  },
-  "lexicon": {
-   "root": "غ ف ر",
-   "notes": [
-    {
-     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
-     "ar": "فقد قيل: الِاسْتِغْفَارُ باللّسان من دون ذلك بالفعال فعل الكذّابين",
-     "gloss": "Asking forgiveness with the tongue alone, without deeds, al-Rāghib reports, has been called the act of liars.",
-     "url": "https://arabiclexicon.hawramani.com/?p=2755#59becf"
-    }
-   ]
-  }
- },
- {
   "slug": "istakbara",
   "title": "Istakbara",
   "ar": "استكبر",
@@ -2055,7 +2053,7 @@
    "salah",
    "imam",
    "jamaat",
-   "friday"
+   "jumuah-al"
   ],
   "articles": [],
   "type": "worship",
@@ -2146,7 +2144,7 @@
   "terms": [
    "earth",
    "environment",
-   "knowledge",
+   "ilm-al",
    "amana"
   ],
   "articles": [],
