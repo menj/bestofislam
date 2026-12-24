@@ -110,7 +110,7 @@
         "content\/islam-in-china.json": "d5d3d7e9dbcc5bd1a7115d2cce66c2cc",
         "content\/islam-religion-of-peace.json": "6268c7e94f120ec15b7eb4940da29a8c",
         "content\/islamic-art-and-the-one-god.json": "972dea752293123be3095b898adf940d",
-        "content\/islamic-dilemma.json": "7367b208cf63eb41ce185846b1295fb0",
+        "content\/islamic-dilemma.json": "43a1356caee2a1d2108f5dbeffd57728",
         "content\/islamic-repentance-and-christian-atonement.json": "2f29bbe0c42bb613610f97a1589d20b3",
         "content\/islamic-rites-before-islam.json": "8a98597ed20f65709807046e2e6612fa",
         "content\/islamisation-of-the-west.json": "2bea98897933b36a9208579a20cd43d0",
@@ -274,5 +274,5 @@
         "inc\/data\/seed.json": "07d9c834d2423eb422097430b25ad851",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "bcde8f9f90b3356502852d3e7b4b502c"
+    "checksum": "fa782060be775e869d694afbb9e87c9b"
 }
