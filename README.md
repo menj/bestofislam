@@ -18,7 +18,7 @@ Glossary version 38 combines ten spelling pairs. `inc/data/glossary-merges.json`
 
 - **Listicle blocks.** A `Listicle` container and a `Listicle Entry` child block, both rendered on the server, so rank numbers and tallies always reflect the current state. Numbering counts down or up, and renumbers itself when entries are added, removed or reordered.
 - **Memes.** The Memes page (`/memes/`, seeded with the other standing pages) holds the `bestofislam/memes` block from `inc/memes.php`, which lists every meme in `inc/data/memes.json` (slug, topic, title, alt, caption; the caption may carry links). Each meme is a card in the style of the front page's lists: the picture, the topic as a small capital label, the title in Platypi, the caption, and an azure pill (the `download` icon from `assets/icons/ui/`) that downloads the JPEG. The grid steps out of the reading column to the wide size, three cards across on a desktop and one on a phone, and the page carries no article contents box and no drop cap: its intro reads as a lead, as on the Sitemap. Each meme is two files in `assets/images/memes/`: `{slug}.avif` at 800×800 for the page, and `{slug}.jpg` at full size for the download link, which saves it as `best-of-islam-{slug}.jpg` and names its size. A meme with either file missing is left out. Styles are in `assets/css/front.css` (`.boi-memes`). `bin/check-content.py` fails on a meme without its files or text, and on a file without an entry; `bin/check-voice.py` reads the titles, captions and alt text; `tests/memes-test.php` checks the block (SSOT D84).
-- **Seeded content.** 273 seeded articles across eight sections, published on activation or, for those with a `publish_on` date, scheduled for that day (SSOT D71), each with one featured image and at least two in the text, from Wikimedia Commons, Pexels, Pixabay and the Cleveland Museum of Art or drawn by the theme, and the About, FAQ, Contact, Sources and standards, Privacy, Sitemap and Memes pages. Seeded content belongs to the site's first administrator.
+- **Seeded content.** 275 seeded articles across eight sections, published on activation or, for those with a `publish_on` date, scheduled for that day (SSOT D71), each with one featured image and at least two in the text, from Wikimedia Commons, Pexels, Pixabay and the Cleveland Museum of Art or drawn by the theme, and the About, FAQ, Contact, Sources and standards, Privacy, Sitemap and Memes pages. Seeded content belongs to the site's first administrator.
 - **Sections.** A hierarchical `listicle-topic` taxonomy at `/topic/<section>/`, with its own template.
 - **Categories and tags.** Each seeded article also carries one WordPress category and 3 to 6 tags, listed in `inc/data/seed.json` (`categories`, `tags`, and `category` and `tags` on each article). Every category mirrors a section; the section archive is canonical, so category archives are noindexed, point their canonical link at the section and stay out of the sitemap. A tag archive with fewer than 2 articles is noindexed too. `bin/check-content.py --summary` prints the counts.
 - **Reading order.** Seven parts told as one story, from whether there is a God to the call to worship one God, with a "Read next" card at the foot of every article (showing the next part's lead sentence where a part begins), a numbered list of the parts in the footer, and the sections sorted into the same arc (`boi_section_order`).
@@ -104,7 +104,7 @@ Under Appearance, Contextual Links, in three tabs:
 2. Upload `bestofislam-<version>.zip` under Appearance, Themes, Add New, and activate it.
    The zip is built by the Package theme workflow (`.github/workflows/package.yml`), after the image scripts have run. The Images workflow (`.github/workflows/images.yml`) runs `bin/fetch-commons-images.py` and `bin/convert-images.py` on every pull request and commits any change, so images are always AVIF and the Commons swaps are made without anyone running them. To run them before each local commit, run `sh bin/install-hooks.sh` once. The Content checks workflow (`.github/workflows/checks.yml`) runs `bin/check-content.py` on every pull request: it refuses a Glossary slug with a collision suffix (`-2`), a dangling link between entries or to an article, an article whose footnotes do not match its Notes list, and JSON that does not parse.
    The working notes for coding agents, `.claude/CLAUDE.md` and `.claude/FARUQI.md`, stay out of the zip and out of `git archive`. On a production server the theme deletes `.claude` and `.git` with the other development files (see Security); a local or development environment, or `BOI_KEEP_DEV_FILES`, keeps them.
-3. On activation, or on the first page load after an update, the theme creates its votes table and populates the site: the sections, the front page, the Reflections index, the standing pages, the menus and the 273 articles. Featured images are copied into the media library three at a time as pages load; until then the bundled copies are shown. In-text images are always served from the theme's `assets/images/inline/`.
+3. On activation, or on the first page load after an update, the theme creates its votes table and populates the site: the sections, the front page, the Reflections index, the standing pages, the menus and the 275 articles. Featured images are copied into the media library three at a time as pages load; until then the bundled copies are shown. In-text images are always served from the theme's `assets/images/inline/`.
 4. Configure under Appearance, Theme Options.
 
 ### Sites with an overlapping plugin
@@ -173,7 +173,7 @@ bestofislam/
 │                        maintenance (first, the upload guard),
 │                        contextual-links, glossary-data, security-detector
 ├── inc/data/            network-links.json (the shared phrase map),
-│                        seed.json (topics, categories, tags, 273 articles,
+│                        seed.json (topics, categories, tags, 275 articles,
 │                        8 pages), questions.json (45), image-credits.json,
 │                        abstracts.json (slug to abstract),
 │                        schema-entities.json, supersedes.json (old slug to new,
@@ -181,7 +181,7 @@ bestofislam/
 │                        content sync trusts). Read, never executed
 ├── inc/glossary-data/   a.json to z.json: the 818 Glossary entries
 ├── inc/*.json           images-data.json, glossary-images.json, related-articles.json
-├── content/             The 273 seeded articles as block markup, one JSON file each
+├── content/             The 275 seeded articles as block markup, one JSON file each
 ├── blocks/              abstract, entry, listicle, theme-toggle: block.json and editor scripts
 ├── templates/           404, archive, front-page, home, page, page-glossary,
 │                        search, single, single-listicle, tag, taxonomy-listicle-topic

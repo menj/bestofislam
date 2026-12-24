@@ -565,3 +565,15 @@ Every quotation was read in the source on 24 December 2026.
 - Ibn Hajar, *Fath al-Bari* 13:522-524 (Arabic, OpenITI), on the heading before al-Bukhari 7553.
 - Sahih al-Bukhari 2685, 4485, 7363, 7523, 7553 and 7554, Arabic and English, in fawazahmed0's hadith-api.
 - Images: Cleveland Museum of Art open access (CC0), 1927.101, 1927.107, 1927.110, 1927.120, 1933.494.a and 2012.197, records read through its API. None is used elsewhere on the site.
+
+## The Quran's intercession; the altar in Islam (1.226.0, 2026-12-24)
+
+Every quotation was read in the source on 24 December 2026. Renderings marked "our translation" in the notes were made from the Arabic.
+
+- Quran 2:127, 2:144, 2:255, 5:3, 5:48, 6:162, 20:109, 22:26, 22:28, 22:33, 22:34, 22:36, 22:37, 36:65, 37:107, 39:44, 41:21 and 99:7 in A. Yusuf Ali, read through the Quran.com API (translation 22).
+- Sahih Muslim 804a and 1218a; Sahih al-Bukhari 335, 1717, 4730 and 5558; Sunan Abi Dawud 1937; Jami' al-Tirmidhi 961, 2883, 2891 and 2915; Sunan Ibn Majah 3781 (weak per al-Albani, chain hasan per Zubair Ali Zai): English, and Arabic where wording is argued from, in fawazahmed0's hadith-api, with the grades it carries. The note under al-Tirmidhi 2883 on the reward of recitation is al-Tirmidhi's own and is absent from the English edition.
+- Musnad Ahmad 6626 (fasting and the Quran), 18534 (the good deed in the grave) and 22950 (the pale man), Arabic, OpenITI.
+- Abu Ubayd, *Fada'il al-Quran*, pp. 84 and 234-235; Ahmad ibn Hanbal, *al-Radd ala al-Jahmiyya*, p. 166; Ibn Qutayba, *Ta'wil Mukhtalif al-Hadith*, pp. 375-377: Arabic, OpenITI. The treatise of Ahmad is cited as transmitted from him.
+- Genesis 4:10, 22:9-13, 25:13, 28:17-22, 33:20 and 35:7, Exodus 20:24-25, Numbers 6:13-14, Joshua 24:27, 1 Kings 8:46-50, Psalm 50:12-14, Proverbs 6:22, Isaiah 56:7 and 60:7, Ezekiel 43:18-19, Daniel 6:10, 9:17-19 and 9:26-27, John 12:47-49, Acts 21:20-26, Romans 8:34, Hebrews 10:18, 12:24 and 13:10-16 and 1 John 2:1 in the World English Bible; each destination opened on the Bible site or checked against its verse map.
+- New American Bible, Revised Edition, notes on Daniel 9:26-27 and Hebrews 13:10, bible.usccb.org. Hostile witness: the note on Hebrews 13:10 refers the altar to the sacrifice of Christ, and the article quotes that in full.
+- Images: Cleveland Museum of Art open access (CC0), 1924.822.4, 1927.74, 1927.139, 1993.39.1, 1993.39.2 and 2012.246, records read through its API. None is used elsewhere on the site.

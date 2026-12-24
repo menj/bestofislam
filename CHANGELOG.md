@@ -10,7 +10,9 @@ versioning.
 
 ### Added
 
-- Two listicles in Comparative Religion. `did-jews-before-jesus-believe-in-the-trinity` reads Sirach, the Wisdom of Solomon, the Targum of Isaiah, Philo and Acts 19 on the claim that the Trinity was Jewish first, and puts the same test to tawhid. `did-muhammad-say-the-torah-was-uncorrupted` reads Quran 66:12, the letter to Khaybar, the reply to four Jews of Medina and al-Bukhari's chapter heading to the end. Each has three images (CC0), an abstract and a place in the reading order. The theme ships 273 articles.
+- Two listicles in Comparative Religion. `did-jews-before-jesus-believe-in-the-trinity` reads Sirach, the Wisdom of Solomon, the Targum of Isaiah, Philo and Acts 19 on the claim that the Trinity was Jewish first, and puts the same test to tawhid. `did-muhammad-say-the-torah-was-uncorrupted` reads Quran 66:12, the letter to Khaybar, the reply to four Jews of Medina and al-Bukhari's chapter heading to the end.
+- `quran-intercedes-on-judgement-day`, in Belief & Practices, reads the hadith in which the Quran and fasting plead for the believer, with the replies of Abu Ubayd, Ahmad ibn Hanbal, Ibn Qutayba and al-Tirmidhi. `altar-in-islam`, in Comparative Religion, follows sacrifice from Genesis to the Hajj and the feast.
+- Each of the four has three images (CC0), an abstract, a place in the reading order and pinned related articles. The theme ships 275 articles.
 
 ### Fixed
 

@@ -7,6 +7,7 @@
         "content\/aisha-fatima-and-the-moral-model.json": "dd3d02fde846439f63819e1bc19690bf",
         "content\/aisha-sheep-report-stoning-and-suckling-verses.json": "580ae48aa07e808d75cbd2bd4a87ad14",
         "content\/al-zutt-allegation.json": "640263b7cb6b055db1a603f68ee290be",
+        "content\/altar-in-islam.json": "2e0dc033bd253e9778a4aaa3c6734128",
         "content\/apes-and-pigs-and-the-jews.json": "23931bb22655f4d8ff14604a5392b360",
         "content\/apostasy-in-islam.json": "5a8d76e1421173e68b3283988d48e457",
         "content\/arabic-words-science.json": "dc04fc1d073fb3ac881db5381258680f",
@@ -183,6 +184,7 @@
         "content\/quran-contradictions-claims.json": "51d8e191536643e4da5002c0fce73b3a",
         "content\/quran-grammar-errors-claim.json": "13c133dcc01674642d90b1f12bc2ea9d",
         "content\/quran-iblis-fallen-angels-borrowing.json": "8f5850450a2c53eb9a30764f553c3a9d",
+        "content\/quran-intercedes-on-judgement-day.json": "5ce5e8325ee25b0e8eff468982366020",
         "content\/quran-mysteries-in-the-stories.json": "b5353a089a7216924dc16d9f2d39b98a",
         "content\/quran-on-christians.json": "565ea1f965bf38ab2d3a002486651ed4",
         "content\/quran-passages-in-christian-missions.json": "71b32941c69338ebd55f05faf23d6121",
@@ -273,8 +275,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "185f5dbf175c25f362c0e4578a9526d8",
         "content\/women-in-the-prophets-life.json": "af0a388ef68e42523ce37be9dfc7b41c",
         "content\/women-leading-prayer.json": "8441bb1395e85fb7e3b6f68f56ecf725",
-        "inc\/data\/seed.json": "55defc057390ff1ff440a65383ab45f5",
+        "inc\/data\/seed.json": "c50ab477a5109f5de531327a6cfebb1c",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "732795359bbb6da45ee47595c218fadf"
+    "checksum": "32a30e3a4001e6b7cdce7686f2c7c327"
 }

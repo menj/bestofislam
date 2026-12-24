@@ -8805,5 +8805,61 @@
     "source": "https://clevelandart.org/art/1933.494.a"
    }
   ]
+ },
+ "quran-intercedes-on-judgement-day": {
+  "featured": {
+   "file": "quran-intercedes-on-judgement-day.avif",
+   "alt": "A parchment leaf of the Quran written in gold Kufic script inside a patterned gold border.",
+   "caption": "A Quran leaf from North Africa, 800s, with verses from 52:37 to 52:49, which end with the praise of God by night (Cleveland Museum of Art).",
+   "artist": "Unknown calligrapher, North Africa, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1993.39.1"
+  },
+  "inline": [
+   {
+    "file": "quran-intercedes-on-judgement-day-1.avif",
+    "alt": "A Quran leaf with fifteen lines of gold Kufic script framed by a narrow ornamental border.",
+    "caption": "A Quran leaf from North Africa, 800s, with verses from 54:13 to 54:27 (Cleveland Museum of Art). Abu Ubayd wrote that what comes for the reader is the reward of reciting it.",
+    "artist": "Unknown calligrapher, North Africa, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1993.39.2"
+   },
+   {
+    "file": "quran-intercedes-on-judgement-day-2.avif",
+    "alt": "Domed tombs and tall minarets in Cairo, with a funeral procession passing in front of them.",
+    "caption": "The tombs of the Mamluks in Cairo with a funeral, a lithograph by Louis Haghe after David Roberts, 1849 (Cleveland Museum of Art). In the hadith of the grave a good deed comes to the believer in the form of a man.",
+    "artist": "Louis Haghe after David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/2012.246"
+   }
+  ]
+ },
+ "altar-in-islam": {
+  "featured": {
+   "file": "altar-in-islam.avif",
+   "alt": "The town of Nablus spread below a broad hill, with a group of travellers on the road in the foreground.",
+   "caption": "Nablus, the ancient Shechem, a print after David Roberts, 1839 (Cleveland Museum of Art). Genesis 33:20 has Jacob set up an altar at this town.",
+   "artist": "David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1927.139"
+  },
+  "inline": [
+   {
+    "file": "altar-in-islam-1.avif",
+    "alt": "An etching of a horned ram standing beside two resting sheep.",
+    "caption": "Ram and Two Sheep, an etching by Johann Heinrich Roos, 1665 (Cleveland Museum of Art). The Prophet sacrificed two rams at the feast in Medina.",
+    "artist": "Johann Heinrich Roos, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1924.822.4"
+   },
+   {
+    "file": "altar-in-islam-2.avif",
+    "alt": "A crowd of pilgrims in colourful dress standing before striped tents on a plain.",
+    "caption": "An encampment of pilgrims near Jericho, a print after David Roberts, 1839 (Cleveland Museum of Art). Isaiah looked for a house of prayer for all peoples.",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.74"
+   }
+  ]
  }
 }
