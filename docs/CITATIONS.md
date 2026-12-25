@@ -590,3 +590,12 @@ Every quotation was read in the source on 24 December 2026.
 - Irenaeus, *Against Heresies* 3.20.4, 4.22.1, 4.33.12 and 5.31.1; Lactantius, *Divine Institutes* 4.18; Tertullian, *Against Marcion* 3.19: newadvent.org.
 - Rahlfs, *Septuaginta*, on Psalm 95:10, rests on the check already recorded for `early-christians-charged-others-with-corrupting-scripture`.
 - Images: Cleveland Museum of Art open access (CC0), 1927.80, 1933.482, 1943.264, 1943.270, 2006.178 and 2012.258, records read through its API. None is used elsewhere on the site.
+
+## Questions people ask in twenty-six articles (1.235.0, 2026-12-25)
+
+The answers restate evidence the articles already cite and record. New references were read in the source on 25 December 2026.
+
+- Quran 3:54, 4:163, 17:55, 18:50, 21:105, 39:5, 51:47, 51:56 and 55:15 in A. Yusuf Ali, read through the Quran.com API (translation 22); the quoted wording of 3:54, 4:163, 18:50, 21:105 and 55:15 is his. Other verses are referred to without quotation and were checked in the same translation.
+- Sahih al-Bukhari 8 (Islam built on five), 284 (nine wives), 371 and 5085 (Safiyya freed and married; three days on the road), 1387 (the Prophet died on a Monday), 2790 (a hundred grades of Paradise, al-Firdaws the highest), 4450 (he died in Aisha's house), 4466 (aged sixty-three), 5133 (Aisha six and nine) and 6922 (Ibn Abbas on the apostate); Sahih Muslim 8a (the hadith of Gabriel), 162a (the Buraq), 1453a and 1454 (Sahla and Salim; the other wives' view) and 2814a (the companion from the jinn): English in fawazahmed0's hadith-api.
+- Psalm 37:29, World English Bible; the destination checked against the Bible site's verse map.
+- The list of the Prophet's eleven wives follows the early biographies; Anas's count of nine living wives is Sahih al-Bukhari 284.

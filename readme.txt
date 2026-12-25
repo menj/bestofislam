@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.234.0
+Stable tag: 1.235.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.235.0 =
+Twenty-six articles gain a "Questions people ask" section answering the questions readers search for most on their subjects, such as how old Aisha was at marriage, how the Prophet died and what the jizya was.
 
 = 1.234.0 =
 Articles, captions, abstracts and excerpts follow the typographic rules adapted from Wikipedia's Manual of Style. Verse links that stopped in the middle of a reference are repaired.
@@ -832,6 +835,9 @@ The questions link opens the full list. Ten pairs of Glossary entries now share 
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.235.0 =
+Back up the database, replace the theme files, then open any admin page. Twenty-six articles update. Articles you edited keep your text.
 
 = 1.234.0 =
 Back up the database, replace the theme files, then open any admin page. 176 articles take small punctuation changes. Articles you edited keep your text.
