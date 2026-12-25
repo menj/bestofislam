@@ -12,6 +12,7 @@ versioning.
 
 - Twenty-six articles have a "Questions people ask" section of four questions, worded as readers search for them and answered from the article's own evidence, so each carries FAQPage data: `questions-about-aisha`, `child-marriage-in-islam`, `prophets-marriages-zaynab-and-others`, `sharia-and-hudud`, `taqiyya-myths`, `prophet-died-poisoning`, `fly-hadith-and-adult-suckling`, `houris-and-paradise`, `paradise-in-islam-and-christianity`, `who-is-allah`, `kaaba-witnesses`, `five-pillars-explained`, `jizya`, `homosexuality-in-islam`, `apostasy-in-islam`, `is-allah-a-deceiver-makr`, `raids-badr-and-the-conquest-of-mecca`, `hijab-and-modesty`, `women-in-islamic-law-testimony-inheritance`, `apes-and-pigs-and-the-jews`, `quran-verses-on-torah-and-gospel`, `magic-jinn-and-satan-hadiths`, `buraq-and-miracle-stories`, `quran-science-claims-graded`, `safiyya-and-the-women-captured-in-war` and `scholars-who-shaped-islamic-study`. The questions come from a critic site's search rankings; the answers concede none of its points.
 - The same articles use their search phrase (Aisha, Allah, jizya, the five pillars of Islam, poison and others) more often in the body, toward 1 to 3 per cent of their words.
+- `tests/glossary-ambiguity-test.php` counts hijab, homosexuality, houris and hypocrisy among the reviewed subject terms, now that the new answers use them eight or more times.
 - The Torah and Gospel article now answers what the Zabur is, with Quran 21:105 beside Psalm 37:29, and writes "(peace be upon him)" in place of the ﷺ sign.
 
 ## [1.234.0] - 2026-12-25
