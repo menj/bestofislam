@@ -7,21 +7,51 @@
   "tr": "",
   "def": "The Quran condemns pagan Arab customs of dedicating certain animals to their gods (5:103).",
   "what": [
-   "“God has not made any <em>baḥīra</em>, <em>sāʾiba</em>, <em>waṣīla</em> or <em>ḥām</em>; but those who disbelieve invent a lie against God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=103\">5:103</a>). They were camels set free or exempted from use as offerings to idols. The Quran counts this among the false rules made by the Meccans in their religion (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=138\">6:138–139</a>)."
+   "“It was not Allah who instituted (superstitions like those of) a slit-ear she-camel, or a she-camel let loose for free pasture, or idol sacrifices for twin-births in animals, or stallion-camels freed from work: It is blasphemers who invent a lie against Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=103\">5:103</a>). They were camels set free or exempted from use as offerings to idols. The Quran counts this among the false rules made by the Meccans in their religion (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=138\">6:138–139</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet named ʿAmr ibn ʿAmir al-Khuzaʿi as the first to set animals free for idols (<a href=\"https://sunnah.com/bukhari:4623\">Sahih al-Bukhari 4623</a>). The customs were a human invention laid over the religion of Abraham. The defenders said, “Enough for us are the ways we found our fathers following” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=104\">5:104</a>)."
+  ],
   "terms": [
    "shirk",
    "pre-islamic-arab-deities"
   ],
-  "articles": [],
+  "articles": [
+   "what-the-pagans-of-mecca-said-about-allah"
+  ],
   "aliases": [
    "Hami",
    "Saiba",
    "Wasila",
-   "Ham",
-   "Sa'iba"
+   "Sa'iba",
+   "Bahira And Saiba"
+  ],
+  "title_tag": "Bahira, saiba, wasila and ham in 5:103",
+  "meta_desc": "Bahira, saiba, wasila and ham were animals the pagan Arabs set apart for their idols. What each word means, and why the Quran abolished the customs.",
+  "sections": [
+   {
+    "h": "The four words",
+    "p": [
+     "The early authorities differ on details. The usual explanations are (<a href=\"https://sunnah.com/bukhari:4623\">Sahih al-Bukhari 4623</a>):"
+    ],
+    "ul": [
+     "<em>Baḥīra</em>: a she-camel with a slit ear, whose milk was kept for the idols.",
+     "<em>Sāʾiba</em>: a she-camel set free for the gods, which no one might load.",
+     "<em>Waṣīla</em>: an animal set apart after it had borne females one after another.",
+     "<em>Ḥām</em>: a stallion released from work after siring a set number of young."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why does it matter today?",
+    "a": "The rule behind the verse is that only God declares things lawful or forbidden. No priest, tribe or custom may forbid what He has allowed."
+   },
+   {
+    "q": "Did the Quran forbid kindness to animals?",
+    "a": "No. It ended waste and idol-worship. The Prophet told of a woman punished for starving a cat (<a href=\"https://sunnah.com/bukhari:3318\">Sahih al-Bukhari 3318</a>), and kindness to animals is a duty."
+   }
   ]
  },
  {
@@ -262,20 +292,50 @@
    "In ninth-century Baghdad the House of Wisdom supported translation of Greek works into Arabic. Philosophers such as al-Kindi, al-Farabi and Ibn Sina (Avicenna) wrote on logic, metaphysics and medicine, and Ibn Rushd (Averroes) commented on Aristotle, which fed the European universities. Others, such as al-Ghazali, criticised some philosophical claims."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Quran calls on people to look, weigh and think, and praises those who “contemplate the (wonders of) creation in the heavens and the earth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=191\">3:191</a>). Al-Kindi wrote that no one should be ashamed to value the truth, whatever people it comes from."
+  ],
   "terms": [
    "reason-and-faith",
    "al-ghazali",
    "al-kindi",
-   "ilm-al"
+   "ilm-al",
+   "ibn-khaldun",
+   "razi-fakhr-al-din-al"
   ],
   "articles": [
    "seven-libraries",
-   "scholars-who-shaped-islamic-study"
+   "scholars-who-shaped-islamic-study",
+   "muslim-societies-backwardness-claim",
+   "library-of-alexandria"
   ],
   "aliases": [
    "Falsafa",
    "Greek Learning"
+  ],
+  "title_tag": "Philosophy in Islam: falsafa",
+  "meta_desc": "Muslims translated, corrected and extended Greek philosophy. The main philosophers, what al-Ghazali objected to, and what the Quran says of reason.",
+  "sections": [
+   {
+    "h": "What al-Ghazali objected to",
+    "p": [
+     "In <em>The Incoherence of the Philosophers</em> he took up twenty questions. He accepted logic and mathematics. He charged the philosophers with unbelief on three points: that the world is eternal, that God knows only universals, and that bodies will not be raised. Ibn Rushd answered him in <em>The Incoherence of the Incoherence</em>. The argument was held in the open, by reason, among believers."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Did al-Ghazali end science in the Muslim world?",
+    "a": "No. Al-Tusi, Ibn al-Nafis, Ibn al-Shatir and al-Kashi all worked after him. He defended mathematics and medicine, and called the study of medicine a duty on the community."
+   },
+   {
+    "q": "What is the difference between falsafa and kalam?",
+    "a": "<em>Falsafa</em> continued the Greek tradition and began from reason alone. <em>Kalām</em> is Islamic theology, which reasons in defence of what revelation teaches."
+   },
+   {
+    "q": "Is philosophy allowed in Islam?",
+    "a": "Scholars have judged it by its content. Sound reasoning is welcome, and a conclusion that denies revelation is refused."
+   }
   ]
  },
  {

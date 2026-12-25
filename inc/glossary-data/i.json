@@ -691,7 +691,7 @@
   "misread": "That faith in Islam is blind belief, or a set of words with no effect on conduct.",
   "sources": [
    "The Quran asks Muslims to believe in all revelations: “We make no distinction (they say) between one and another of His messengers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=285\">2:285</a>). That includes the earlier scriptures, and the Quran tells the Prophet that if he doubts, he should ask those who have been reading the Book before him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=94\">10:94</a>).",
-   "Faith grows and has parts. God sent down tranquillity into the believers’ hearts “that they may add faith to their faith” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=4\">48:4</a>), and the Prophet said: “Iman has over seventy branches, and modesty is a branch of Iman” (<a href=\"https://sunnah.com/muslim:35a\">Sahih Muslim 35</a>). He also said that one “has found the taste of faith (iman) who is content with Allah as his Lord, with Islam as his religion … and with Muhammad … as his Prophet” (<a href=\"https://sunnah.com/muslim:34\">Sahih Muslim 34</a>)."
+   "Faith grows and has parts. God sent down tranquillity into the believers’ hearts “that they may add faith to their faith” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=4\">48:4</a>), and the Prophet said: “Iman has over seventy branches, and modesty is a branch of Iman” (<a href=\"https://sunnah.com/muslim:35a\">Sahih Muslim 35</a>). He also said that one “has found the taste of faith (iman) who is content with Allah as his Lord, with Islam as his religion ... and with Muhammad ... as his Prophet” (<a href=\"https://sunnah.com/muslim:34\">Sahih Muslim 34</a>)."
   ],
   "terms": [
    "ihsan",
@@ -1394,16 +1394,22 @@
   "tr": "ʿiṣma",
   "def": "The belief that God protected the prophets from major sin and from error in conveying His message.",
   "what": [
-   "In Sunni creed, prophets are preserved from lying, from hiding the message and from grave sins. The Quran speaks openly of their lapses: Adam’s slip (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=121\">20:121</a>), Moses striking a man (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=15\">28:15–16</a>), David’s test (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=24\">38:24</a>) and the frown of the Prophet (peace be upon him) at the blind man (<a href=\"https://corpus.quran.com/translation.jsp?chapter=80&amp;verse=1\">80:1</a>). Each is followed by repentance and forgiveness. They show that prophets are human, and teach how to return to God."
+   "In Sunni creed, prophets are preserved from lying, from hiding the message and from grave sins. The Quran also tells of moments when a prophet was corrected or turned to God at once: Adam’s slip (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=121\">20:121</a>), Moses striking a man (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=15\">28:15–16</a>), David’s test (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=24\">38:24</a>) and the frown of the Prophet (peace be upon him) at the blind man (<a href=\"https://corpus.quran.com/translation.jsp?chapter=80&amp;verse=1\">80:1</a>). None of them is a grave sin, none touches the message, and in each God’s pardon follows. They show that prophets are human, and teach people how to return to God."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The ground of the belief is plain. God told people to follow the Messenger in all things (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=21\">33:21</a>), and said that he does not speak “of (his own) Desire” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=53&amp;verse=3\">53:3</a>). A guide who might mislead could not be commanded as a pattern."
+  ],
   "terms": [
    "prophets",
    "istighfar",
-   "atonement-and-repentance"
+   "atonement-and-repentance",
+   "razi-fakhr-al-din-al"
   ],
-  "articles": [],
+  "articles": [
+   "did-the-quran-say-muhammad-sinned",
+   "muhammad-and-the-hebrew-prophets"
+  ],
   "aliases": [
    "Isma",
    "Impeccability",
@@ -1413,6 +1419,36 @@
    {
     "page": 39,
     "term": "ʿIṢMAH"
+   }
+  ],
+  "title_tag": "Ismah: the protection of the prophets",
+  "meta_desc": "Ismah is the belief that God protected the prophets from grave sin and from error in the message. What it covers, and verses people ask about.",
+  "sections": [
+   {
+    "h": "How the scholars read the verses",
+    "p": [
+     "The commentators, Fakhr al-Din al-Razi first among them, take the cases one by one:"
+    ],
+    "ul": [
+     "Adam forgot, by the Quran’s own word (20:115), and was chosen and guided afterwards.",
+     "Moses meant to stop a fight, and the man’s death was not intended. It was before his call.",
+     "David judged after hearing one side, and asked forgiveness at once.",
+     "The Prophet turned from a blind friend because he was calling the chiefs of Mecca to Islam. He recited the correction to the world himself."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How does this differ from the Bible?",
+    "a": "The Bible gives grave crimes to men the Quran calls prophets, such as David’s adultery and the killing of Uriah (<a href=\"https://thebible.exposed/bible/2-samuel/11/#v4\">2 Samuel 11</a>). The Quran clears their names."
+   },
+   {
+    "q": "Do Sunnis and Shiʿis agree on ismah?",
+    "a": "They agree that the prophets were protected. The Twelver Shiʿa extend it to their Imams and to Fatima, and hold it to be complete from birth."
+   },
+   {
+    "q": "Why did the Prophet ask forgiveness if he was protected?",
+    "a": "Out of humility and gratitude, and to teach his community. The nearer a servant is to God, the more he feels how much he owes."
    }
   ]
  },
@@ -2892,7 +2928,7 @@
   "misread": "",
   "sources": [
    "Irenaeus defended four gospels while other Christians read more or fewer, and the reason he gave came from a picture of the world. The New Testament list was still being argued over in his day.",
-   "His words are: “It is not possible that the Gospels can be either more or fewer in number than they are. For, since there are four zones of the world in which we live, and four principal winds…” (<a href=\"https://www.newadvent.org/fathers/0103311.htm\"><em>Against Heresies</em> 3.11.8</a>)."
+   "His words are: “It is not possible that the Gospels can be either more or fewer in number than they are. For, since there are four zones of the world in which we live, and four principal winds ...” (<a href=\"https://www.newadvent.org/fathers/0103311.htm\"><em>Against Heresies</em> 3.11.8</a>)."
   ],
   "terms": [
    "biblical-canon",

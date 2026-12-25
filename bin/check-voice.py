@@ -52,6 +52,22 @@ NEGPAR = [r"\b(?:is|was|are|were) not (?:just |only |merely |simply )?[^.;:]{1,6
 EMOJI = r'[\U0001F300-\U0001FAFF☀-➿]'
 PLACEHOLDER = r'\[(?:your|insert|describe|todo)[^\]]*\]|\b(?!BOI_|WP_|WPLANG)[A-Z]{3,}_HERE\b|\b\d{4}-XX-XX\b'
 EMDASH = '—'
+# Rules from Wikipedia's Manual of Style, as adapted in section 9 of
+# .claude/VOICE.md. The third value says whether a rule also holds inside a
+# quotation: dashes, dots and spacing do, being typography, and wording does not.
+MONTH = '(?:January|February|March|April|May|June|July|August|September|October|November|December)'
+MOS = [('mos-range', re.compile(r'(?<![\d/.-])\d{1,4}-\d{1,4}(?![\d-])'), True),
+       ('mos-ellipsis', re.compile(r'…|\. \. \.|[ \w]\.\.\.'), True),
+       ('mos-percent', re.compile(r'\d[ \u00a0]%'), True),
+       ('mos-percent-word', re.compile(r'\bpercent\b', re.I), False),
+       ('mos-and-or', re.compile(r'\band/or\b', re.I), False),
+       ('mos-range-words', re.compile(r'\b(?:from|between)\s+[\d:]+(?: BCE| CE| AH)?–\d', re.I), False),
+       ('mos-era', re.compile(r'\b(?:B\.C\.(?:E\.)?|C\.E\.|A\.D\.|A\.H\.)'), False),
+       ('mos-decade', re.compile(r"\b\d{3}0['’]s\b"), False),
+       ('mos-date', re.compile(r'\b\d{1,2}(?:st|nd|rd|th) (?:of )?' + MONTH + r'\b|\b' + MONTH + r' \d{1,2}(?:st|nd|rd|th)?,? \d{3,4}\b'), False)]
+# Where they are enforced. The articles are to follow once their older ranges
+# are changed.
+MOS_SCOPE = ('glossary:',)
 
 RULES = [('vocabulary', re.compile(r'\b(?:' + VOCAB + r')\b', re.I)),
          ('sense', re.compile(r'\b(?:' + SENSE + r')\b', re.I)),
@@ -159,13 +175,17 @@ def audit():
     hits = []
     for loc, raw in sources():
         text = strip_quotes(raw or '')
-        for name, rx in RULES:
-            for m in rx.finditer(text):
-                word = m.group(0).strip().lower()
-                ok = allow.get(loc.split(':')[0] + ':' + loc.split(':')[1] if ':' in loc else loc, [])
-                if word in [w.lower() for w in ok] or word in [w.lower() for w in allow.get('*', [])]:
+        ok = allow.get(loc.split(':')[0] + ':' + loc.split(':')[1] if ':' in loc else loc, []) + allow.get('*', [])
+        ok = {w.lower() for w in ok}
+        rules = [(name, rx, text) for name, rx in RULES]
+        if loc.startswith(MOS_SCOPE):
+            plain = html.unescape(re.sub(r'<[^>]+>', '', raw or ''))
+            rules += [(name, rx, plain if in_quotes else text) for name, rx, in_quotes in MOS]
+        for name, rx, body in rules:
+            for m in rx.finditer(body):
+                if m.group(0).strip().lower() in ok:
                     continue
-                ctx = re.sub(r'\s+', ' ', text[max(0, m.start() - 70):m.end() + 70])
+                ctx = re.sub(r'\s+', ' ', body[max(0, m.start() - 70):m.end() + 70])
                 hits.append({'rule': name, 'loc': loc, 'match': m.group(0), 'context': ctx})
     return hits
 

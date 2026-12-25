@@ -161,3 +161,33 @@ The owner set this on 2026-12-12 as the governing thesis of every article, headi
 - **E is distinct from J** (owner, 2026-12-12). The God of the Elohist source, E (Elohim, El Shaddai, the God of the fathers), is distinct from the god of the Yahwist source, J (Yahweh). Wherever an article names J, E, D or P, it explains the four-source theory in brief or links to the explanation in `is-yahweh-the-same-as-allah`, entry 3.
 - **Scope.** The thesis concerns the deity the texts depict. It is never a verdict on Jews or Christians as people.
 - The series: `is-yahweh-satan` (hub), `who-was-yahweh-archaeological-origins`, `was-yahweh-one-of-many-gods`, `early-christians-yahweh-evil-gnosticism-marcion`, `is-yahweh-the-same-as-allah`; `same-god` and the `yahweh-same-god` category follow it.
+
+## 9. Wikipedia's Manual of Style (owner's rule, 2026-12-25)
+
+The owner asked for [Wikipedia's Manual of Style](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style) to be adapted to this site. It settles every point of format, punctuation and usage that the sections above leave open. Where it differs from them, the sections above and `.claude/FARUQI.md` come first.
+
+What we take from it:
+
+- **Headings** in sentence case. A section heading does not repeat the subject of the page and is not a question, except under "Questions people ask" and in a title written for search.
+- **Quotations** keep the source's wording. Punctuation goes inside the closing mark only when it belongs to the quotation. Double marks outside, single marks inside. A quotation of more than about forty words is a block quotation, without marks. An opinion is attributed in the sentence itself.
+- **Ellipsis**: three full stops, with a non-breaking space before them, never the single character.
+- **Ranges** of verses, pages, dates and numbers take an unspaced en dash (2:255–257, 1509–1547). After "from" or "between", write "to" or "and".
+- **Dates** day first (10 June 1921), no ordinal ending. Decades without an apostrophe (the 1980s). Eras without full stops (CE, BCE, AH).
+- **Numbers** from zero to nine in words; larger ones in words or figures, the same way through one page. Commas in numbers of five digits or more. "Per cent" in prose, or % with no space.
+- **Time**: give the date in place of "currently", "recently" or "today" for anything that may change.
+- **Italics** for titles of books and for words from other languages that English has not adopted, and for a word named as a word. Articles and chapters take quotation marks. The Quran and the Bible take no italics. Arabic script is never italic.
+- **Capitals**: a title only before a name (Caliph Umar; the caliph). No capitals or bold for emphasis.
+- **"And"** in place of an ampersand, except in the name of a company or the title of a work. No "and/or".
+- **Address**: no "you" and no orders to the reader in an entry, except in a question written in the reader's own words. No "of course", "note that", "interestingly". Neutral words for people in general ("they", "a person").
+- **Lists** only where prose would be harder to read, with every item in the same grammatical form.
+- **Links** on words that say where they lead.
+
+Where the house rule stands and Wikipedia's does not:
+
+- "(peace be upon him)" after the Prophet's name, and He and Him for God.
+- The editorial *we*, the site's own Islamic point of view, and firm answers to critics. Wikipedia's neutrality is a rule for an encyclopedia of every view, and never a ground for conceding a point.
+- No em dashes, no contractions, and CE after a year before 1500.
+- Pullquotes in articles.
+- Curly or straight quotation marks: either is kept as typed, since WordPress sets them.
+
+`bin/check-voice.py` checks ranges, the ellipsis, "and/or", percentages, eras, decades and dates in the Glossary (the rules named `mos-`). The articles follow the same rules in new and revised text.
