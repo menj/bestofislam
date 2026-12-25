@@ -167,7 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.232.0 =
-Thirty-two short Glossary entries on Muslim scholars, the Church fathers and early Christian texts are expanded, with sources and questions people ask.
+Thirty-two short Glossary entries on Muslim scholars, the Church fathers, early Christian texts, Bible names and the poet Imru al-Qais are expanded, with sources and questions people ask.
 
 = 1.231.0 =
 Thirty-three short Glossary entries on the prophets, the family and Companions of the Prophet and early Islam are expanded, with numbered sources and questions people ask.
