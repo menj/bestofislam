@@ -7,20 +7,41 @@
   "tr": "Baʿl",
   "def": "A Canaanite god whom the prophet Elijah rebuked his people for worshipping (37:125).",
   "what": [
-   "The Quran tells of Elijah (Ilyas) saying to his people: “Do you call upon Baal and abandon the best of creators, God, your Lord and the Lord of your forefathers?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=125\">37:125–126</a>). Baal was the storm-god worshipped in Canaan and Phoenicia and denounced in the Hebrew Bible. Hubal was the chief idol in the Kaaba before Islam."
+   "The Quran tells of Elijah (Ilyas) saying to his people: “Will ye call upon Baal and forsake the Best of Creators,- Allah, your Lord and Cherisher and the Lord and Cherisher of your fathers of old?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=125\">37:125–126</a>). Baal was the storm-god worshipped in Canaan and Phoenicia and denounced in the Hebrew Bible. Hubal was the chief idol in the Kaaba before Islam."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "As a common noun <em>baʿl</em> means a lord or master, and so a husband. The Quran uses it in that sense when Abraham’s wife says, “my husband here is an old man” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=72\">11:72</a>). The people of Elijah gave the word to an idol."
+  ],
   "terms": [
    "elijah",
    "shirk",
-   "tawhid"
+   "tawhid",
+   "pre-islamic-arab-deities"
   ],
   "articles": [
-   "prophets-you-may-not-know"
+   "prophets-you-may-not-know",
+   "is-allah-baal-or-hubal"
   ],
   "aliases": [
-   "Hubal"
+   "Hubal",
+   "Baʿl"
+  ],
+  "title_tag": "Baal in Islam: who was Baal?",
+  "meta_desc": "Baal was the false god whom Elijah called his people to abandon (Quran 37:125). What the word baʿl means, and why Allah is no Baal and no Hubal.",
+  "faq": [
+   {
+    "q": "Is Allah the same as Baal?",
+    "a": "No. The Quran sets the two against each other in one sentence: forsake Baal, and worship Allah, the Lord of your fathers."
+   },
+   {
+    "q": "Who was Hubal?",
+    "a": "The chief idol of Quraysh at the Kaaba. The Prophet (peace be upon him) destroyed the idols of Mecca when the city opened to him in 630 CE."
+   },
+   {
+    "q": "Who worshipped Baal in the Quran?",
+    "a": "The people to whom Elijah (Ilyas) was sent. They rejected him, except for the sincere servants of God among them (37:127–128)."
+   }
   ]
  },
  {
@@ -594,7 +615,8 @@
   ],
   "misread": "",
   "sources": [
-   "The Quran tells the People of the Gospel to judge by what God revealed in it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=47\">5:47</a>) and tells the Prophet (peace be upon him) to ask those who have read the Book before him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=94\">10:94</a>). Muslims read the Bible with respect, and differ with Christians over the cross, the Trinity and the nature of Jesus."
+   "The Quran tells the People of the Gospel to judge by what God revealed in it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=47\">5:47</a>) and tells the Prophet (peace be upon him) to ask those who have read the Book before him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=94\">10:94</a>). Muslims read the Bible with respect, and differ with Christians over the cross, the Trinity and the nature of Jesus.",
+   "The charge of alteration is the Quran’s own: “Then woe to those who write the Book with their own hands, and then say: ‘This is from Allah’” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=79\">2:79</a>). The Quran is sent “confirming the scripture that came before it, and guarding it in safety” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=48\">5:48</a>). So a Muslim accepts what agrees with it, rejects what opposes it, and leaves the rest to God."
   ],
   "terms": [
    "injil",
@@ -609,10 +631,15 @@
    "second-peter",
    "manuscript-transmission",
    "shared-prophets",
-   "pauline-letters-authorship"
+   "pauline-letters-authorship",
+   "oldest-bible-codices",
+   "who-changed-the-bible",
+   "does-islam-teach-the-bible-was-corrupted",
+   "same-god"
   ],
   "aliases": [
-   "Biblos"
+   "Biblos",
+   "Bible In Islam"
   ],
   "portrait": {
    "file": "bible.avif",
@@ -622,7 +649,31 @@
    "source": "https://commons.wikimedia.org/wiki/File:Codex_Sinaiticus_Paralipomenon_9,27-10,11.JPG",
    "width": 800,
    "height": 934
-  }
+  },
+  "title_tag": "The Bible in Islam: what Muslims believe",
+  "meta_desc": "What Islam says about the Bible: the Torah and the Gospel were revealed by God, and human hands later altered them. The Quran confirms the truth in them.",
+  "sections": [
+   {
+    "h": "The oldest Bibles",
+    "p": [
+     "The oldest great Bibles are Greek books of the fourth century, Codex Vaticanus and Codex Sinaiticus. Neither is complete. Sinaiticus holds two books that churches no longer count as scripture and carries some 23,000 corrections. Both end the Gospel of Mark at 16:8. They are the best evidence Christians have, and they show a text that moved."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do Muslims believe in the Bible?",
+    "a": "Muslims believe in the revelations God gave to Moses, David and Jesus. The Bible of today contains remains of them together with the work of later writers."
+   },
+   {
+    "q": "Is Allah the God of the Bible?",
+    "a": "Allah is the God of Abraham, Moses and Jesus, whom the Hebrew scriptures call El and Elohim. The Quran says to Jews and Christians, “Our Allah and your Allah is one” (29:46). The article Same God takes the question further, with the names in the Hebrew text."
+   },
+   {
+    "q": "Is there an Islamic Bible?",
+    "a": "No. The scripture of Islam is the Quran. The Gospel of Barnabas, sometimes given that name, is a late work and has no standing in Islam."
+   }
+  ]
  },
  {
   "slug": "bidah",
@@ -1561,14 +1612,15 @@
   "title": "Bay'ah",
   "ar": "بيعة",
   "tr": "Bayʿah",
-  "def": "The nomination of the Khalifah by the leaders of the Ummah, or its endorsement by the community; also the pledge given to the Prophet (peace be upon him) at Madinah.",
+  "def": "A pledge of allegiance: first to the Prophet (peace be upon him), and after him to the caliph chosen to lead the community.",
   "what": [
    "<em>Bayʿah</em> is a pledge of allegiance, from a root meaning to give a hand in agreement. Faruqi lists two senses. In the first it is the nomination of the <em>khalīfa</em> by the leaders of the <em>ummah</em>, or the endorsement of that choice by the community at large. In the second it is the covenant that the first Muslims of Madinah made with the Prophet Muhammad (peace be upon him), promising obedience, allegiance and protection.",
    "The Quran says that those who pledge allegiance to the Prophet are pledging it to God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=10\">48:10</a>), and that God was pleased with the believers who pledged under the tree (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=18\">48:18</a>). After the Prophet’s death the practice was used for the succession of the caliphs, and it remains the model for a ruler’s acceptance by the community. The oath is a mutual agreement between ruler and ruled."
   ],
   "misread": "That it is a feudal oath of submission, when it is a mutual covenant that binds both the ruler and the community.",
   "sources": [
-   "The pledge under the tree was taken at Hudaybiyya, and Muslim writers on government have treated <em>bayʿa</em> as the legal basis of the caliphate."
+   "The pledge under the tree was taken at Hudaybiyya, and Muslim writers on government have treated <em>bayʿa</em> as the legal basis of the caliphate.",
+   "The Companions pledged to listen and obey, and also “say the truth wherever we might be” and fear no one’s blame (<a href=\"https://sunnah.com/bukhari:7199\">Sahih al-Bukhari 7199</a>). The Prophet (peace be upon him) took the pledge of women “by words only”, with the terms of Quran <a href=\"https://corpus.quran.com/translation.jsp?chapter=60&amp;verse=12\">60:12</a> (<a href=\"https://sunnah.com/bukhari:7214\">Sahih al-Bukhari 7214</a>)."
   ],
   "terms": [
    "caliph",
@@ -1579,7 +1631,8 @@
   "articles": [],
   "type": "ethics",
   "aliases": [
-   "Bay'ah"
+   "Bayat",
+   "Baiat"
   ],
   "faruqi": {
    "page": 25,
@@ -1601,7 +1654,32 @@
      "url": "https://arabiclexicon.hawramani.com/?p=1883#8d9bab"
     }
    ]
-  }
+  },
+  "title_tag": "Bay’ah (bayat): meaning in Islam",
+  "meta_desc": "Bay’ah (بيعة), also spelt bayat, is a pledge of allegiance: to the Prophet, and later to the caliph. The pledges of Aqaba and Hudaybiyya, and its terms.",
+  "sections": [
+   {
+    "h": "The great pledges",
+    "p": [
+     "Three are remembered above the rest:"
+    ],
+    "ul": [
+     "The pledges of ʿAqaba, before the Hijra: men and women of Medina accepted Islam and promised to protect the Prophet.",
+     "The pledge under the tree at Hudaybiyya, in 628 CE: “Allah’s Good Pleasure was on the Believers when they swore Fealty to thee under the Tree” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=18\">48:18</a>).",
+     "The pledge to Abu Bakr after the Prophet’s death in 632 CE, which made him the first caliph."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does bayat mean?",
+    "a": "It is the Persian and Urdu spelling of bay’ah, a pledge of allegiance. In the Sufi orders it is the promise a disciple gives to a guide to obey God and leave sin."
+   },
+   {
+    "q": "What is the root of the word?",
+    "a": "The root b-y-ʿ means to sell. The two sides struck hands over a pledge as they did over a sale."
+   }
+  ]
  },
  {
   "slug": "bayan-al",

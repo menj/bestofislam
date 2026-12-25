@@ -202,11 +202,12 @@
   "tr": "Ṣawm",
   "def": "Fasting from dawn to sunset in Ramadan, one of the five pillars.",
   "what": [
-   "“O ye who believe! Fasting is prescribed to you as it was prescribed to those before you, that ye may (learn) self-restraint” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=183\">2:183</a>). Ramadan is the month in which the Quran was revealed (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=185\">2:185</a>). Muslims refrain from food, drink and sexual relations from dawn to sunset. The sick, travellers, the elderly, and women who are menstruating, pregnant or nursing may postpone it, and those who cannot fast feed a poor person (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=184\">2:184</a>)."
+   "“O ye who believe! Fasting is prescribed to you as it was prescribed to those before you, that ye may (learn) self-restraint” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=183\">2:183</a>). Ramadan is the month in which the Quran was revealed (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=185\">2:185</a>). Muslims refrain from food, drink and sexual relations from dawn to sunset. The sick and travellers may postpone it, and so may pregnant and nursing women. Women do not fast during menstruation and make up the days later. Those who can never fast feed a poor person for each day (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=184\">2:184</a>)."
   ],
   "misread": "",
   "sources": [
-   "The fast is a private act of worship. In a hadith qudsi God says: “Every deed of the son of Adam is for himself, except fasting; it is for Me and I reward for it” (<a href=\"https://sunnah.com/bukhari:1904\">Sahih al-Bukhari 1904</a>). The Prophet (peace be upon him) urged breaking the fast promptly, and the evening meal is called <em>iftār</em>. Jesus’ teaching to fast without show (<a href=\"https://thebible.exposed/bible/matthew/6/#v16\">Matthew 6:16–18</a>) is echoed in the hadith."
+   "The fast is a private act of worship. In a hadith qudsi God says: “All the deeds of Adam’s sons (people) are for them, except fasting which is for Me, and I will give the reward for it” (<a href=\"https://sunnah.com/bukhari:1904\">Sahih al-Bukhari 1904</a>). The Prophet (peace be upon him) urged breaking the fast promptly, and the evening meal is called <em>iftār</em>. Jesus’ teaching to fast without show (<a href=\"https://thebible.exposed/bible/matthew/6/#v16\">Matthew 6:16–18</a>) is echoed in the hadith.",
+   "The fast is of the tongue as well as the stomach: “Whoever does not give up forged speech and evil actions, Allah is not in need of his leaving his food and drink” (<a href=\"https://sunnah.com/bukhari:1903\">Sahih al-Bukhari 1903</a>)."
   ],
   "terms": [
    "zakat",
@@ -242,7 +243,43 @@
      "url": "https://arabiclexicon.hawramani.com/?p=9098#420c2b"
     }
    ]
-  }
+  },
+  "title_tag": "Sawm: meaning, rules and pronunciation",
+  "meta_desc": "Sawm (صوم) means fasting: no food, drink or marital relations from dawn to sunset, above all in Ramadan. Who fasts, what breaks it, and how to say it.",
+  "sections": [
+   {
+    "h": "What breaks the fast",
+    "p": [
+     "The fast is broken by:"
+    ],
+    "ul": [
+     "Eating or drinking on purpose.",
+     "Marital relations between dawn and sunset.",
+     "The start of menstruation.",
+     "Vomiting on purpose."
+    ]
+   },
+   {
+    "h": "What does not break it",
+    "p": [
+     "Whoever eats or drinks from forgetfulness “should complete his fast, for what he has eaten or drunk, has been given to him by Allah” (<a href=\"https://sunnah.com/bukhari:1933\">Sahih al-Bukhari 1933</a>). Bathing, using the toothstick and swallowing one’s saliva leave the fast sound."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How is sawm pronounced?",
+    "a": "With a heavy s and the vowel of “ow” as in “sound”: s-ow-m. The other common form is siyam."
+   },
+   {
+    "q": "What is the difference between sawm and siyam?",
+    "a": "Both mean fasting and come from one root. The Quran uses siyam for the fast of Ramadan, and sawm once, for Mary’s vow of silence (19:26)."
+   },
+   {
+    "q": "Which days may not be fasted?",
+    "a": "The two days of Eid."
+   }
+  ]
  },
  {
   "slug": "secret-counsels",
@@ -568,7 +605,8 @@
   ],
   "misread": "That every story in the biography has the same authority as the Quran or a sound hadith.",
   "sources": [
-   "Abd al-Rahman ibn Mahdi and Ahmad ibn Hanbal, as al-Khatib al-Baghdadi reports in <em>al-Kifāya</em>, were strict on reports of law and lenient on the rest. A claim about the Prophet that rests on a weak or late report should be weighed as such. This is the method of the early critics, and one that readers on this site are invited to apply."
+   "Abd al-Rahman ibn Mahdi and Ahmad ibn Hanbal, as al-Khatib al-Baghdadi reports in <em>al-Kifāya</em>, were strict on reports of law and lenient on the rest. A claim about the Prophet that rests on a weak or late report should be weighed as such. This is the method of the early critics, and one that readers on this site are invited to apply.",
+   "Muslims study the sira to follow the man: “Ye have indeed in the Messenger of Allah a beautiful pattern (of conduct)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=21\">33:21</a>)."
   ],
   "terms": [
    "hadith",
@@ -576,7 +614,8 @@
    "hijra",
    "uswah-hasanah",
    "muhammad",
-   "aisha-bint-abi-bakr"
+   "aisha-bint-abi-bakr",
+   "ibn-ishaq"
   ],
   "articles": [
    "prophet-died-poisoning",
@@ -584,7 +623,10 @@
    "women-in-the-prophets-life"
   ],
   "type": "term",
-  "aliases": [],
+  "aliases": [
+   "Seerah",
+   "Seerat"
+  ],
   "lexicon": {
    "root": "س ي ر",
    "notes": [
@@ -595,7 +637,37 @@
      "url": "https://arabiclexicon.hawramani.com/?p=9251#6a3d80"
     }
    ]
-  }
+  },
+  "title_tag": "Sira (seerah): the life of the Prophet",
+  "meta_desc": "Sira (سيرة), or seerah, means a way or a life: the biography of Muhammad (peace be upon him). The first authors, how far to trust them, and where to begin.",
+  "sections": [
+   {
+    "h": "The early authors",
+    "p": [
+     "Four names stand at the start:"
+    ],
+    "ul": [
+     "Ibn Ishaq (d. about 767 CE): the first full life.",
+     "Al-Waqidi (d. 823 CE): the campaigns. Hadith critics judged him weak.",
+     "Ibn Hisham (d. 833 CE): the edition of Ibn Ishaq that has come down to us.",
+     "Ibn Saʿd (d. 845 CE): lives of the Prophet, the Companions and the next generation."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does sira mean?",
+    "a": "A way of going, and so a person’s conduct and life story. Seerah and sirah are other spellings."
+   },
+   {
+    "q": "What is the difference between sira and hadith?",
+    "a": "A hadith is a single report with its chain of narrators. The sira joins many reports into one story in order of time, and its chains are often shorter or broken."
+   },
+   {
+    "q": "What are the sources for the Prophet’s life?",
+    "a": "The Quran, the hadith collections, and the early books of sira and campaigns, in that order of strength."
+   }
+  ]
  },
  {
   "slug": "slavery-and-concubinage",
@@ -1227,13 +1299,14 @@
   "title": "Salam",
   "ar": "سلام",
   "tr": "Salām",
-  "def": "Peace; God’s peace, meaning His greeting and blessing, and the greeting that Muslims give one another.",
+  "def": "Peace, in Arabic; in Islam, the peace and blessing of God, and the greeting that Muslims give one another.",
   "what": [
    "<em>Salām</em> means peace, safety and freedom from harm. In the Quran it is a word of greeting from God to the people of Paradise: “Peace! - a word (of salutation) from a Lord Most Merciful!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=36&amp;verse=58\">36:58</a>). It shares its root with <em>Islām</em> and with <em>al-Salām</em>, a name of God. Muslims greet one another with <em>as-salāmu ʿalaykum</em>, “peace be upon you”, and the reply is <em>wa ʿalaykum as-salām</em>. Faruqi explains the word as the peace of God, that is, His greeting and blessing, so that a person who gives the greeting is invoking God’s peace on the one greeted. It also closes the ritual prayer, when the worshipper turns right and left and says it."
   ],
   "misread": "Translating salam as “peace” alone drops the sense of a blessing given by God and wished for others, and it hides the link to the name al-Salam.",
   "sources": [
-   "The Prophet Muhammad (peace be upon him) told his Companions to spread the greeting among themselves, and said that they would not believe until they loved one another (<a href=\"https://sunnah.com/muslim:54a\">Sahih Muslim 54</a>). The Quran asks believers to reply to a greeting with a better one or at least with the same (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=86\">4:86</a>)."
+   "The Prophet Muhammad (peace be upon him) told his Companions to spread the greeting among themselves, and said that they would not believe until they loved one another (<a href=\"https://sunnah.com/muslim:54a\">Sahih Muslim 54</a>). The Quran asks believers to reply to a greeting with a better one or at least with the same (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=86\">4:86</a>).",
+   "Asked which acts of Islam are good, he answered: to feed people and to “greet those whom you know and those whom you do not know” (<a href=\"https://sunnah.com/bukhari:6236\">Sahih al-Bukhari 6236</a>). He told of God sending the newly made Adam to greet the angels with “peace be upon you”, and saying that this would be the greeting of his offspring (<a href=\"https://sunnah.com/bukhari:6227\">Sahih al-Bukhari 6227</a>)."
   ],
   "terms": [
    "salam-al",
@@ -1245,9 +1318,9 @@
   "articles": [],
   "type": "term",
   "aliases": [
-   "Salam",
    "Salaam",
-   "Peace Of God"
+   "Peace Of God",
+   "Salam Alaikum"
   ],
   "faruqi": {
    "page": 35,
@@ -1263,7 +1336,37 @@
      "url": "https://arabiclexicon.hawramani.com/?p=9709#ba18f8"
     }
    ]
-  }
+  },
+  "title_tag": "Salam: meaning in Arabic and in Islam",
+  "meta_desc": "Salam (سلام) means peace. As-salamu alaykum means “peace be upon you”. Its reply, its reward in the hadith, and why al-Salam is a name of God.",
+  "sections": [
+   {
+    "h": "The greeting and its reply",
+    "p": [
+     "A man came to the Prophet and said the short greeting, and he said, “Ten.” Another added “and Allah’s mercy”, and he said, “Twenty.” A third added “and blessings”, and he said, “Thirty” (<a href=\"https://sunnah.com/abudawud:5195\">Sunan Abi Dawud 5195</a>). The numbers are the rewards of each form:"
+    ],
+    "ul": [
+     "<em>As-salāmu ʿalaykum</em>: peace be upon you.",
+     "<em>As-salāmu ʿalaykum wa raḥmatu Allāh</em>: peace be upon you, and the mercy of God.",
+     "<em>As-salāmu ʿalaykum wa raḥmatu Allāhi wa barakātuh</em>: peace be upon you, and the mercy of God and His blessings.",
+     "The reply is <em>wa ʿalaykum as-salām</em>, with at least as much added as the greeting had."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does salam mean in Arabic?",
+    "a": "Peace, safety and freedom from harm. It comes from the root s-l-m, the root of Islam and Muslim."
+   },
+   {
+    "q": "How is salam written in Arabic?",
+    "a": "سلام. The full greeting is السلام عليكم."
+   },
+   {
+    "q": "Is salam the same as shalom?",
+    "a": "They are the same Semitic word in Arabic and Hebrew. In Islam the greeting names a gift from God, who is al-Salam, the source of peace."
+   }
+  ]
  },
  {
   "slug": "salam-al",

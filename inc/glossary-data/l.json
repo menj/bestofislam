@@ -88,22 +88,29 @@
   "title": "La Ilaha illa Allah",
   "ar": "لا إله إلا الله",
   "tr": "Lā ilāha illā Allāh",
-  "def": "“There is no god but God”: the first part of the declaration of faith, said on all occasions.",
+  "def": "“There is no god but God”: the first part of the declaration of faith, and the message of every prophet.",
   "what": [
-   "This is the central statement of Islam. It means that no being has the right to be worshipped except God, and the Quran commands, “Know that there is no god but God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=47&amp;verse=19\">47:19</a>). It is the first half of the <em>shahādah</em>, the declaration of faith, which is completed by testifying that Muhammad (peace be upon him) is the Messenger of God. Muslims say it in daily remembrance (<em>dhikr</em>), in distress, and in the call to prayer, and a person who wishes to enter Islam declares it. A hadith reported by al-Tirmidhi calls it the best of remembrance. Its two parts, a denial and an affirmation, set aside every object of worship and then affirm God alone."
+   "This is the central statement of Islam. It means that no being has the right to be worshipped except God, and the Quran commands, “Know, therefore, that there is no god but Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=47&amp;verse=19\">47:19</a>). It is the first half of the <em>shahādah</em>, the declaration of faith, which is completed by testifying that Muhammad (peace be upon him) is the Messenger of God. Muslims say it in daily remembrance (<em>dhikr</em>), in distress, and in the call to prayer, and a person who wishes to enter Islam declares it. The Prophet (peace be upon him) called it the best of remembrance (<a href=\"https://sunnah.com/tirmidhi:3383\">Jamiʿ al-Tirmidhi 3383</a>). Its two parts, a denial and an affirmation, set aside every object of worship and then affirm God alone."
   ],
   "misread": "The Arabic “Allah” is sometimes treated as the name of a god distinct from the God of other faiths, but the word simply means God, and Arabic-speaking Christians use it too.",
-  "sources": [],
+  "sources": [
+   "It is the message of all the prophets: “Not a messenger did We send before thee without this inspiration sent by Us to him: that there is no god but I; therefore worship and serve Me” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=25\">21:25</a>). The Prophet said that whoever dies knowing “that there is no god but Allah entered Paradise” (<a href=\"https://sunnah.com/muslim:26a\">Sahih Muslim 26</a>), and that those with the best claim to his intercession say it “sincerely from the bottom of” the heart (<a href=\"https://sunnah.com/bukhari:99\">Sahih al-Bukhari 99</a>)."
+  ],
   "terms": [
    "tawhid",
    "shirk",
    "dhikr",
    "iman",
-   "la-ilaha-illa-allah-la-sharika-lah"
+   "la-ilaha-illa-allah-la-sharika-lah",
+   "shahadah-al"
   ],
   "articles": [],
   "type": "belief",
-  "aliases": [],
+  "aliases": [
+   "La Ilaha Illallah",
+   "Lailaha Illallah",
+   "Kalima Tayyiba"
+  ],
   "faruqi": {
    "page": 56,
    "term": "LĀ ILĀHA ILLA ALLAH."
@@ -118,7 +125,39 @@
      "url": "https://arabiclexicon.hawramani.com/?p=258#94a561"
     }
    ]
-  }
+  },
+  "title_tag": "La ilaha illallah: meaning in English",
+  "meta_desc": "La ilaha illallah (لا إله إلا الله) means “there is no god but God”. Its two halves, its place in the Quran and the reward the Prophet promised for it.",
+  "sections": [
+   {
+    "h": "Word by word",
+    "p": [
+     "The sentence has four words in Arabic:"
+    ],
+    "ul": [
+     "<em>lā</em>: no",
+     "<em>ilāha</em>: god, one who is worshipped",
+     "<em>illā</em>: except",
+     "<em>Allāh</em>: God"
+    ]
+   },
+   {
+    "h": "The denial and the affirmation",
+    "p": [
+     "The first half clears the ground. It denies lordship and worship to idols, kings, wealth, tribe and self. The second half affirms them for the One who made all things. Ismail al Faruqi called this the first principle from which the whole of Islamic life and thought follows: one Creator, and a creation that serves Him alone."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How do you reply to la ilaha illallah?",
+    "a": "No reply is required. When it comes in the call to prayer, the listener repeats it."
+   },
+   {
+    "q": "Is saying it enough to become a Muslim?",
+    "a": "The declaration of faith has two parts. A person says that there is no god but God and that Muhammad is the Messenger of God, with belief in both."
+   }
+  ]
  },
  {
   "slug": "la-ilaha-illa-allah-la-sharika-lah",

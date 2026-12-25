@@ -264,11 +264,11 @@
   "tr": "Aṣnām",
   "def": "The idols the Meccans worshipped: al-Lat, al-Uzza and Manat, and Wadd, Suwa, Yaghuth, Yauq and Nasr, named in the Quran.",
   "what": [
-   "The Quran asks: “Have ye seen Lat. and 'Uzza, And another, the third (goddess), Manat?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=53&amp;verse=19\">53:19–20</a>). Noah’s people are said to have worshipped Wadd, Suwa, Yaghuth, Yauq and Nasr (<a href=\"https://corpus.quran.com/translation.jsp?chapter=71&amp;verse=23\">71:23</a>). Hubal was the chief idol in the Kaaba. The Quran says that these “are but names which you and your fathers have named; God has sent down no authority for them” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=53&amp;verse=23\">53:23</a>)."
+   "The Quran asks: “Have ye seen Lat. and 'Uzza, And another, the third (goddess), Manat?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=53&amp;verse=19\">53:19–20</a>). Noah’s people are said to have worshipped Wadd, Suwa, Yaghuth, Yauq and Nasr (<a href=\"https://corpus.quran.com/translation.jsp?chapter=71&amp;verse=23\">71:23</a>). Hubal was the chief idol in the Kaaba. The Quran says of them, “These are nothing but names which ye have devised,- ye and your fathers,- for which Allah has sent down no authority (whatever)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=53&amp;verse=23\">53:23</a>)."
   ],
   "misread": "That the Prophet (peace be upon him) once recited verses allowing prayer to these goddesses (the “Satanic verses”).",
   "sources": [
-   "The story of the “high-flying cranes” (<em>gharānīq</em>) is told in the biography of Ibn Sa’d and in al-Tabari, with chains that are broken. Hadith scholars such as Ibn Hajar and al-Albani judged them unsound, and Qadi Iyad and others refuted the story. The verse sometimes cited for it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=52\">22:52</a>) says, in the reading of those who reject the story, al-Razi among them (<em>Mafātīḥ al-ghayb</em>, vol. 23, p. 238), that Satan throws doubts and obstacles in the way of a prophet’s mission, and that God removes them; it does not say that he adds words to revelation. The Quran says of the Prophet that “he does not speak from desire” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=53&amp;verse=3\">53:3</a>)."
+   "The story of the “high-flying cranes” (<em>gharānīq</em>) is told in the biography of Ibn Sa’d and in al-Tabari, with chains that are broken. Qadi Iyad said that no trustworthy narrator tells it with a connected chain, Ibn Kathir noted the same weakness, and al-Albani wrote a treatise refuting it. The verse sometimes cited for it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=52\">22:52</a>) says, in the reading of those who reject the story, al-Razi among them (<em>Mafātīḥ al-ghayb</em>, vol. 23, p. 238), that Satan throws doubts and obstacles in the way of a prophet’s mission, and that God removes them; it does not say that he adds words to revelation. The Quran says of the Prophet, “Nor does he say (aught) of (his own) Desire” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=53&amp;verse=3\">53:3</a>)."
   ],
   "terms": [
    "shirk",
@@ -280,7 +280,8 @@
   ],
   "articles": [
    "satanic-verses-report",
-   "who-is-allah"
+   "who-is-allah",
+   "is-allah-baal-or-hubal"
   ],
   "aliases": [
    "Goddesses Of The Pagan Arabs",
@@ -291,7 +292,10 @@
    "Manat",
    "Wadd",
    "Satanic Verses",
-   "Gharaniq"
+   "Gharaniq",
+   "Arabian Gods",
+   "Yaghuth",
+   "Suwa"
   ],
   "lexicon": {
    "root": "ص ن م",
@@ -309,7 +313,40 @@
      "url": "https://arabiclexicon.hawramani.com/?p=9095#7501e3"
     }
    ]
-  }
+  },
+  "title_tag": "Pre-Islamic Arab gods and goddesses",
+  "meta_desc": "The gods of Arabia before Islam: al-Lat, al-Uzza, Manat, Hubal and the five idols of Noah’s people. Who worshipped them and what the Quran says.",
+  "sections": [
+   {
+    "h": "Who worshipped which idol",
+    "p": [
+     "Ibn Abbas said that the idols of Noah’s people came later to the Arabs, and that they began as the names of righteous men whom people honoured with images until, in time, they worshipped them (<a href=\"https://sunnah.com/bukhari:4920\">Sahih al-Bukhari 4920</a>). He names the tribes:"
+    ],
+    "ul": [
+     "Wadd: the tribe of Kalb, at Dumat al-Jandal",
+     "Suwaʿ: the tribe of Hudhayl",
+     "Yaghuth: the tribe of Murad, and then Banu Ghutayf",
+     "Yaʿuq: the tribe of Hamdan",
+     "Nasr: the tribe of Himyar"
+    ]
+   },
+   {
+    "h": "Allah and the idols",
+    "p": [
+     "The Arabs knew Allah as the Creator and set the idols beside Him as go-betweens: “We only serve them in order that they may bring us nearer to Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=3\">39:3</a>). No idol was made of Allah. The Prophet (peace be upon him) called his people back to the God they already named and away from every partner, and on the day Mecca opened he struck down the 360 idols around the Kaaba (<a href=\"https://sunnah.com/bukhari:4287\">Sahih al-Bukhari 4287</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who were al-Lat, al-Uzza and Manat?",
+    "a": "Three goddesses of the pagan Arabs, whom their worshippers called daughters of God. The Quran rejects them by name in 53:19–23."
+   },
+   {
+    "q": "Was Allah a pagan god?",
+    "a": "No. Allah is the Arabic word for God, used by Arabic-speaking Christians and Jews as well. The pagan Arabs had kept His name from Abraham’s religion and added idols to His worship."
+   }
+  ]
  },
  {
   "slug": "prisoners-of-war",

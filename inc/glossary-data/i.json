@@ -48,13 +48,14 @@
   "type": "belief",
   "ar": "إبليس",
   "tr": "Iblīs",
-  "def": "The devil, who refused to prostrate to Adam and now tempts humanity; in the Quran he is one of the jinn, not an angel.",
+  "def": "Satan, the jinn who refused to prostrate to Adam and who tempts humanity until the Day of Judgement.",
   "what": [
-   "The Quran says Iblis refused to prostrate to Adam, saying “I am better than he: Thou didst create me from fire, and him from clay” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=12\">7:12</a>). He asked for respite until the Day of Judgement and vowed to lead people astray, though “you have no authority over My servants” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=14\">7:14–18</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=42\">15:42</a>). He is “one of the jinn” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=50\">18:50</a>) and not an angel. “The Devil” and “devils” (<em>shayāṭīn</em>) also refer to evil beings who whisper to people (<a href=\"https://corpus.quran.com/translation.jsp?chapter=114&amp;verse=4\">114:4–6</a>)."
+   "The Quran says Iblis refused to prostrate to Adam, saying “I am better than he: Thou didst create me from fire, and him from clay” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=12\">7:12</a>). He asked for respite until the Day of Judgement and vowed to lead people astray, and God answered, “As for My servants, no authority shalt thou have over them” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=14\">7:14–18</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=65\">17:65</a>). He is “one of the Jinns” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=50\">18:50</a>). “The Devil” and “devils” (<em>shayāṭīn</em>) also refer to evil beings who whisper to people (<a href=\"https://corpus.quran.com/translation.jsp?chapter=114&amp;verse=4\">114:4–6</a>)."
   ],
   "misread": "That Islam teaches Satan is an angel who rebelled, as in some Christian tradition.",
   "sources": [
-   "The Quran says that angels “who flinch not (from executing) the Commands they receive from Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=66&amp;verse=6\">66:6</a>), so Iblis, who disobeyed, is not one of them. The Prophet (peace be upon him) taught believers to seek refuge from Satan and said that he flows in the human being like blood (<a href=\"https://sunnah.com/bukhari:2035\">Sahih al-Bukhari 2035</a>); the remedy is the remembrance of God."
+   "The Quran says of angels that they “flinch not (from executing) the Commands they receive from Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=66&amp;verse=6\">66:6</a>), so Iblis, who disobeyed, is not one of them. The Prophet (peace be upon him) taught believers to seek refuge from Satan and said that he flows in the human being like blood (<a href=\"https://sunnah.com/bukhari:2035\">Sahih al-Bukhari 2035</a>); the remedy is the remembrance of God.",
+   "The angels “were born out of light and the Jinns were born out of the spark of fire” (<a href=\"https://sunnah.com/muslim:2996\">Sahih Muslim 2996</a>). On the Last Day Satan will tell those who followed him, “I had no authority over you except to call you but ye listened to me: then reproach not me, but reproach your own souls” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=22\">14:22</a>)."
   ],
   "terms": [
    "adam",
@@ -88,7 +89,23 @@
      "url": "https://arabiclexicon.hawramani.com/?p=1795#7f404b"
     }
    ]
-  }
+  },
+  "title_tag": "Iblis: who is Satan in Islam?",
+  "meta_desc": "Iblis (إبليس) is Satan: the jinn who refused to bow to Adam out of pride. His story in the Quran, whether he was an angel, and the limits of his power.",
+  "faq": [
+   {
+    "q": "Was Iblis an angel?",
+    "a": "He was a jinn, by the plain words of Quran 18:50. He was in the company of the angels when the command to bow came, and he alone refused."
+   },
+   {
+    "q": "Why did Iblis refuse to bow to Adam?",
+    "a": "From pride. He argued that fire was better than clay, and set his own opinion against God’s command."
+   },
+   {
+    "q": "What is the difference between Iblis and Shaytan?",
+    "a": "Iblis is the name of one being. Shaytan, “devil”, is said of him and of every rebellious jinn or human who calls to evil."
+   }
+  ]
  },
  {
   "slug": "ibn-abbas",
@@ -300,7 +317,7 @@
   "tr": "Iḥsān",
   "def": "Excellence in faith and conduct: to worship God as though you see Him.",
   "what": [
-   "In the hadith of Gabriel, the Prophet (peace be upon him) defines <em>iḥsān</em> as worshipping God as though you see Him, for if you do not see Him, He sees you (<a href=\"https://sunnah.com/bukhari:50\">Sahih al-Bukhari 50</a>; <a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8</a>). The Quran says God commands justice and ihsan (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=90\">16:90</a>), and asks: “Is the reward for ihsan anything but ihsan?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=60\">55:60</a>)."
+   "In the hadith of Gabriel, the Prophet (peace be upon him) defines <em>iḥsān</em> as worshipping God as though you see Him, for if you do not see Him, He sees you (<a href=\"https://sunnah.com/bukhari:50\">Sahih al-Bukhari 50</a>; <a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8</a>). The Quran says God commands justice and ihsan (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=90\">16:90</a>), and asks: “Is there any Reward for Good - other than Good?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=60\">55:60</a>)."
   ],
   "misread": "That Islam is mostly rules and legal duties.",
   "sources": [
@@ -312,13 +329,16 @@
    "ethics-and-conduct",
    "adversity",
    "din",
-   "modesty-and-dress"
+   "modesty-and-dress",
+   "iman"
   ],
   "articles": [
    "five-pillars-explained"
   ],
   "type": "ethics",
-  "aliases": [],
+  "aliases": [
+   "Ehsan"
+  ],
   "faruqi": [
    {
     "page": 29,
@@ -335,7 +355,27 @@
      "url": "https://arabiclexicon.hawramani.com/?p=1566#35cf1a"
     }
    ]
-  }
+  },
+  "title_tag": "Ihsan: meaning in Islam and the hadith",
+  "meta_desc": "Ihsan (إحسان) means excellence: to worship God as though you see Him. The hadith of Gabriel, the three levels of the religion, and ihsan to others.",
+  "sections": [
+   {
+    "h": "Ihsan towards others",
+    "p": [
+     "Excellence reaches every act and every creature. The Prophet (peace be upon him) said that “Allah has enjoined goodness to everything”, and he gave the slaughter of an animal as his example: sharpen the knife and spare the animal pain (<a href=\"https://sunnah.com/muslim:1955a\">Sahih Muslim 1955</a>). The Quran commands <em>iḥsān</em> to “parents, kinsfolk, orphans, those in need, neighbours who are near, neighbours who are strangers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=36\">4:36</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between islam, iman and ihsan?",
+    "a": "Islam is the outward acts of worship, iman is belief in the heart, and ihsan is to do both with the awareness that God sees you."
+   },
+   {
+    "q": "What does ihsan mean in English?",
+    "a": "Excellence, doing good, or doing a thing beautifully. A person of ihsan is a muhsin."
+   }
+  ]
  },
  {
   "slug": "ijma",
@@ -345,7 +385,7 @@
   "tr": "Ijmāʿ",
   "def": "Consensus of the scholars of a period on a ruling; one of the sources of Islamic law.",
   "what": [
-   "The Sunni schools take four sources of law: the Quran, the Sunnah, <em>ijmāʿ</em> and analogy (<em>qiyās</em>). Consensus means agreement among qualified scholars of an age on a point of law. The Prophet (peace be upon him) is reported to have said that his community will not agree on error (Ibn Majah, graded hasan by some), and the idea is also argued from the Quran (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=115\">4:115</a>)."
+   "The Sunni schools take four sources of law: the Quran, the Sunnah, <em>ijmāʿ</em> and analogy (<em>qiyās</em>). Consensus means agreement among qualified scholars of an age on a point of law. The Prophet (peace be upon him) is reported to have said, “Allah will not gather my Ummah” upon deviation (<a href=\"https://sunnah.com/tirmidhi:2167\">Jamiʿ al-Tirmidhi 2167</a>; critics differ on its chain), and the idea is also argued from the Quran (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=115\">4:115</a>)."
   ],
   "misread": "Some picture it as a vote of the general public or a majority decision, but it refers to the agreement of those qualified to give legal rulings.",
   "sources": [
@@ -357,7 +397,9 @@
    "ijtihad",
    "qiyas",
    "al-qawaid-al-usuliyyah",
-   "usul-fiqh"
+   "usul-fiqh",
+   "quran",
+   "sunnah"
   ],
   "articles": [
    "morality-without-god",
@@ -367,7 +409,8 @@
    "Consensus",
    "Ijmaa",
    "Ijma', al-",
-   "Al-Ijma'"
+   "Al-Ijma'",
+   "Ijmaʿ"
   ],
   "faruqi": {
    "page": 52,
@@ -383,7 +426,37 @@
      "url": "https://arabiclexicon.hawramani.com/?p=3462#8d0c5f"
     }
    ]
-  }
+  },
+  "title_tag": "Ijma: meaning, types and examples",
+  "meta_desc": "Ijma (إجماع) is the agreement of the qualified scholars on a ruling, the third source of Islamic law. Its proof, its kinds and examples.",
+  "sections": [
+   {
+    "h": "Two kinds of ijma",
+    "p": [
+     "The books of legal theory distinguish two:"
+    ],
+    "ul": [
+     "Express (<em>ṣarīḥ</em>): each scholar states his agreement.",
+     "Silent (<em>sukūtī</em>): some scholars state a ruling, it becomes known, and the rest raise no objection. Jurists differ on how far silence proves consent."
+    ]
+   },
+   {
+    "h": "Examples",
+    "p": [
+     "The collecting of the Quran into one volume under Abu Bakr was accepted by the Companions. That a grandmother takes one sixth of an inheritance, and that a Muslim woman may not marry a man outside the faith, are rulings on which the schools report agreement."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between ijma and qiyas?",
+    "a": "Ijma is agreement among scholars on a ruling. Qiyas is analogy, one jurist’s reasoning from a case in the text to a new case like it."
+   },
+   {
+    "q": "Can ijma change the Quran?",
+    "a": "No. Consensus interprets the texts and cannot repeal them."
+   }
+  ]
  },
  {
   "slug": "ijtihad",
@@ -393,9 +466,9 @@
   "tr": "ijtihād",
   "def": "Scholarly effort to reach a ruling from the sources, when the text does not state it plainly.",
   "what": [
-   "The Prophet (peace be upon him) said: “When a judge exercises ijtihad and is right he has two rewards, and if he errs he has one” (<a href=\"https://sunnah.com/bukhari:7352\">Sahih al-Bukhari 7352</a>; <a href=\"https://sunnah.com/muslim:1716a\">Sahih Muslim 1716</a>). A scholar qualified in Arabic, the Quran, hadith and the principles of law is called a mujtahid. Ijtihad is how the law meets new cases, from medicine to finance, within the limits of the text and consensus."
+   "The Prophet (peace be upon him) said: “If a judge gives a verdict according to the best of his knowledge and his verdict is correct” he receives a double reward, and if he errs he still receives one (<a href=\"https://sunnah.com/bukhari:7352\">Sahih al-Bukhari 7352</a>; <a href=\"https://sunnah.com/muslim:1716a\">Sahih Muslim 1716</a>). A scholar qualified in Arabic, the Quran, hadith and the principles of law is called a mujtahid. Ijtihad is how the law meets new cases, from medicine to finance, within the limits of the text and consensus."
   ],
-  "misread": "It is mistaken for private opinion or freedom to reinterpret the religion at will, but it is a disciplined method that only trained scholars may use.",
+  "misread": "It is mistaken for private opinion, or for freedom to reinterpret the religion at will. It is a disciplined method for trained scholars.",
   "sources": [
    "The old claim that “the gate of ijtihad was closed” is rejected by Wael Hallaq, who shows that jurists went on giving fresh rulings (“Was the Gate of Ijtihad Closed?”, <em>International Journal of Middle East Studies</em> 16, 1984, pp. 3–41)."
   ],
@@ -430,7 +503,40 @@
      "url": "https://arabiclexicon.hawramani.com/?p=3300#0c6cd7"
     }
    ]
-  }
+  },
+  "title_tag": "Ijtihad: meaning, conditions and examples",
+  "meta_desc": "Ijtihad (اجتهاد) is a qualified scholar’s effort to find God’s ruling where no text states it. Its proof in hadith, who may do it, and whether it closed.",
+  "sections": [
+   {
+    "h": "What a mujtahid needs",
+    "p": [
+     "The books of legal theory ask for:"
+    ],
+    "ul": [
+     "mastery of Arabic",
+     "knowledge of the verses and hadith that bear on the law, with their context and their grades",
+     "knowledge of what has been abrogated and of what the scholars agree on",
+     "skill in analogy (<em>qiyās</em>) and the principles of law",
+     "an upright character"
+    ]
+   },
+   {
+    "h": "Its limits",
+    "p": [
+     "Ijtihad does not touch what a clear text or a settled consensus has decided, such as the five prayers or the ban on wine. It works where a text can bear more than one meaning, or where a new case has arisen: organ donation, bank contracts, and prayer times in the far north."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between ijtihad and taqlid?",
+    "a": "Ijtihad is to work out the ruling from the evidence. Taqlid is to follow the ruling of a qualified scholar, as most Muslims do."
+   },
+   {
+    "q": "What is the difference between ijtihad and ijma?",
+    "a": "Ijtihad is the effort of one scholar or a group. Ijma is the agreement of all the qualified scholars of an age."
+   }
+  ]
  },
  {
   "slug": "illiyin",
@@ -559,13 +665,13 @@
   "def": "Faith: belief in God, His angels, scriptures and messengers, the Last Day and the decree, which the Quran joins with righteous deeds.",
   "what": [
    "Īmān is faith that settles in the heart and shows in life. The Quran lists its objects: “it is righteousness- to believe in Allah and the Last Day, and the Angels, and the Book, and the Messengers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=177\">2:177</a>), and warns that “Any who denieth Allah, His angels, His Books, His Messengers, and the Day of Judgment, hath gone far, far astray” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=136\">4:136</a>).",
-   "The angel Gabriel asked the Prophet (peace be upon him), “Inform me about Iman”, and he answered: “That you affirm your faith in Allah, in His angels, in His Books, in His Apostles, in the Day of Judgment, and you affirm your faith in the Divine Decree about good and evil” (<a href=\"https://sunnah.com/muslim:8\">Sahih Muslim 8</a>; compare <a href=\"https://sunnah.com/bukhari:50\">Sahih al-Bukhari 50</a>). These six are the pillars of faith, taught in Malaysia and Indonesia as the Rukun Iman.",
-   "The Quran adds works: “those who believe and do righteous deeds” appears dozens of times. It describes believers as those who “when Allah is mentioned, feel a tremor in their hearts, and when they hear His signs rehearsed, find their faith strengthened” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=2\">8:2–4</a>). It distinguishes outward submission (<em>islām</em>) from faith (<em>īmān</em>) in the heart (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=14\">49:14</a>)."
+   "The angel Gabriel asked the Prophet (peace be upon him), “Inform me about Iman”, and he answered: “That you affirm your faith in Allah, in His angels, in His Books, in His Apostles, in the Day of Judgment, and you affirm your faith in the Divine Decree about good and evil” (<a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8</a>; compare <a href=\"https://sunnah.com/bukhari:50\">Sahih al-Bukhari 50</a>). These six are the pillars of faith, taught in Malaysia and Indonesia as the Rukun Iman.",
+   "The Quran adds works: “those who believe and work righteousness” appears dozens of times. It describes believers as those who “when Allah is mentioned, feel a tremor in their hearts, and when they hear His signs rehearsed, find their faith strengthened” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=2\">8:2–4</a>). It distinguishes outward submission (<em>islām</em>) from faith (<em>īmān</em>) in the heart (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=14\">49:14</a>)."
   ],
   "misread": "That faith in Islam is blind belief, or a set of words with no effect on conduct.",
   "sources": [
    "The Quran asks Muslims to believe in all revelations: “We make no distinction (they say) between one and another of His messengers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=285\">2:285</a>). That includes the earlier scriptures, and the Quran tells the Prophet that if he doubts, he should ask those who have been reading the Book before him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=94\">10:94</a>).",
-   "Faith grows and has parts. God sent down tranquillity into the believers’ hearts “that they may add faith to their faith” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=4\">48:4</a>), and the Prophet said: “Iman has over seventy branches, and modesty is a branch of Iman” (<a href=\"https://sunnah.com/muslim:35\">Sahih Muslim 35</a>). He also said that one “has found the taste of faith (iman) who is content with Allah as his Lord, with Islam as his religion … and with Muhammad … as his Prophet” (<a href=\"https://sunnah.com/muslim:34\">Sahih Muslim 34</a>)."
+   "Faith grows and has parts. God sent down tranquillity into the believers’ hearts “that they may add faith to their faith” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=4\">48:4</a>), and the Prophet said: “Iman has over seventy branches, and modesty is a branch of Iman” (<a href=\"https://sunnah.com/muslim:35a\">Sahih Muslim 35</a>). He also said that one “has found the taste of faith (iman) who is content with Allah as his Lord, with Islam as his religion … and with Muhammad … as his Prophet” (<a href=\"https://sunnah.com/muslim:34\">Sahih Muslim 34</a>)."
   ],
   "terms": [
    "ihsan",
@@ -583,7 +689,9 @@
    "Believers",
    "Faith",
    "Faith And Good Works",
-   "Iman Al-Mufassal"
+   "Iman Al-Mufassal",
+   "Rukun Iman",
+   "Pillars Of Faith"
   ],
   "faruqi": [
    {
@@ -643,7 +751,8 @@
     "q": "Can iman increase and decrease?",
     "a": "The Quran speaks of believers whose faith is strengthened when they hear God’s verses (8:2) and of God adding “faith to their faith” (48:4). Most Sunni scholars hold that faith grows with obedience and weakens with sin."
    }
-  ]
+  ],
+  "meta_desc": "Iman (إيمان) means faith: belief in God, His angels, books, messengers, the Last Day and the decree. The six pillars, with Iman e Mufassal and Mujmal."
  },
  {
   "slug": "immaculate-conception",
@@ -1145,7 +1254,8 @@
   ],
   "misread": "",
   "sources": [
-   "Critics say that some products only imitate conventional loans, and Muslim economists have said the same. The aim in the law is to tie profit to risk and to real assets."
+   "The Quran draws the line: “Allah hath permitted trade and forbidden usury” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=275\">2:275</a>). The Prophet (peace be upon him) cursed the one who takes interest, the one who pays it, the one who records it and its two witnesses (<a href=\"https://sunnah.com/muslim:1598\">Sahih Muslim 1598</a>). The law ties profit to risk and to real goods. A product that only gives a loan a new name fails that test, and Muslim economists and jurists have said so of some that are on the market.",
+   "The debtor in hardship is owed patience: “grant him time till it is easy for him to repay”, and to forgive the debt is better (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=280\">2:280</a>)."
   ],
   "terms": [
    "riba",
@@ -1160,6 +1270,45 @@
    "Shariah Finance",
    "Islamic Banking",
    "Sukuk"
+  ],
+  "title_tag": "Islamic finance: meaning and contracts",
+  "meta_desc": "Islamic finance trades and invests without interest (riba), gambling or excessive uncertainty. Its main contracts, its rules in the Quran, and how banks use it.",
+  "sections": [
+   {
+    "h": "The main contracts",
+    "p": [
+     "The contracts are older than the modern bank, and the jurists described them in detail:"
+    ],
+    "ul": [
+     "<em>Muḍāraba</em>: one side gives capital, the other works. Profit is shared by an agreed ratio, and a loss of capital falls on the investor.",
+     "<em>Mushāraka</em>: partners all invest and share profit and loss.",
+     "<em>Murābaḥa</em>: the bank buys goods and sells them to the customer at a disclosed mark-up, paid over time.",
+     "<em>Ijāra</em>: a lease.",
+     "<em>Ṣukūk</em>: certificates of ownership in an asset, which pay a share of its income."
+    ]
+   },
+   {
+    "h": "What it avoids",
+    "p": [
+     "Four things are kept out of a lawful contract:"
+    ],
+    "ul": [
+     "<em>Ribā</em>: interest on a loan.",
+     "<em>Gharar</em>: uncertainty about what is being sold.",
+     "<em>Maysir</em>: gambling.",
+     "Trade in what is forbidden, such as wine and pork."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How do Islamic banks make a profit?",
+    "a": "From trade, leasing and shares in business, where the bank owns something and carries a risk."
+   },
+   {
+    "q": "Can non-Muslims use Islamic finance?",
+    "a": "Yes. Islamic banks serve customers of every faith."
+   }
   ]
  },
  {

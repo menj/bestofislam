@@ -375,23 +375,29 @@
   "type": "law",
   "ar": "فدية",
   "tr": "Fidya",
-  "def": "A compensation, such as feeding the poor, in place of a fast or for a failure in the pilgrimage.",
+  "def": "A compensation: feeding a poor person for each day of a fast one cannot keep, or an act that makes good a breach in the pilgrimage.",
   "what": [
-   "The Quran says that those who cannot fast owe “a ransom: the feeding of a poor person” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=184\">2:184</a>), and sets compensation for certain violations of the state of pilgrimage: fasting, almsgiving or a sacrifice (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=196\">2:196</a>). Compensation of this kind is also required for broken oaths (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=89\">5:89</a>)."
+   "The Quran says that those for whom the fast is a hardship owe “a ransom, the feeding of one that is indigent” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=184\">2:184</a>), and sets compensation for certain violations of the state of pilgrimage: fasting, almsgiving or a sacrifice (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=196\">2:196</a>). Compensation of this kind is also required for broken oaths (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=89\">5:89</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Ibn Abbas said that the verse is “for old men and old women who have no strength to fast, so they should feed one poor person for each day of fasting” (<a href=\"https://sunnah.com/bukhari:4505\">Sahih al-Bukhari 4505</a>). In the Hajj, the Prophet (peace be upon him) told Kaʿb ibn ʿUjra, who was troubled by lice, to shave his head and then “either fast three days or feed six poor persons or slaughter one sheep as a sacrifice” (<a href=\"https://sunnah.com/bukhari:1814\">Sahih al-Bukhari 1814</a>)."
+  ],
   "terms": [
    "sawm",
    "hajj",
-   "zakat"
+   "zakat",
+   "istighfar"
   ],
   "articles": [
    "slavery-in-islam"
   ],
   "aliases": [
    "Fidayah",
-   "Expiation"
+   "Expiation",
+   "Fidyah",
+   "Fidiah",
+   "Kaffara"
   ],
   "lexicon": {
    "root": "ف د ي",
@@ -403,7 +409,39 @@
      "url": "https://arabiclexicon.hawramani.com/?p=11128#a9a36e"
     }
    ]
-  }
+  },
+  "title_tag": "Fidya: meaning, amount and who pays it",
+  "meta_desc": "Fidya (فدية) is feeding a poor person for each fast missed by someone who can never make it up. Who pays, how much, and how it differs from kaffara.",
+  "sections": [
+   {
+    "h": "Who pays fidya for Ramadan",
+    "p": [
+     "The fast itself is owed by everyone who can keep it. Fidya is for those who will not be able to make it up:"
+    ],
+    "ul": [
+     "The aged person who has no strength to fast.",
+     "The person with an illness from which no recovery is expected.",
+     "One who is ill for a time or travelling pays none, and fasts the missed days later.",
+     "On pregnant and nursing women the schools differ: some ask them to make up the days, and some ask for fidya as well."
+    ]
+   },
+   {
+    "h": "How much is fidya?",
+    "p": [
+     "It is one poor person’s food for each day missed. The Shafiʿi and Maliki jurists set it at one <em>mudd</em> of the local staple, about a double handful, and the Hanafis at half a <em>ṣāʿ</em> of wheat, which is two <em>mudd</em>. Mosques and charities publish the cash value each year, and it follows the local price of food."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between fidya and kaffara?",
+    "a": "Fidya makes good something a person was excused from. Kaffara is an expiation for a wrong, such as breaking an oath or breaking a Ramadan fast on purpose without excuse."
+   },
+   {
+    "q": "When is fidya paid?",
+    "a": "For each day as it passes, or for the whole month at its end. Many pay it during Ramadan."
+   }
+  ]
  },
  {
   "slug": "fig-and-olive",
@@ -539,14 +577,18 @@
   ],
   "misread": "That Islamic law is one rulebook with one answer on each question.",
   "sources": [
-   "Disagreement among the schools is normal and long recognised. A ruling is a scholar’s judgement of what the sources require, offered with its evidence, and a Muslim chooses a qualified scholar to follow. Many things people call “Islamic law” in the news are a particular government’s choice among such opinions, or custom, not the sources themselves."
+   "Disagreement among the schools is normal and long recognised. A ruling is a scholar’s judgement of what the sources require, offered with its evidence, and a Muslim chooses a qualified scholar to follow. Many things people call “Islamic law” in the news are a particular government’s choice among such opinions, or local custom.",
+   "The Prophet (peace be upon him) said, “If Allah wants to do good to a person, He makes him comprehend the religion” (<a href=\"https://sunnah.com/bukhari:71\">Sahih al-Bukhari 71</a>). The word translated “comprehend” is from <em>fiqh</em>."
   ],
   "terms": [
    "sharia",
    "sunnah",
    "tafsir",
    "ahkam-al-quran",
-   "bidah"
+   "bidah",
+   "usul-fiqh",
+   "ijtihad",
+   "faqih"
   ],
   "articles": [
    "sharia-and-hudud",
@@ -576,7 +618,39 @@
      "url": "https://arabiclexicon.hawramani.com/?p=7816#da1415"
     }
    ]
-  }
+  },
+  "title_tag": "Fiqh: meaning, schools and sharia",
+  "meta_desc": "Fiqh (فقه) means understanding: the scholars’ work of deriving rulings from the Quran and the Sunnah. The four schools and how fiqh differs from sharia.",
+  "sections": [
+   {
+    "h": "The four Sunni schools",
+    "p": [
+     "Each is named after the scholar whose method it follows:"
+    ],
+    "ul": [
+     "Hanafi: Abu Hanifa of Kufa (d. 767 CE)",
+     "Maliki: Malik ibn Anas of Medina (d. 795 CE)",
+     "Shafiʿi: Muhammad ibn Idris al-Shafiʿi (d. 820 CE)",
+     "Hanbali: Ahmad ibn Hanbal of Baghdad (d. 855 CE)"
+    ]
+   },
+   {
+    "h": "What fiqh covers",
+    "p": [
+     "The manuals open with purity, prayer, zakat, fasting and Hajj. They go on to marriage and divorce, sale and hire, inheritance, crime and judgement. Every act receives one of five values: required, recommended, permitted, disliked or forbidden."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between fiqh and sharia?",
+    "a": "Sharia is the way God has laid down, in the Quran and the Sunnah. Fiqh is the human understanding of it. The first is perfect, and the second is open to error and correction."
+   },
+   {
+    "q": "What does faqih mean?",
+    "a": "A jurist: a scholar trained in fiqh. The plural is fuqaha."
+   }
+  ]
  },
  {
   "slug": "fire",
