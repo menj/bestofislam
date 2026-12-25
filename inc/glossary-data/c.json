@@ -29,18 +29,24 @@
   "tr": "",
   "def": "An Italian scholar (1869–1935) whose <em>Annali dell’Islam</em> collected the early Muslim sources in order.",
   "what": [
-   "Prince Leone Caetani learned several Eastern languages and between 1905 and 1926 published ten volumes of the <em>Annali</em>, a year-by-year record of early Islamic history from the Arabic sources. He is an example of a European scholar who relied on the Muslim sources and treated them critically."
+   "Prince Leone Caetani learned several Eastern languages and between 1905 and 1926 published ten volumes of the <em>Annali</em>, a year-by-year record of early Islamic history from the Arabic sources. The work covers the years to 40 AH and sets rival accounts side by side."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He doubted many of the reports he collected. Muslim scholars had sifted the same reports a thousand years earlier, by asking who had heard each one from whom, and whether each narrator was honest and exact. Caetani did not take up that method on its own terms. His volumes remain useful as an ordered collection.",
+   "He was a socialist and an opponent of Fascism. He left Italy in 1921 for Vernon in British Columbia, became a Canadian, and was stripped of his Italian citizenship and expelled from the Accademia dei Lincei in 1935, the year of his death."
+  ],
   "terms": [
    "sira",
    "hadith"
   ],
   "articles": [
-   "western-scholars-of-islam"
+   "western-scholars-of-islam",
+   "schacht-isnads-dating-hadith"
   ],
-  "aliases": [],
+  "aliases": [
+   "Leone Caetani"
+  ],
   "portrait": {
    "file": "caetani-leone.avif",
    "alt": "Leone Caetani",
@@ -49,7 +55,19 @@
    "source": "https://commons.wikimedia.org/wiki/File:Photo_of_Prince_Leone_Caetani.jpg",
    "width": 800,
    "height": 1088
-  }
+  },
+  "title_tag": "Leone Caetani and the Annali dell’Islam",
+  "meta_desc": "Leone Caetani (1869–1935), an Italian prince and historian, wrote the ten-volume Annali dell’Islam. His life, his method and how Muslims answer it.",
+  "faq": [
+   {
+    "q": "What is the Annali dell’Islam?",
+    "a": "A year-by-year history of early Islam in Italian, with summaries of the Arabic sources for each event."
+   },
+   {
+    "q": "Was Caetani a Muslim?",
+    "a": "No. He was a European historian who did not share the faith of the people he studied."
+   }
+  ]
  },
  {
   "slug": "cair",
@@ -59,19 +77,34 @@
   "tr": "",
   "def": "An American Muslim civil rights and advocacy organisation founded in 1994.",
   "what": [
-   "The Council on American-Islamic Relations works on civil rights, media representation and public education on Islam in the United States. It has been praised by some for this work and criticised by others for some of its positions and associations. It is an advocacy group, and it has no religious authority."
+   "The Council on American-Islamic Relations works on civil rights, media representation and public education on Islam in the United States. Its lawyers take up cases of discrimination at work, at school and at the border, and it publishes yearly figures on complaints. It is an advocacy group, and has no religious authority."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Opponents often repeat that CAIR was named in a terrorism-financing case of 2007. It was one of about 300 names on a list of unindicted co-conspirators. It was charged with nothing, had no trial in which to answer, and a federal court ruled in 2009 that the list should be sealed. Our article on the “Islamisation of the West” sets out the record."
+  ],
   "terms": [
    "ummah"
   ],
   "articles": [
    "islamisation-of-the-west",
-   "milwaukee-mosque-shooting"
+   "milwaukee-mosque-shooting",
+   "islamophobia-facts"
   ],
   "aliases": [
    "Council On American-Islamic Relations"
+  ],
+  "title_tag": "CAIR: what the organisation is",
+  "meta_desc": "CAIR, the Council on American-Islamic Relations, is an American Muslim civil rights organisation founded in 1994. What it does, and the claims against it.",
+  "faq": [
+   {
+    "q": "What does CAIR stand for?",
+    "a": "Council on American-Islamic Relations."
+   },
+   {
+    "q": "Does CAIR speak for all American Muslims?",
+    "a": "No single body does. It speaks for its members and for those who ask for its help."
+   }
   ]
  },
  {
@@ -223,15 +256,46 @@
   "tr": "",
   "def": "A Muslim minority of Cambodia and Vietnam, mostly Shafi’i Sunnis, who suffered greatly under the Khmer Rouge.",
   "what": [
-   "The Cham are descendants of the people of the old kingdom of Champa, and became Muslim over several centuries. Before 1975 there were roughly 150,000 to 200,000 in Cambodia, and under the Khmer Rouge, who banned their religion and language, a large share were killed or died. Some live in Vietnam, and others have settled in Malaysia."
+   "The Cham are descendants of the people of the old kingdom of Champa, and became Muslim over several centuries. Estimates of their number in Cambodia before 1975 run from about 150,000 to 300,000. Under the Khmer Rouge, who banned their religion and language, a large share were killed or died. Some live in Vietnam, and others have settled in Malaysia."
   ],
   "misread": "",
-  "sources": [],
-  "terms": [
-   "ummah"
+  "sources": [
+   "In 2018 the United Nations-backed tribunal in Phnom Penh found Nuon Chea, the deputy of Pol Pot, guilty of genocide against the Cham. Witnesses told the court how mosques were closed, copies of the Quran destroyed, and Muslims made to eat pork."
   ],
-  "articles": [],
-  "aliases": []
+  "terms": [
+   "ummah",
+   "genocide"
+  ],
+  "articles": [
+   "first-muslims-kept-the-faith"
+  ],
+  "aliases": [
+   "Cham Muslims"
+  ],
+  "title_tag": "The Cham: Muslims of Cambodia and Vietnam",
+  "meta_desc": "The Cham are the Muslim people of Cambodia and Vietnam, heirs of the kingdom of Champa. Their history, and what they suffered under the Khmer Rouge.",
+  "sections": [
+   {
+    "h": "After the Khmer Rouge",
+    "p": [
+     "The survivors rebuilt their villages, their mosques and their schools after 1979, with help from Muslims in Malaysia, the Gulf and elsewhere. They kept the faith when the price of keeping it was death."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Where was Champa?",
+    "a": "Along the coast of what is now central and southern Vietnam. It lasted for more than a thousand years and was taken piece by piece by the Vietnamese kingdom to its north."
+   },
+   {
+    "q": "What language do the Cham speak?",
+    "a": "Cham, which belongs to the same family as Malay."
+   },
+   {
+    "q": "Are all Cham Muslims?",
+    "a": "Nearly all in Cambodia are. In Vietnam some are Sunni, some follow the older Bani tradition, and others are Hindu."
+   }
+  ]
  },
  {
   "slug": "chess",
@@ -522,7 +586,7 @@
   "tr": "",
   "def": "A body formed under the Muslim World League to promote the idea that the Quran foretells modern science.",
   "what": [
-   "Founded in Saudi Arabia in the mid-1980s, it has held conferences and produced books and videos on “scientific miracles” in the Quran and hadith. Its supporters point to what they see as correspondences with embryology and astronomy."
+   "Founded in Saudi Arabia in 1984 by the Yemeni scholar Abd al-Majid al-Zindani, it has held conferences and produced books and videos on “scientific miracles” in the Quran and hadith. Its supporters point to what they see as correspondences with embryology and astronomy."
   ],
   "misread": "",
   "sources": [
@@ -533,12 +597,42 @@
    "astronomy",
    "bucaille-maurice",
    "fingerprints",
-   "iron"
+   "iron",
+   "quran"
   ],
-  "articles": [],
+  "articles": [
+   "quran-science-claims-graded",
+   "quran-challenge-met-claim"
+  ],
   "aliases": [
    "Scientific Signs",
    "I'jaz"
+  ],
+  "title_tag": "Commission on Scientific Signs in the Quran",
+  "meta_desc": "The Commission on Scientific Signs in the Quran and Sunnah was founded in 1984 under the Muslim World League. What it does, and how Muslims view its method.",
+  "sections": [
+   {
+    "h": "A safe way to read the verses on nature",
+    "p": [
+     "This site follows four rules, whoever makes the claim:"
+    ],
+    "ul": [
+     "Take the meaning the Arabic words had for their first hearers.",
+     "Say what a verse says, and stop there.",
+     "Do not tie revelation to a theory that may be replaced.",
+     "Let the signs lead where the Quran points them, to God: “Soon will We show them our Signs in the (furthest) regions (of the earth), and in their own souls” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=41&amp;verse=53\">41:53</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does iʿjaz mean?",
+    "a": "The quality of the Quran that makes others unable to match it. Classical scholars found it first in the language and the message. Scientific <em>iʿjāz</em> is a modern addition."
+   },
+   {
+    "q": "Does the truth of the Quran depend on scientific miracles?",
+    "a": "No. Its first hearers believed through its words, its message and the character of the man who brought it."
+   }
   ]
  },
  {
@@ -666,16 +760,35 @@
   "tr": "",
   "def": "The sayings of the Prophet (peace be upon him) describe the child in the womb as written down by an angel, and the Quran affirms that God shapes it.",
   "what": [
-   "A hadith in Sahih al-Bukhari says that an angel is put in charge of each womb, and asks God if the drop will be male or female, and of the provision and term. The Quran says God forms people “in the wombs as He wills” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=6\">3:6</a>)."
+   "A hadith (<a href=\"https://sunnah.com/bukhari:318\">Sahih al-Bukhari 318</a>) says that an angel is put in charge of each womb, and asks God if the drop will be male or female, and of the provision and term. The Quran says God forms people “in the wombs as He pleases” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=6\">3:6</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Quran names the stages: a drop “in a place of rest, firmly fixed”, a clinging clot, a lump, then bones, then flesh, “then we developed out of it another creature” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=23&amp;verse=13\">23:13–14</a>). A long hadith from Ibn Masʿud tells how the angel then writes the child’s deeds, livelihood and term (<a href=\"https://sunnah.com/bukhari:3208\">Sahih al-Bukhari 3208</a>)."
+  ],
   "terms": [
    "embryology",
-   "birth"
+   "birth",
+   "mothers-and-childbirth"
   ],
   "articles": [],
-  "aliases": []
+  "aliases": [],
+  "title_tag": "Conception and the unborn child in Islam",
+  "meta_desc": "What the Quran and hadith say of conception and the child in the womb: how God shapes it, when the soul is breathed in, and rulings on contraception and IVF.",
+  "faq": [
+   {
+    "q": "When does the soul enter the body?",
+    "a": "Most jurists have said after 120 days, from the hadith of Ibn Masʿud in the wording of Sahih Muslim (<a href=\"https://sunnah.com/muslim:2643a\">2643</a>). Some say about forty days. All hold that the unborn child deserves protection."
+   },
+   {
+    "q": "Is contraception allowed?",
+    "a": "Companions said that they practised withdrawal while the Quran was being revealed, and were not forbidden (<a href=\"https://sunnah.com/bukhari:5209\">Sahih al-Bukhari 5209</a>). Most scholars allow reversible methods that do no harm, when husband and wife agree."
+   },
+   {
+    "q": "Is IVF allowed in Islam?",
+    "a": "The major councils of jurists allow it when the egg and the sperm come from a married couple and the wife herself carries the child. They do not allow donors, since every child has a right to known parents."
+   }
+  ]
  },
  {
   "slug": "corruption",
@@ -787,7 +900,7 @@
     {
      "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
      "ar": "البَقَر واحدته بَقَرَة. قال الله تعالى: إِنَّ الْبَقَرَ تَشابَهَ عَلَيْنا [البقرة/ 70] ، وقال: بَقَرَةٌ لا فارِضٌ وَلا بِكْرٌ [البقرة/ 68] ، بَقَرَةٌ صَفْراءُ فاقِعٌ لَوْنُها [البقرة/ 69]",
-     "gloss": "Al-Rāghib gives <em>baqara</em> as the singular of <em>baqar</em>, cattle, and cites the verses of the cow in 2:68-70, among them \"A fawn-coloured heifer, pure and rich in tone\" (2:69).",
+     "gloss": "Al-Rāghib gives <em>baqara</em> as the singular of <em>baqar</em>, cattle, and cites the verses of the cow in 2:68–70, among them \"A fawn-coloured heifer, pure and rich in tone\" (2:69).",
      "url": "https://arabiclexicon.hawramani.com/?p=1754#63a090"
     }
    ]
@@ -913,7 +1026,7 @@
   "tr": "Ṣalb",
   "def": "The Quran says Jesus was not killed or crucified, “but it was made to appear so to them” (4:157).",
   "what": [
-   "The Quran says of the Jews of the time: “they killed him not, nor crucified him, but so it was made to appear to them… Nay, Allah raised him up unto Himself” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=157\">4:157–158</a>). Commentators differ on how: many say God made another man resemble Jesus, as al-Tabari relates, and others that it was an appearance. The Quran also says that God told Jesus “I will take thee and raise thee to Myself” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=55\">3:55</a>)."
+   "The Quran says of the Jews of the time: “they killed him not, nor crucified him, but so it was made to appear to them ... Nay, Allah raised him up unto Himself” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=157\">4:157–158</a>). Commentators differ on how: many say God made another man resemble Jesus, as al-Tabari relates, and others that it was an appearance. The Quran also says that God told Jesus “I will take thee and raise thee to Myself” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=55\">3:55</a>)."
   ],
   "misread": "",
   "sources": [

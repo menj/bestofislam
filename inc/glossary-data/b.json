@@ -52,16 +52,40 @@
   "tr": "",
   "def": "A holy man of Punjabi folklore, whose stories belong to local tradition and not to Islamic teaching.",
   "what": [
-   "Stories are told in Punjab of a seer who lived at the village of Bhoma and performed miracles for people in distress. Tales of local saints are folk tradition and form no part of the creed, and the Quran gives its own signs to prophets alone."
+   "Stories are told in Punjab of a seer who lived at the village of Bhoma and performed miracles for people in distress. Tales of local saints are folk tradition and form no part of the creed, and no Muslim is asked to believe them."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Quran speaks of the friends of God, on whom “there is no fear, nor shall they grieve” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=62\">10:62</a>). They are known by faith and piety. They have no share in God’s power, and even the Prophet (peace be upon him) was told to say, “I have no power over any good or harm to myself except as Allah willeth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=188\">7:188</a>)."
+  ],
   "terms": [
    "wali",
    "sufism"
   ],
-  "articles": [],
-  "aliases": []
+  "articles": [
+   "buraq-and-miracle-stories"
+  ],
+  "aliases": [],
+  "title_tag": "Baba Rode Shah: a Punjabi folk saint",
+  "meta_desc": "Baba Rode Shah is a holy man of Punjabi folklore linked with the village of Bhoma. What the stories are, and what Islam teaches about saints and shrines.",
+  "sections": [
+   {
+    "h": "Shrines and the dead",
+    "p": [
+     "Muslims visit graves to pray for the dead and to remember their own end. To ask the dead for help is another matter: “If ye invoke them, they will not listen to your call” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=35&amp;verse=14\">35:14</a>). The Prophet forbade it at his own grave in advance: “do not make my grave a place of festivity. But invoke blessings on me, for your blessings reach me wherever you may be” (<a href=\"https://sunnah.com/abudawud:2042\">Sunan Abi Dawud 2042</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a saint work miracles in Islam?",
+    "a": "Sunni Muslims accept that God may honour a righteous person with something out of the ordinary. It is God’s act, it proves no new teaching, and it gives no one a right to be called on."
+   },
+   {
+    "q": "Is Baba Rode Shah part of Islam?",
+    "a": "No. He belongs to the shared folk religion of the Punjab, where people of several faiths visit the same shrines."
+   }
+  ]
  },
  {
   "slug": "babel",
@@ -126,14 +150,19 @@
   ],
   "misread": "",
   "sources": [
-   "Whether or not the will is genuine, Islamic law told Muslim rulers to respect the religions of those under their rule, and the Mughal emperor Akbar later set out a policy of broad toleration."
+   "Whether or not the will is genuine, Islamic law told Muslim rulers to respect the religions of those under their rule, and the Mughal emperor Akbar later set out a policy of broad toleration.",
+   "Annette Beveridge, who translated the <em>Bāburnāma</em>, examined the will and listed the faults in its language, its writing and its seal. No copy is known from Babur’s own time."
   ],
   "terms": [
-   "dhimmi"
+   "dhimmi",
+   "akbar"
   ],
-  "articles": [],
+  "articles": [
+   "no-compulsion-in-religion"
+  ],
   "aliases": [
-   "Babar's Will"
+   "Babar's Will",
+   "Will Of Babur"
   ],
   "portrait": {
    "file": "baburs-will.avif",
@@ -143,7 +172,23 @@
    "source": "https://commons.wikimedia.org/wiki/File:Babri_Masjid.jpg",
    "width": 800,
    "height": 589
-  }
+  },
+  "title_tag": "Babur’s will: is it genuine?",
+  "meta_desc": "Babur’s will tells Humayun to respect Hindus and spare cows. Where the document stands, what Babur wrote himself, and what Islamic law already required.",
+  "faq": [
+   {
+    "q": "What does Babur’s will say?",
+    "a": "In the version usually printed, he tells his son to keep his heart free of religious prejudice, to do justice to each community by its own customs, to avoid the slaughter of cows, and to leave temples standing."
+   },
+   {
+    "q": "Does the case for Muslim tolerance depend on it?",
+    "a": "No. The Quran says, “Let there be no compulsion in religion” (2:256), and centuries of shared life in India are on record without it."
+   },
+   {
+    "q": "Who was Humayun?",
+    "a": "Babur’s son and heir, who ruled from 1530, lost his throne to Sher Shah Suri, and won it back in 1555."
+   }
+  ]
  },
  {
   "slug": "baca",
@@ -313,23 +358,37 @@
   "type": "topic",
   "ar": "",
   "tr": "",
-  "def": "The Quran has Pharaoh say “kindle a fire for me, Haman, upon the clay” (28:38); baked brick was in use in ancient Egypt.",
+  "def": "The Quran has Pharaoh say “O Haman! light me a (kiln to bake bricks) out of clay” (28:38); baked brick was in use in ancient Egypt.",
   "what": [
-   "Pharaoh tells his minister Haman to “bake clay” and build a tower to see the God of Moses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=38\">28:38</a>). Critics say that Egyptians built in stone, not baked brick."
+   "Pharaoh tells his minister Haman to fire clay and build a tower to see the God of Moses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=38\">28:38</a>). Critics say that Egyptians built in stone and sun-dried brick, so the order must come from Babylon."
   ],
   "misread": "",
   "sources": [
-   "The Bible says the Israelites in Egypt made bricks (<a href=\"https://thebible.exposed/bible/exodus/1/#v14\">Exodus 1:14</a>), and fired brick has been found at Egyptian sites, so the verse is not out of place. See the Haman article for the other objection raised against this passage."
+   "The Bible says the Israelites in Egypt made bricks (<a href=\"https://thebible.exposed/bible/exodus/1/#v14\">Exodus 1:14</a>), and fired brick has been found at Egyptian sites, so the verse is not out of place. See the Haman article for the other objection raised against this passage.",
+   "Flinders Petrie found burnt brick in tombs and in the foundations of a building at Nebesheh and Defenneh in the Nile Delta, of the Nineteenth and Twentieth Dynasties. This is reported by Alfred Lucas in <em>Ancient Egyptian Materials and Industries</em>. The Nineteenth Dynasty is that of Ramesses II, under whom many historians place Moses. Fired brick was rare in Egypt, and the Egyptians knew how to make it.",
+   "The verse reports one command from one boastful king, who wanted something no one had seen. It makes no claim that Egypt commonly built this way."
   ],
   "terms": [
    "haman",
-   "moses"
+   "moses",
+   "pharaoh",
+   "babel"
   ],
   "articles": [
    "haman-anachronism"
   ],
-  "aliases": [
-   "Bricks"
+  "aliases": [],
+  "title_tag": "Pharaoh’s baked bricks in Quran 28:38",
+  "meta_desc": "Pharaoh told Haman to fire clay for a tower (28:38). Critics say that Egypt had no baked brick. What the verse says, and what has been found.",
+  "faq": [
+   {
+    "q": "Was the tower ever built?",
+    "a": "The Quran does not say. It says that the works Pharaoh and his people had raised were levelled (7:137)."
+   },
+   {
+    "q": "Does the verse confuse Egypt with Babel?",
+    "a": "No. The builder, the reason and the land are all different. In Genesis a whole people build a tower to make a name. In the Quran one tyrant mocks the God of Moses."
+   }
   ]
  },
  {
@@ -539,16 +598,45 @@
   "tr": "",
   "def": "Islam discourages begging when it can be avoided, and urges generosity to those who do beg.",
   "what": [
-   "The Prophet (peace be upon him) said “the upper hand is better than the lower hand” (<a href=\"https://sunnah.com/bukhari:1427\">Sahih al-Bukhari 1427</a>): the one who gives is better than the one who takes. He said that whoever asks people for money to increase his own wealth is asking for hot coals (<a href=\"https://sunnah.com/muslim:1041\">Sahih Muslim 1041</a>). Begging was allowed in cases of real need. The Quran says “as for the beggar, do not repel him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=93&amp;verse=10\">93:10</a>)."
+   "The Prophet (peace be upon him) said “the upper hand is better than the lower hand” (<a href=\"https://sunnah.com/bukhari:1427\">Sahih al-Bukhari 1427</a>): the one who gives is better than the one who takes. He said, “He who begs the riches of others to increase his own is asking only for live coals” (<a href=\"https://sunnah.com/muslim:1041\">Sahih Muslim 1041</a>). Begging was allowed in cases of real need. The Quran says “Nor repulse the petitioner (unheard)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=93&amp;verse=10\">93:10</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He said that it is better for a man to take a rope, cut wood and sell it than to ask others, “and that person may give him or not” (<a href=\"https://sunnah.com/bukhari:1470\">Sahih al-Bukhari 1470</a>)."
+  ],
   "terms": [
    "zakat",
    "almsgiving"
   ],
-  "articles": [],
-  "aliases": []
+  "articles": [
+   "companions-who-started-with-nothing"
+  ],
+  "aliases": [],
+  "title_tag": "Begging in Islam: what is allowed?",
+  "meta_desc": "Islam urges people to work and forbids begging for gain, while it commands kindness to those who ask. The three cases in which begging is allowed.",
+  "sections": [
+   {
+    "h": "The three who may ask",
+    "p": [
+     "The Prophet told Qabisa ibn Mukhariq that begging is allowed for three people only (<a href=\"https://sunnah.com/muslim:1044\">Sahih Muslim 1044</a>):"
+    ],
+    "ul": [
+     "One who has taken on a debt, until it is paid.",
+     "One whose property was destroyed by a calamity, until he can live again.",
+     "One struck by poverty, when three sensible people who know him confirm it."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Should I give to someone who begs?",
+    "a": "Those who can give should give, and those who cannot should refuse kindly. The Quran speaks of a “right” that those who ask have in the wealth of the believers (51:19)."
+   },
+   {
+    "q": "Who deserves charity most?",
+    "a": "Often those who never ask. The Quran praises poor people whom “the ignorant man thinks, because of their modesty, that they are free from want” (2:273)."
+   }
+  ]
  },
  {
   "slug": "begotten",
@@ -567,7 +655,7 @@
   "misread": "That the Quran attacks a crude idea no Christian holds, and leaves the Christian doctrine untouched.",
   "sources": [
    "The Quran’s objection reaches the doctrine itself, the claim that the Son shares in God’s own being: “They say: ‘(Allah) Most Gracious has begotten a son!’ Indeed ye have put forth a thing most monstrous!” It adds that “it is not consonant with the majesty of (Allah) Most Gracious that He should beget a son”, since “Not one of the beings in the heavens and the earth but must come to (Allah) Most Gracious as a servant” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=88\">19:88–93</a>).",
-   "It addresses Christians directly: “Christ Jesus the son of Mary was (no more than) a messenger of Allah, and His Word, which He bestowed on Mary, and a spirit proceeding from Him … Glory be to Him: (far exalted is He) above having a son” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>)."
+   "It addresses Christians directly: “Christ Jesus the son of Mary was (no more than) a messenger of Allah, and His Word, which He bestowed on Mary, and a spirit proceeding from Him ... Glory be to Him: (far exalted is He) above having a son” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>)."
   ],
   "terms": [
    "tawhid",
@@ -905,10 +993,12 @@
   "tr": "",
   "def": "The Quran refers to living things as signs of God, including that life began in water and that plants come in pairs.",
   "what": [
-   "“We made from water every living thing” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=30\">21:30</a>); “God created every moving creature from water” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=45\">24:45</a>). “He made of every fruit two kinds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=13&amp;verse=3\">13:3</a>). Muslims see these as invitations to reflect on creation. Medieval Muslim scientists, including al-Jahiz in zoology and Ibn al-Baytar in botany, carried out detailed study of animals and plants."
+   "“We made from water every living thing” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=30\">21:30</a>); “Allah has created every animal from water” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=45\">24:45</a>). The Quran also says, “fruit of every kind He made in pairs, two and two” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=13&amp;verse=3\">13:3</a>). Muslims see these as invitations to reflect on creation. Medieval Muslim scientists, including al-Jahiz in zoology and Ibn al-Baytar in botany, carried out detailed study of animals and plants."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Quran sends the reader out to look: “Travel through the earth and see how Allah did originate creation” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=20\">29:20</a>). It asks for thought as well as wonder, and calls the signs plain to “people who believe” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=99\">6:99</a>)."
+  ],
   "terms": [
    "embryology",
    "astronomy",
@@ -918,7 +1008,9 @@
    "water-cycle"
   ],
   "articles": [
-   "natural-world-verses"
+   "natural-world-verses",
+   "islam-and-evolution",
+   "quran-science-claims-graded"
   ],
   "aliases": [
    "Botany",
@@ -932,7 +1024,37 @@
    "source": "https://pixabay.com/photos/the-drug-biology-microscope-5197172/",
    "width": 800,
    "height": 533
-  }
+  },
+  "title_tag": "Biology in the Quran: life as a sign",
+  "meta_desc": "The Quran points to living things as signs of God: life from water, plants in pairs, animals in communities. The verses, and the Muslim scholars of nature.",
+  "sections": [
+   {
+    "h": "Muslim scholars of living things",
+    "p": [
+     "Study of nature was a way of reading God’s signs:"
+    ],
+    "ul": [
+     "Al-Jahiz (d. 868 CE) wrote the <em>Book of Animals</em>, full of observation on food, habitat and survival.",
+     "Abu Hanifa al-Dinawari (d. about 895 CE) described hundreds of plants of Arabia and their growth.",
+     "Ibn al-Nafis (d. 1288 CE) described how blood passes from the heart through the lungs, some three centuries before Europe.",
+     "Ibn al-Baytar (d. 1248 CE) listed about 1,400 foods and medicines, many of them plants he had gathered himself."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is the Quran a book of biology?",
+    "a": "No. It is a book of guidance that uses nature to teach about the Creator. Its descriptions invite study, and they set no limit to it."
+   },
+   {
+    "q": "Does the Quran say that life came from water?",
+    "a": "Yes. “We made from water every living thing” (21:30). Every living cell known to us depends on water."
+   },
+   {
+    "q": "What does Islam say about evolution?",
+    "a": "Muslims agree that God creates all life, and that Adam was created by Him directly. Scholars discuss how far change among other living things fits with this."
+   }
+  ]
  },
  {
   "slug": "birth",
@@ -1047,16 +1169,35 @@
   "tr": "",
   "def": "Verse 8:72 distinguishes between believers who migrated and those who did not, and puts treaty obligations first.",
   "what": [
-   "“Those who believed but did not migrate, you have no obligation of protection until they migrate; but if they ask your help in the matter of religion, you must help, except against a people with whom you have a treaty” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=72\">8:72</a>)."
+   "“As to those who believed but came not into exile, ye owe no duty of protection to them until they come into exile; but if they seek your aid in religion, it is your duty to help them, except against a people with whom ye have a treaty of mutual alliance” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=72\">8:72</a>).",
+   "The last words are striking. Even the claim of fellow Muslims who ask for help gives way to a treaty already sworn. A Muslim state keeps its word."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Quran gives safe passage to anyone who asks for it, an enemy included: “If one amongst the Pagans ask thee for asylum, grant it to him, so that he may hear the word of Allah; and then escort him to where he can be secure” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=6\">9:6</a>). It tells the oppressed that the earth of God is wide enough to move in (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=97\">4:97</a>)."
+  ],
   "terms": [
    "hijra",
-   "ummah"
+   "ummah",
+   "hudaybiyya"
   ],
-  "articles": [],
-  "aliases": []
+  "articles": [
+   "sharia-and-the-us-constitution",
+   "can-a-muslim-befriend-a-non-muslim"
+  ],
+  "aliases": [],
+  "title_tag": "Borders, migration and treaties in Islam",
+  "meta_desc": "What the Quran says about migration, protection and treaties in 8:72, the right of asylum in 9:6, and how Muslim jurists thought about lands and borders.",
+  "faq": [
+   {
+    "q": "Does Islam recognise borders between countries?",
+    "a": "It has always known separate lands, treaties and safe-conducts. The jurists wrote rules for travellers, traders and envoys who crossed from one to another. Faith makes one community, the umma, across all of them."
+   },
+   {
+    "q": "Must Muslims obey the laws of a non-Muslim country they live in?",
+    "a": "Yes, in what is right. Entry and residence are an agreement, and the Quran commands believers to “fulfil (all) obligations” (5:1)."
+   }
+  ]
  },
  {
   "slug": "botros-zakaria",
@@ -1111,17 +1252,47 @@
   "tr": "",
   "def": "The Quran forbids using money to gain a ruling over another’s property (2:188), and the Prophet (peace be upon him) cursed both who gives and who takes a bribe.",
   "what": [
-   "“do not eat up your property among yourselves for vanities, nor use it as bait for the judges, with intent that ye may eat up wrongfully and knowingly a little of (other) people's property” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=188\">2:188</a>). The Prophet said that God curses the one who gives a bribe and the one who takes it (Abu Dawud, al-Tirmidhi)."
+   "The Quran says, “do not eat up your property among yourselves for vanities, nor use it as bait for the judges, with intent that ye may eat up wrongfully and knowingly a little of (other) people's property” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=188\">2:188</a>). The Prophet cursed “the one who bribes and the one who takes a bribe” (<a href=\"https://sunnah.com/tirmidhi:1337\">Jamiʿ al-Tirmidhi 1337</a>; <a href=\"https://sunnah.com/abudawud:3580\">Sunan Abi Dawud 3580</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He sent a man to collect zakat, who came back and said, “This is for you and this has been given to me as a gift”. The Prophet went up to the pulpit and asked why the man had not stayed in the house of his father and mother, to see whether gifts would come to him there (<a href=\"https://sunnah.com/bukhari:7174\">Sahih al-Bukhari 7174</a>). A gift given because of an office belongs to the public."
+  ],
   "terms": [
    "ihsan",
    "trade-and-business",
    "corruption"
   ],
-  "articles": [],
-  "aliases": []
+  "articles": [
+   "sharia-and-hudud"
+  ],
+  "aliases": [],
+  "title_tag": "Bribery in Islam: is it haram?",
+  "meta_desc": "Bribery is forbidden in Islam to the one who gives and the one who takes. The verse, the hadith, gifts to officials, and paying to get your own right.",
+  "sections": [
+   {
+    "h": "What counts as a bribe",
+    "p": [
+     "The jurists apply the rule to more than money in an envelope:"
+    ],
+    "ul": [
+     "Payment to a judge or official to win what is not one’s right.",
+     "Payment to escape a duty or a penalty.",
+     "A gift to an official from a person with business before him.",
+     "Favours, jobs and discounts given for the same purpose."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What if I must pay to receive my own right?",
+    "a": "Many scholars allow a person who has no other way to pay to obtain what is theirs by right, or to ward off injustice. The sin then falls on the one who demands it."
+   },
+   {
+    "q": "Is a tip a bribe?",
+    "a": "A tip after honest service, which buys nothing unfair, is a gift. It becomes a bribe when it is given for special treatment or is expected by someone already paid for the duty."
+   }
+  ]
  },
  {
   "slug": "brotherhood",
@@ -1155,20 +1326,40 @@
   "type": "person",
   "ar": "",
   "tr": "",
-  "def": "A French surgeon (1920–1998) who wrote a popular book arguing that the Quran agrees with modern science.",
+  "def": "A French doctor (1920–1998) who wrote a popular book arguing that the Quran agrees with modern science.",
   "what": [
-   "Maurice Bucaille’s <em>The Bible, the Qur’an and Science</em> (1976) was widely read among Muslims. Critics say he reads the Quran selectively and its verses beyond what they say. Reading the Quran as a source of scientific facts is itself a disputed method among Muslims."
+   "Maurice Bucaille’s <em>The Bible, the Qur’an and Science</em> (1976) was widely read among Muslims. He argued that the Quran contains no statement that established science contradicts, and that the same cannot be said of the Bible. Many Muslims welcomed the book. Others prefer to keep the Quran’s meaning free of theories that may change."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He was born at Pont-l’Évêque in Normandy, practised in Paris as a specialist in diseases of the digestive system, and became physician to the family of King Faisal of Saudi Arabia in 1973. He learnt Arabic so that he could read the Quran for himself.",
+   "He also wrote on the mummies of the pharaohs, and drew attention to the promise to Pharaoh, “This day shall We save thee in the body” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=10&amp;verse=92\">10:92</a>)."
+  ],
   "terms": [
    "quran",
    "astronomy",
    "embryology",
-   "commission-on-scientific-signs"
+   "commission-on-scientific-signs",
+   "pharaoh"
   ],
-  "articles": [],
-  "aliases": []
+  "articles": [
+   "quran-science-claims-graded"
+  ],
+  "aliases": [
+   "Maurice Bucaille"
+  ],
+  "title_tag": "Maurice Bucaille: the Bible, Quran, science",
+  "meta_desc": "Maurice Bucaille (1920–1998) was the French doctor who wrote The Bible, the Qur’an and Science. His life, his argument and how Muslims have received it.",
+  "faq": [
+   {
+    "q": "Did Maurice Bucaille become a Muslim?",
+    "a": "Many Muslims say that he did. He affirmed that the Quran is revelation, and he did not make a public statement in his books that he had entered Islam."
+   },
+   {
+    "q": "What is “Bucailleism”?",
+    "a": "A name given by others to the search for modern science in scripture. The practice is older than he is, and Muslim scholars have argued for and against it."
+   }
+  ]
  },
  {
   "slug": "bukhari-al",
@@ -1432,7 +1623,7 @@
   "tr": "al-Bāqī",
   "def": "A divine name meaning He who exists forever and remains after all else has passed away.",
   "what": [
-   "<em>Al-Bāqī</em> means the Everlasting. It is a name of God and says that He alone does not end. Everything else, including every created thing, will pass away, and He will remain. Faruqi glosses it as the one who survives after all else has perished. The Quran says that everything on earth will perish, and the face of your Lord will remain, full of majesty and honour (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=26\">55:26-27</a>). Another verse says that all things perish except His face (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=88\">28:88</a>). The name reminds believers that the world is temporary and that their dependence rests on the One who is permanent."
+   "<em>Al-Bāqī</em> means the Everlasting. It is a name of God and says that He alone does not end. Everything else, including every created thing, will pass away, and He will remain. Faruqi glosses it as the one who survives after all else has perished. The Quran says that everything on earth will perish, and the face of your Lord will remain, full of majesty and honour (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=26\">55:26–27</a>). Another verse says that all things perish except His face (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=88\">28:88</a>). The name reminds believers that the world is temporary and that their dependence rests on the One who is permanent."
   ],
   "misread": "That the name means only long life, when it says that God’s existence has no end and is not like that of created things.",
   "sources": [],

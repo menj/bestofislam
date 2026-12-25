@@ -62,6 +62,12 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.233.0
+
+Back up the database, replace the theme files, then open any admin page. The Glossary update expands thirty-nine entries and corrects the punctuation of twenty-four more; `CHANGELOG.md` names the thirty-nine. An entry you edited in WordPress keeps your text and is not listed on the Content tab. No address and no setting changes.
+
+If you come from an earlier version, follow the notes below as well.
+
 ## Upgrading to 1.232.0
 
 Back up the database, replace the theme files, then open any admin page. The Glossary update expands thirty-two entries; `CHANGELOG.md` names them. An entry you edited in WordPress keeps your text and is not listed on the Content tab. No address and no setting changes.

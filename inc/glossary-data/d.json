@@ -362,18 +362,36 @@
   "tr": "",
   "def": "Muslims and Christians have debated their beliefs since the early centuries, sometimes in the courts of the caliphs.",
   "what": [
-   "A famous example is the discussion between the Nestorian patriarch Timothy I and the caliph al-Mahdi in Baghdad in about 781 CE, which was conducted with courtesy on both sides. John of Damascus and Theodore Abu Qurra wrote in the same period. In modern times the South African teacher Ahmad Deedat took part in many public debates, including that with the American preacher Jimmy Swaggart in 1986."
+   "A famous example is the discussion between the Nestorian patriarch Timothy I and the caliph al-Mahdi in Baghdad in about 781 CE, which was conducted with courtesy on both sides. John of Damascus and Theodore Abu Qurra wrote in the same period. In modern times the South African teacher Ahmad Deedat took part in many public debates, including that with the American preacher Jimmy Swaggart in 1986.",
+   "In April 1854 Rahmatullah al-Kairanawi met the missionary Karl Pfander in public at Agra, India, over the text of the Bible. Pfander admitted that variant readings had entered it, and the debate stopped after two days."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The first exchange was in Medina, when Christians of Najran came to the Prophet (peace be upon him) to argue about Jesus. The Quran’s answer from that time is the call to “common terms as between us and you: That we worship none but Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=64\">3:64</a>). It sets the manner for every later debate: speak only “with means better (than mere disputation)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=29&amp;verse=46\">29:46</a>)."
+  ],
   "terms": [
    "apologetics",
    "deedat-ahmad",
    "ahl-al-kitab"
   ],
-  "articles": [],
+  "articles": [
+   "nine-questions-from-the-floor-islamic-dilemma-debate",
+   "quran-on-christians"
+  ],
   "aliases": [
    "Debates, Muslim-Christian"
+  ],
+  "title_tag": "Muslim-Christian debates: a short history",
+  "meta_desc": "Muslims and Christians have debated since the time of the Prophet. The Najran delegation, the caliph’s court, Agra in 1854, and the rules the Quran gives.",
+  "faq": [
+   {
+    "q": "Are debates useful?",
+    "a": "They let people hear a case from those who hold it. A good debate leaves the hearers with evidence to check. A bad one leaves them with a quarrel."
+   },
+   {
+    "q": "Who won the debate between Deedat and Swaggart?",
+    "a": "Each side claimed it. The recording of 1986, on whether the Bible is the word of God, has been watched by Muslims around the world ever since."
+   }
   ]
  },
  {
@@ -455,17 +473,41 @@
   "tr": "",
   "def": "A South African teacher of Indian origin (1918–2005) known for debates and writings on Muslim-Christian questions.",
   "what": [
-   "Ahmad Deedat founded the Islamic Propagation Centre International in Durban and wrote short books such as <em>Christ in Islam</em> and <em>Crucifixion or Cruci-fiction?</em>. He received the King Faisal International Prize in 1986. Some Muslims admire his work and others criticise its confrontational tone."
+   "Ahmad Deedat founded the Islamic Propagation Centre International in Durban and wrote short books such as <em>Christ in Islam</em> and <em>Crucifixion or Cruci-fiction?</em>. He received the King Faisal International Prize in 1986. His plain English and his memory for verses gave ordinary Muslims the confidence to answer missionaries."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He was born in Surat, India, and joined his father in South Africa in 1927. As a young shop worker near the Adams Mission he met trainee missionaries who challenged his faith. He found an answer in <em>Iẓhār al-Ḥaqq</em>, the book of Rahmatullah al-Kairanawi, and began to study the Bible. The centre in Durban was set up in 1957. A stroke in 1996 took his speech, and for nine years he answered letters by movements of his eyes."
+  ],
   "terms": [
    "debates",
    "apologetics",
    "dawah"
   ],
-  "articles": [],
-  "aliases": []
+  "articles": [
+   "former-christian-ministers-who-embraced-islam",
+   "deuteronomy-prophecy-and-the-paraclete"
+  ],
+  "aliases": [
+   "Ahmed Deedat",
+   "Ahmad Deedat"
+  ],
+  "title_tag": "Ahmed Deedat: life, books and debates",
+  "meta_desc": "Ahmed Deedat (1918–2005) was a South African Muslim teacher known for debates on the Bible and Christianity. His life, his books and his influence.",
+  "faq": [
+   {
+    "q": "What are Ahmed Deedat’s best-known books?",
+    "a": "<em>The Choice</em>, <em>Is the Bible God’s Word?</em>, <em>Christ in Islam</em>, <em>What the Bible Says about Muhammad</em> and <em>Crucifixion or Cruci-fiction?</em>"
+   },
+   {
+    "q": "Whom did he debate?",
+    "a": "Jimmy Swaggart, Anis Shorrosh, Josh McDowell, Stanley Sjöberg and John Gilchrist were among them."
+   },
+   {
+    "q": "Was Ahmed Deedat a trained scholar?",
+    "a": "He was self-taught, and left school early to work. He made no claim to be a jurist."
+   }
+  ]
  },
  {
   "slug": "deeds",
@@ -1273,10 +1315,12 @@
   "tr": "",
   "def": "A Hui Muslim leader (1823–1872) who led the Panthay rebellion against the Qing in Yunnan, and ruled from Dali as “Sultan Sulayman”.",
   "what": [
-   "Du Wenxiu led a rising of Hui Muslims in Yunnan from 1856, after years of massacres and persecution, set up a state at Dali, and took the title Sulayman. The Qing army took Dali in 1872, and he was executed."
+   "Du Wenxiu led a rising of Hui Muslims in Yunnan from 1856, after years of massacres and persecution, set up a state at Dali, and took the title Sulayman. The Qing army took Dali in 1872, and he gave himself up, by the usual account having taken poison, in the hope of sparing the city. He was beheaded, and thousands of its people were killed."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "His state was called Pingnan, “the pacified south”, and lasted sixteen years. Hui, Han and other peoples of Yunnan served in it, and the religions of its people were lawful. The Burmese name for the Muslims of Yunnan, Panthay, gave the rising its English name."
+  ],
   "terms": [
    "china",
    "hui"
@@ -1284,7 +1328,26 @@
   "articles": [
    "islam-in-china"
   ],
-  "aliases": []
+  "aliases": [
+   "Panthay Rebellion",
+   "Panthay"
+  ],
+  "title_tag": "Du Wenxiu: the Sultan of Dali",
+  "meta_desc": "Du Wenxiu (1823–1872) led the Muslims of Yunnan against the Qing and ruled from Dali as Sultan Sulayman. The massacres, his state and his end.",
+  "faq": [
+   {
+    "q": "What caused the Panthay Rebellion?",
+    "a": "Quarrels over mines and land, officials who sided against the Hui, and massacres of Muslims, above all at Kunming in 1856."
+   },
+   {
+    "q": "Was it a religious war?",
+    "a": "It was a rising of a persecuted people. Its leader was a Muslim and governed as one, and he looked for allies among all who had suffered under the Qing in Yunnan."
+   },
+   {
+    "q": "What happened to the survivors?",
+    "a": "Many fled to Burma and Thailand, where their descendants are known as the Panthay and the Chin Haw."
+   }
+  ]
  },
  {
   "slug": "dua",
@@ -1526,7 +1589,7 @@
     {
      "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
      "ar": "الضُّحَى: انبساطُ الشمس وامتداد النهار، وسمّي الوقت به. قال الله عزّ وجل: وَالشَّمْسِ وَضُحاها [الشمس/ 1] ، إِلَّا عَشِيَّةً أَوْ ضُحاها [النازعات/ 46] ، وَالضُّحى وَاللَّيْلِ [الضحى/ 1- 2]",
-     "gloss": "Al-Rāghib defines <em>ḍuḥā</em> as the spreading of the sun and the lengthening of the day, and says the time is named from it. He cites 91:1, 79:46 and 93:1-2.",
+     "gloss": "Al-Rāghib defines <em>ḍuḥā</em> as the spreading of the sun and the lengthening of the day, and says the time is named from it. He cites 91:1, 79:46 and 93:1–2.",
      "url": "https://arabiclexicon.hawramani.com/?p=10171#9cd60e"
     }
    ]

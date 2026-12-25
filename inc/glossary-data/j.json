@@ -250,10 +250,12 @@
   "tr": "jamāʿa",
   "def": "A group or congregation, and the name of several Muslim movements.",
   "what": [
-   "The word means community, and the Prophet (peace be upon him) taught that “the hand of God is with the congregation” (<a href=\"https://sunnah.com/tirmidhi:2166\">al-Tirmidhi 2166</a>), and prayer in congregation is worth twenty-seven times prayer alone (<a href=\"https://sunnah.com/bukhari:645\">Sahih al-Bukhari 645</a>). Jamaat-e-Islami is a political and religious movement founded by Abul A‘la Maududi in 1941."
+   "The word means community, and the Prophet (peace be upon him) taught that “Allah’s Hand is with the Jama’ah” (<a href=\"https://sunnah.com/tirmidhi:2166\">al-Tirmidhi 2166</a>), and prayer in congregation is worth twenty-seven times prayer alone (<a href=\"https://sunnah.com/bukhari:645\">Sahih al-Bukhari 645</a>). Jamaat-e-Islami is a political and religious movement founded by Abul A‘la Maududi in 1941."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Quran commands unity: “hold fast, all together, by the rope which Allah (stretches out for you), and be not divided among yourselves” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=103\">3:103</a>)."
+  ],
   "terms": [
    "salah",
    "ummah",
@@ -262,10 +264,14 @@
    "jumuah-al",
    "wa-itasimu-bi-habl-allahi-jamian"
   ],
-  "articles": [],
+  "articles": [
+   "before-your-first-friday-prayer"
+  ],
   "aliases": [
    "Jama'at",
-   "Jamaat-I-Islami"
+   "Jamaat-I-Islami",
+   "Tablighi Jamaat",
+   "Jamaat-E-Islami"
   ],
   "lexicon": {
    "root": "ج م ع",
@@ -277,7 +283,23 @@
      "url": "https://arabiclexicon.hawramani.com/?p=3462#8d0c5f"
     }
    ]
-  }
+  },
+  "title_tag": "Jamaat: meaning in prayer and as a name",
+  "meta_desc": "Jamaat means a group or congregation. The reward of prayer in congregation, how small a jamaat can be, and movements that carry the name.",
+  "faq": [
+   {
+    "q": "How many people make a jamaat?",
+    "a": "Two: an imam and one follower. Friday prayer needs more, and the schools differ on the number."
+   },
+   {
+    "q": "Is it a duty to pray in congregation?",
+    "a": "The schools differ. It is a duty on each man in the Hanbali view, a duty on the community as a whole in the stronger Shafiʿi view, and a confirmed Sunnah for most Hanafis and Malikis."
+   },
+   {
+    "q": "What is Tablighi Jamaat?",
+    "a": "A missionary movement begun near Delhi in the 1920s by Muhammad Ilyas. Its members travel to call other Muslims back to prayer, and keep out of politics. It is separate from Jamaat-e-Islami."
+   }
+  ]
  },
  {
   "slug": "jerusalem",

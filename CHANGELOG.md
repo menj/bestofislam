@@ -6,6 +6,23 @@ versioning.
 
 ## [Unreleased]
 
+## [1.233.0] - 2026-12-25
+
+### Added
+
+- Wikipedia's Manual of Style, adapted to the site, in `.claude/VOICE.md` section 9. `bin/check-voice.py` checks its rules on ranges, the ellipsis, "and/or", percentages, eras, decades and dates in the Glossary.
+
+### Changed
+
+- The last thirty-nine of the 104 short Glossary entries are expanded: Cham; Kafur; Biology; Adoration; Al-; Almsgiving; Apologetics; Arafat, Yasser; Armour; Armstrong, Neil; Authority; Baba Rode Shah; Babur's Will; Baked bricks; Begging; Borders; Bribery; Bucaille, Maurice; Caetani, Leone; CAIR; Commission on Scientific Signs; Conception; Debates; Deedat, Ahmad; Du Wenxiu; Earthquakes; Esposito, John L.; Goitein, S. D.; Good; Harpur, Tom; Hitler, Adolf; Honorifics; Hui; Ismah; Jamaat; Khalifites; Mothers and childbirth; Pagan animal customs; Philosophy. Each has a search title, a description, sources and a "Questions people ask" section. `BOI_GLOSSARY_VERSION` is 45.
+- Twenty-four other Glossary entries have en dashes in ranges, three full stops for an ellipsis, and AH and CE without full stops.
+
+### Fixed
+
+- Quotations from the Quran in these entries now follow Yusuf Ali's wording.
+- Baked bricks names the burnt brick found at Nebesheh and Defenneh, of the Nineteenth and Twentieth Dynasties.
+- Yasser Arafat no longer applies a hadith on hypocrisy to him, and Bucaille and Deedat no longer repeat unsourced criticism.
+
 ## [1.232.0] - 2026-12-25
 
 ### Changed

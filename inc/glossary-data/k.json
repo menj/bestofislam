@@ -134,11 +134,15 @@
    "“As to the Righteous, they shall drink of a Cup (of Wine) mixed with Kafur,- A Fountain where the Devotees of Allah do drink, making it flow in unstinted abundance” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=76&amp;verse=5\">76:5–6</a>). The word means camphor in Arabic; the Quran uses it as an image of coolness and fragrance in Paradise."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The same surah speaks of a second cup, mixed with <em>zanjabīl</em>, ginger (<a href=\"https://corpus.quran.com/translation.jsp?chapter=76&amp;verse=17\">76:17</a>). Commentators note the pair: one drink cools and the other warms."
+  ],
   "terms": [
    "paradise"
   ],
-  "articles": [],
+  "articles": [
+   "houris-and-paradise"
+  ],
   "aliases": [],
   "lexicon": {
    "root": "ك ف ر",
@@ -150,7 +154,23 @@
      "url": "https://arabiclexicon.hawramani.com/?p=3792#4131cd"
     }
    ]
-  }
+  },
+  "title_tag": "Kafur: the camphor drink of Paradise",
+  "meta_desc": "Kafur is a fountain in Paradise whose cool, fragrant water is mixed into the drink of the righteous in Quran 76:5–6. What the word means.",
+  "faq": [
+   {
+    "q": "Is camphor safe to drink?",
+    "a": "The camphor of this world is a medicine and a perfume, and harmful to swallow in quantity. The Quran speaks of a fountain in Paradise that shares the name, the coolness and the scent."
+   },
+   {
+    "q": "Who drinks from the fountain of Kafur?",
+    "a": "The righteous. The verses that follow describe them: they keep their vows, fear the Day of Judgement, and feed the poor, the orphan and the captive for the love of God (76:7–9)."
+   },
+   {
+    "q": "Is kafur an Arabic word?",
+    "a": "It came into Arabic through trade with the East, where camphor trees grow. The Malay word for camphor is <em>kapur</em>."
+   }
+  ]
  },
  {
   "slug": "khadija",
@@ -192,20 +212,42 @@
   "tr": "",
   "def": "A small modern movement following Rashad Khalifa (d. 1990) that accepts only the Quran.",
   "what": [
-   "Rashad Khalifa, an Egyptian-American biochemist, claimed to have found a numerical code based on 19 in the Quran, and rejected the hadith. He denied the last two verses of Surah 9. The Quran itself answers these claims: it tells believers to obey the Messenger (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=59\">4:59</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=7\">59:7</a>), and the verses were recited and written down from the time of the Prophet (peace be upon him)."
+   "Rashad Khalifa, an Egyptian-American biochemist, claimed to have found a numerical code based on 19 in the Quran, and rejected the hadith. He denied the last two verses of Surah 9, which did not fit his count, and went on to declare himself a messenger of God. He was murdered in his mosque in Tucson, Arizona, in January 1990. The Quran itself answers these claims: it tells believers to obey the Messenger (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=59\">4:59</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=59&amp;verse=7\">59:7</a>), and the verses were recited and written down from the time of the Prophet (peace be upon him)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The two verses (9:128–129) are in every copy of the Quran in the world. Zayd ibn Thabit, who had written revelation for the Prophet, records how he placed them in the first collection (<a href=\"https://sunnah.com/bukhari:4986\">Sahih al-Bukhari 4986</a>). A theory that must cut verses out of the Quran to work has disproved itself. God said of the Book, “We will assuredly guard it (from corruption)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=15&amp;verse=9\">15:9</a>)."
+  ],
   "terms": [
    "hadith",
    "sunnah",
    "quran"
   ],
-  "articles": [],
+  "articles": [
+   "authority-of-the-sunnah-quran-alone",
+   "seal-of-the-prophets"
+  ],
   "aliases": [
    "Submitters",
    "Quranists",
-   "Rashad Khalifa"
+   "Rashad Khalifa",
+   "Code 19"
+  ],
+  "title_tag": "Rashad Khalifa and the Submitters",
+  "meta_desc": "Rashad Khalifa claimed a code of 19 in the Quran, denied two of its verses and called himself a messenger. What his followers believe, and the answer.",
+  "faq": [
+   {
+    "q": "Are Submitters and Quranists the same?",
+    "a": "No. Quranists reject or doubt the hadith and have no single leader. Submitters follow Khalifa and his number, and accept him as a messenger."
+   },
+   {
+    "q": "What is the claim about the number 19?",
+    "a": "That letters and words of the Quran occur in multiples of 19, on the basis of 74:30, “Over it are Nineteen”. The verse that follows explains the number: they are the angels who guard the Fire."
+   },
+   {
+    "q": "Can anyone be a messenger after Muhammad?",
+    "a": "No. The Quran calls him the Seal of the Prophets (33:40)."
+   }
   ]
  },
  {

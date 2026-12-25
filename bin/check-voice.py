@@ -52,6 +52,19 @@ NEGPAR = [r"\b(?:is|was|are|were) not (?:just |only |merely |simply )?[^.;:]{1,6
 EMOJI = r'[\U0001F300-\U0001FAFF☀-➿]'
 PLACEHOLDER = r'\[(?:your|insert|describe|todo)[^\]]*\]|\b(?!BOI_|WP_|WPLANG)[A-Z]{3,}_HERE\b|\b\d{4}-XX-XX\b'
 EMDASH = '—'
+# Typographic rules from Wikipedia's Manual of Style, as adapted in section 9 of
+# .claude/VOICE.md. They hold inside quotations too, so they read the raw text.
+MOS = [('mos-range', re.compile(r'(?<![\d/.-])\d{1,4}-\d{1,4}(?![\d-])')),
+       ('mos-ellipsis', re.compile(r'…|\. \. \.')),
+       ('mos-and-or', re.compile(r'\band/or\b', re.I)),
+       ('mos-range-words', re.compile(r'\b(?:from|between) \d{1,4}(?: BCE| CE| AH)?–\d')),
+       ('mos-percent', re.compile(r'\d %')),
+       ('mos-era', re.compile(r'\b(?:B\.C\.(?:E\.)?|C\.E\.|A\.D\.|A\.H\.)')),
+       ('mos-decade', re.compile(r"\b\d{3}0['’]s\b")),
+       ('mos-date', re.compile(r'\b\d{1,2}(?:st|nd|rd|th) (?:of )?(?:January|February|March|April|May|June|July|August|September|October|November|December)\b'))]
+# Where they are enforced. The articles are to follow once their older ranges
+# are changed.
+MOS_SCOPE = ('glossary:',)
 
 RULES = [('vocabulary', re.compile(r'\b(?:' + VOCAB + r')\b', re.I)),
          ('sense', re.compile(r'\b(?:' + SENSE + r')\b', re.I)),
@@ -158,6 +171,12 @@ def audit():
         allow = json.load(open(p, encoding='utf-8'))
     hits = []
     for loc, raw in sources():
+        if loc.startswith(MOS_SCOPE):
+            plain = html.unescape(re.sub(r'<[^>]+>', '', raw or ''))
+            for name, rx in MOS:
+                for m in rx.finditer(plain):
+                    hits.append({'rule': name, 'loc': loc, 'match': m.group(0),
+                                 'context': re.sub(r'\s+', ' ', plain[max(0, m.start() - 70):m.end() + 70])})
         text = strip_quotes(raw or '')
         for name, rx in RULES:
             for m in rx.finditer(text):

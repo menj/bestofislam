@@ -279,18 +279,37 @@
   "tr": "",
   "def": "A Jewish historian (1900–1985) of the Cairo Geniza, author of <em>A Mediterranean Society</em>, a record of the medieval Jewish and Muslim world.",
   "what": [
-   "Shelomo Dov Goitein studied the documents of the Cairo Geniza and described the daily life of Jewish merchants, scholars and families in the Muslim Mediterranean between the tenth and thirteenth centuries. His study of the relations of Jews and Muslims, and his “Jews and Arabs”, are standard works."
+   "Shelomo Dov Goitein studied the documents of the Cairo Geniza and described the daily life of Jewish merchants, scholars and families in the Muslim Mediterranean between the tenth and thirteenth centuries. <em>A Mediterranean Society</em> appeared in six volumes from 1967 to 1993. He had already written <em>Jews and Arabs</em> (1955), on their long contact."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "A geniza is a store for worn-out writings that may bear the name of God. The one in the Ben Ezra synagogue of old Cairo kept letters, contracts, shopping lists and court records by the thousand. They show Jews who traded in partnership with Muslims, lived beside them in the same streets, owned property and took cases to Muslim judges. No one wrote them to prove a point, and that is their value."
+  ],
   "terms": [
    "dhimmi",
    "andalus-al"
   ],
   "articles": [
-   "western-scholars-of-islam"
+   "western-scholars-of-islam",
+   "synagogues-in-the-quran-and-islamic-history",
+   "jizya"
   ],
-  "aliases": []
+  "aliases": [
+   "S. D. Goitein",
+   "Cairo Geniza"
+  ],
+  "title_tag": "S. D. Goitein and the Cairo Geniza",
+  "meta_desc": "S. D. Goitein (1900–1985) read the letters of the Cairo Geniza and wrote A Mediterranean Society. What they show of Jews living under Muslim rule.",
+  "faq": [
+   {
+    "q": "What is the Cairo Geniza?",
+    "a": "Some 300,000 pieces of writing, the largest share of them at Cambridge University Library. Many are in Judaeo-Arabic, which is Arabic in Hebrew letters."
+   },
+   {
+    "q": "What did Goitein find about life under Muslim rule?",
+    "a": "That Jews of the time were part of the common life of the Mediterranean, with duties and limits set by law, and with security to work, travel and worship."
+   }
+  ]
  },
  {
   "slug": "gold-and-silver",
@@ -450,9 +469,9 @@
   "type": "ethics",
   "ar": "",
   "tr": "",
-  "def": "Islam says goodness belongs to God: “God is good and accepts only what is good” (hadith).",
+  "def": "Islam says goodness belongs to God: “Allah is Good and He therefore, accepts only that which is good” (hadith).",
   "what": [
-   "The Prophet (peace be upon him) said: “O people, God is good and accepts only what is good” (<a href=\"https://sunnah.com/muslim:1015\">Sahih Muslim 1015</a>). The Quran calls God “the Beneficent” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=52&amp;verse=28\">52:28</a>), and says that whatever good one has is from Him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=53\">16:53</a>). Muslims also read Jesus’ words, “why do you call me good? No one is good but God alone” (<a href=\"https://thebible.exposed/bible/mark/10/#v18\">Mark 10:18</a>), as the teaching that only God is good in the absolute sense."
+   "The Prophet (peace be upon him) said: “O people, Allah is Good and He therefore, accepts only that which is good” (<a href=\"https://sunnah.com/muslim:1015\">Sahih Muslim 1015</a>). The Quran calls God “the Beneficent” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=52&amp;verse=28\">52:28</a>), and says that whatever good one has is from Him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=53\">16:53</a>). Muslims also read Jesus’ words, “Why do you call me good? No one is good except God alone” (<a href=\"https://thebible.exposed/bible/mark/10/#v18\">Mark 10:18</a>), as the teaching that only God is good in the absolute sense."
   ],
   "misread": "",
   "sources": [],
@@ -469,7 +488,34 @@
    "paul-and-the-law",
    "where-is-the-injil"
   ],
-  "aliases": []
+  "aliases": [],
+  "title_tag": "What is good in Islam?",
+  "meta_desc": "Goodness in Islam comes from God, who is good and accepts only what is good. The Quran’s own definition of righteousness (2:177), and good deeds.",
+  "sections": [
+   {
+    "h": "The Quran’s own definition",
+    "p": [
+     "One verse answers those who think that religion is a matter of facing the right way (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=177\">2:177</a>). Righteousness is:"
+    ],
+    "ul": [
+     "to believe in God, the Last Day, the angels, the Book and the messengers;",
+     "to spend of one’s wealth, out of love for Him, on family, orphans, the needy, the traveller and those who ask, and to free slaves;",
+     "to pray and give zakat;",
+     "to keep one’s contracts;",
+     "to be patient in pain, in hardship and in time of danger."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is something good because God commands it?",
+    "a": "Muslim theologians have discussed this at length. Al-Fārūqī’s answer is that God’s will is itself the good, and that human beings are made able to know it, by reason and by revelation."
+   },
+   {
+    "q": "Can people who are not Muslims do good?",
+    "a": "Yes. A man who became a Muslim asked about the good he had done before, and the Prophet told him that he had entered Islam with all of it (<a href=\"https://sunnah.com/bukhari:2220\">Sahih al-Bukhari 2220</a>)."
+   }
+  ]
  },
  {
   "slug": "grave",
@@ -699,7 +745,7 @@
     {
      "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
      "ar": "الغَلَبَةُ القهر يقال: غَلَبْتُهُ غَلْباً وغَلَبَةً وغَلَباً ، فأنا غَالِبٌ. قال تعالى: الم غُلِبَتِ الرُّومُ فِي أَدْنَى الْأَرْضِ وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ [الروم/ 1- 2- 3] ، كَمْ مِنْ فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً [البقرة/ 249] ، يَغْلِبُوا مِائَتَيْنِ ، [الأنفال/ 65] ، يَغْلِبُوا أَلْفاً [الأنفال/ 65] ، لَأَغْلِبَنَّ أَنَا وَرُسُلِي [المجادلة/ 21]",
-     "gloss": "Al-Rāghib defines <em>ghalaba</em> as overpowering. Among his verses are 30:2-3 and 58:21, \"I will surely prevail, I and My messengers\".",
+     "gloss": "Al-Rāghib defines <em>ghalaba</em> as overpowering. Among his verses are 30:2–3 and 58:21, \"I will surely prevail, I and My messengers\".",
      "url": "https://arabiclexicon.hawramani.com/?p=2705#d300b0"
     }
    ]

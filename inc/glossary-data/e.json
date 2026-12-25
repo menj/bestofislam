@@ -61,16 +61,20 @@
    "Thamud and Midian were seized by an earthquake (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=78\">7:78</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=91\">7:91</a>). Chapter 99, “The Earthquake”, describes the earth shaken and giving up its burdens on the Day of Judgement, when people see the results of what they did, “anyone who has done an atom's weight of good, see it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=99&amp;verse=7\">99:7</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet (peace be upon him) said that earthquakes will become very frequent before the Last Hour (<a href=\"https://sunnah.com/bukhari:1036\">Sahih al-Bukhari 1036</a>). He counted a Muslim who dies under a falling building among the martyrs (<a href=\"https://sunnah.com/bukhari:2829\">Sahih al-Bukhari 2829</a>)."
+  ],
   "terms": [
    "akhira",
    "atoms"
   ],
   "articles": [
-   "natural-world-verses"
+   "natural-world-verses",
+   "why-does-god-allow-suffering"
   ],
   "aliases": [
-   "Earthquake"
+   "Earthquake",
+   "Surah Al-Zalzala"
   ],
   "portrait": {
    "file": "earthquakes.avif",
@@ -80,7 +84,36 @@
    "source": "https://pixabay.com/photos/road-earthquake-damage-crack-3513113/",
    "width": 800,
    "height": 1200
-  }
+  },
+  "title_tag": "Earthquakes in the Quran and Islam",
+  "meta_desc": "What the Quran says about earthquakes: Surah al-Zalzala, the peoples of Thamud and Midian, the Last Day, and what a Muslim does when the earth shakes.",
+  "sections": [
+   {
+    "h": "What to do",
+    "p": [
+     "The example of the Prophet at times of fear gives three steps:"
+    ],
+    "ul": [
+     "Protect life first, and help the injured, whoever they are.",
+     "Remember God, pray and ask forgiveness. When the sun was eclipsed the Prophet hurried to prayer and said that God sends such signs to rouse His servants (<a href=\"https://sunnah.com/bukhari:1059\">Sahih al-Bukhari 1059</a>).",
+     "Give. Charity to people who have lost everything is among the best of deeds."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are earthquakes a punishment from God?",
+    "a": "The Quran tells of peoples destroyed after they had rejected a prophet, and it was God who said so. No one today has such knowledge about the victims of a disaster. For the believer who suffers, it is a trial with reward."
+   },
+   {
+    "q": "What is Surah al-Zalzala about?",
+    "a": "The last shaking of the earth, when she will tell all that was done on her, and each person will see an atom’s weight of good or evil."
+   },
+   {
+    "q": "What does the Quran say causes earthquakes?",
+    "a": "It gives no account of the mechanism. Muslims are free to study it, and knowing how the earth moves does not remove the One who made it."
+   }
+  ]
  },
  {
   "slug": "east-and-west",
@@ -90,7 +123,7 @@
   "tr": "Mashriq wa-maghrib",
   "def": "“To God belong the east and the west” (2:115): no direction contains God, though prayer faces the Kaaba.",
   "what": [
-   "“To Allah belong the east and the West: Whithersoever ye turn, there is the presence of Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=115\">2:115</a>). “It is not righteousness that ye turn your faces Towards east or West; but it is righteousness- to believe in Allah and the Last Day…” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=177\">2:177</a>). The Quran also speaks of “the Lord of the two easts and the two wests” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=17\">55:17</a>), and “Lord of the East and the West” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=73&amp;verse=9\">73:9</a>)."
+   "“To Allah belong the east and the West: Whithersoever ye turn, there is the presence of Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=115\">2:115</a>). “It is not righteousness that ye turn your faces Towards east or West; but it is righteousness- to believe in Allah and the Last Day ...” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=177\">2:177</a>). The Quran also speaks of “the Lord of the two easts and the two wests” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=55&amp;verse=17\">55:17</a>), and “Lord of the East and the West” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=73&amp;verse=9\">73:9</a>)."
   ],
   "misread": "",
   "sources": [
@@ -591,19 +624,37 @@
   "type": "person",
   "ar": "",
   "tr": "",
-  "def": "An American scholar of Islam at Georgetown University, a leading writer and commentator, whom some criticise and others admire.",
+  "def": "An American scholar of Islam at Georgetown University, among the most widely read Western writers on the subject.",
   "what": [
-   "John Esposito (b. 1940) is a Catholic scholar who founded the Center for Muslim-Christian Understanding at Georgetown. He has written widely on Islam and politics. Martin Kramer, in <em>Ivory Towers on Sand</em> (2001), says he is too sympathetic to Islamist movements, and his supporters say he has sought to explain Muslims fairly."
+   "John Esposito (b. 1940) is a Catholic scholar who founded the Center for Muslim-Christian Understanding at Georgetown. He has written widely on Islam and politics. Martin Kramer attacked him in <em>Ivory Towers on Sand</em> (2001) as too sympathetic to Islamist movements. His colleagues chose him as president of the Middle East Studies Association and of the American Academy of Religion."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "With Dalia Mogahed he wrote <em>Who Speaks for Islam?</em> (2007), built on Gallup interviews with tens of thousands of Muslims in more than 35 countries. It reports what Muslims said when someone asked them. He also edited <em>The Oxford Encyclopedia of the Islamic World</em>."
+  ],
   "terms": [
    "apologetics"
   ],
   "articles": [
-   "western-scholars-of-islam"
+   "western-scholars-of-islam",
+   "islamophobia-facts"
   ],
-  "aliases": []
+  "aliases": [
+   "John Esposito",
+   "John L. Esposito"
+  ],
+  "title_tag": "John L. Esposito: scholar of Islam",
+  "meta_desc": "John L. Esposito (b. 1940) of Georgetown University has written many books on Islam and politics. His career, his main books and the debate over his work.",
+  "faq": [
+   {
+    "q": "Is John Esposito a Muslim?",
+    "a": "No. He is a Catholic."
+   },
+   {
+    "q": "Which of his books should a beginner read?",
+    "a": "<em>Islam: The Straight Path</em> is his introduction, and <em>What Everyone Needs to Know about Islam</em> answers common questions one by one."
+   }
+  ]
  },
  {
   "slug": "ethics-and-conduct",

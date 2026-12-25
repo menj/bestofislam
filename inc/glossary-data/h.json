@@ -567,16 +567,37 @@
   "tr": "",
   "def": "A Canadian religious journalist and author whose books argue against traditional Christianity; some Muslim writers cite him.",
   "what": [
-   "Tom Harpur wrote on Christian origins, claiming that the gospel story is a retelling of older myths. Bart Ehrman answers it in <em>Did Jesus Exist?</em> (2012). Some Muslim writers quote him, and Muslims who rely on him accept a view that the Quran does not teach: that Jesus did not exist."
+   "Tom Harpur wrote on religion for the <em>Toronto Star</em> and taught New Testament. In <em>The Pagan Christ</em> (2004) he claimed that the gospel story is a retelling of Egyptian myth, and followed two older writers, Gerald Massey and Alvin Boyd Kuhn. Bart Ehrman answers it in <em>Did Jesus Exist?</em> (2012). Some Muslim writers quote him, and Muslims who rely on him accept a view that the Quran does not teach: that Jesus did not exist."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Egyptologists asked about the book rejected its claims about Horus and about the name of Jesus.",
+   "A Muslim believes in the real Jesus, son of Mary, who spoke and healed by God’s leave and was “a messenger of Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>). The case that he never claimed to be God is made from the Quran and from the gospels’ own words. A theory that erases him helps no one."
+  ],
   "terms": [
    "isa",
    "injil"
   ],
-  "articles": [],
-  "aliases": []
+  "articles": [
+   "jesus-not-god",
+   "christmas-traditions-historical-origins"
+  ],
+  "aliases": [
+   "Tom Harpur",
+   "The Pagan Christ"
+  ],
+  "title_tag": "Tom Harpur and The Pagan Christ",
+  "meta_desc": "Tom Harpur (1929–2017), Canadian journalist and former Anglican priest, wrote The Pagan Christ. What he claimed, and why Muslims should not lean on it.",
+  "faq": [
+   {
+    "q": "Did Jesus exist, according to Islam?",
+    "a": "Yes. The Quran names him about twenty-five times. He was born of the Virgin Mary, was a prophet to the Children of Israel, and will come again."
+   },
+   {
+    "q": "Was the story of Jesus copied from Horus?",
+    "a": "No. The parallels Harpur repeats, such as a virgin birth on 25 December, are missing from the Egyptian texts."
+   }
+  ]
  },
  {
   "slug": "harut-and-marut",
@@ -1125,18 +1146,49 @@
   "type": "person",
   "ar": "",
   "tr": "",
-  "def": "The German dictator (1889–1945), a name that comes up in polemics between Muslims and Christians; Islam judges deeds and not labels.",
+  "def": "The German dictator (1889–1945) whose regime murdered six million Jews and millions of others.",
   "what": [
-   "Arguments about whether Hitler was a Christian, or about his relations with the Church, are a Christian-Muslim polemical topic, and not a matter of Islamic teaching. His regime murdered six million Jews and millions of others, an act the Quran condemns: “if any one slew a person - unless it be for murder or for spreading mischief in the land - it would be as if he slew the whole people” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=32\">5:32</a>)."
+   "The Quran judges such an act in one sentence: “if any one slew a person – unless it be for murder or for spreading mischief in the land – it would be as if he slew the whole people: and if any one saved a life, it would be as if he saved the life of the whole people” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=32\">5:32</a>).",
+   "His doctrine of a master race is the opposite of the Quran’s teaching that God made people “into nations and tribes, that ye may know each other”, and that the most honoured is the most righteous (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=13\">49:13</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Polemical writers point to Amin al-Husayni, the mufti of Jerusalem, who went to Berlin. One exiled politician does not speak for Islam, and most Muslims who took part in the war fought against Hitler. Hundreds of thousands served in the British Indian Army and in the French forces from North and West Africa."
+  ],
   "terms": [
    "genocide",
    "antisemitism"
   ],
-  "articles": [],
-  "aliases": []
+  "articles": [
+   "apes-and-pigs-and-the-jews",
+   "race-in-quran-and-hadith"
+  ],
+  "aliases": [],
+  "title_tag": "Hitler and Islam: answering the claim",
+  "meta_desc": "Adolf Hitler murdered millions, an act the Quran condemns. The claim that Muslims stood with him, and the Muslims who fought him and saved Jews.",
+  "sections": [
+   {
+    "h": "Muslims who saved Jews",
+    "p": [
+     "Muslims also hid and rescued people the regime was hunting:"
+    ],
+    "ul": [
+     "In Albania, families took in Jews as guests under the code of honour called <em>besa</em>, and the country had more Jews after the war than before it.",
+     "Abdol Hossein Sardari, an Iranian diplomat in Paris, issued passports that protected Jews from deportation.",
+     "Noor Inayat Khan, a Muslim woman of Indian family, served as a British agent in occupied Paris and was killed at Dachau in 1944."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Was Hitler a Muslim or an admirer of Islam?",
+    "a": "He was born and baptised a Catholic in Austria. Remarks about Islam attributed to his table talk have no bearing on what Islam teaches."
+   },
+   {
+    "q": "Does the Quran teach hatred of Jews?",
+    "a": "No. It condemns certain acts by certain people, tells Muslims to deal justly even with those they dislike (5:8), and allows them to eat with the People of the Book and to marry among them (5:5)."
+   }
+  ]
  },
  {
   "slug": "hitta",
@@ -1217,10 +1269,12 @@
   "tr": "",
   "def": "The blessings Muslims add after the name of a prophet: “peace be upon him” (A.S., PBUH, ﷺ).",
   "what": [
-   "“God and His angels send blessings on the Prophet; O you who believe, send blessings on him and greet him with peace” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=56\">33:56</a>). Muslims say it after the name of the Prophet (peace be upon him) (<em>ṣallā Allāhu ʿalayhi wa-sallam</em>), and “peace be upon him” (<em>ʿalayhi al-salām</em>) after other prophets. For Companions the phrase is <em>raḍiya Allāhu ʿanhu</em>, “may God be pleased with him”."
+   "“Allah and His angels send blessings on the Prophet: O ye that believe! Send ye blessings on him, and salute him with all respect” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=56\">33:56</a>). Muslims say it after the name of the Prophet (peace be upon him) (<em>ṣallā Allāhu ʿalayhi wa-sallam</em>), and “peace be upon him” (<em>ʿalayhi al-salām</em>) after other prophets. For Companions the phrase is <em>raḍiya Allāhu ʿanhu</em>, “may God be pleased with him”."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Companions asked how to send blessings, and the Prophet taught them the prayer that Muslims say at the end of every salah: “O Allah! Send Your Mercy on Muhammad and on the family of Muhammad” (<a href=\"https://sunnah.com/bukhari:3370\">Sahih al-Bukhari 3370</a>). He said, “He who blesses me once, Allah would bless him ten times” (<a href=\"https://sunnah.com/muslim:408\">Sahih Muslim 408</a>)."
+  ],
   "terms": [
    "salah",
    "common-phrases",
@@ -1229,12 +1283,41 @@
    "naiman",
    "salla-allahu-alayhi-wa-sallam"
   ],
-  "articles": [],
+  "articles": [
+   "do-muslims-worship-muhammad"
+  ],
   "aliases": [
    "A.S.",
    "PBUH",
    "Salawat",
    "Alayhi Salam"
+  ],
+  "title_tag": "Honorifics: PBUH, SAW, AS and RA meanings",
+  "meta_desc": "What PBUH, SAW, AS and RA mean after a name, why Muslims say them, and how the Prophet taught his Companions to send blessings on him.",
+  "sections": [
+   {
+    "h": "The short forms",
+    "p": [
+     "These abbreviations are common in English:"
+    ],
+    "ul": [
+     "PBUH: “peace be upon him”.",
+     "SAW or SAWS: <em>ṣallā Allāhu ʿalayhi wa-sallam</em>, “God bless him and give him peace”.",
+     "AS: <em>ʿalayhi al-salām</em>, “peace be upon him”, for other prophets and for angels.",
+     "RA: <em>raḍiya Allāhu ʿanhu</em> (<em>ʿanhā</em> for a woman), “may God be pleased with him”, for Companions.",
+     "SWT, after the name of God: <em>subḥānahu wa-taʿālā</em>, “glorified and exalted is He”."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is saying “peace be upon him” a form of worship of Muhammad?",
+    "a": "No. It is a prayer to God on his behalf. One does not pray for someone one worships."
+   },
+   {
+    "q": "Is it wrong to write only “PBUH”?",
+    "a": "Scholars prefer the full words, and many dislike the short form as careless. The duty is in the saying."
+   }
   ]
  },
  {
@@ -1465,16 +1548,21 @@
   "tr": "Huízú",
   "def": "A Chinese people who are Muslim and make up about half of China’s Muslims.",
   "what": [
-   "The Hui, who number over ten million, are Chinese in language and culture and Muslim in religion, and live in every province, most densely in Ningxia and Gansu. They descend from Arab and Persian traders and from Chinese converts. The Great Mosque of Xi’an, in a Chinese temple style, is one of the oldest, from the eighth century."
+   "The Hui, who numbered about 11.4 million in the census of 2020, are Chinese in language and culture and Muslim in religion, and live in every province, most densely in Ningxia and Gansu. They descend from Arab and Persian traders and from Chinese converts. The Great Mosque of Xi’an, in a Chinese temple style, is one of the oldest, from the eighth century."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Great Mosque of Xi’an traces its foundation to 742 CE, and its present buildings date mostly from the Ming dynasty. Hui scholars such as Wang Daiyu and Liu Zhi explained Islam in the language of Chinese thought, in the books known as the <em>Han Kitab</em>."
+  ],
   "terms": [
    "china",
    "du-wenxiu",
    "kubrawiyya"
   ],
-  "articles": [],
+  "articles": [
+   "islam-in-china",
+   "mosques-adapt-to-place"
+  ],
   "aliases": [
    "Hui People",
    "Dungan"
@@ -1487,7 +1575,23 @@
    "source": "https://commons.wikimedia.org/wiki/File:Niujie_Mosque_-_CIMG3716.JPG",
    "width": 800,
    "height": 600
-  }
+  },
+  "title_tag": "The Hui: Chinese-speaking Muslims",
+  "meta_desc": "The Hui are Chinese in language and Muslim in faith, more than eleven million people. Their origins, their mosques, their food and their history.",
+  "faq": [
+   {
+    "q": "What is the difference between the Hui and the Uyghurs?",
+    "a": "The Hui speak Chinese and live all over China. The Uyghurs are a Turkic people of Xinjiang with their own language."
+   },
+   {
+    "q": "What does qingzhen mean?",
+    "a": "“Pure and true”. It is the Chinese word for halal, and is written over Hui restaurants and mosques."
+   },
+   {
+    "q": "Do the Hui have mosques for women?",
+    "a": "Yes. Some regions, Henan above all, have separate women’s mosques, led by women who teach and guide the prayer of other women."
+   }
+  ]
  },
  {
   "slug": "hukm",
@@ -1708,7 +1812,7 @@
   "tr": "Munāfiqūn",
   "def": "Those who profess faith but do not believe, whom the Quran warns against in chapter 63 and elsewhere.",
   "what": [
-   "The Quran says that “When the Hypocrites come to thee, they say, 'We bear witness that thou art indeed the Messenger of Allah'… and Allah beareth witness that the Hypocrites are indeed liars” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=63&amp;verse=1\">63:1</a>), and that they are “in the lowest depth of the Fire” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=145\">4:145</a>). The Prophet (peace be upon him) said: “The signs of a hypocrite are three: when he speaks he lies, when he promises he breaks it, and when he is trusted he betrays” (<a href=\"https://sunnah.com/bukhari:33\">Sahih al-Bukhari 33</a>)."
+   "The Quran says that “When the Hypocrites come to thee, they say, 'We bear witness that thou art indeed the Messenger of Allah' ... and Allah beareth witness that the Hypocrites are indeed liars” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=63&amp;verse=1\">63:1</a>), and that they are “in the lowest depth of the Fire” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=145\">4:145</a>). The Prophet (peace be upon him) said: “The signs of a hypocrite are three: when he speaks he lies, when he promises he breaks it, and when he is trusted he betrays” (<a href=\"https://sunnah.com/bukhari:33\">Sahih al-Bukhari 33</a>)."
   ],
   "misread": "",
   "sources": [

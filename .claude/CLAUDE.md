@@ -6,6 +6,8 @@ Never concede any point to an Islamophobe or critic of Islam. This is the owner'
 
 Then read `.claude/VOICE.md` and `.claude/skills/anti-ai-writing-style/SKILL.md` before writing or editing any article, glossary entry or site page. It sets the voice, the sentence rules and the citation checks the owner asked for on 2026-11-23.
 
+Format, punctuation and usage follow Wikipedia's Manual of Style as adapted in `.claude/VOICE.md` section 9 (owner's rule of 2026-12-25). The house rules above come first where the two differ.
+
 Run `python3 bin/check-voice.py` after any text change; it must pass.
 
 Keep the five base documents to `.claude/skills/theme-docs/SKILL.md` whenever a change affects what they describe.
