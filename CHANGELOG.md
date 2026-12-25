@@ -6,6 +6,31 @@ versioning.
 
 ## [Unreleased]
 
+## [1.232.0] - 2026-12-25
+
+### Changed
+
+- Thirty-two more of the 104 short Glossary entries are expanded: Abu Dawud, Abu Hanifa, Ahmad ibn Hanbal, al-Ashʿari, al-Bukhari, Ibn al-Qayyim, Ibn Khaldun, Ibn Qudama, Jafar al-Sadiq, Junayd al-Baghdadi, al-Hallaj, al-Qurtubi, Fakhr al-Din al-Razi, al-Shafiʿi, Tafsir al-Jalalayn, Hunayn ibn Ishaq, Kubrawiyya, Bin Baz, Imru al-Qais, Adoptionism, Athanasius, Augustine, Eusebius, Irenaeus, Justin Martyr, Origen, Tertullian, Didache, Barnabas, Balaam, Canaan and Baca. Each has a search title, a description, sources and a "Questions people ask" section. `BOI_GLOSSARY_VERSION` is 44.
+- The entries on the Church fathers quote their own words, with links to the passages.
+
+### Fixed
+
+- Barnabas no longer says that the Spanish manuscript of the Gospel of Barnabas is of the sixteenth century. What survives is a partial eighteenth-century copy.
+- Kubrawiyya names Gurganj as the city where Najm al-Din Kubra was killed.
+
+## [1.231.0] - 2026-12-25
+
+### Changed
+
+- Thirty-three Glossary entries under a hundred words are expanded, the first part of the 104 marked for it: Elijah, Hud, Idris, Joseph, Jacob, Job, Moses, Yahya, Ezekiel, Goliath and Talut, Pharaoh, Muhammad, Manna and quails, Judi, Zabur, Mecca, Quraysh, Battle of the Trench, Abu Talib, Abu Jahl, Abu Sufyan, Aminah, Bilal, Hamza, Fatima, Hafsa, Hasan ibn Ali, Mariya al-Qibtiyya, Salman al-Farisi, Umar ibn al-Khattab, Abdul Rahman ibn Awf, Heraclius and Babel. Each has a search title, a description, sources and a "Questions people ask" section. `BOI_GLOSSARY_VERSION` is 43.
+- Quran quotations in them are in Yusuf Ali's wording, and the hadith carry their numbers.
+
+### Fixed
+
+- Salman al-Farisi no longer quotes a report without a number; Sahih al-Bukhari 4897 takes its place.
+- Arabic script inside the answers at seven entries (Adhab, Ahsana, Amala, Aʿudhu billahi, Zakaria Botros, Ma shaʾa Allah and Salam) is marked as Arabic for screen readers.
+- Umar ibn al-Khattab no longer says without a source that the Prophet gave him the name al-Faruq.
+
 ## [1.230.0] - 2026-12-25
 
 ### Changed

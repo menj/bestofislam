@@ -1087,16 +1087,19 @@
   "type": "person",
   "ar": "فخر الدين الرازي",
   "tr": "Fakhr al-Dīn al-Rāzī",
-  "def": "Fakhr al-Din al-Razi (d. 606 AH/1210 CE), Ashʿari theologian and author of the vast commentary Mafatih al-Ghayb.",
+  "def": "Fakhr al-Din al-Razi (544–606 AH/1149–1210 CE), Ashʿari theologian and author of the vast commentary Mafatih al-Ghayb.",
   "what": [
    "Born in Rayy, he died in Herat. His <em>Mafātīḥ al-Ghayb</em>, also called <em>al-Tafsīr al-Kabīr</em>, sets out for each verse the questions a reader might raise and answers them from language, reason and earlier scholarship. He also wrote <em>ʿIṣmat al-anbiyāʾ</em>, a defence of the prophets against the reading that they committed sins, taking each verse critics cite in turn."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "In the will he dictated at the end of his life he said that he had tried the ways of theology and philosophy and had found in them no benefit equal to what he found in the Quran."
+  ],
   "terms": [
    "tafsir",
    "ashari",
-   "prophets"
+   "prophets",
+   "ashari-al"
   ],
   "articles": [
    "sun-muddy-spring-and-fixed-earth",
@@ -1109,6 +1112,30 @@
    "Mafatih al-Ghayb",
    "al-Tafsir al-Kabir",
    "Imam al-Razi"
+  ],
+  "title_tag": "Fakhr al-Din al-Razi and his Tafsir",
+  "meta_desc": "Fakhr al-Din al-Razi (1149–1210 CE) wrote Mafatih al-Ghayb, the great commentary that answers the hardest questions raised about the Quran.",
+  "sections": [
+   {
+    "h": "How he reads a verse",
+    "p": [
+     "He breaks the verse into questions, numbers them, and gives each objection its full strength before he answers it. Readers who meet a modern objection to the Quran often find that al-Razi stated it eight centuries ago, and answered it. He also looked for the order of the Book, asking why each verse follows the one before it."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is he the same as al-Razi the physician?",
+    "a": "No. The physician Abu Bakr al-Razi, called Rhazes in Latin, died in about 925 CE. Both were from Rayy, near today’s Tehran."
+   },
+   {
+    "q": "Did al-Razi finish his commentary?",
+    "a": "Some biographers say that students completed it. Others hold that it is all his, since he refers across its parts and dates many of them."
+   },
+   {
+    "q": "Was he a Shafiʿi?",
+    "a": "Yes, in law, and an Ashʿari in theology."
+   }
   ]
  }
 ]

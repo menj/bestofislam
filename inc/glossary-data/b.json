@@ -71,10 +71,13 @@
   "tr": "Bābil",
   "def": "The Quran mentions Babylon in the story of Harut and Marut (2:102).",
   "what": [
-   "The verse says that the devils taught people magic, and “such things as came down at babylon to the angels Harut and Marut”, who warned that they were only a test (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=102\">2:102</a>). The Quran does not mention the Tower of Babel. The Bible’s story of the confusion of languages (<a href=\"https://thebible.exposed/bible/genesis/11/\">Genesis 11</a>) has a different setting."
+   "The Quran names Babylon once. It says that devils taught people magic, and “such things as came down at babylon to the angels Harut and Marut”. The two taught no one without the warning, “We are only for trial; so do not blaspheme” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=102\">2:102</a>). What people learnt could harm no one “except by Allah’s permission”.",
+   "The ruins of the city lie near al-Hilla, on the Euphrates south of Baghdad. It was famous in the ancient world for its astrologers and spells."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The same verse clears Solomon: he did not disbelieve, and the magic laid to his name was the work of devils. The Bible says that Solomon turned to other gods in his old age (<a href=\"https://thebible.exposed/bible/1-kings/11/#v4\">1 Kings 11:4</a>). The Quran restores the prophet’s honour."
+  ],
   "terms": [
    "harut-and-marut",
    "angels",
@@ -86,7 +89,8 @@
    "quran-mysteries-in-the-stories"
   ],
   "aliases": [
-   "Babylon"
+   "Babylon",
+   "Babil"
   ],
   "portrait": {
    "file": "babel.avif",
@@ -96,7 +100,19 @@
    "source": "https://commons.wikimedia.org/wiki/File:Ruins_of_Babylon,_Mesopotamia,_Iraq.jpg",
    "width": 800,
    "height": 533
-  }
+  },
+  "title_tag": "Babel (Babylon) in the Quran",
+  "meta_desc": "Babel, Babil (بابل), is Babylon, named once in the Quran (2:102) in the story of Harut and Marut. What the verse says of magic, and of Solomon.",
+  "faq": [
+   {
+    "q": "Is the Tower of Babel in the Quran?",
+    "a": "No. The story of the tower and the confusion of languages is in <a href=\"https://thebible.exposed/bible/genesis/11/#v1\">Genesis 11:1–9</a>. The Quran treats the variety of languages as one of God’s signs (30:22)."
+   },
+   {
+    "q": "Is Haman’s tower the Tower of Babel?",
+    "a": "No. That is a different building, in Egypt, which Pharaoh told Haman to raise (28:38)."
+   }
+  ]
  },
  {
   "slug": "baburs-will",
@@ -137,18 +153,41 @@
   "tr": "Bakka",
   "def": "A name in <a href=\"https://thebible.exposed/bible/psalms/84/#v6\">Psalm 84:6</a>; the Quran uses a similar name, Bakka, for Mecca (3:96).",
   "what": [
-   "“The first House (of worship) appointed for men was that at Bakka: Full of blessing and of guidance for all kinds of beings” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=96\">3:96</a>). Some Muslim writers connect it with the “valley of Baca” in <a href=\"https://thebible.exposed/bible/psalms/84/#v6\">Psalm 84:6</a>. Scholars, Muslim and other, differ, and nothing in Islamic belief depends on it. Muslims say Bakka is an old name of Mecca, or the site of the Kaaba within it."
+   "“The first House (of worship) appointed for men was that at Bakka: Full of blessing and of guidance for all kinds of beings” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=96\">3:96</a>). Some Muslim writers connect it with the “valley of Baca” in <a href=\"https://thebible.exposed/bible/psalms/84/#v6\">Psalm 84:6</a>. Others read the Hebrew word as “weeping” or as the name of a tree. Nothing in Islamic belief depends on it. Muslims say Bakka is an old name of Mecca, or the site of the Kaaba within it."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The psalm speaks of pilgrims whose strength is in God, who pass through a dry valley and “make it a well” (<a href=\"https://thebible.exposed/bible/psalms/84/#v5\">Psalm 84:5–6</a>). A Muslim reader thinks at once of Hagar, the barren valley and the well of Zamzam. The likeness is striking, and the Quran’s own witness is enough without it.",
+   "The Prophet (peace be upon him) was asked which mosque was built first on earth, and he answered that it was the Sacred Mosque in Mecca (<a href=\"https://sunnah.com/bukhari:3366\">Sahih al-Bukhari 3366</a>)."
+  ],
   "terms": [
    "hajj",
-   "kaaba"
+   "kaaba",
+   "mecca"
   ],
   "articles": [
-   "kaaba-witnesses"
+   "kaaba-witnesses",
+   "did-abraham-build-the-kaaba"
   ],
-  "aliases": []
+  "aliases": [
+   "Valley Of Baca"
+  ],
+  "title_tag": "Baca and Bakka: is Mecca in Psalm 84?",
+  "meta_desc": "Bakka is the Quran’s name for the site of the first House of worship (3:96). How it compares with the valley of Baca in Psalm 84, and what the words mean.",
+  "faq": [
+   {
+    "q": "What does Bakka mean?",
+    "a": "Commentators derive it from a verb for crowding or pressing, because pilgrims press together there. Others say that it is Mecca with the letters m and b exchanged, as happens in Arabic."
+   },
+   {
+    "q": "Is Mecca mentioned in the Bible?",
+    "a": "Not under that name. Muslims point to the valley of Baca and to the wilderness of Paran where Ishmael lived (<a href=\"https://thebible.exposed/bible/genesis/21/#v21\">Genesis 21:21</a>)."
+   },
+   {
+    "q": "Is the valley of Baca in Jerusalem?",
+    "a": "Many commentators on the psalm look for it on a road to Jerusalem, since the psalm goes on to name Zion. No such valley has been identified for certain."
+   }
+  ]
  },
  {
   "slug": "backbiting",
@@ -301,17 +340,42 @@
   "tr": "Balʿam",
   "def": "The Biblical seer whom Abd Allah ibn Masud identified with the man described in Quran 7:175–176.",
   "what": [
-   "The Quran speaks of a man to whom God gave His signs but who “detached himself from them”, and whose likeness is “that of the dog” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=175\">7:175–176</a>). Abd Allah ibn Masud said this was Balʿam (<em>Jāmiʿ al-bayān</em>, vol. 13, p. 253), the seer of <a href=\"https://thebible.exposed/bible/numbers/22/\">Numbers 22–24</a> who was hired to curse Israel. The Quran does not name him."
+   "The Quran speaks of a man to whom God gave His signs but who “passed them by”, and whose likeness is “that of a dog” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=175\">7:175–176</a>). Abd Allah ibn Masud said this was Balʿam (<em>Jāmiʿ al-bayān</em>, vol. 13, p. 253), the seer of <a href=\"https://thebible.exposed/bible/numbers/22/\">Numbers 22–24</a> who was hired to curse Israel. The Quran does not name him."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Other early commentators named Umayya ibn Abi al-Salt, a poet of Taʾif who had awaited a prophet and then refused to follow Muhammad (peace be upon him).",
+   "In 1967 a text painted on plaster was found at Deir ʿAlla in the Jordan valley. It dates from about 800 BCE and tells of the visions of “Balaam, son of Beor, a seer of the gods”."
+  ],
   "terms": [
    "kutub",
-   "shirk"
+   "shirk",
+   "tafsir"
   ],
   "articles": [],
   "aliases": [
-   "Bal'am"
+   "Bal'am",
+   "Balaam Son Of Beor"
+  ],
+  "title_tag": "Balaam (Balʿam) in Islam",
+  "meta_desc": "Balaam, Balʿam ibn Baʿura, is the man some early commentators saw in Quran 7:175–176. What the verses say, and what the Bible and archaeology add.",
+  "sections": [
+   {
+    "h": "The lesson of the verses",
+    "p": [
+     "The man had knowledge and could have been raised by it. “If it had been Our will, We should have elevated him with Our signs; but he inclined to the earth, and followed his own vain desires” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=176\">7:176</a>). The dog pants whether it is driven or left alone, and he was as restless for the world with knowledge as without it. The Quran leaves him unnamed, so that every person of learning may look for himself in the verse."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Balaam a prophet in Islam?",
+    "a": "No. The Quran speaks of a man who was given signs and turned away. The prophets were chosen and protected, and none of them turned from God’s signs."
+   },
+   {
+    "q": "What does the Bible say about his end?",
+    "a": "He was killed with the kings of Midian (<a href=\"https://thebible.exposed/bible/numbers/31/#v8\">Numbers 31:8</a>), and is blamed for the advice that led Israel astray (<a href=\"https://thebible.exposed/bible/numbers/31/#v16\">31:16</a>)."
+   }
   ]
  },
  {
@@ -322,7 +386,7 @@
   "tr": "",
   "def": "A first-century companion of Paul in Acts; a late “Gospel of Barnabas” in which Muhammad (peace be upon him) is foretold is not an early text.",
   "what": [
-   "Barnabas was a Levite from Cyprus and an early Christian leader (<a href=\"https://thebible.exposed/bible/acts/4/#v36\">Acts 4:36</a>). The Gospel of Barnabas that some Muslims cite survives in Italian and Spanish manuscripts of the sixteenth century, the oldest copies known, and it holds Islamic material."
+   "Barnabas was a Levite from Cyprus and an early Christian leader (<a href=\"https://thebible.exposed/bible/acts/4/#v36\">Acts 4:36</a>). The Gospel of Barnabas that some Muslims cite survives in one Italian manuscript of about the end of the sixteenth century, now in Vienna, and in a partial eighteenth-century copy of a lost Spanish one, now in Sydney. It holds Islamic material."
   ],
   "misread": "",
   "sources": [
@@ -336,10 +400,41 @@
   ],
   "articles": [
    "where-is-the-injil",
-   "paul-claim-to-apostleship"
+   "paul-claim-to-apostleship",
+   "deuteronomy-prophecy-and-the-paraclete"
   ],
   "aliases": [
-   "Gospel Of Barnabas"
+   "Gospel Of Barnabas",
+   "Epistle Of Barnabas"
+  ],
+  "title_tag": "Barnabas and the Gospel of Barnabas",
+  "meta_desc": "Barnabas was a companion of Paul. The Gospel of Barnabas is a late work. What is known of its manuscripts, and why Muslims do not need it.",
+  "sections": [
+   {
+    "h": "One name, three subjects",
+    "p": [
+     "The name is used for a man and for two books:"
+    ],
+    "ul": [
+     "The man: Joseph, called Barnabas, who brought Paul to the apostles (<a href=\"https://thebible.exposed/bible/acts/9/#v27\">Acts 9:27</a>) and later parted from him after a sharp dispute (<a href=\"https://thebible.exposed/bible/acts/15/#v39\">Acts 15:39</a>).",
+     "The Epistle of Barnabas: an early Christian letter, copied after the New Testament in the Codex Sinaiticus of the fourth century.",
+     "The Gospel of Barnabas: the late work described above."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is the Gospel of Barnabas authentic?",
+    "a": "No early copy or quotation of it is known. It calls Muhammad the Messiah, a title the Quran gives to Jesus, so it disagrees with Islam as well as with history."
+   },
+   {
+    "q": "Did the early Church ban a Gospel of Barnabas?",
+    "a": "A Latin list of rejected books from about the sixth century, the Gelasian Decree, names one. No text of it has survived, and nothing connects it with the Italian book."
+   },
+   {
+    "q": "Where does the Quran mention Jesus foretelling Muhammad?",
+    "a": "In 61:6, where Jesus gives glad tidings of a messenger to come after him, “whose name shall be Ahmad”."
+   }
   ]
  },
  {
@@ -723,19 +818,40 @@
    "Bilal ibn Rabah accepted Islam early and was tortured by his master Umayya ibn Khalaf, who laid a rock on his chest in the sun, until Abu Bakr bought and freed him. The Prophet (peace be upon him) appointed him to call the prayer, and he climbed on the Kaaba to call after the conquest of Mecca. His story is told as proof that the faith overrides race and rank."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He was among the first to declare his Islam in public. His tormentors had boys drag him through the streets of Mecca while he repeated, “<em>Aḥad, Aḥad</em>”, “One, One” (<a href=\"https://sunnah.com/ibnmajah:150\">Sunan Ibn Majah 150</a>). Umar used to say, “Abu Bakr is our chief, and he manumitted our chief”, meaning Bilal (<a href=\"https://sunnah.com/bukhari:3754\">Sahih al-Bukhari 3754</a>).",
+   "In Medina the Prophet ordered him to give the first call to prayer (<a href=\"https://sunnah.com/bukhari:604\">Sahih al-Bukhari 604</a>). He told Bilal that he had heard his footsteps in Paradise, and asked what he had done to deserve it. Bilal answered that he prayed whenever he had made ablution (<a href=\"https://sunnah.com/bukhari:1149\">Sahih al-Bukhari 1149</a>)."
+  ],
   "terms": [
    "abu-bakr",
    "equality",
    "ibn-umm-maktum",
-   "race-and-skin-colour"
+   "race-and-skin-colour",
+   "adhan"
   ],
   "articles": [
    "companions-who-started-with-nothing",
    "slavery-in-islam"
   ],
   "aliases": [
-   "Bilal Ibn Rabah"
+   "Bilal Ibn Rabah",
+   "Bilal The Muezzin"
+  ],
+  "title_tag": "Bilal ibn Rabah: the first muezzin",
+  "meta_desc": "Bilal ibn Rabah (بلال) was a slave tortured for his faith who became the first muezzin of Islam. His life, his “One, One”, and what the Prophet said of him.",
+  "faq": [
+   {
+    "q": "Why was Bilal chosen to call the adhan?",
+    "a": "The Prophet said that his voice was the louder (<a href=\"https://sunnah.com/abudawud:499\">Sunan Abi Dawud 499</a>). The honour of the first call went to a man whom Mecca had sold as property."
+   },
+   {
+    "q": "What does Bilal’s story say about race?",
+    "a": "It puts Quran 49:13 into practice: the most honoured in the sight of God is the most righteous."
+   },
+   {
+    "q": "Where did Bilal die?",
+    "a": "In Syria, about 640 CE, where he had gone after the Prophet’s death. Damascus is the place usually named."
+   }
   ]
  },
  {
@@ -746,17 +862,39 @@
   "tr": "",
   "def": "A Saudi scholar (1910–1999) who was Grand Mufti of Saudi Arabia from 1993.",
   "what": [
-   "Abd al-Aziz ibn Baz was born in Riyadh, memorised the Quran as a boy, and lost his sight in his teens. He taught and gave rulings for decades and became Grand Mufti. His fatwas are widely cited among Salafi Muslims, and other Muslims have criticised some of them, so they are an example of the range of views within the faith."
+   "Abd al-Aziz ibn Baz was born in Riyadh, memorised the Quran as a boy, and lost his sight in his teens. He taught and gave rulings for decades and became Grand Mufti. His fatwas are widely cited among Salafi Muslims, and other scholars have differed with him on some questions, as scholars have in every age."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He taught at the Islamic University of Medina from its opening in 1961, first as vice-president and later as president, and received the King Faisal Prize for Service to Islam in 1982. His fatwas are printed in many volumes."
+  ],
   "terms": [
    "fiqh",
    "fatwa"
   ],
-  "articles": [],
+  "articles": [
+   "sun-muddy-spring-and-fixed-earth"
+  ],
   "aliases": [
-   "Bin Baz, Sheikh"
+   "Bin Baz, Sheikh",
+   "Ibn Baz",
+   "Abdul Aziz Ibn Baz"
+  ],
+  "title_tag": "Ibn Baz: Grand Mufti of Saudi Arabia",
+  "meta_desc": "Abd al-Aziz ibn Baz (1910–1999) was Grand Mufti of Saudi Arabia from 1993. His life, his offices, and what a fatwa from a mufti does and does not do.",
+  "faq": [
+   {
+    "q": "Does a fatwa of the Grand Mufti bind all Muslims?",
+    "a": "No. A fatwa is a scholar’s answer to a question. It carries the weight of its evidence, and Islam has no priesthood that can bind the conscience of every believer."
+   },
+   {
+    "q": "Was Ibn Baz blind?",
+    "a": "Yes. An illness of the eyes began in his youth, and he had lost his sight by about the age of twenty. He learnt and taught from memory for the rest of his life."
+   },
+   {
+    "q": "Did he say that the earth is flat?",
+    "a": "No. He denied it, and stated that the earth is round, as Ibn Taymiyya and others had reported by agreement of the scholars."
+   }
   ]
  },
  {
@@ -961,7 +1099,7 @@
    },
    {
     "q": "Is it Zakaria Botros or Zakaria Boutros?",
-    "a": "Both spell the same Arabic name, زكريا بطرس. Botros is the Arabic form of Peter."
+    "a": "Both spell the same Arabic name, <span lang=\"ar\" dir=\"rtl\">زكريا بطرس</span>. Botros is the Arabic form of Peter."
    }
   ]
  },
@@ -1044,7 +1182,9 @@
   ],
   "misread": "",
   "sources": [
-   "The collection is regarded by Sunni scholars as the most reliable book after the Quran. Even so, al-Daraqutni pointed out a small number of them for criticism."
+   "The collection is regarded by Sunni scholars as the most reliable book after the Quran. Even so, al-Daraqutni pointed out a small number of them for criticism.",
+   "He opened his book with the hadith “The reward of deeds depends upon the intentions” (<a href=\"https://sunnah.com/bukhari:1\">Sahih al-Bukhari 1</a>). He is reported to have said that he placed no hadith in it without first washing and praying two units.",
+   "Ibn Hajar al-ʿAsqalani, whose <em>Fatḥ al-Bārī</em> is the great commentary on it, went through the criticisms of al-Daraqutni and answered them one by one."
   ],
   "terms": [
    "hadith",
@@ -1058,13 +1198,39 @@
    "apostasy-in-islam",
    "uthman-copies",
    "qibla-change",
-   "who-saw-gabriel"
+   "who-saw-gabriel",
+   "authority-of-the-sunnah-quran-alone",
+   "scholars-who-shaped-islamic-study"
   ],
   "aliases": [
    "Bukhari",
    "al-Bukhari",
    "Imam al-Bukhari",
    "Imam Bukhari"
+  ],
+  "title_tag": "Al-Bukhari and Sahih al-Bukhari",
+  "meta_desc": "Imam al-Bukhari (810–870 CE) compiled Sahih al-Bukhari, the most trusted collection of hadith. His life, his conditions and how he chose his reports.",
+  "sections": [
+   {
+    "h": "How the book was made",
+    "p": [
+     "He drew on several teachers for the idea and the method. ʿAli ibn al-Madini taught him the hidden flaws of reports, and Ishaq ibn Rahwayh wished aloud in his class for a short book of sound hadith alone. He arranged the reports by subject and repeated many of them under different headings, so that the chapter titles show how he understood the law."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Did al-Bukhari write 200 years after the Prophet (peace be upon him) with nothing before him?",
+    "a": "No. He worked from teachers and from written collections already in use, such as the <em>Muwaṭṭaʾ</em> of Malik and the books of ʿAbd al-Razzaq’s generation. His work was to sift what was already known."
+   },
+   {
+    "q": "How many hadith did he reject?",
+    "a": "He is reported to have chosen from about 600,000. The figure counts chains of narrators, so that one saying with fifty chains is counted fifty times. He also said that he left out many sound reports to keep the book short."
+   },
+   {
+    "q": "Where is al-Bukhari buried?",
+    "a": "At Khartank, near Samarkand, in today’s Uzbekistan."
+   }
   ]
  },
  {

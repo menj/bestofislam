@@ -353,22 +353,43 @@
   "epithet": "عليه السلام",
   "def": "Elijah, a prophet of Israel who the Quran says called his people from Baal to God.",
   "what": [
-   "The Quran lists Elijah among the righteous (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=85\">6:85</a>) and tells of his call: “Do you invoke Baal and forsake the best of creators?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=123\">37:123–126</a>). He is praised: “peace upon Elijah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=130\">37:130</a>). A later passage speaks of “Ilyasin”, which some read as the same name."
+   "The Quran lists Elijah “in the ranks of the righteous” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=85\">6:85</a>) and says that he was “among those sent (by Us)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=123\">37:123</a>). His question to his people is the heart of his message: “Will ye call upon Baal and forsake the Best of Creators,- Allah, your Lord and Cherisher and the Lord and Cherisher of your fathers of old?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=125\">37:125–126</a>).",
+   "They rejected him, “Except the sincere and devoted Servants of Allah (among them)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=128\">37:128</a>). God left him a good name among later generations: “Peace and salutation to such as Elias!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=130\">37:130</a>). The Arabic of that verse has the form <em>Il Yāsīn</em>, which many commentators read as another form of his name."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Bible also remembers him as the opponent of Baal, in the contest on Mount Carmel (<a href=\"https://thebible.exposed/bible/1-kings/18/#v20\">1 Kings 18:20–40</a>). The Quran keeps to what every generation needs from the story: the call to worship God alone."
+  ],
   "terms": [
    "baal",
    "elisha",
    "kutub",
-   "idris"
+   "idris",
+   "prophets"
   ],
   "articles": [
-   "prophets-you-may-not-know"
+   "prophets-you-may-not-know",
+   "is-allah-baal-or-hubal"
   ],
   "aliases": [
    "Elias",
    "Ilyas"
+  ],
+  "title_tag": "Elijah (Ilyas) in Islam",
+  "meta_desc": "Elijah, Ilyas (إلياس) in Arabic, is a prophet in the Quran who called his people from the idol Baal to the one God. His story, verses and name.",
+  "faq": [
+   {
+    "q": "Is Ilyas the same as Elijah?",
+    "a": "Yes. Ilyas is the Arabic form of the name, and Elias the Greek one."
+   },
+   {
+    "q": "Where is Elijah mentioned in the Quran?",
+    "a": "Twice: in 6:85, among the righteous, and in 37:123–132, where his mission is told."
+   },
+   {
+    "q": "Is Ilyas still alive?",
+    "a": "Some popular stories say so. The Quran does not. It says to the Prophet (peace be upon him), “We granted not to any man before thee permanent life (here)” (21:34)."
+   }
   ]
  },
  {
@@ -632,18 +653,44 @@
    "Eusebius wrote the <em>Ecclesiastical History</em>, which preserves many early Christian writings, and a <em>Life of Constantine</em>. He took part in the Council of Nicaea in 325 CE. His history is a main source on early Christianity, and Muslim and Christian writers alike cite it."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He was slow to sign the creed of Nicaea, and wrote home to his church to explain the sense in which he had accepted its new word, <em>homoousios</em>, “of one substance”."
+  ],
   "terms": [
    "arius",
    "isa",
-   "council-of-nicaea"
+   "council-of-nicaea",
+   "athanasius"
   ],
   "articles": [
    "disputed-books-of-the-new-testament",
    "second-peter",
-   "genealogies-of-jesus"
+   "genealogies-of-jesus",
+   "earliest-new-testament-lists"
   ],
-  "aliases": []
+  "aliases": [
+   "Eusebius Of Caesarea"
+  ],
+  "title_tag": "Eusebius: first historian of the Church",
+  "meta_desc": "Eusebius of Caesarea (c. 260–340 CE) wrote the first history of the Church. What his history preserves, and what he says of the disputed books.",
+  "sections": [
+   {
+    "h": "What he says of the New Testament",
+    "p": [
+     "He sorts the books in circulation into classes (<a href=\"https://www.newadvent.org/fathers/250103.htm\"><em>Church History</em> 3.25</a>). The four gospels, Acts and the letters of Paul are accepted. “Among the disputed writings” he puts James, Jude, 2 Peter, and 2 and 3 John. Of the Apocalypse of John he says that some reject it, while others count it with the accepted books. He was writing about three hundred years after Jesus, and the Bible of the churches was still open."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why is Eusebius important?",
+    "a": "He quotes books that are now lost, among them Papias, Hegesippus and Melito, often in full passages. Without him much of early Christian history would be blank."
+   },
+   {
+    "q": "Is the passage about Jesus in Josephus genuine?",
+    "a": "Eusebius is the first writer to quote it. Most scholars hold that Christian hands added to it, and many think that a shorter notice lies beneath."
+   }
+  ]
  },
  {
   "slug": "eve",
@@ -815,20 +862,40 @@
   "tr": "Ḥizqīl",
   "def": "A prophet of Israel; Wahb ibn Munabbih, in al-Tabari’s commentary, links the Quran’s story of the thousands who left their homes and were revived (2:243) with his vision.",
   "what": [
-   "“Didst thou not Turn by vision to those who abandoned their homes, though they were thousands (In number), for fear of death? Allah said to them: 'Die': Then He restored them to life” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=243\">2:243</a>). Commentators such as al-Tabari relate it to the vision of the dry bones of Ezekiel, and say that Ezekiel prayed over them. The Quran does not name him here."
+   "“Didst thou not Turn by vision to those who abandoned their homes, though they were thousands (In number), for fear of death? Allah said to them: ‘Die’: Then He restored them to life” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=243\">2:243</a>). The Quran gives no names. Al-Tabari’s commentary carries a report from Wahb ibn Munabbih that a prophet called Hizqil passed by their bones, prayed, and saw them rise."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Book of Ezekiel has a vision of a valley of dry bones that God clothes with flesh and brings to life (<a href=\"https://thebible.exposed/bible/ezekiel/37/#v1\">Ezekiel 37:1–14</a>). There it is a sign for the exiled people of Israel. In the Quran it is an event, told to teach that death and life are in God’s hand and that flight from death saves no one."
+  ],
   "terms": [
    "kutub",
-   "akhira"
+   "akhira",
+   "prophets"
   ],
   "articles": [
    "crucifixion-quran",
-   "prophets-you-may-not-know"
+   "prophets-you-may-not-know",
+   "ezekiel-twenty-three-in-malay-and-indonesian-bibles"
   ],
   "aliases": [
    "Hizqil"
+  ],
+  "title_tag": "Ezekiel (Hizqil) in Islam",
+  "meta_desc": "Ezekiel, Hizqil (حزقيل), is a prophet of Israel whom early commentators link with the thousands God brought back to life in Quran 2:243.",
+  "faq": [
+   {
+    "q": "Is Ezekiel mentioned in the Quran?",
+    "a": "Not by name. The link with 2:243 comes from the commentators."
+   },
+   {
+    "q": "Is Ezekiel a prophet in Islam?",
+    "a": "The Quran says that God sent messengers whose stories it does not tell (4:164). The commentators count Ezekiel among the prophets of Israel, on the strength of reports and without a text of the Quran."
+   },
+   {
+    "q": "Is Dhu al-Kifl Ezekiel?",
+    "a": "Some writers have thought so, and a tomb in al-Kifl, in Iraq, is linked with both names. The Quran names Dhu al-Kifl twice and does not identify him."
+   }
   ]
  },
  {

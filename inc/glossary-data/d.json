@@ -1590,12 +1590,14 @@
   ],
   "misread": "",
   "sources": [
-   "One of the oldest Christian texts outside the New Testament speaks of Jesus as the servant of God, the term the Quran uses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=30\">19:30</a>)."
+   "Its thanksgiving prayer reads: “We thank You, our Father, for the life and knowledge which You made known to us through Jesus Your Servant” (<a href=\"https://www.newadvent.org/fathers/0714.htm\">chapter 9</a>). The Quran has Jesus say, “I am indeed a servant of Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=30\">19:30</a>)."
   ],
   "terms": [
    "isa",
    "injil",
-   "biblical-canon"
+   "biblical-canon",
+   "athanasius",
+   "eusebius"
   ],
   "articles": [
    "why-five-prayers",
@@ -1604,6 +1606,37 @@
   ],
   "aliases": [
    "Teaching of the Twelve Apostles"
+  ],
+  "title_tag": "The Didache: early Christian manual",
+  "meta_desc": "The Didache, or Teaching of the Twelve Apostles, is one of the oldest Christian texts outside the Bible. What it says of prayer, fasting and Jesus.",
+  "sections": [
+   {
+    "h": "What it asks of believers",
+    "p": [
+     "The manual shows a community close to its Jewish roots:"
+    ],
+    "ul": [
+     "Two ways are set before a person, one of life and one of death.",
+     "Fast on Wednesday and Friday (chapter 8).",
+     "Pray the Lord’s Prayer three times a day (chapter 8).",
+     "Baptise in running water where it can be had (chapter 7).",
+     "Test travelling apostles and prophets. One who asks for money is false (chapter 11)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is the Didache in the Bible?",
+    "a": "No. Some early Christians read it with their scriptures. Athanasius listed it among books useful for beginners, and Eusebius among the rejected ones."
+   },
+   {
+    "q": "Does the Didache teach the Trinity?",
+    "a": "It has the formula of the Father, the Son and the Holy Spirit for baptism. It does not say that the three are one God."
+   },
+   {
+    "q": "Does it speak of the cross?",
+    "a": "Its prayers over the cup and the bread do not mention the death of Jesus or his blood. They thank God for life, knowledge and faith made known through His servant."
+   }
   ]
  }
 ]

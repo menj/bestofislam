@@ -35,7 +35,8 @@
   "epithet": "عليه السلام",
   "def": "Son of Isaac and father of Joseph, a prophet whose patience in grief the Quran praises.",
   "what": [
-   "His birth was foretold with that of Isaac (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=71\">11:71</a>). “We gave him Isaac and Jacob, each of whom We guided” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=84\">6:84</a>). He urged his sons to die as Muslims (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=132\">2:132–133</a>), and when Joseph was lost he said: “Beautiful patience!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=18\">12:18</a>). His other name was Israel (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=93\">3:93</a>)."
+   "God gave Abraham’s wife “glad tidings of Isaac, and after him, of Jacob” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=71\">11:71</a>), and made Isaac and Jacob prophets (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=49\">19:49</a>). His other name was Israel (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=93\">3:93</a>), and his twelve sons became the tribes of Israel.",
+   "When his sons brought back Joseph’s shirt with false blood on it, he said, “(for me) patience is most fitting” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=18\">12:18</a>). He wept until his sight failed (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=84\">12:84</a>) and still told them, “never give up hope of Allah’s Soothing Mercy” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=87\">12:87</a>). His sight returned when Joseph’s shirt was laid on his face (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=96\">12:96</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -43,15 +44,42 @@
    "isaac",
    "joseph",
    "israel",
-   "sabir"
+   "sabir",
+   "abraham",
+   "prophets"
   ],
   "articles": [
    "scholars-who-shaped-islamic-study",
-   "quranic-stories-and-history"
+   "quranic-stories-and-history",
+   "shared-prophets"
   ],
   "aliases": [
    "Yaqub",
    "Yakob"
+  ],
+  "title_tag": "Jacob (Yaqub) in Islam",
+  "meta_desc": "Jacob, Yaʿqub (يعقوب), is a prophet: son of Isaac, father of Joseph and of the tribes of Israel. His patience, his last words to his sons, and his name.",
+  "sections": [
+   {
+    "h": "His last words",
+    "p": [
+     "As he was dying he asked his sons, “What will ye worship after me?” They answered: “We shall worship Thy god and the god of thy fathers, of Abraham, Isma’il and Isaac,- the one (True) Allah: To Him we bow (in Islam)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=133\">2:133</a>). The Quran sets this scene before those who claimed the patriarchs for a later community. Jacob’s own religion was submission to the one God."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who was Jacob’s father in the Quran?",
+    "a": "Isaac, the son of Abraham. The Quran names Jacob with Isaac many times."
+   },
+   {
+    "q": "Did Jacob wrestle with God?",
+    "a": "Genesis has a story of Jacob wrestling through the night. The Quran has nothing of the kind. God is beyond being wrestled with or overcome by a man."
+   },
+   {
+    "q": "Was it wrong for Jacob to weep?",
+    "a": "No. He said, “I only complain of my distraction and anguish to Allah” (12:86). Patience in Islam forbids despair and leaves room for tears."
+   }
   ]
  },
  {
@@ -110,20 +138,42 @@
   "tr": "Jaʿfar al-Ṣādiq",
   "def": "A great scholar of Medina (d. 765 CE), a descendant of the Prophet (peace be upon him) and a teacher admired by Muslims of every school.",
   "what": [
-   "Jafar ibn Muhammad al-Sadiq, “the truthful”, a great-grandson of Husayn, taught in Medina under the Umayyad and early Abbasid dynasties. Students of fiqh and hadith came to him, among them, according to some accounts, Abu Hanifa and Malik. He was known for his piety, his learning in hadith and Quranic interpretation, and his generosity."
+   "Jafar ibn Muhammad al-Sadiq, “the truthful”, a great-grandson of Husayn, taught in Medina under the Umayyad and early Abbasid dynasties. Students of fiqh and hadith came to him, among them, according to some accounts, Abu Hanifa and Malik. He was known for his piety, his learning in hadith and Quranic interpretation, and his generosity.",
+   "The Shiʿa hold him to be the sixth Imam, and the law of the Twelver Shiʿa is called Jaʿfari after him. Sunnis honour him as an imam of learning. His mother was a descendant of Abu Bakr, so he belonged to both houses."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The longest account of the Farewell Pilgrimage in Sahih Muslim comes through him, from his father Muhammad al-Baqir, from the Companion Jabir ibn Abd Allah (<a href=\"https://sunnah.com/muslim:1218a\">Sahih Muslim 1218</a>). Muslims learn the rites of the Hajj from it to this day."
+  ],
   "terms": [
    "husayn-ibn-ali",
    "ali-ibn-abi-talib",
-   "hadith"
+   "hadith",
+   "abu-hanifa"
   ],
-  "articles": [],
+  "articles": [
+   "sects-in-islam-hadith-of-the-sects"
+  ],
   "aliases": [
    "Ja'far B. Muhammad",
    "Jafar As-Sadiq",
    "Ja'far B. Muhammad B. Ali. B. Al-Husayn, Al-Sadiq, Abu Abd Allah"
+  ],
+  "title_tag": "Jafar al-Sadiq: scholar of Medina",
+  "meta_desc": "Jafar al-Sadiq (d. 765 CE), descendant of the Prophet, taught in Medina. His place among Sunnis, his rank as the sixth Shiʿi Imam, and his teaching.",
+  "faq": [
+   {
+    "q": "Was Jafar al-Sadiq Sunni or Shia?",
+    "a": "He lived before the two had become separate schools of law. Sunni scholars narrate from him and trust him. The Shiʿa follow him as an Imam appointed to lead."
+   },
+   {
+    "q": "Did he teach Abu Hanifa?",
+    "a": "They were of the same age, and accounts say that Abu Hanifa met him and learnt from him in Medina. The Shiʿi and Sunni reports differ on how long."
+   },
+   {
+    "q": "Did he write books on alchemy and divination?",
+    "a": "Such books carry his name, and historians regard the attribution as doubtful. What is sound from him is hadith, law and counsel."
+   }
   ]
  },
  {
@@ -517,19 +567,41 @@
   "epithet": "عليه السلام",
   "def": "A prophet who is held up as the model of patience in affliction.",
   "what": [
-   "“And (remember) Job, when He cried to his Lord, 'Truly distress has seized me, but Thou art the Most Merciful of those that are merciful.' So We listened to him: We removed the distress that was on him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=83\">21:83–84</a>). God calls him “an excellent servant, ever turning to Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=44\">38:44</a>). The Quran gives no detail of the illness or of the loss; his story is the answer to hardship by patience and prayer."
+   "“And (remember) Job, when He cried to his Lord, ‘Truly distress has seized me, but Thou art the Most Merciful of those that are merciful’” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=83\">21:83</a>). He stated his need and praised his Lord, and asked for nothing more. God answered, removed his distress and gave him back his people, “and doubled their number” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=84\">21:84</a>).",
+   "God told him to strike the ground with his foot, and water came up, cool to wash in and to drink (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=42\">38:42</a>). He says of him: “Truly We found him full of patience and constancy. How excellent in Our service! ever did he turn (to Us)!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=38&amp;verse=44\">38:44</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet (peace be upon him) told how, after his recovery, gold fell on Job as he bathed and he began to gather it. God asked, “Have I not made you rich enough to need what you see?” Job answered, “Yes, O Lord! But I cannot dispense with your Blessing” (<a href=\"https://sunnah.com/bukhari:3391\">Sahih al-Bukhari 3391</a>)."
+  ],
   "terms": [
    "prophets",
    "adversity",
    "sabir"
   ],
-  "articles": [],
+  "articles": [
+   "shared-prophets"
+  ],
   "aliases": [
    "Ayub",
-   "Ayyub"
+   "Ayyub",
+   "Prophet Ayyub"
+  ],
+  "title_tag": "Job (Ayyub) in Islam: his patience",
+  "meta_desc": "Job, Ayyub (أيوب), is the Quran’s model of patience in suffering. His prayer, how God healed him, and what is and is not known about his illness.",
+  "faq": [
+   {
+    "q": "What illness did Job have?",
+    "a": "The Quran does not say. Tales of worms and disfigurement come from storytellers and have no sound hadith behind them."
+   },
+   {
+    "q": "What was the oath about the handful of grass?",
+    "a": "The commentators explain that in his illness Job had sworn to strike his wife. God told him to use a bundle of soft grass (38:44), so that he kept his oath and she was not hurt."
+   },
+   {
+    "q": "How does the Quran’s Job differ from the Bible’s?",
+    "a": "In the Book of Job he argues with God at length and curses the day of his birth. In the Quran he calls on God’s mercy and stays patient to the end."
+   }
   ]
  },
  {
@@ -595,12 +667,15 @@
   "ar": "يوسف",
   "tr": "Yūsuf",
   "epithet": "عليه السلام",
-  "def": "Son of Jacob, whose story, told in surah 12, the Quran calls “the best of stories”.",
+  "def": "Son of Jacob and a prophet, whose story, told in surah 12, the Quran calls “the most beautiful of stories”.",
   "what": [
-   "Surah 12 tells of his dream, the jealousy of his brothers, the well, slavery in Egypt, the false accusation, prison and rise to authority, and the reunion. It shows his patience, his chastity, and his forgiveness: “No blame on you today; may God forgive you” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=92\">12:92</a>). Jacob’s answer to his grief is “beautiful patience” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=18\">12:18</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=83\">12:83</a>)."
+   "Surah 12 tells one story from beginning to end, and calls it “the most beautiful of stories” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=3\">12:3</a>). It opens with a boy’s dream of eleven stars, the sun and the moon bowing to him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=4\">12:4</a>), and closes when the dream comes true (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=100\">12:100</a>).",
+   "He met every trial with trust in God. Tempted by the wife of his master, he said, “Allah forbid!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=23\">12:23</a>), and he chose prison over sin (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=33\">12:33</a>). With his brothers in his power he told them, “This day let no reproach be (cast) on you: Allah will forgive you, and He is the Most Merciful of those who show mercy!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=12&amp;verse=92\">12:92</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet (peace be upon him) called him “The honorable, the son of the honorable, the son of the honorable, the son of the honorable”, for he was the son of Jacob, the son of Isaac, the son of Abraham (<a href=\"https://sunnah.com/bukhari:3390\">Sahih al-Bukhari 3390</a>)."
+  ],
   "terms": [
    "jacob",
    "prophets",
@@ -611,10 +686,45 @@
   ],
   "articles": [
    "haman-anachronism",
-   "shared-prophets"
+   "shared-prophets",
+   "who-sold-joseph-ishmaelites-or-midianites"
   ],
   "aliases": [
-   "Yusuf"
+   "Yusuf",
+   "Prophet Yusuf"
+  ],
+  "title_tag": "Joseph (Yusuf) in the Quran: his story",
+  "meta_desc": "Joseph, Yusuf (يوسف), son of Jacob, has a whole surah to himself. His dream, the well, prison, his rise in Egypt, and the lesson of his forgiveness.",
+  "sections": [
+   {
+    "h": "The story in seven steps",
+    "p": [
+     "The surah moves in this order:"
+    ],
+    "ul": [
+     "The dream, and Jacob’s warning to keep it from his brothers.",
+     "The well, and the shirt stained with false blood.",
+     "Egypt, where he is bought for a few dirhams and grows up in a great house.",
+     "The false accusation, which his torn shirt disproves.",
+     "Prison, where he calls two fellow prisoners to the one God and explains their dreams.",
+     "The king’s dream of seven years of plenty and seven of famine. Joseph is put in charge of the store-houses.",
+     "The brothers come for grain, and the family is joined again."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the lesson of Surah Yusuf?",
+    "a": "God’s plan stands above the plots of men. The surah says it in one line: whoever is righteous and patient, God will never let his reward be lost (12:90)."
+   },
+   {
+    "q": "How does the Quran’s account differ from the Bible’s?",
+    "a": "The Quran calls the ruler of Joseph’s time “king” and keeps the title Pharaoh for the time of Moses. It also shows Joseph preaching God’s oneness in prison, which Genesis does not tell."
+   },
+   {
+    "q": "Did Joseph marry Zulaykha?",
+    "a": "The Quran does not name the woman or tell of any marriage. The name and the romance come from later poets."
+   }
   ]
  },
  {
@@ -665,10 +775,13 @@
   "tr": "al-Jūdī",
   "def": "The mountain on which the Quran says Noah’s ark came to rest.",
   "what": [
-   "“O earth! swallow up thy water, and O sky! Withhold (thy rain)! and the water abated, and the matter was ended. The Ark rested on Mount Judi” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=44\">11:44</a>). The Quran names no site on the map, and the name Judi is applied by tradition to a mountain in the Kurdish region of the upper Tigris."
+   "“O earth! swallow up thy water, and O sky! Withhold (thy rain)!” Then the water sank, “and the matter was ended. The Ark rested on Mount Judi” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=44\">11:44</a>).",
+   "The Quran draws no map. Muslim geographers have pointed to the mountain called Cudi in Turkish, north of the upper Tigris near Cizre, in the south-east of today’s Turkey."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Genesis says that the ark rested on “the mountains of Ararat” (<a href=\"https://thebible.exposed/bible/genesis/8/#v4\">Genesis 8:4</a>), which is the name of a whole country in the Bible. The Jewish Aramaic translation, Targum Onkelos, reads “the mountains of Qardu” there, the region of Judi. The Babylonian priest Berossus, quoted by Josephus, placed the remains of the ark on the mountain of the Cordyaeans, the same region. The Quran’s name fits this ancient eastern tradition."
+  ],
   "terms": [
    "noah",
    "prophets",
@@ -677,7 +790,8 @@
   "articles": [],
   "aliases": [
    "Al-Judi",
-   "Mount Judi"
+   "Mount Judi",
+   "Cudi"
   ],
   "portrait": {
    "file": "judi.avif",
@@ -687,7 +801,19 @@
    "source": "https://commons.wikimedia.org/wiki/File:Cudi-dagh-tr-1829.jpg",
    "width": 800,
    "height": 473
-  }
+  },
+  "title_tag": "Mount Judi: where Noah’s ark rested",
+  "meta_desc": "Mount Judi (الجودي) is where the ark of Noah came to rest in Quran 11:44. Where it is, what older Jewish and Greek sources say, and how Ararat fits.",
+  "faq": [
+   {
+    "q": "Is Mount Judi the same as Mount Ararat?",
+    "a": "No. The peak now called Mount Ararat is a different mountain, further to the north-east. Genesis speaks of the mountains of Ararat, a region, and names no single peak."
+   },
+   {
+    "q": "Has Noah’s ark been found?",
+    "a": "No claim of a find has been confirmed. The Quran says that God left the ark as a sign (54:15), and it asks people to learn from the flood."
+   }
+  ]
  },
  {
   "slug": "junayd-al-baghdadi",
@@ -700,15 +826,43 @@
    "Junayd taught that the path of Sufism is bound by the Quran and the Sunna, and held that sobriety, with strict adherence to law, is a higher state than the ecstasy of those who lose themselves. He was a jurist of the school of Abu Thawr, and his letters and sayings are studied across Sufi orders."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Al-Qushayri’s <em>Risāla</em> hands down his rule: whoever has not memorised the Quran and written hadith is not to be followed in this matter, for this knowledge is bound by the Book and the Sunnah."
+  ],
   "terms": [
    "sufism",
-   "ihsan"
+   "ihsan",
+   "al-hallaj",
+   "tawhid"
   ],
   "articles": [],
   "aliases": [
    "Al-Junayd",
    "Junayd"
+  ],
+  "title_tag": "Junayd al-Baghdadi: the sober Sufi",
+  "meta_desc": "Junayd of Baghdad (d. 910 CE) taught a Sufism of sobriety bound by the Quran and the Sunnah. His life, his teaching and his view of al-Hallaj.",
+  "sections": [
+   {
+    "h": "Sobriety and tawhid",
+    "p": [
+     "Junayd defined <em>tawḥīd</em> as setting the eternal apart from what has a beginning. The servant remains a servant, however near he comes. For him the highest state comes after the one who has forgotten himself in the remembrance of God returns to himself, and lives among people, prays with them and keeps the law. The line between Creator and creature is never crossed."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who was Junayd’s teacher?",
+    "a": "His uncle Sari al-Saqati, and al-Harith al-Muhasibi, who taught the examination of the soul."
+   },
+   {
+    "q": "What did Junayd think of al-Hallaj?",
+    "a": "The two parted, and later writers say that he warned al-Hallaj about his claims. Junayd died about twelve years before al-Hallaj was executed, so stories that have him signing the death warrant cannot be true."
+   },
+   {
+    "q": "Why do Sufi orders trace themselves to Junayd?",
+    "a": "Most chains of teachers pass through him, because he joined the inner life to the law, and jurists as well as Sufis trusted him."
+   }
   ]
  },
  {
@@ -1139,11 +1293,12 @@
   "tr": "",
   "def": "A second-century Christian teacher in Rome (d. about 165 CE), author of two Apologies and the Dialogue with Trypho.",
   "what": [
-   "Born in Samaria, he taught in Rome and was executed there. In the <em>Dialogue with Trypho</em> he argues with a Jew over the Hebrew scriptures, and in chapter 56 he calls the one who appeared to Abraham “another God and Lord”, under the Maker of all things."
+   "Born in Samaria, he taught in Rome and was executed there. In the <em>Dialogue with Trypho</em> he argues with a Jew over the Hebrew scriptures, and in chapter 56 he calls the one who appeared to Abraham “another God and Lord subject to the Maker of all things” (<a href=\"https://www.newadvent.org/fathers/01285.htm\"><em>Dialogue</em> 56</a>)."
   ],
   "misread": "",
   "sources": [
-   "His words place the Son below the Father, a view the creeds of the fourth century later ruled out. The doctrine of Nicaea was unknown to one of the earliest Christian apologists."
+   "His words place the Son below the Father, a view the creeds of the fourth century later ruled out. The doctrine of Nicaea was unknown to one of the earliest Christian apologists.",
+   "In his <em>First Apology</em> he says that Christians hold the Son “in the second place, and the prophetic Spirit in the third” (<a href=\"https://www.newadvent.org/fathers/0126.htm\">chapter 13</a>). He also describes the Sunday meeting, where “the memoirs of the apostles or the writings of the prophets are read” (chapter 67)."
   ],
   "terms": [
    "trinity",
@@ -1153,12 +1308,30 @@
   "articles": [
    "septuagint",
    "bible-alteration-claim-before-islam",
-   "early-christians-charged-others-with-corrupting-scripture"
+   "early-christians-charged-others-with-corrupting-scripture",
+   "justin-martyr-missing-verses",
+   "jesus-not-god"
   ],
   "aliases": [
    "Dialogue with Trypho",
    "Justin",
    "St Justin"
+  ],
+  "title_tag": "Justin Martyr: life and beliefs",
+  "meta_desc": "Justin Martyr (d. c. 165 CE) was an early defender of Christianity in Rome. What he said of Jesus as “another God” under the Maker of all things.",
+  "faq": [
+   {
+    "q": "Did Justin Martyr believe in the Trinity?",
+    "a": "He believed in the Father, the Son and the Spirit, and he ranked them. The doctrine of three equal persons in one substance was stated in the fourth century, two hundred years after him."
+   },
+   {
+    "q": "Why is he called Martyr?",
+    "a": "He was tried before the prefect Rusticus in Rome and beheaded for refusing to sacrifice to the gods."
+   },
+   {
+    "q": "Did he know the four gospels?",
+    "a": "He quotes “memoirs of the apostles”, called gospels, and does not name their authors. Many of his sayings match Matthew and Luke, and some match no gospel we have."
+   }
   ]
  },
  {

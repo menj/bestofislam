@@ -179,10 +179,13 @@
   "epithet": "رضي الله عنه",
   "def": "A Persian Companion who is said to have advised digging the trench around Medina.",
   "what": [
-   "Salman is reported to have come from Persia in search of the truth, passed through Christian teachers, and found the Prophet (peace be upon him) in Medina. Though once a slave, he was freed and honoured; the Prophet said, “Salman is of us, the people of the house” (al-Hakim). He proposed the trench at the battle of 627."
+   "Salman is reported to have come from Persia in search of the truth, passed through Christian teachers, and found the Prophet (peace be upon him) in Medina. He had been sold “by one master to another for more than ten times” (<a href=\"https://sunnah.com/bukhari:3946\">Sahih al-Bukhari 3946</a>), and the Muslims helped him to buy his freedom. He proposed the trench at the battle of 627."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet laid his hand on Salman and said that if faith were as far away as the Pleiades, men from his people would reach it (<a href=\"https://sunnah.com/bukhari:4897\">Sahih al-Bukhari 4897</a>). The great scholars who came from Persian lands, al-Bukhari and Muslim among them, are often named as its fulfilment.",
+   "He told his friend Abu al-Dardaʾ, who fasted and prayed without rest, “Your Lord has a right on you, your soul has a right on you, and your family has a right on you”. The Prophet said, “Salman has spoken the truth” (<a href=\"https://sunnah.com/bukhari:1968\">Sahih al-Bukhari 1968</a>)."
+  ],
   "terms": [
    "trench-battle-of-the",
    "companions-of-the-prophet"
@@ -191,7 +194,20 @@
    "companions-who-started-with-nothing"
   ],
   "aliases": [
-   "Salman The Persian"
+   "Salman The Persian",
+   "Salman Al-Farsi"
+  ],
+  "title_tag": "Salman al-Farisi: Salman the Persian",
+  "meta_desc": "Salman al-Farisi left Persia to look for the truth, passed through many masters and found the Prophet in Medina. His search, the trench and his wisdom.",
+  "faq": [
+   {
+    "q": "What was Salman’s religion before Islam?",
+    "a": "His family were Zoroastrians, by his own account in the biographies. He became a Christian, served several holy men in turn, and was told by the last of them that a prophet was about to appear in Arabia."
+   },
+   {
+    "q": "Where is Salman buried?",
+    "a": "At al-Madaʾin, south of Baghdad, where he had been governor. The town is called Salman Pak after him."
+   }
   ]
  },
  {
@@ -1360,7 +1376,7 @@
    },
    {
     "q": "How is salam written in Arabic?",
-    "a": "سلام. The full greeting is السلام عليكم."
+    "a": "<span lang=\"ar\" dir=\"rtl\">سلام</span>. The full greeting is <span lang=\"ar\" dir=\"rtl\">السلام عليكم</span>."
    },
    {
     "q": "Is salam the same as shalom?",
@@ -2274,22 +2290,58 @@
    "Born in Gaza in 150 AH/767 CE, he studied with Malik in Medina and taught in Baghdad and Egypt, where he died. His <em>al-Risāla</em> is the first systematic work on <em>uṣūl al-fiqh</em>: it sets out how the Quran, the Sunnah, consensus and analogy work together, and argues that an authentic report from the Prophet (peace be upon him) binds the believer even when it comes through a single chain."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "His argument for the Sunnah starts from the Quran: “If ye differ in anything among yourselves, refer it to Allah and His Messenger” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=59\">4:59</a>). To refer a matter to the Messenger after his death is to refer it to his Sunnah."
+  ],
   "terms": [
    "madhahib-al-khamsah-al",
    "sunnah",
-   "qiyas"
+   "qiyas",
+   "abu-hanifa",
+   "ahmad-ibn-hanbal"
   ],
   "articles": [
    "schacht-isnads-dating-hadith",
    "jizya",
-   "no-compulsion-in-religion"
+   "no-compulsion-in-religion",
+   "authority-of-the-sunnah-quran-alone"
   ],
   "aliases": [
    "al-Shafi'i",
    "Imam al-Shafi'i",
    "al-Shafii",
-   "Imam Shafi'i"
+   "Imam Shafi'i",
+   "Shafii School"
+  ],
+  "title_tag": "Al-Shafiʿi: founder of the Shafiʿi school",
+  "meta_desc": "Imam al-Shafiʿi (767–820 CE) wrote al-Risala, the first book on the principles of Islamic law. His life, his method and where his school is followed.",
+  "sections": [
+   {
+    "h": "The four sources in al-Risala",
+    "p": [
+     "He set them in this order:"
+    ],
+    "ul": [
+     "The Quran.",
+     "The Sunnah, once its chain is sound.",
+     "Consensus (<em>ijmāʿ</em>).",
+     "Analogy (<em>qiyās</em>) from a case the texts settle to one they do not mention."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Where is the Shafiʿi school followed?",
+    "a": "In Malaysia, Indonesia, Brunei and southern Thailand, East Africa, Yemen, Lower Egypt, and among the Kurds."
+   },
+   {
+    "q": "What are his “old” and “new” schools?",
+    "a": "He taught one body of rulings in Iraq and revised it in Egypt, where he met new evidence and new custom. The later rulings are the ones his school follows, with a few exceptions."
+   },
+   {
+    "q": "What did he say about following him?",
+    "a": "He is reported to have said, “If a hadith is sound, it is my school”, and told his students to leave his word where it went against the Prophet’s."
+   }
   ]
  },
  {

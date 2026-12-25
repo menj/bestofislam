@@ -259,19 +259,39 @@
   "epithet": "عليه السلام",
   "def": "A prophet the Quran describes as truthful and raised to a high station.",
   "what": [
-   "“Mention in the Book Idris; he was a man of truth, a prophet, and We raised him to a high place” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=56\">19:56–57</a>). He is also named among the patient (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=85\">21:85</a>). The Quran does not give his story or say where he lived; he has often been identified with Enoch, whom the Bible says “God took”, and the Quran does not say so."
+   "“Also mention in the Book the case of Idris: He was a man of truth (and sincerity), (and) a prophet: And We raised him to a lofty station” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=56\">19:56–57</a>). He is named with Ishmael and Dhu al-Kifl among those “of constancy and patience” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=85\">21:85</a>). The Quran says no more of his life or his land."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "On the night of the Ascension the Prophet (peace be upon him) met Idris in the fourth heaven, and Idris greeted him (<a href=\"https://sunnah.com/bukhari:3207\">Sahih al-Bukhari 3207</a>)."
+  ],
   "terms": [
    "prophets",
-   "elijah"
+   "elijah",
+   "isra-and-miraj"
   ],
   "articles": [
    "prophets-you-may-not-know"
   ],
   "aliases": [
-   "Enoch"
+   "Enoch",
+   "Prophet Idris"
+  ],
+  "title_tag": "Idris in Islam: is he Enoch?",
+  "meta_desc": "Idris (إدريس) is a prophet praised in the Quran for truth and patience, whom God raised to a lofty station. What is known of him, and whether he is Enoch.",
+  "faq": [
+   {
+    "q": "Is Idris the same person as Enoch?",
+    "a": "Many Muslim scholars and historians have said so, because Genesis says that God took Enoch (<a href=\"https://thebible.exposed/bible/genesis/5/#v24\">Genesis 5:24</a>) and the Quran says that God raised Idris. The Quran does not name Enoch, so the matter stays open."
+   },
+   {
+    "q": "What is Idris known for?",
+    "a": "Truthfulness and patience, by the Quran. Later books call him the first to write with a pen and the first to sew clothes. These are reports of the storytellers, without a sound hadith behind them."
+   },
+   {
+    "q": "What does “raised to a lofty station” mean?",
+    "a": "Some take it of his rank with God, and others of his place in the heavens, where the Prophet met him."
+   }
   ]
  },
  {
@@ -816,20 +836,46 @@
   "tr": "Imruʾ al-Qays",
   "def": "A prince of the Kinda tribe in the sixth century, usually reckoned the greatest of the pre-Islamic poets.",
   "what": [
-   "His ode, one of the Mu‘allaqat, begins with the famous lines about stopping to weep at an abandoned camp, and it is a model of Arabic poetry before the Quran. The Quran came to a people proud of their eloquence, and challenged them to produce a surah like it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=23\">2:23</a>). It is the reason that the Arabic poetry of the age is studied closely in Quranic interpretation."
+   "His ode, one of the Mu‘allaqat, begins with the famous lines about stopping to weep at an abandoned camp, and it is a model of Arabic poetry before the Quran. The Quran came to a people proud of their eloquence, and challenged them to produce a surah like it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=23\">2:23</a>). Commentators quote the old poetry to show how the Arabs used a word."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "His father Hujr, king over the tribe of Asad, was killed by them, and the poet spent his life seeking revenge. By tradition he went to the emperor Justinian for help and died on the way home, near Ankara, in about the middle of the century.",
+   "The Quran says of itself, “It is not the word of a poet” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=69&amp;verse=41\">69:41</a>)."
+  ],
   "terms": [
    "arabic",
    "jahiliyya",
    "quran"
   ],
-  "articles": [],
+  "articles": [
+   "quran-challenge-met-claim",
+   "talmud-midrash-apocrypha-borrowing"
+  ],
   "aliases": [
    "Imru-Ul-Quais",
    "Amrulkais",
    "Muallaqat"
+  ],
+  "title_tag": "Imru al-Qais: poet before Islam",
+  "meta_desc": "Imru al-Qais, prince of Kinda in the sixth century, was the most famous Arab poet before Islam. His ode, his life, and the claim about the Quran.",
+  "sections": [
+   {
+    "h": "Did the Quran borrow from Imru al-Qais?",
+    "p": [
+     "Critics have passed round a few lines under his name that resemble the opening of Surah al-Qamar and other verses. The lines are missing from the early collections of his poems, and Muslim scholars long ago marked them as later inventions. The argument also answers itself. The Meccans knew the poetry of their people by heart, and searched for every charge they could bring. They called the Prophet (peace be upon him) a poet and a sorcerer, and none of them ever named a poem he had taken from."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are the Muʿallaqat?",
+    "a": "Seven or ten long odes that later critics chose as the best of pre-Islamic poetry. The story that they were hung on the Kaaba is an explanation of the name, which means “the hung ones”."
+   },
+   {
+    "q": "What does “qifa nabki” mean?",
+    "a": "“Stop, let us weep”, the opening words of his ode, spoken to two companions at the remains of a camp."
+   }
   ]
  },
  {
@@ -2640,12 +2686,14 @@
   "type": "person",
   "ar": "ابن قيم الجوزية",
   "tr": "Ibn Qayyim al-Jawziyya",
-  "def": "Shams al-Din Muhammad ibn Abi Bakr (d. 751 AH/1350 CE), student of Ibn Taymiyya and author of Zad al-Maʿad.",
+  "def": "Shams al-Din Muhammad ibn Abi Bakr (691–751 AH/1292–1350 CE), student of Ibn Taymiyya and author of Zad al-Maʿad.",
   "what": [
    "His name comes from his father, superintendent (<em>qayyim</em>) of the Jawziyya school in Damascus. <em>Zād al-Maʿād</em> studies the life and practice of the Prophet (peace be upon him) as guidance for law and conduct. His <em>Hidāyat al-ḥayārā fī ajwibat al-Yahūd wa al-Naṣārā</em> answers Jewish and Christian objections to Islam and sets out the passages of their scriptures that Muslims read as foretelling the Prophet."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He was imprisoned with Ibn Taymiyya in the citadel of Damascus and released after his teacher died there in 1328 CE. His student Ibn Kathir, the commentator, wrote that he knew of no one in their time who gave more to worship."
+  ],
   "terms": [
    "sunnah",
    "christians",
@@ -2662,6 +2710,33 @@
    "Ibn al-Qayyim al-Jawziyya",
    "Zad al-Ma'ad",
    "Zad al-Maad"
+  ],
+  "title_tag": "Ibn al-Qayyim: life and books",
+  "meta_desc": "Ibn al-Qayyim (1292–1350 CE) of Damascus was the student of Ibn Taymiyya and author of Zad al-Maʿad. His life, his main books and his thought.",
+  "sections": [
+   {
+    "h": "His best-known books",
+    "p": [
+     "He wrote on law, belief and the life of the heart:"
+    ],
+    "ul": [
+     "<em>Zād al-Maʿād</em>: the Prophet’s life as a guide to law and conduct.",
+     "<em>Madārij al-Sālikīn</em>: the stages of the path to God, a commentary on a Sufi work of al-Harawi.",
+     "<em>Iʿlām al-Muwaqqiʿīn</em>: how a scholar gives rulings.",
+     "<em>al-Dāʾ wa al-dawāʾ</em>: the harm of sins and their cure.",
+     "<em>Hidāyat al-ḥayārā</em>: an answer to Jewish and Christian objections."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does the name Ibn al-Qayyim al-Jawziyya mean?",
+    "a": "“Son of the superintendent of the Jawziyya”, the school his father looked after. He is a different man from Ibn al-Jawzi of Baghdad, who died in 1201 CE."
+   },
+   {
+    "q": "What did he say about the purpose of the law?",
+    "a": "In <em>Iʿlām al-Muwaqqiʿīn</em> he writes that the Sharia is justice, mercy, benefit and wisdom throughout, and that any ruling that turns from justice to injustice has no place in it."
+   }
   ]
  },
  {
@@ -2685,12 +2760,40 @@
   "articles": [
    "end-of-time",
    "fly-hadith-and-adult-suckling",
-   "race-in-quran-and-hadith"
+   "race-in-quran-and-hadith",
+   "scholars-who-shaped-islamic-study",
+   "muslim-societies-backwardness-claim"
   ],
   "aliases": [
    "Muqaddima",
    "Muqaddimah",
    "the Muqaddimah"
+  ],
+  "title_tag": "Ibn Khaldun and the Muqaddimah",
+  "meta_desc": "Ibn Khaldun (1332–1406 CE) wrote the Muqaddimah, which founded the study of society. His life, his idea of asabiyya, and his rules for history.",
+  "sections": [
+   {
+    "h": "ʿAṣabiyya: why states rise and fall",
+    "p": [
+     "A group bound by kinship and hardship has the solidarity (<em>ʿaṣabiyya</em>) to win power. Once settled, its heirs learn luxury, forget the struggle, and lose the bond. A new group from the margins takes their place. He gives a ruling house a natural life of about three generations. He adds that religion strengthens solidarity, because it removes rivalry and turns people to one aim."
+    ]
+   },
+   {
+    "h": "How he tested a report",
+    "p": [
+     "He names the causes of error in histories: partisanship, trust in narrators without inquiry, and ignorance of how societies work. A figure for an army, he says, must fit the land it marched through and the food it would need. The hadith scholars had tested narrators for centuries. Ibn Khaldun added the test of the event itself."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Ibn Khaldun the father of sociology?",
+    "a": "Many historians call him so. He himself said that he had found a new science, the science of human society (<em>ʿumrān</em>), nearly five centuries before Auguste Comte gave sociology its name."
+   },
+   {
+    "q": "Did Ibn Khaldun meet Tamerlane?",
+    "a": "Yes. In 1401 CE he was let down from the walls of besieged Damascus to meet him, and he recorded their talks in his autobiography."
+   }
   ]
  },
  {
@@ -2704,7 +2807,9 @@
    "Born near Nablus in 541 AH/1147 CE, he moved to Damascus as a boy. <em>al-Mughnī</em>, his great work of law, sets out the Hanbali position on each question beside the views of the other schools and of the Companions, with the evidence for each, so that it is read across all the schools as a work of comparative law."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "His family had left the land of Nablus under Crusader rule. He studied in Baghdad, where he met Abd al-Qadir al-Jilani in the last days of that teacher’s life, and he is counted among those who fought beside Saladin. He also wrote <em>Lumʿat al-iʿtiqād</em>, a short statement of the Sunni creed."
+  ],
   "terms": [
    "fiqh",
    "madhahib-al-khamsah-al",
@@ -2718,6 +2823,32 @@
   "aliases": [
    "Ibn Qudamah",
    "al-Mughni"
+  ],
+  "title_tag": "Ibn Qudama: author of al-Mughni",
+  "meta_desc": "Ibn Qudama (1147–1223 CE), Hanbali jurist of Damascus, wrote al-Mughni, a great work of comparative Islamic law. His life and his main books.",
+  "sections": [
+   {
+    "h": "His four books of law",
+    "p": [
+     "He wrote for each stage of a student’s path:"
+    ],
+    "ul": [
+     "<em>al-ʿUmda</em>: one view on each question, for the beginner.",
+     "<em>al-Muqniʿ</em>: the main views within the Hanbali school.",
+     "<em>al-Kāfī</em>: the rulings with their evidence.",
+     "<em>al-Mughnī</em>: the views of all the schools, compared and weighed."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is al-Mughni about?",
+    "a": "It is a commentary on the short Hanbali manual of al-Khiraqi. It begins from each line of the manual, gives the view of each school, and states the evidence and the author’s choice."
+   },
+   {
+    "q": "Is al-Mughni only for Hanbalis?",
+    "a": "No. Scholars of every school use it, because it reports their positions fairly and preserves the opinions of early jurists whose own schools have died out."
+   }
   ]
  },
  {
@@ -2760,7 +2891,8 @@
   ],
   "misread": "",
   "sources": [
-   "Irenaeus defended four gospels while other Christians read more or fewer, and the reason he gave came from a picture of the world. The New Testament list was still being argued over in his day."
+   "Irenaeus defended four gospels while other Christians read more or fewer, and the reason he gave came from a picture of the world. The New Testament list was still being argued over in his day.",
+   "His words are: “It is not possible that the Gospels can be either more or fewer in number than they are. For, since there are four zones of the world in which we live, and four principal winds…” (<a href=\"https://www.newadvent.org/fathers/0103311.htm\"><em>Against Heresies</em> 3.11.8</a>)."
   ],
   "terms": [
    "biblical-canon",
@@ -2770,12 +2902,38 @@
   "articles": [
    "early-christians-yahweh-evil-gnosticism-marcion",
    "early-christians-charged-others-with-corrupting-scripture",
-   "christian-twin-of-the-islamic-dilemma"
+   "christian-twin-of-the-islamic-dilemma",
+   "earliest-new-testament-lists",
+   "who-changed-the-bible"
   ],
   "aliases": [
    "Against Heresies",
    "Adversus Haereses",
    "St Irenaeus"
+  ],
+  "title_tag": "Irenaeus and the four gospels",
+  "meta_desc": "Irenaeus of Lyon (d. c. 202 CE) wrote Against Heresies and first argued for exactly four gospels. His reasons, and what else he believed.",
+  "sections": [
+   {
+    "h": "Two things he reports",
+    "p": [
+     "The same book preserves two reports that matter to a Muslim reader:"
+    ],
+    "ul": [
+     "The Ebionites used only the Gospel of Matthew, kept the law, and held Paul to be “an apostate from the law” (<a href=\"https://www.newadvent.org/fathers/0103126.htm\">1.26.2</a>). Jewish believers in Jesus who rejected Paul were still a living community in his day.",
+     "Jesus taught until he was past forty and near fifty, he says, and he claims for it the word of elders who had known John (<a href=\"https://www.newadvent.org/fathers/0103222.htm\">2.22.5–6</a>). The gospels give no such picture. So a tradition said to come from an apostle could go wrong within two lifetimes."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Did Irenaeus know the apostles?",
+    "a": "No. He says that as a boy he heard Polycarp of Smyrna, whom he describes as a hearer of John."
+   },
+   {
+    "q": "Which gospels did other Christians use?",
+    "a": "Marcion’s followers used one, a form of Luke. Others used the Gospel of the Hebrews, or of Thomas, or of Peter. In Syria many churches read the four woven into one book, the Diatessaron."
+   }
   ]
  }
 ]
