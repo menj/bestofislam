@@ -6,6 +6,18 @@ versioning.
 
 ## [Unreleased]
 
+## [1.232.0] - 2026-12-25
+
+### Changed
+
+- Thirty-two more of the 104 short Glossary entries are expanded: Abu Dawud, Abu Hanifa, Ahmad ibn Hanbal, al-Ashʿari, al-Bukhari, Ibn al-Qayyim, Ibn Khaldun, Ibn Qudama, Jafar al-Sadiq, Junayd al-Baghdadi, al-Hallaj, al-Qurtubi, Fakhr al-Din al-Razi, al-Shafiʿi, Tafsir al-Jalalayn, Hunayn ibn Ishaq, Kubrawiyya, Bin Baz, Imru al-Qais, Adoptionism, Athanasius, Augustine, Eusebius, Irenaeus, Justin Martyr, Origen, Tertullian, Didache, Barnabas, Balaam, Canaan and Baca. Each has a search title, a description, sources and a "Questions people ask" section. `BOI_GLOSSARY_VERSION` is 44.
+- The entries on the Church fathers quote their own words, with links to the passages.
+
+### Fixed
+
+- Barnabas no longer says that the Spanish manuscript of the Gospel of Barnabas is of the sixteenth century. What survives is a partial eighteenth-century copy.
+- Kubrawiyya names Gurganj as the city where Najm al-Din Kubra was killed.
+
 ## [1.231.0] - 2026-12-25
 
 ### Changed

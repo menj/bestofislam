@@ -2290,22 +2290,58 @@
    "Born in Gaza in 150 AH/767 CE, he studied with Malik in Medina and taught in Baghdad and Egypt, where he died. His <em>al-Risāla</em> is the first systematic work on <em>uṣūl al-fiqh</em>: it sets out how the Quran, the Sunnah, consensus and analogy work together, and argues that an authentic report from the Prophet (peace be upon him) binds the believer even when it comes through a single chain."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "His argument for the Sunnah starts from the Quran: “If ye differ in anything among yourselves, refer it to Allah and His Messenger” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=59\">4:59</a>). To refer a matter to the Messenger after his death is to refer it to his Sunnah."
+  ],
   "terms": [
    "madhahib-al-khamsah-al",
    "sunnah",
-   "qiyas"
+   "qiyas",
+   "abu-hanifa",
+   "ahmad-ibn-hanbal"
   ],
   "articles": [
    "schacht-isnads-dating-hadith",
    "jizya",
-   "no-compulsion-in-religion"
+   "no-compulsion-in-religion",
+   "authority-of-the-sunnah-quran-alone"
   ],
   "aliases": [
    "al-Shafi'i",
    "Imam al-Shafi'i",
    "al-Shafii",
-   "Imam Shafi'i"
+   "Imam Shafi'i",
+   "Shafii School"
+  ],
+  "title_tag": "Al-Shafiʿi: founder of the Shafiʿi school",
+  "meta_desc": "Imam al-Shafiʿi (767–820 CE) wrote al-Risala, the first book on the principles of Islamic law. His life, his method and where his school is followed.",
+  "sections": [
+   {
+    "h": "The four sources in al-Risala",
+    "p": [
+     "He set them in this order:"
+    ],
+    "ul": [
+     "The Quran.",
+     "The Sunnah, once its chain is sound.",
+     "Consensus (<em>ijmāʿ</em>).",
+     "Analogy (<em>qiyās</em>) from a case the texts settle to one they do not mention."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Where is the Shafiʿi school followed?",
+    "a": "In Malaysia, Indonesia, Brunei and southern Thailand, East Africa, Yemen, Lower Egypt, and among the Kurds."
+   },
+   {
+    "q": "What are his “old” and “new” schools?",
+    "a": "He taught one body of rulings in Iraq and revised it in Egypt, where he met new evidence and new custom. The later rulings are the ones his school follows, with a few exceptions."
+   },
+   {
+    "q": "What did he say about following him?",
+    "a": "He is reported to have said, “If a hadith is sound, it is my school”, and told his students to leave his word where it went against the Prophet’s."
+   }
   ]
  },
  {

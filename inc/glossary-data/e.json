@@ -653,18 +653,44 @@
    "Eusebius wrote the <em>Ecclesiastical History</em>, which preserves many early Christian writings, and a <em>Life of Constantine</em>. He took part in the Council of Nicaea in 325 CE. His history is a main source on early Christianity, and Muslim and Christian writers alike cite it."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He was slow to sign the creed of Nicaea, and wrote home to his church to explain the sense in which he had accepted its new word, <em>homoousios</em>, “of one substance”."
+  ],
   "terms": [
    "arius",
    "isa",
-   "council-of-nicaea"
+   "council-of-nicaea",
+   "athanasius"
   ],
   "articles": [
    "disputed-books-of-the-new-testament",
    "second-peter",
-   "genealogies-of-jesus"
+   "genealogies-of-jesus",
+   "earliest-new-testament-lists"
   ],
-  "aliases": []
+  "aliases": [
+   "Eusebius Of Caesarea"
+  ],
+  "title_tag": "Eusebius: first historian of the Church",
+  "meta_desc": "Eusebius of Caesarea (c. 260–340 CE) wrote the first history of the Church. What his history preserves, and what he says of the disputed books.",
+  "sections": [
+   {
+    "h": "What he says of the New Testament",
+    "p": [
+     "He sorts the books in circulation into classes (<a href=\"https://www.newadvent.org/fathers/250103.htm\"><em>Church History</em> 3.25</a>). The four gospels, Acts and the letters of Paul are accepted. “Among the disputed writings” he puts James, Jude, 2 Peter, and 2 and 3 John. Of the Apocalypse of John he says that some reject it, while others count it with the accepted books. He was writing about three hundred years after Jesus, and the Bible of the churches was still open."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why is Eusebius important?",
+    "a": "He quotes books that are now lost, among them Papias, Hegesippus and Melito, often in full passages. Without him much of early Christian history would be blank."
+   },
+   {
+    "q": "Is the passage about Jesus in Josephus genuine?",
+    "a": "Eusebius is the first writer to quote it. Most scholars hold that Christian hands added to it, and many think that a shorter notice lies beneath."
+   }
+  ]
  },
  {
   "slug": "eve",

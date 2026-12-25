@@ -55,13 +55,17 @@
    "Jalal al-Din al-Mahalli (d. 1459 CE) began it from Surah al-Kahf to the end and his student Jalal al-Din al-Suyuti (d. 1505) completed it from al-Baqara to al-Isra. Its brevity, in about a line to a verse, has made it a first textbook of tafsir in Muslim schools."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Al-Suyuti says that he completed his share in forty days, in 1466 CE, some years after his teacher’s death. He kept to al-Mahalli’s style so closely that the two parts read as one book. Al-Mahalli had also written on al-Fatiha, which is why many editions print it at the end."
+  ],
   "terms": [
    "tafsir",
    "quran",
    "suyuti-al"
   ],
-  "articles": [],
+  "articles": [
+   "scholars-who-shaped-islamic-study"
+  ],
   "aliases": [
    "Jalalan",
    "Al-Jalalan",
@@ -75,7 +79,32 @@
    "source": "https://commons.wikimedia.org/wiki/File:Quran_-_Google_Art_Project.jpg",
    "width": 800,
    "height": 1389
-  }
+  },
+  "title_tag": "Tafsir al-Jalalayn: the two Jalals",
+  "meta_desc": "Tafsir al-Jalalayn is a short commentary on the Quran by al-Mahalli and his student al-Suyuti. Who wrote which part, and how to use it.",
+  "sections": [
+   {
+    "h": "How to use it",
+    "p": [
+     "It gives the plain sense of a verse and little more:"
+    ],
+    "ul": [
+     "Read it for the meaning of words and the grammar of a sentence.",
+     "Go to al-Tabari or Ibn Kathir for the reports behind a verse.",
+     "Check the stories. It passes on a few reports about the prophets that later commentators rejected, and its marginal notes, such as those of al-Sawi, often discuss them."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does Jalalayn mean?",
+    "a": "“The two Jalals”, for Jalal al-Din al-Mahalli and Jalal al-Din al-Suyuti."
+   },
+   {
+    "q": "Is there an English translation?",
+    "a": "Yes. Feras Hamza’s translation was published in 2008 by the Royal Aal al-Bayt Institute and Fons Vitae, and can be read online."
+   }
+  ]
  },
  {
   "slug": "tahrif",
@@ -1683,7 +1712,8 @@
   ],
   "misread": "",
   "sources": [
-   "The man who coined the word Trinity made the Son a portion of the Father, a view later creeds rejected. The term came before the doctrine was settled."
+   "The man who coined the word Trinity made the Son a portion of the Father, a view later creeds rejected. The term came before the doctrine was settled.",
+   "He admits how the teaching was received: “The simple, indeed… who always constitute the majority of believers, are startled at the dispensation (of the Three in One)”, because their rule of faith had called them from many gods “to the one only true God” (<a href=\"https://www.newadvent.org/fathers/0317.htm\"><em>Against Praxeas</em> 3</a>). The ordinary Christians of Carthage were holding to what they had been taught."
   ],
   "terms": [
    "trinity",
@@ -1693,10 +1723,28 @@
   "articles": [
    "early-christians-charged-others-with-corrupting-scripture",
    "pauline-letters-authorship",
-   "is-the-cross-a-pagan-symbol"
+   "is-the-cross-a-pagan-symbol",
+   "jesus-not-god",
+   "did-jews-before-jesus-believe-in-the-trinity"
   ],
   "aliases": [
    "Against Praxeas"
+  ],
+  "title_tag": "Tertullian: first to write “Trinity”",
+  "meta_desc": "Tertullian of Carthage (d. c. 220 CE) was the first to use the Latin word trinitas. What he meant by it, and what most believers thought of it.",
+  "faq": [
+   {
+    "q": "Did Tertullian invent the Trinity?",
+    "a": "He gave it its Latin name. Theophilus of Antioch had used the Greek <em>trias</em> a generation earlier, for God, His Word and His Wisdom. The doctrine of three equal persons came in the fourth century."
+   },
+   {
+    "q": "Did he say “I believe because it is absurd”?",
+    "a": "He wrote of the death of God’s Son, “it is by all means to be believed, because it is absurd”, in <em>On the Flesh of Christ</em> 5. The shorter form is a later paraphrase."
+   },
+   {
+    "q": "Who were the Montanists?",
+    "a": "Followers of Montanus, who claimed new prophecy in Asia Minor. Tertullian took their side, and the Church never made him a saint."
+   }
   ]
  }
 ]

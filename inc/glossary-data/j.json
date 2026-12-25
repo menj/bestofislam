@@ -138,20 +138,42 @@
   "tr": "Jaʿfar al-Ṣādiq",
   "def": "A great scholar of Medina (d. 765 CE), a descendant of the Prophet (peace be upon him) and a teacher admired by Muslims of every school.",
   "what": [
-   "Jafar ibn Muhammad al-Sadiq, “the truthful”, a great-grandson of Husayn, taught in Medina under the Umayyad and early Abbasid dynasties. Students of fiqh and hadith came to him, among them, according to some accounts, Abu Hanifa and Malik. He was known for his piety, his learning in hadith and Quranic interpretation, and his generosity."
+   "Jafar ibn Muhammad al-Sadiq, “the truthful”, a great-grandson of Husayn, taught in Medina under the Umayyad and early Abbasid dynasties. Students of fiqh and hadith came to him, among them, according to some accounts, Abu Hanifa and Malik. He was known for his piety, his learning in hadith and Quranic interpretation, and his generosity.",
+   "The Shiʿa hold him to be the sixth Imam, and the law of the Twelver Shiʿa is called Jaʿfari after him. Sunnis honour him as an imam of learning. His mother was a descendant of Abu Bakr, so he belonged to both houses."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The longest account of the Farewell Pilgrimage in Sahih Muslim comes through him, from his father Muhammad al-Baqir, from the Companion Jabir ibn Abd Allah (<a href=\"https://sunnah.com/muslim:1218a\">Sahih Muslim 1218</a>). Muslims learn the rites of the Hajj from it to this day."
+  ],
   "terms": [
    "husayn-ibn-ali",
    "ali-ibn-abi-talib",
-   "hadith"
+   "hadith",
+   "abu-hanifa"
   ],
-  "articles": [],
+  "articles": [
+   "sects-in-islam-hadith-of-the-sects"
+  ],
   "aliases": [
    "Ja'far B. Muhammad",
    "Jafar As-Sadiq",
    "Ja'far B. Muhammad B. Ali. B. Al-Husayn, Al-Sadiq, Abu Abd Allah"
+  ],
+  "title_tag": "Jafar al-Sadiq: scholar of Medina",
+  "meta_desc": "Jafar al-Sadiq (d. 765 CE), descendant of the Prophet, taught in Medina. His place among Sunnis, his rank as the sixth Shiʿi Imam, and his teaching.",
+  "faq": [
+   {
+    "q": "Was Jafar al-Sadiq Sunni or Shia?",
+    "a": "He lived before the two had become separate schools of law. Sunni scholars narrate from him and trust him. The Shiʿa follow him as an Imam appointed to lead."
+   },
+   {
+    "q": "Did he teach Abu Hanifa?",
+    "a": "They were of the same age, and accounts say that Abu Hanifa met him and learnt from him in Medina. The Shiʿi and Sunni reports differ on how long."
+   },
+   {
+    "q": "Did he write books on alchemy and divination?",
+    "a": "Such books carry his name, and historians regard the attribution as doubtful. What is sound from him is hadith, law and counsel."
+   }
   ]
  },
  {
@@ -804,15 +826,43 @@
    "Junayd taught that the path of Sufism is bound by the Quran and the Sunna, and held that sobriety, with strict adherence to law, is a higher state than the ecstasy of those who lose themselves. He was a jurist of the school of Abu Thawr, and his letters and sayings are studied across Sufi orders."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Al-Qushayri’s <em>Risāla</em> hands down his rule: whoever has not memorised the Quran and written hadith is not to be followed in this matter, for this knowledge is bound by the Book and the Sunnah."
+  ],
   "terms": [
    "sufism",
-   "ihsan"
+   "ihsan",
+   "al-hallaj",
+   "tawhid"
   ],
   "articles": [],
   "aliases": [
    "Al-Junayd",
    "Junayd"
+  ],
+  "title_tag": "Junayd al-Baghdadi: the sober Sufi",
+  "meta_desc": "Junayd of Baghdad (d. 910 CE) taught a Sufism of sobriety bound by the Quran and the Sunnah. His life, his teaching and his view of al-Hallaj.",
+  "sections": [
+   {
+    "h": "Sobriety and tawhid",
+    "p": [
+     "Junayd defined <em>tawḥīd</em> as setting the eternal apart from what has a beginning. The servant remains a servant, however near he comes. For him the highest state comes after the one who has forgotten himself in the remembrance of God returns to himself, and lives among people, prays with them and keeps the law. The line between Creator and creature is never crossed."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who was Junayd’s teacher?",
+    "a": "His uncle Sari al-Saqati, and al-Harith al-Muhasibi, who taught the examination of the soul."
+   },
+   {
+    "q": "What did Junayd think of al-Hallaj?",
+    "a": "The two parted, and later writers say that he warned al-Hallaj about his claims. Junayd died about twelve years before al-Hallaj was executed, so stories that have him signing the death warrant cannot be true."
+   },
+   {
+    "q": "Why do Sufi orders trace themselves to Junayd?",
+    "a": "Most chains of teachers pass through him, because he joined the inner life to the law, and jurists as well as Sufis trusted him."
+   }
   ]
  },
  {
@@ -1243,11 +1293,12 @@
   "tr": "",
   "def": "A second-century Christian teacher in Rome (d. about 165 CE), author of two Apologies and the Dialogue with Trypho.",
   "what": [
-   "Born in Samaria, he taught in Rome and was executed there. In the <em>Dialogue with Trypho</em> he argues with a Jew over the Hebrew scriptures, and in chapter 56 he calls the one who appeared to Abraham “another God and Lord”, under the Maker of all things."
+   "Born in Samaria, he taught in Rome and was executed there. In the <em>Dialogue with Trypho</em> he argues with a Jew over the Hebrew scriptures, and in chapter 56 he calls the one who appeared to Abraham “another God and Lord subject to the Maker of all things” (<a href=\"https://www.newadvent.org/fathers/01285.htm\"><em>Dialogue</em> 56</a>)."
   ],
   "misread": "",
   "sources": [
-   "His words place the Son below the Father, a view the creeds of the fourth century later ruled out. The doctrine of Nicaea was unknown to one of the earliest Christian apologists."
+   "His words place the Son below the Father, a view the creeds of the fourth century later ruled out. The doctrine of Nicaea was unknown to one of the earliest Christian apologists.",
+   "In his <em>First Apology</em> he says that Christians hold the Son “in the second place, and the prophetic Spirit in the third” (<a href=\"https://www.newadvent.org/fathers/0126.htm\">chapter 13</a>). He also describes the Sunday meeting, where “the memoirs of the apostles or the writings of the prophets are read” (chapter 67)."
   ],
   "terms": [
    "trinity",
@@ -1257,12 +1308,30 @@
   "articles": [
    "septuagint",
    "bible-alteration-claim-before-islam",
-   "early-christians-charged-others-with-corrupting-scripture"
+   "early-christians-charged-others-with-corrupting-scripture",
+   "justin-martyr-missing-verses",
+   "jesus-not-god"
   ],
   "aliases": [
    "Dialogue with Trypho",
    "Justin",
    "St Justin"
+  ],
+  "title_tag": "Justin Martyr: life and beliefs",
+  "meta_desc": "Justin Martyr (d. c. 165 CE) was an early defender of Christianity in Rome. What he said of Jesus as “another God” under the Maker of all things.",
+  "faq": [
+   {
+    "q": "Did Justin Martyr believe in the Trinity?",
+    "a": "He believed in the Father, the Son and the Spirit, and he ranked them. The doctrine of three equal persons in one substance was stated in the fourth century, two hundred years after him."
+   },
+   {
+    "q": "Why is he called Martyr?",
+    "a": "He was tried before the prefect Rusticus in Rome and beheaded for refusing to sacrifice to the gods."
+   },
+   {
+    "q": "Did he know the four gospels?",
+    "a": "He quotes “memoirs of the apostles”, called gospels, and does not name their authors. Many of his sayings match Matthew and Luke, and some match no gospel we have."
+   }
   ]
  },
  {

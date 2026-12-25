@@ -125,19 +125,23 @@
   "type": "place",
   "ar": "",
   "tr": "",
-  "def": "The land between the Mediterranean and the Jordan; the Quran speaks of “the Holy Land” promised to the Israelites.",
+  "def": "The land between the Mediterranean and the Jordan; the Quran speaks of “the holy land”, which God assigned to the Israelites of Moses’ day.",
   "what": [
-   "The Quran does not use the name Canaan for the land. It tells how Moses told his people to enter “the Holy Land that God has assigned to you”, and they refused because it was held by a mighty people (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=20\">5:20–26</a>). The Bible’s commands to destroy the Canaanites (<a href=\"https://thebible.exposed/bible/deuteronomy/7/\">Deuteronomy 7</a>, <a href=\"https://thebible.exposed/bible/deuteronomy/20/\">20</a>) are not part of the Quran, whose rules of war forbid killing non-combatants."
+   "The Quran does not use the name Canaan for the land. It tells how Moses told his people to enter “the holy land which Allah hath assigned unto you”, and they refused because it was held by a mighty people (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=20\">5:20–26</a>). The Bible’s commands to destroy the Canaanites (<a href=\"https://thebible.exposed/bible/deuteronomy/7/\">Deuteronomy 7</a>, <a href=\"https://thebible.exposed/bible/deuteronomy/20/\">20</a>) are not part of the Quran, whose rules of war forbid killing non-combatants."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Quran calls it a land “which We have blessed for the nations” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=71\">21:71</a>). When they refused to enter, it was kept from them for forty years (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=26\">5:26</a>). The gift depended on obedience."
+  ],
   "terms": [
    "jihad",
-   "moses"
+   "moses",
+   "israel"
   ],
   "articles": [
    "holy-war-in-the-bible",
-   "who-was-yahweh-archaeological-origins"
+   "who-was-yahweh-archaeological-origins",
+   "fighting-verses-in-context"
   ],
   "aliases": [
    "Canaanites"
@@ -150,7 +154,27 @@
    "source": "https://commons.wikimedia.org/wiki/File:Jordan_Valley_(997008137431905171.jpg",
    "width": 800,
    "height": 795
-  }
+  },
+  "title_tag": "Canaan and the holy land in the Quran",
+  "meta_desc": "Canaan is the Bible’s name for the land west of the Jordan. What the Quran says of the holy land, who may claim it, and how it differs from conquest.",
+  "sections": [
+   {
+    "h": "Who inherits the land?",
+    "p": [
+     "The Quran gives one rule for every people: “My servants the righteous, shall inherit the earth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=105\">21:105</a>). Descent alone earns nothing. When Abraham asked about his offspring, God answered, “But My Promise is not within the reach of evil-doers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=124\">2:124</a>). No verse gives any people the right to drive out or kill the families of a land."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who were the Canaanites?",
+    "a": "The peoples of the land before and beside Israel. Their cities, such as Hazor and Megiddo, are known from Egyptian letters and from excavation, and the Phoenicians were of the same stock."
+   },
+   {
+    "q": "Does the Quran promise the land to the Jews today?",
+    "a": "The words in 5:21 are spoken by Moses to his own people on one occasion. The Quran then tells that the promise was fulfilled for the Children of Israel, “because they had patience and constancy” (7:137). It makes no lasting title of race."
+   }
+  ]
  },
  {
   "slug": "cave-of-hira",

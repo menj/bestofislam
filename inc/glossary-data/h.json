@@ -1601,16 +1601,44 @@
    "Hunayn ibn Ishaq of al-Hira studied medicine in Baghdad and learned Greek. He and his school translated many of the works of Galen and Hippocrates, Plato and Aristotle, and the Greek Old Testament, and he wrote on eye diseases. He is called “the sheikh of the translators”. He was a Christian working for Muslim caliphs."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "His career shows the place of learned Christians under Muslim rule. Caliphs paid for his work and trusted him as a physician, and he kept his own faith. The Quran had spoken of Christians “devoted to learning” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=82\">5:82</a>)."
+  ],
   "terms": [
    "abbasid-caliphate",
    "ahl-al-kitab"
   ],
   "articles": [
-   "scholars-who-shaped-islamic-study"
+   "scholars-who-shaped-islamic-study",
+   "muslim-societies-backwardness-claim",
+   "arabic-words-science"
   ],
   "aliases": [
    "Hunain"
+  ],
+  "title_tag": "Hunayn ibn Ishaq: the translator",
+  "meta_desc": "Hunayn ibn Ishaq (809–873 CE), a Christian physician in Abbasid Baghdad, translated Galen and other Greek authors into Syriac and Arabic.",
+  "sections": [
+   {
+    "h": "How he worked",
+    "p": [
+     "He left a letter, the <em>Risāla</em>, that lists the books of Galen he knew and who had translated each. In it he tells how he searched for good Greek copies, compared several manuscripts to establish a correct text, and only then translated or corrected an older version. His son Ishaq and his nephew Hubaysh worked with him."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What did Hunayn translate?",
+    "a": "Above all Galen, in more than a hundred works, most of them first into Syriac for Christian physicians and then into Arabic. Works of Hippocrates, Plato and Aristotle came from him and his circle."
+   },
+   {
+    "q": "Did Muslims only pass on Greek learning?",
+    "a": "No. They paid for the translations, tested them and corrected them. Al-Razi wrote a book of doubts about Galen, and Ibn al-Haytham one of doubts about Ptolemy. Algebra received its name and form in Arabic."
+   },
+   {
+    "q": "What did he write himself?",
+    "a": "<em>Ten Treatises on the Eye</em> and <em>Questions on Medicine</em>, which became a textbook in Arabic and, as the <em>Isagoge</em> of Johannitius, in Latin Europe."
+   }
   ]
  },
  {

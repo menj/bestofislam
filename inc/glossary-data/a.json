@@ -628,12 +628,14 @@
   ],
   "misread": "",
   "sources": [
-   "The <em>Sunan</em> is printed in Arabic in many editions and was translated into English by Ahmad Hasan as <em>Sunan Abu Dawud</em> (Lahore: Sh. Muhammad Ashraf, 1984). Its reports are numbered online at sunnah.com, where each carries a grade."
+   "The <em>Sunan</em> is printed in Arabic in many editions and was translated into English by Ahmad Hasan as <em>Sunan Abu Dawud</em> (Lahore: Sh. Muhammad Ashraf, 1984). Its reports are numbered online at sunnah.com, where each carries a grade.",
+   "Two of its best-known reports are the promise that God will raise at the end of every hundred years one who renews the religion (<a href=\"https://sunnah.com/abudawud:4291\">Sunan Abi Dawud 4291</a>), and the words “If you show mercy to those who are on the earth, He Who is in the heaven will show mercy to you” (<a href=\"https://sunnah.com/abudawud:4941\">Sunan Abi Dawud 4941</a>)."
   ],
   "terms": [
    "hadith",
    "bukhari-al",
-   "isnad"
+   "isnad",
+   "ahmad-ibn-hanbal"
   ],
   "articles": [
    "scholars-who-shaped-islamic-study",
@@ -644,6 +646,30 @@
   "aliases": [
    "Da'ud, Abu",
    "Sunan Abi Dawud"
+  ],
+  "title_tag": "Abu Dawud and his Sunan",
+  "meta_desc": "Abu Dawud al-Sijistani (817–889 CE) compiled the Sunan, one of the six canonical books of hadith. His life, his method and how his book is used.",
+  "sections": [
+   {
+    "h": "How he chose his reports",
+    "p": [
+     "In a letter to the people of Mecca he explained his plan. He gave the reports jurists use, preferred the soundest he had on each subject, and said that where a report had a serious weakness he pointed it out. A reader still checks the grade of each report, since scholars after him examined them one by one."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are the six books of hadith?",
+    "a": "The two Sahihs of al-Bukhari and Muslim, and the collections of Abu Dawud, al-Tirmidhi, al-Nasaʾi and Ibn Majah."
+   },
+   {
+    "q": "Is every hadith in Sunan Abi Dawud authentic?",
+    "a": "No. Most are sound or good, and some are weak. Abu Dawud marked many of the weak ones himself."
+   },
+   {
+    "q": "Who was his teacher?",
+    "a": "Ahmad ibn Hanbal was among the greatest of them. Al-Tirmidhi and al-Nasaʾi were among his students."
+   }
   ]
  },
  {
@@ -683,13 +709,17 @@
    "Born in Kufa, he was a silk merchant and a jurist known for his use of reason, analogy and the practice of choosing the more equitable ruling (<em>istiḥsān</em>). He declined to serve as a judge under the Abbasids, and is reported to have died in prison in Baghdad. His students Abu Yusuf and al-Shaybani wrote down his teaching."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet (peace be upon him) said that a judge who strives and is right has a double reward, and one who strives and errs has one (<a href=\"https://sunnah.com/bukhari:7352\">Sahih al-Bukhari 7352</a>). The schools of law grew from that effort, and their founders honoured one another."
+  ],
   "terms": [
    "fiqh",
    "ijma",
    "sharia",
    "madhahib-al-khamsah-al",
-   "istihsan-al"
+   "istihsan-al",
+   "shafii-al",
+   "ahmad-ibn-hanbal"
   ],
   "articles": [
    "jizya",
@@ -699,6 +729,36 @@
    "Hanifah, Abu",
    "Abu Hanifah",
    "Hanafi"
+  ],
+  "title_tag": "Abu Hanifa: founder of the Hanafi school",
+  "meta_desc": "Abu Hanifa (699–767 CE) of Kufa was the jurist from whom the Hanafi school takes its name. His life, his method in law, and where his school is followed.",
+  "sections": [
+   {
+    "h": "His method in order",
+    "p": [
+     "His own account of how he worked is handed down in these steps:"
+    ],
+    "ul": [
+     "He takes the ruling from the Quran.",
+     "If it is not there, he takes it from the Sunnah of the Prophet.",
+     "If it is not there, he takes the word of whichever Companion he prefers, and does not leave them all for someone else.",
+     "Where only later scholars have spoken, he strives as they strove."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Where is the Hanafi school followed?",
+    "a": "In Turkey, the Balkans, Central Asia, Afghanistan, Pakistan, India and Bangladesh, and in parts of the Arab world. It was the school of the Ottoman state."
+   },
+   {
+    "q": "Did Abu Hanifa meet any Companions?",
+    "a": "He was born in 80 AH, when a few Companions were still alive, and his biographers report that he saw Anas ibn Malik. On that report he is counted among the Followers."
+   },
+   {
+    "q": "Did Abu Hanifa neglect hadith?",
+    "a": "No. He put the Quran and the Sunnah first and used analogy where they are silent. He was strict about reports with a single narrator, because Kufa in his day was full of invented ones."
+   }
   ]
  },
  {
@@ -1073,18 +1133,22 @@
   "tr": "",
   "def": "An early Christian view that Jesus became God’s Son by adoption.",
   "what": [
-   "Adoptionism, or dynamic monarchianism, held that Jesus was a man chosen and adopted by God because of his obedience. Church councils rejected it. The Quran differs from both this view and the Trinitarian one: it does not say God adopted Jesus, and it says that “it is not for God to take a son” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=35\">19:35</a>)."
+   "Adoptionism, or dynamic monarchianism, held that Jesus was a man chosen and adopted by God because of his obedience. Church councils rejected it. The Quran differs from both this view and the Trinitarian one: it does not say God adopted Jesus, and it says that “It is not befitting to (the majesty of) Allah that He should beget a son” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=35\">19:35</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Eusebius quotes a book against Artemon, whose followers taught in Rome that Jesus was a man. They said that “all the early teachers and the apostles” had believed as they did, and that the truth was changed in the time of bishop Zephyrinus (<a href=\"https://www.newadvent.org/fathers/250105.htm\"><em>Church History</em> 5.28</a>). Paul of Samosata, bishop of Antioch, was deposed in about 268 CE for saying that Jesus Christ “is from below” (<a href=\"https://www.newadvent.org/fathers/250107.htm\">7.30</a>)."
+  ],
   "terms": [
    "isa",
    "injil",
    "arius",
-   "ebionites"
+   "ebionites",
+   "eusebius"
   ],
   "articles": [
-   "jesus-not-god"
+   "jesus-not-god",
+   "where-did-jesus-say-he-is-god"
   ],
   "aliases": [],
   "portrait": {
@@ -1095,7 +1159,27 @@
    "source": "https://commons.wikimedia.org/wiki/File:Papyrus_1_-_recto.jpg",
    "width": 800,
    "height": 941
-  }
+  },
+  "title_tag": "Adoptionism: was Jesus adopted by God?",
+  "meta_desc": "Adoptionism was the early Christian belief that Jesus was a man whom God adopted as Son. Who held it, how it was condemned, and what the Quran says.",
+  "sections": [
+   {
+    "h": "What the Quran says of Jesus",
+    "p": [
+     "Many early believers in Jesus knew him as a man chosen by God. The Quran confirms that he was a man, and gives his true rank: “I am indeed a servant of Allah: He hath given me revelation and made me a prophet” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=30\">19:30</a>). He was born of a virgin by God’s command, as Adam was made without father or mother (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=59\">3:59</a>). God has no son by nature and none by adoption, for He needs no heir and no helper."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is adoptionism the same as Islam’s view of Jesus?",
+    "a": "No. They agree that Jesus was a man. Adoptionism still calls him the Son of God, and Islam calls him God’s servant and messenger."
+   },
+   {
+    "q": "Which verses did adoptionists use?",
+    "a": "The voice at the baptism (<a href=\"https://thebible.exposed/bible/mark/1/#v11\">Mark 1:11</a>), and the line “this day have I begotten thee” in <a href=\"https://thebible.exposed/bible/psalms/2/#v7\">Psalm 2:7</a>, which <a href=\"https://thebible.exposed/bible/acts/13/#v33\">Acts 13:33</a> applies to the resurrection."
+   }
+  ]
  },
  {
   "slug": "adoration",
@@ -1818,18 +1902,45 @@
   "tr": "al-Ḥallāj",
   "def": "A Sufi of Baghdad (c. 858–922 CE), executed for saying “I am the Truth”, whom some Muslims honour as a martyr and others as a heretic.",
   "what": [
-   "Husayn ibn Mansur al-Hallaj travelled widely and taught in Baghdad. His saying <em>anā al-ḥaqq</em>, “I am the Truth” (God being al-Ḥaqq), was taken by his accusers as a claim to divinity, and he was tried and executed in 922 CE. Many Sufis understood the saying as describing a state in which the self is annihilated in God, and not as a claim to be God."
+   "Husayn ibn Mansur al-Hallaj travelled widely and taught in Baghdad. His saying <em>anā al-ḥaqq</em>, “I am the Truth” (God being al-Ḥaqq), was taken by his accusers as a claim to divinity, and he was tried and executed in 922 CE. Many Sufis understood the saying as describing a state in which the self is annihilated in God."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The trial had other sides. He was accused of links with the Qarmatians, who were at war with the caliphate, and his teaching drew crowds in a city short of bread. The ruling that condemned him cited his saying that a person unable to make the Hajj could perform its rites at home."
+  ],
   "terms": [
    "sufism",
-   "haqq"
+   "haqq",
+   "junayd-al-baghdadi"
   ],
   "articles": [],
   "aliases": [
    "Hallaj, Al-",
    "Mansur Al-Hallaj"
+  ],
+  "title_tag": "Al-Hallaj and “I am the Truth”",
+  "meta_desc": "Al-Hallaj (c. 858–922 CE) was a Sufi executed in Baghdad. What “ana al-haqq” meant, why he was tried, and what Muslim scholars said of him.",
+  "sections": [
+   {
+    "h": "Creator and creature",
+    "p": [
+     "Islam draws one line that nothing crosses: God is the Creator, and all else is created. A person may forget himself in the remembrance of God, and he remains a creature when he does. The scholars who excused al-Hallaj said that he spoke in a state in which he did not know what he said. None of them allowed the words to be taken as they stand."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does ana al-haqq mean?",
+    "a": "“I am the Truth”. <em>Al-Ḥaqq</em> is one of the names of God in the Quran."
+   },
+   {
+    "q": "Was al-Hallaj a martyr or a heretic?",
+    "a": "Muslims have differed. Many jurists upheld the verdict, some Sufis excused him, and others said that his case is left to God. All agree that no human being is God."
+   },
+   {
+    "q": "Is al-Hallaj like Jesus?",
+    "a": "Some Western writers have compared them. The Quran’s Jesus never claimed what al-Hallaj was charged with. He says to God, “never could I say what I had no right (to say)” (5:116)."
+   }
   ]
  },
  {
@@ -3391,10 +3502,13 @@
    "Al-Ash’ari lived in Basra and Baghdad. He was first a Mu’tazili and then left the school, and set out to defend the traditional creed with the method of reasoned argument. His followers are the Ash’aris, one of the two main Sunni theological schools with the Maturidis."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Al-Baqillani, al-Juwayni, al-Ghazali and Fakhr al-Din al-Razi belonged to the school. Most Malikis and Shafiʿis came to follow it."
+  ],
   "terms": [
    "aqeeda",
-   "divine-attributes"
+   "divine-attributes",
+   "razi-fakhr-al-din-al"
   ],
   "articles": [
    "fate-and-free-will",
@@ -3402,6 +3516,32 @@
   ],
   "aliases": [
    "Ash'Ari"
+  ],
+  "title_tag": "Al-Ashʿari and the Ashʿari school",
+  "meta_desc": "Abu al-Hasan al-Ashʿari (d. 935 CE) left the Muʿtazila and defended the Sunni creed with reasoned argument. His life, his teaching and his school.",
+  "sections": [
+   {
+    "h": "What the Ashʿaris teach",
+    "p": [
+     "The main points of the school are these:"
+    ],
+    "ul": [
+     "God has real attributes, such as knowledge, power and will, and nothing is like Him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=11\">42:11</a>).",
+     "The Quran is the uncreated speech of God.",
+     "God creates human acts, and people acquire them (<em>kasb</em>) and answer for them.",
+     "Believers will see God in the life to come, in a manner that befits Him."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why did al-Ashʿari leave the Muʿtazila?",
+    "a": "He had been a pupil of their leader al-Jubbaʾi. The biographers tell of a debate over three brothers, one who died a believer, one an unbeliever and one a child, in which his teacher could not explain God’s dealings by human reckoning. They also report dreams in which the Prophet (peace be upon him) told him to defend the Sunnah."
+   },
+   {
+    "q": "What is the difference between Ashʿaris and Maturidis?",
+    "a": "They agree on nearly everything. They differ on fine points, such as how far reason can know good and evil before revelation. Hanafis have mostly followed al-Maturidi."
+   }
   ]
  },
  {
@@ -5849,22 +5989,47 @@
    "Born in Baghdad in 164 AH/780 CE, he travelled widely for hadith and compiled <em>al-Musnad</em>, arranged by the Companion who narrated each report. Under the caliphs al-Maʾmun and al-Muʿtasim the state required scholars to profess that the Quran was created; Ahmad refused, was imprisoned and flogged, and his stand became the model of a scholar who will not bend revelation to power."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "His sons Salih and Abd Allah recorded his life and his answers, and Abd Allah handed down the <em>Musnad</em>, which holds more than 27,000 reports in the modern count, repeats included."
+  ],
   "terms": [
    "musnad-al",
    "madhahib-al-khamsah-al",
    "hadith",
-   "ibn-qudama"
+   "ibn-qudama",
+   "shafii-al",
+   "abu-dawud"
   ],
   "articles": [
    "taqiyya-myths",
    "schacht-isnads-dating-hadith",
-   "nabi-and-rasul"
+   "nabi-and-rasul",
+   "uncreated-quran-and-the-logos"
   ],
   "aliases": [
    "Ibn Hanbal",
    "Imam Ahmad",
    "Ahmad b. Hanbal"
+  ],
+  "title_tag": "Ahmad ibn Hanbal: the imam of the Musnad",
+  "meta_desc": "Ahmad ibn Hanbal (780–855 CE) compiled the Musnad, founded the Hanbali school and stood firm under torture for the uncreated Quran.",
+  "sections": [
+   {
+    "h": "The trial over the Quran",
+    "p": [
+     "In 833 CE the caliph al-Maʾmun ordered that judges and scholars be questioned, and that they declare the Quran a created thing. The Muʿtazila had taught him this doctrine. Many gave way. Ahmad asked for one proof from the Quran or the Sunnah, and as none was brought he would say no more than that the Quran is the speech of God. He was imprisoned for more than two years and flogged before al-Muʿtasim. The caliph al-Mutawakkil later ended the inquiry. The office of caliph had failed to rule the creed of the Muslims, and it never tried again on that scale."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does the Hanbali school teach?",
+    "a": "It keeps close to the Quran, the Sunnah and the rulings of the Companions, and turns to analogy only at need. It is the main school of Saudi Arabia and Qatar."
+   },
+   {
+    "q": "Did Ahmad ibn Hanbal study with al-Shafiʿi?",
+    "a": "Yes. They met in Baghdad and each learnt from the other. Ahmad is reported to have prayed for al-Shafiʿi for many years."
+   }
   ]
  },
  {
@@ -5910,7 +6075,8 @@
   ],
   "misread": "",
   "sources": [
-   "Al-Fārūqī held that man begins sound, with no original sin. The doctrine he answered rests in large part on Augustine’s Latin reading of one verse."
+   "Al-Fārūqī held that man begins sound, with no original sin. The doctrine he answered rests in large part on Augustine’s Latin reading of one verse.",
+   "He followed the doctrine to its end. In the <em>Enchiridion</em> he writes that those who die with original sin and no sin of their own will have “the mildest punishment of all” (<a href=\"https://www.newadvent.org/fathers/1302.htm\">chapter 93</a>). He meant infants who die unbaptised. The Quran says, “Nor can a bearer of burdens bear another’s burdens” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=35&amp;verse=18\">35:18</a>)."
   ],
   "terms": [
    "adam",
@@ -5920,12 +6086,29 @@
   "articles": [
    "original-sin",
    "quran-iblis-fallen-angels-borrowing",
-   "bible-alteration-claim-before-islam"
+   "bible-alteration-claim-before-islam",
+   "are-children-born-sinful"
   ],
   "aliases": [
    "Augustine of Hippo",
    "St Augustine",
    "Saint Augustine"
+  ],
+  "title_tag": "Augustine and original sin",
+  "meta_desc": "Augustine of Hippo (354–430 CE) shaped Western Christian teaching on sin, grace and the Trinity. His life, his reading of Paul, and Islam’s answer.",
+  "faq": [
+   {
+    "q": "What is original sin?",
+    "a": "The teaching that every human being is born guilty, or corrupt, because of Adam’s sin. Islam teaches that Adam and his wife repented and were forgiven, and that every child is born sound."
+   },
+   {
+    "q": "Was Augustine always a Christian?",
+    "a": "No. He followed the Manichaeans for about nine years, was drawn to Platonism, and was baptised in Milan in 387 CE."
+   },
+   {
+    "q": "Do all Christians accept his doctrine?",
+    "a": "No. The Eastern churches speak of inherited death and weakness, and do not teach inherited guilt as he did."
+   }
   ]
  },
  {
@@ -5945,17 +6128,44 @@
   "terms": [
    "arius",
    "council-of-nicaea",
-   "biblical-canon"
+   "biblical-canon",
+   "eusebius"
   ],
   "articles": [
    "second-peter",
    "who-changed-the-bible",
-   "verses-read-differently"
+   "verses-read-differently",
+   "earliest-new-testament-lists",
+   "disputed-books-of-the-new-testament"
   ],
   "aliases": [
    "Athanasius of Alexandria",
    "St Athanasius",
    "Festal Letter"
+  ],
+  "title_tag": "Athanasius and the New Testament list",
+  "meta_desc": "Athanasius of Alexandria (d. 373 CE) fought Arius and gave the first list of the 27 books of the New Testament. His life, his letter and what it shows.",
+  "sections": [
+   {
+    "h": "What the letter of 367 says",
+    "p": [
+     "The letter lists the books of both Testaments (<a href=\"https://www.newadvent.org/fathers/2806039.htm\">Festal Letter 39</a>). His New Testament is the one printed today. His Old Testament differs. He counts Baruch in, and he puts Esther outside the canon, among books to be read by beginners, with the Didache and the Shepherd of Hermas. A Christian who accepts his list for the New Testament has to set it aside for the Old."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Did the Council of Nicaea choose the books of the Bible?",
+    "a": "No. The council of 325 CE dealt with Arius and the date of Easter. The list of Athanasius came 42 years later, and other churches kept other lists long after him."
+   },
+   {
+    "q": "What did Athanasius believe about Jesus?",
+    "a": "That the Son is of one substance with the Father. The dispute with Arius shows that Christians were still settling, three centuries after Jesus, whether he was God or a creature of God."
+   },
+   {
+    "q": "Did Athanasius write the Athanasian Creed?",
+    "a": "No. It is a Latin text of a later time that was given his name."
+   }
   ]
  }
 ]

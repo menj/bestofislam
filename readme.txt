@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.231.0
+Stable tag: 1.232.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.232.0 =
+Thirty-two short Glossary entries on Muslim scholars, the Church fathers and early Christian texts are expanded, with sources and questions people ask.
 
 = 1.231.0 =
 Thirty-three short Glossary entries on the prophets, the family and Companions of the Prophet and early Islam are expanded, with numbered sources and questions people ask.
@@ -823,6 +826,9 @@ The questions link opens the full list. Ten pairs of Glossary entries now share 
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.232.0 =
+Back up the database, replace the theme files, then open any admin page. Thirty-two Glossary entries update. Entries you edited keep your text.
 
 = 1.231.0 =
 Back up the database, replace the theme files, then open any admin page. Thirty-three Glossary entries update. Entries you edited keep your text.

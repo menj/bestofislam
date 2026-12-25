@@ -46,27 +46,46 @@
   "tr": "",
   "def": "Origen of Alexandria (d. about 253 CE), the most learned Christian scholar of the third century, part of whose teaching was later condemned.",
   "what": [
-   "He compiled the <em>Hexapla</em>, setting the Hebrew Old Testament beside Greek versions in parallel columns, and wrote commentaries, sermons and <em>Against Celsus</em>. There he calls the Son a “second God”. Teachings drawn from his work were condemned in 553 CE."
+   "He compiled the <em>Hexapla</em>, setting the Hebrew Old Testament beside Greek versions in parallel columns, and wrote commentaries, sermons and <em>Against Celsus</em>. There he says that Christians may call the Son “a second God” (<a href=\"https://www.newadvent.org/fathers/04165.htm\">5.39</a>). Teachings drawn from his work were condemned in 553 CE."
   ],
   "misread": "",
   "sources": [
-   "The Church condemned a scholar it had honoured once its doctrine moved past him. His work shows how far third-century belief about Jesus stood from the later creeds."
+   "The Church condemned a scholar it had honoured once its doctrine moved past him. His work shows how far third-century belief about Jesus stood from the later creeds.",
+   "On the first verse of John he points out that the Greek gives God the definite article when it means the uncreated cause of all things, “and omits it when the Logos is named God” (<a href=\"https://www.newadvent.org/fathers/101502.htm\"><em>Commentary on John</em>, book 2</a>). For him God Himself is the Father, and the Word is God by being with Him."
   ],
   "terms": [
    "trinity",
    "septuagint",
-   "council-of-nicaea"
+   "council-of-nicaea",
+   "athanasius"
   ],
   "articles": [
    "early-christians-charged-others-with-corrupting-scripture",
    "bible-alteration-claim-before-islam",
-   "second-peter"
+   "second-peter",
+   "jesus-not-god"
   ],
   "aliases": [
    "Origen of Alexandria",
    "Against Celsus",
    "Contra Celsum",
    "Hexapla"
+  ],
+  "title_tag": "Origen: scholar of Alexandria",
+  "meta_desc": "Origen (c. 185–253 CE) was the most learned Christian of his age. His Hexapla, what he taught about Jesus as a “second God”, and why he was condemned.",
+  "faq": [
+   {
+    "q": "What was the Hexapla?",
+    "a": "A Bible in parallel columns: the Hebrew, the Hebrew in Greek letters, and the Greek versions of Aquila, Symmachus, the Seventy and Theodotion. He made it because the copies of the Greek Old Testament no longer agreed."
+   },
+   {
+    "q": "Why was Origen condemned?",
+    "a": "For teachings linked with his name: that souls existed before their bodies, that all will be restored in the end, and that the Son is below the Father. He had been dead for three hundred years."
+   },
+   {
+    "q": "Did Origen admit that the gospels were altered?",
+    "a": "He answered the charge of Celsus by saying that he knew of no one who had altered them except the followers of Marcion, of Valentinus and, he thought, of Lucian (<a href=\"https://www.newadvent.org/fathers/04162.htm\"><em>Against Celsus</em> 2.27</a>). So he agreed that Christian groups had done it, and laid the blame on his opponents."
+   }
   ]
  }
 ]

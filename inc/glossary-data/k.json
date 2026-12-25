@@ -552,15 +552,20 @@
   "tr": "Kubrawiyya",
   "def": "A Sufi order founded by Najm al-Din Kubra (d. 1221 CE) in Central Asia, which is also found among Muslims in China.",
   "what": [
-   "Najm al-Din Kubra of Khwarazm taught a method of remembrance with visions of colours and the stages of the soul, and died fighting the Mongols at the fall of Khiva. His order spread to Persia, India and China, where Dru Gladney found it small among the Hui."
+   "Najm al-Din Kubra of Khwarazm taught a method of remembrance with visions of colours and the stages of the soul, and was killed in 1221 CE, about eighty years old, when the Mongols took Gurganj, the capital of Khwarazm (today’s Konye-Urgench in Turkmenistan). His order spread to Persia, India and China, where Dru Gladney found it small among the Hui."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "His book <em>Fawāʾiḥ al-jamāl</em> describes what a seeker may see in retreat, and teaches him to weigh it with a guide. Visions prove nothing by themselves. The measure stays the Quran, the Sunnah and the seeker’s conduct.",
+   "His tomb still stands in Konye-Urgench and is visited today."
+  ],
   "terms": [
    "sufism",
    "hui"
   ],
-  "articles": [],
+  "articles": [
+   "islam-in-china"
+  ],
   "aliases": [
    "Kubrawi"
   ],
@@ -572,7 +577,19 @@
    "source": "https://commons.wikimedia.org/wiki/File:Kunya-Urgench-130377.jpg",
    "width": 800,
    "height": 531
-  }
+  },
+  "title_tag": "Kubrawiyya: the Sufi order of Kubra",
+  "meta_desc": "The Kubrawiyya is a Sufi order founded by Najm al-Din Kubra (d. 1221 CE) in Khwarazm. His teaching, his death before the Mongols and its spread.",
+  "faq": [
+   {
+    "q": "What does Kubra mean?",
+    "a": "It is short for <em>al-ṭāmma al-kubrā</em>, “the great overwhelming event” of Quran 79:34, a nickname he earned in debate as a student."
+   },
+   {
+    "q": "Who were his followers?",
+    "a": "Majd al-Din Baghdadi, Najm al-Din Razi and Sayf al-Din Bakharzi were among them. Later came ʿAla al-Dawla Simnani and Sayyid Ali Hamadani, who is remembered for his part in the spread of Islam in Kashmir."
+   }
+  ]
  },
  {
   "slug": "kufr",
