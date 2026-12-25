@@ -352,12 +352,18 @@
    "<em>Al-Wājib</em> is what the law makes obligatory. It is the highest of the five legal categories (<em>al-aḥkām al-khamsah</em>): obligatory, recommended, permitted, disliked and forbidden. A person who performs an obligation is rewarded, and one who neglects it without excuse is held to account. The five daily prayers are an example. The Maliki, Shafiʿi and Hanbali schools treat <em>wājib</em> and <em>farḍ</em> as the same, while the Ḥanafī school reserves <em>farḍ</em> for what rests on a definitive text and <em>wājib</em> for what rests on a probable one. Jurists also distinguish a duty on every individual (<em>wājib ʿaynī</em>) from a duty on the community that is met when enough people do it (<em>wājib kifāʾī</em>)."
   ],
   "misread": "That it can be translated as “duty” without distinction, which hides the grades of obligation that the law keeps.",
-  "sources": [],
+  "sources": [
+   "A man from Najd asked the Prophet (peace be upon him) what Islam required of him, and was told the five daily prayers, the fast of Ramadan and the zakat. He asked each time whether there was more, and was told that anything beyond was his own choice. He swore to do that and no less, and the Prophet said that he would succeed if he kept his word (<a href=\"https://sunnah.com/bukhari:46\">Sahih al-Bukhari 46</a>)."
+  ],
   "terms": [
    "hukm",
    "fiqh",
    "sharia",
-   "usul-fiqh"
+   "usul-fiqh",
+   "mandub-al",
+   "mubah-al",
+   "makruh-al",
+   "haram-al"
   ],
   "articles": [],
   "type": "law",
@@ -380,7 +386,32 @@
      "url": "https://arabiclexicon.hawramani.com/?p=6792#27bd72"
     }
    ]
-  }
+  },
+  "title_tag": "Wajib: meaning in Islam, with examples",
+  "meta_desc": "Wajib (واجب) means obligatory: rewarded when done, a sin when left without excuse. Examples, the kinds of duty, and wajib and fard in the Hanafi school.",
+  "sections": [
+   {
+    "h": "Examples",
+    "p": [
+     "Duties fall on the person or on the community:"
+    ],
+    "ul": [
+     "On every adult Muslim: the five daily prayers, the fast of Ramadan, the zakat on wealth above the threshold, and the Hajj for those who are able to go.",
+     "On the community as a whole: washing and burying the dead, the funeral prayer, and training enough doctors and scholars. When some do it, the rest are excused; when no one does, all have sinned.",
+     "In the Hanafi school, <em>wājib</em> in the narrower sense: the Witr prayer, the two ʿEid prayers and the sacrifice at ʿEid."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between wajib and fard?",
+    "a": "Most schools use the two words for one thing. The Hanafis call a duty fard when its proof is certain, as with the five prayers, and wajib when its proof is a degree less than certain, as with Witr."
+   },
+   {
+    "q": "What is the opposite of wajib?",
+    "a": "Haram, the forbidden: a sin when done and rewarded when left for God’s sake."
+   }
+  ]
  },
  {
   "slug": "wuquf",

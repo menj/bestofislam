@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.229.1
+Stable tag: 1.230.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.230.0 =
+Forty-seven more Glossary entries are rewritten to answer what readers search for, among them Jizya, Kaaba, Divorce, Dajjal, Salam and Killing. Every hadith in them carries its number.
 
 = 1.229.1 =
 Corrections to four Glossary entries: Hazrat, Hujjah, Sabir and ʿAdhab.
@@ -817,6 +820,9 @@ The questions link opens the full list. Ten pairs of Glossary entries now share 
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.230.0 =
+Back up the database, replace the theme files, then open any admin page. Forty-seven Glossary entries update. Entries you edited keep your text.
 
 = 1.229.1 =
 Back up the database, replace the theme files, then open any admin page. Four Glossary entries are corrected.

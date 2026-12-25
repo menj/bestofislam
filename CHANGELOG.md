@@ -6,6 +6,18 @@ versioning.
 
 ## [Unreleased]
 
+## [1.230.0] - 2026-12-25
+
+### Changed
+
+- The other forty-seven Glossary entries marked for improvement in the search review are rewritten: Dajjal, Salam, Crescent, Al-Ghazali, Hasan hadith, Kaaba, Dome of the Rock, Khidr, Divorce, Iman, Jizya, Kufr, Fidya, ʿAbd, Aqama, Ijma, Pre-Islamic Arab deities, Bible, La ilaha illa Allah, Dua, Jarh and taʿdil, Wajib, Astaghfiru Allah li wa lakum, Ma shaʾa Allah, Fiqh, Adoption, Baal, Rizq, Killing, Sawm, Dar al-Islam and Dar al-Harb, Aʿudhu billahi, Dirham, Ihsan, Iblis, Ijtihad, Bayʿah, Hajar, Islamic finance, Jubbah, Kutub, Mabruk, Mushaf, Risalah, Sira, Tartil and Deception. Each carries a search title and a description, all have a "Questions people ask" section, and thirty-five have further sections. `BOI_GLOSSARY_VERSION` is 42.
+- Quran quotations in them are in Yusuf Ali's wording, and hadith that had no number now carry one.
+- Nine of them gain links to articles that answer the same subject at length.
+
+### Fixed
+
+- Repeated or misplaced aliases in these entries, such as a title listed as its own alias.
+
 ## [1.229.1] - 2026-12-25
 
 ### Fixed

@@ -62,6 +62,12 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.230.0
+
+Back up the database, replace the theme files, then open any admin page. The Glossary update rewrites forty-seven entries; `CHANGELOG.md` names them. An entry you edited in WordPress keeps your text and is not listed on the Content tab: to take the new version, compare it with the entry's record in `inc/glossary-data/`. No address and no setting changes.
+
+If you come from an earlier version, follow the notes below as well.
+
 ## Upgrading to 1.229.1
 
 Back up the database, replace the theme files and open any admin page. The Glossary sync reaches version 41 and corrects four entries: Hazrat, Hujjah, Sabir and ʿAdhab. Clear page caches afterwards.

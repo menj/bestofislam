@@ -1096,21 +1096,23 @@
   "tr": "Tartīl, Tajwīd",
   "def": "Measured, melodious recitation of the Quran, carried out according to the rules of pronunciation known as tajwid",
   "what": [
-   "<em>Tartīl</em> is slow, measured and clear recitation. The Quran commands the Prophet to recite it “in slow, rhythmic tones” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=73&amp;verse=4\">73:4</a>). <em>Tajwīd</em> is the science that sets out how each letter is to be pronounced, which sounds are lengthened, and where the reciter pauses. Recitation is learned by listening to a qualified teacher and repeating, and many reciters hold a chain of instruction that reaches back to the Prophet (peace be upon him). The aim is to preserve the sound of the text exactly and to recite it with reverence. Reciters are trained in different recognised readings, the <em>qirāʾāt</em>."
+   "<em>Tartīl</em> is slow, measured and clear recitation. The Quran commands the Prophet (peace be upon him) to recite it “in slow, measured rhythmic tones” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=73&amp;verse=4\">73:4</a>). <em>Tajwīd</em> is the science that sets out how each letter is to be pronounced, which sounds are lengthened, and where the reciter pauses. Recitation is learned by listening to a qualified teacher and repeating, and many reciters hold a chain of instruction that reaches back to the Prophet (peace be upon him). The aim is to preserve the sound of the text exactly and to recite it with reverence. Reciters are trained in different recognised readings, the <em>qirāʾāt</em>."
   ],
   "misread": "That chanting the Quran is singing, when it is a regulated devotional act with its own rules.",
-  "sources": [],
+  "sources": [
+   "Anas said that the Prophet’s recitation drew out its long sounds (<a href=\"https://sunnah.com/bukhari:5045\">Sahih al-Bukhari 5045</a>), and the Prophet said, “Beautify the Qur’an with your voices” (<a href=\"https://sunnah.com/abudawud:1468\">Sunan Abi Dawud 1468</a>). The one devoted to the Quran will be told in Paradise “to recite, ascend and recite carefully as he recited carefully when he was in the world” (<a href=\"https://sunnah.com/abudawud:1464\">Sunan Abi Dawud 1464</a>)."
+  ],
   "terms": [
    "quran",
    "qiraat",
    "tala",
-   "music-and-singing"
+   "music-and-singing",
+   "mushaf"
   ],
   "articles": [],
   "type": "scripture",
   "aliases": [
    "Tajwid",
-   "Tartil",
    "Tajweed"
   ],
   "faruqi": {
@@ -1127,7 +1129,23 @@
      "url": "https://arabiclexicon.hawramani.com/?p=5636#61cf79"
     }
    ]
-  }
+  },
+  "title_tag": "Tartil and tajwid: meaning and difference",
+  "meta_desc": "Tartil (ترتيل) is slow, clear recitation of the Quran, commanded in 73:4. Tajwid is the science of its sounds. Their meaning, difference and reward.",
+  "faq": [
+   {
+    "q": "What is the difference between tartil and tajwid?",
+    "a": "Tartil is the manner: slow, measured and thoughtful. Tajwid is the set of rules by which each letter is given its due. Good tartil needs tajwid."
+   },
+   {
+    "q": "Is tajwid obligatory?",
+    "a": "To recite without changing the meaning is a duty on everyone who can learn. The finer rules are an excellence that brings more reward."
+   },
+   {
+    "q": "How do I learn tajwid?",
+    "a": "From a teacher who hears you recite and corrects you, since the sounds were passed on by hearing."
+   }
+  ]
  },
  {
   "slug": "taskhir",

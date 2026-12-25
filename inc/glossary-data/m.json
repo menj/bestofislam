@@ -587,7 +587,7 @@
   ],
   "misread": "That Uthman “burned the rival Qurans”, destroying the true text.",
   "sources": [
-   "Sahih al-Bukhari records that Uthman had the leaves copied, ordered the standard copies sent out, and asked that other individual leaves be destroyed to avoid disputes. Muslims read this as protecting one text for the whole community, and note that no major dispute over it was recorded in the early centuries."
+   "Sahih al-Bukhari records that Uthman had the leaves copied, sent one copy to each province, and ordered other written material burnt, because soldiers from Syria and Iraq had begun to dispute over the recitation (<a href=\"https://sunnah.com/bukhari:4987\">Sahih al-Bukhari 4987</a>). The copies were made from the leaves collected under Abu Bakr, by the same scribe, Zayd ibn Thabit, with three men of Quraysh. The act united the community on one text."
   ],
   "terms": [
    "quran",
@@ -602,7 +602,10 @@
    "preservation-and-truth"
   ],
   "type": "scripture",
-  "aliases": [],
+  "aliases": [
+   "Mashaf",
+   "Moshaf"
+  ],
   "faruqi": [
    {
     "page": 54,
@@ -619,7 +622,37 @@
      "url": "https://arabiclexicon.hawramani.com/?p=9020#1e1e18"
     }
    ]
-  }
+  },
+  "title_tag": "Mushaf: what is a mushaf?",
+  "meta_desc": "A mushaf (مصحف) is a written copy of the Quran between two covers. How the first was collected, the copies of Uthman, and how it differs from “Quran”.",
+  "sections": [
+   {
+    "h": "How the mushaf came to be",
+    "p": [
+     "The written copy has a known history:"
+    ],
+    "ul": [
+     "The Prophet’s lifetime: the Quran is recited, memorised and written on leaves, bone and leather.",
+     "Abu Bakr, after the battle of Yamama: many reciters have fallen, and Zayd ibn Thabit collects the whole in one set of sheets (<a href=\"https://sunnah.com/bukhari:4986\">Sahih al-Bukhari 4986</a>).",
+     "Uthman, about 650 CE: the sheets are copied and sent to the provinces.",
+     "Later scribes add dots and vowel signs to help readers. The letters stay as they were."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between Quran and mushaf?",
+    "a": "The Quran is the word of God, recited and memorised. A mushaf is a book in which it is written. One may own many mushafs, and there is one Quran."
+   },
+   {
+    "q": "Can I touch a mushaf without wudu?",
+    "a": "The four Sunni schools ask for ablution before touching the Arabic mushaf. Reciting from memory, and reading on a screen or in translation, are treated more lightly."
+   },
+   {
+    "q": "What is the plural of mushaf?",
+    "a": "Masahif."
+   }
+  ]
  },
  {
   "slug": "music-and-singing",
@@ -670,20 +703,25 @@
   "tr": "Mā shāʾa Allāh",
   "def": "“What God has willed”: said on seeing something good or admirable, to credit it to God.",
   "what": [
-   "The phrase means “what God has willed” and is said when a person sees something good, beautiful or impressive: a child, a harvest, a skill, a new home. It acknowledges that the good thing exists because God willed it. The Quran gives its origin in the story of the man with two gardens, where his companion tells him that on entering his garden he should have said, “What God has willed! There is no strength but in God” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=39\">18:39</a>).",
+   "The phrase means “what God has willed” and is said when a person sees something good, beautiful or impressive: a child, a harvest, a skill, a new home. It acknowledges that the good thing exists because God willed it. The Quran gives its origin in the story of the man with two gardens, where his companion tells him that on entering his garden he should have said, “Allah’s will (be done)! There is no power but with Allah!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=39\">18:39</a>).",
    "In use it is often said as praise for a person or thing without pride and as a reminder that the blessing is from God. It differs from <em>inshāʾ Allāh</em>, “if God wills”, which speaks of the future, while <em>mā shāʾa Allāh</em> speaks of what already is. It keeps praise from turning into pride, because the speaker names God as the one who gave the good thing."
   ],
   "misread": "It is often confused with <em>inshāʾ Allāh</em>, and English glosses such as “wonderful” miss that the phrase credits the good thing to God’s will.",
-  "sources": [],
+  "sources": [
+   "The Prophet (peace be upon him) taught that a person who sees something he likes in his brother should “pray for blessing for him”, and he said it when one Companion’s admiring glance had harmed another (<a href=\"https://sunnah.com/ibnmajah:3509\">Sunan Ibn Majah 3509</a>). Muslims say <em>mā shāʾa Allāh</em> with a prayer for blessing, <em>bāraka Allāhu fīk</em>, for the same reason."
+  ],
   "terms": [
    "evil-eye",
    "la-hawla-wa-la-quwwata-illa-billah",
    "allah",
-   "common-phrases"
+   "common-phrases",
+   "mabruk"
   ],
   "articles": [],
   "type": "term",
-  "aliases": [],
+  "aliases": [
+   "Masha Allah"
+  ],
   "faruqi": {
    "page": 58,
    "term": "MĀ SHĀ’A ALLAH."
@@ -698,7 +736,23 @@
      "url": "https://arabiclexicon.hawramani.com/?p=22078#254f4c"
     }
    ]
-  }
+  },
+  "title_tag": "Ma sha Allah: meaning and when to say it",
+  "meta_desc": "Ma sha Allah (ما شاء الله) means “what God has willed”. When to say it, what to reply, its place in the Quran, and how it differs from inshallah.",
+  "faq": [
+   {
+    "q": "What do you reply to ma sha Allah?",
+    "a": "No set reply is required. Many answer “bāraka Allāhu fīk”, may God bless you."
+   },
+   {
+    "q": "What is the difference between ma sha Allah and inshallah?",
+    "a": "Ma sha Allah is said of what has already happened. Inshallah, “if God wills”, is said of what one hopes or plans to do."
+   },
+   {
+    "q": "How is it written in Arabic?",
+    "a": "ما شاء الله, in three words: mā, what; shāʾa, He willed; Allāh, God."
+   }
+  ]
  },
  {
   "slug": "maa-salamah-allah",
@@ -1286,10 +1340,12 @@
   "tr": "Mabrūk, mubārak",
   "def": "“May it be blessed”: said when someone acquires something new or marks a happy event.",
   "what": [
-   "<em>Mubārak</em>, or <em>mabrūk</em> in many dialects, is the congratulation said when a person acquires something new, such as a house, a car or a garment, or marks a happy event. It means “may it be blessed”. The speaker prays that God will place blessing in what the person has received. Muslims also say <em>bārak Allāhu laka</em>, “may God bless you”, to a bridegroom, in the manner of a supplication reported from the Prophet Muhammad (peace be upon him) in the hadith collections. The festivals have their own form, <em>ʿīd mubārak</em>. A common reply is <em>Allāhu yubārik fīk</em>, “may God bless you”."
+   "<em>Mubārak</em>, or <em>mabrūk</em> in many dialects, is the congratulation said when a person acquires something new, such as a house, a car or a garment, or marks a happy event. It means “may it be blessed”. The speaker prays that God will place blessing in what the person has received. Muslims also say <em>bārak Allāhu laka</em>, “may God bless you”, to a bridegroom, after the prayer that the Prophet Muhammad (peace be upon him) said for the newly married: “May Allah bless for you, and may He bless on you, and combine both of you in good (works)” (<a href=\"https://sunnah.com/abudawud:2130\">Sunan Abi Dawud 2130</a>). The festivals have their own form, <em>ʿīd mubārak</em>. A common reply is <em>Allāhu yubārik fīk</em>, “may God bless you”."
   ],
   "misread": "It is easy to hear it as a wish for luck, when it is a prayer for God’s blessing.",
-  "sources": [],
+  "sources": [
+   "When Abd al-Rahman ibn ʿAwf said that he had married, the Prophet told him, “May Allah bless you: Offer a wedding banquet even with one sheep” (<a href=\"https://sunnah.com/bukhari:5155\">Sahih al-Bukhari 5155</a>)."
+  ],
   "terms": [
    "mubarak",
    "dua",
@@ -1300,7 +1356,10 @@
   "type": "term",
   "aliases": [
    "Mabrook",
-   "Mubarak (greeting)"
+   "Mubarak (greeting)",
+   "Mabrouk",
+   "Alf Mabruk",
+   "Mabruk Alaikum"
   ],
   "faruqi": {
    "page": 60,
@@ -1316,7 +1375,27 @@
      "url": "https://arabiclexicon.hawramani.com/?p=1926#ef950f"
     }
    ]
-  }
+  },
+  "title_tag": "Mabruk (mabrouk): meaning and reply",
+  "meta_desc": "Mabruk (مبروك) means “may it be blessed”, the Arabic for congratulations. What alf mabruk and mabruk alaikum mean, when to say it, and what to reply.",
+  "faq": [
+   {
+    "q": "What does mabrouk mean?",
+    "a": "Congratulations; word for word, “blessed”. Mabrouk is the French-style spelling of mabruk."
+   },
+   {
+    "q": "What does alf mabruk mean?",
+    "a": "“A thousand congratulations”. Mabruk alaikum means “congratulations to you all”, and mabruk alayk is said to one man."
+   },
+   {
+    "q": "What is the reply to mabruk?",
+    "a": "Allahu yubarik fik, “may God bless you”, said to a man, and fiki to a woman."
+   },
+   {
+    "q": "Is it mabruk or mubarak?",
+    "a": "Mubarak is the classical form, from the verb bāraka, to bless. Mabruk is the form of everyday speech."
+   }
+  ]
  },
  {
   "slug": "muddaththir",

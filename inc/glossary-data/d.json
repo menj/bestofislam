@@ -51,7 +51,8 @@
   "aliases": [
    "Ad-Dajjal",
    "Antichrist",
-   "Anti-Christ"
+   "Anti-Christ",
+   "Al-Masih al-Dajjal"
   ],
   "lexicon": {
    "root": "د ج ل",
@@ -96,9 +97,22 @@
    {
     "q": "Are the Dajjal and the Mahdi the same?",
     "a": "No. The Dajjal is the False Messiah who claims divinity. The Mahdi is a just man from the Prophet’s family who will rule before the end, and the reports place him on the side of Jesus against the Dajjal."
+   },
+   {
+    "q": "What does Dajjal mean in English?",
+    "a": "“Great deceiver” or “great liar”. English writers usually call him the False Messiah or the Antichrist."
+   },
+   {
+    "q": "What will the Dajjal do?",
+    "a": "He will claim to be a lord, bring rain and wealth to those who follow him, carry a false garden and a false fire, and travel through every land except Mecca and Medina. The wonders are a trial that God allows, and Jesus ends them."
+   },
+   {
+    "q": "Is the Dajjal in the Bible?",
+    "a": "The first letter of John speaks of an antichrist who is coming (<a href=\"https://thebible.exposed/bible/1-john/2/#v18\">1 John 2:18</a>). The Islamic account comes from the Prophet’s own words, and it says that every prophet gave the same warning."
    }
   ],
-  "title_tag": "Dajjal in Islam: who is the False Messiah?"
+  "title_tag": "Dajjal in Islam: who is the False Messiah?",
+  "meta_desc": "Dajjal means “great deceiver”: the False Messiah of the end of time, blind in one eye, whom Jesus will kill. What the Quran and hadith say of him."
  },
  {
   "slug": "dar-al-islam-and-dar-al-harb",
@@ -112,21 +126,39 @@
   ],
   "misread": "That Islam holds the non-Muslim world to be in a permanent state of war.",
   "sources": [
-   "The terms are jurists’ constructs, and the Quran does not use them. Muslims live as citizens in many countries and are told to keep their covenants (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=1\">5:1</a>). The Shafiʿi jurists already had a third category, the “house of covenant”, and Tariq Ramadan has proposed “house of testimony”."
+   "The terms are jurists’ constructs, and the Quran does not use them. Muslims live as citizens in many countries and are told to keep their covenants (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=1\">5:1</a>). The Shafiʿi jurists already had a third category, the “house of covenant”, and Tariq Ramadan has proposed “house of testimony”.",
+   "The Quran’s own division turns on conduct. It does not forbid “dealing kindly and justly” with those who do not fight Muslims or drive them from their homes (<a href=\"https://corpus.quran.com/translation.jsp?chapter=60&amp;verse=8\">60:8</a>), and it says, “if the enemy incline towards peace, do thou (also) incline towards peace” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=61\">8:61</a>)."
   ],
   "terms": [
    "jihad",
    "fiqh",
    "covenant"
   ],
-  "articles": [],
+  "articles": [
+   "jihad-meaning-quran-hadith-jurists"
+  ],
   "aliases": [
    "Dar Ul-Harb",
    "Dar Ul-Islam",
-   "Dar ...",
    "House Of War",
    "House Of Islam",
    "Dar Al-Sulh"
+  ],
+  "title_tag": "Dar al-Islam and Dar al-Harb: meaning",
+  "meta_desc": "Dar al-Islam and Dar al-Harb, “house of Islam” and “house of war”, are terms of early jurists, absent from the Quran. What they meant and how they are read now.",
+  "faq": [
+   {
+    "q": "Are Western countries dar al-harb?",
+    "a": "Muslims live there with freedom to worship and under agreements that bind both sides. A Muslim who enters or lives in a country under its protection must keep faith with it, by the command to fulfil obligations (5:1)."
+   },
+   {
+    "q": "Are the terms in the Quran?",
+    "a": "No. They come from the law books, where they served questions of jurisdiction, trade and treaty."
+   },
+   {
+    "q": "What does dar al-sulh mean?",
+    "a": "“House of treaty”: a land that has a peace agreement with the Muslims."
+   }
   ]
  },
  {
@@ -350,20 +382,24 @@
   "type": "topic",
   "ar": "مكر",
   "tr": "Makr",
-  "def": "“God is the best of schemers” (3:54): <em>makr</em> means a plan or counter-plan, and the verse is about God defeating the plots of those who plotted against Jesus.",
+  "def": "Makr in the Quran is a plan or a counter-plan. In 3:54 God defeats the plot of those who meant to kill Jesus.",
   "what": [
-   "In the Quran <em>makara</em> and <em>makr</em> are used of plotting by people, and of God’s response (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=54\">3:54</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=30\">8:30</a>). In <a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=54\">3:54</a> the context is the plot against Jesus: “they plotted, and God plotted, and God is the best of plotters.” The word in Arabic can mean “plan” in a neutral sense, and in this context means a counter-plan."
+   "In the Quran <em>makara</em> and <em>makr</em> are used of plotting by people, and of God’s response (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=54\">3:54</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=30\">8:30</a>). In <a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=54\">3:54</a> the context is the plot against Jesus: “And (the unbelievers) plotted and planned, and Allah too planned, and the best of planners is Allah.” The Arabic word covers a good plan and an evil one, and the aim decides which it is."
   ],
   "misread": "That the Quran describes God as a deceiver.",
   "sources": [
-   "Commentators such as al-Tabari and al-Razi explain it as a rhetorical echo: God’s defeat of the plot is called by the same word as the plot itself, as with the Arabic idiom of answering in kind. The Quran describes God as truthful (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=122\">4:122</a>) and lists the qualities of truthfulness among His names. A thing done by God is never deceit."
+   "Commentators such as al-Tabari and al-Razi explain it as a rhetorical echo: God’s defeat of the plot is called by the same word as the plot itself, as with the Arabic idiom of answering in kind. The Quran asks, “whose word can be truer than Allah’s?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=122\">4:122</a>) and lists the qualities of truthfulness among His names. A thing done by God is never deceit."
   ],
   "terms": [
    "allah",
    "divine-attributes",
-   "tafsir"
+   "tafsir",
+   "taqiyya"
   ],
-  "articles": [],
+  "articles": [
+   "is-allah-a-deceiver-makr",
+   "taqiyya-myths"
+  ],
   "aliases": [
    "Makr",
    "Best Of Deceivers",
@@ -385,7 +421,31 @@
      "url": "https://arabiclexicon.hawramani.com/?p=4186#d9c437"
     }
    ]
-  }
+  },
+  "title_tag": "Does the Quran call Allah a deceiver?",
+  "meta_desc": "“The best of planners is Allah” (3:54): what the Arabic word makr means, why the translation “deceiver” is wrong, and what Islam says about lying.",
+  "sections": [
+   {
+    "h": "Deceit between people",
+    "p": [
+     "Islam forbids it. The Prophet (peace be upon him) found damp grain hidden under dry in a market heap and said, “He who deceives is not of me” (<a href=\"https://sunnah.com/muslim:102\">Sahih Muslim 102</a>). He said that “falsehood leads to wickedness, and wickedness to hell” (<a href=\"https://sunnah.com/abudawud:4989\">Sunan Abi Dawud 4989</a>), and that every breaker of a pledge will carry a flag on the Day of Judgement by which he is known (<a href=\"https://sunnah.com/muslim:1737\">Sahih Muslim 1737</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does makr mean?",
+    "a": "A plan carried out so that the other side does not see it. It is praised or blamed by its purpose."
+   },
+   {
+    "q": "Who were the plotters in Quran 3:54?",
+    "a": "Those of Jesus’ own people who rejected him and planned his death. God saved him."
+   },
+   {
+    "q": "Does Islam allow Muslims to lie to non-Muslims?",
+    "a": "No. Truthfulness is owed to everyone. Taqiyya is a permission to hide one’s faith under threat to life, and it is treated in its own entry."
+   }
+  ]
  },
  {
   "slug": "deedat-ahmad",
@@ -712,9 +772,9 @@
   "type": "term",
   "ar": "درهم",
   "tr": "Dirham",
-  "def": "A silver coin; the Quran says Joseph’s brothers sold him “for a miserable price, a few dirhams” (12:20).",
+  "def": "A silver coin, and a weight of silver in Islamic law; the Quran says that Joseph was sold “for a few dirhams counted out” (12:20).",
   "what": [
-   "The word <em>dirham</em> is from the Greek <em>drachmē</em>, which came into Arabic well before Islam, as the Arabs traded with Byzantium and Persia. The Quran says the price was “a few counted dirhams”, which can be read as a few silver pieces by weight."
+   "The word <em>dirham</em> is from the Greek <em>drachmē</em>, which came into Arabic well before Islam, as the Arabs traded with Byzantium and Persia. The Quran says the price was “a few dirhams counted out”, which can be read as a few silver pieces by weight."
   ],
   "misread": "That the Quran puts a coin of a later age in the time of Joseph.",
   "sources": [
@@ -722,7 +782,8 @@
   ],
   "terms": [
    "joseph",
-   "trade-and-business"
+   "trade-and-business",
+   "zakat"
   ],
   "articles": [],
   "aliases": [],
@@ -736,7 +797,31 @@
      "url": "https://arabiclexicon.hawramani.com/?p=2446#7a5be8"
     }
    ]
-  }
+  },
+  "title_tag": "Dirham: the coin in Islam and the Quran",
+  "meta_desc": "The dirham is a silver coin named in the Quran in the story of Joseph (12:20). Its origin, its weight in Islamic law, the zakat threshold and its use today.",
+  "sections": [
+   {
+    "h": "The dirham in law",
+    "p": [
+     "The law of zakat uses the dirham as a measure. The threshold for silver is five <em>ūqiyya</em>, which is 200 dirhams (<a href=\"https://sunnah.com/bukhari:1447\">Sahih al-Bukhari 1447</a>), and the rate is one part in forty. The jurists set the weight of ten dirhams equal to seven gold dinars. That makes the silver dirham close to three grams."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is a dirham?",
+    "a": "A silver coin of the early Muslim world, taken over from the Persian lands. The caliph Abd al-Malik gave it an Islamic design, with writing only, in the years after 696 CE."
+   },
+   {
+    "q": "Is the dirham used today?",
+    "a": "Yes, as the name of the currencies of the United Arab Emirates and Morocco. These are modern money and no longer silver."
+   },
+   {
+    "q": "What is the difference between a dirham and a dinar?",
+    "a": "In early Islam the dirham was silver and the dinar was gold."
+   }
+  ]
  },
  {
   "slug": "disability",
@@ -864,11 +949,11 @@
   "tr": "Ṭalāq",
   "def": "The Quran allows divorce, with a waiting period, reconciliation, witnesses, and provision for the wife.",
   "what": [
-   "A divorced woman waits three cycles before remarrying (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=228\">2:228</a>). A husband may take her back within that time (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=229\">2:229–231</a>), and the Quran says: “retain them honourably or release them honourably” and tells the husband not to hold his wife “to harm her” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=231\">2:231</a>). Two witnesses are called for (<a href=\"https://corpus.quran.com/translation.jsp?chapter=65&amp;verse=2\">65:2</a>). A woman may also seek release (<em>khulʿ</em>), as in a report in Sahih al-Bukhari where Thabit ibn Qays’s wife was granted it on returning his garden."
+   "A divorced woman waits three monthly periods before remarrying (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=228\">2:228</a>). A husband may take her back within that time (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=229\">2:229–231</a>), and the Quran says: “either take them back on equitable terms or set them free on equitable terms; but do not take them back to injure them” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=231\">2:231</a>). Two witnesses are called for (<a href=\"https://corpus.quran.com/translation.jsp?chapter=65&amp;verse=2\">65:2</a>). A woman may also seek release (<em>khulʿ</em>). The wife of Thabit ibn Qays told the Prophet (peace be upon him) that she found no fault in her husband’s character or religion and could not live with him. He had her return the garden that Thabit had given her, and told Thabit to divorce her (<a href=\"https://sunnah.com/bukhari:5273\">Sahih al-Bukhari 5273</a>)."
   ],
   "misread": "That a Muslim man may divorce at will and the woman has no recourse.",
   "sources": [
-   "The Prophet (peace be upon him) is reported to have said that of lawful things, divorce is the most hated to God (Sunan Abi Dawud 2178, graded weak by al-Albani). Schools differ on the “triple divorce” in one sitting and on the wife’s right to a judicial dissolution. Many modern family laws require a court or waiting period."
+   "The Prophet (peace be upon him) is reported to have said that of lawful things, divorce is the most hated to God (<a href=\"https://sunnah.com/abudawud:2178\">Sunan Abi Dawud 2178</a>, graded weak by al-Albani). Schools differ on the “triple divorce” in one sitting and on the wife’s right to a judicial dissolution. Many modern family laws require a court or waiting period."
   ],
   "terms": [
    "sharia",
@@ -877,10 +962,15 @@
    "marriage",
    "idda"
   ],
-  "articles": [],
+  "articles": [
+   "three-divorces-and-the-one-night-marriage",
+   "temporary-marriage-mutah"
+  ],
   "aliases": [
    "Talaq",
-   "Khul"
+   "Khul",
+   "Khula",
+   "Triple Talaq"
   ],
   "lexicon": {
    "root": "ط ل ق",
@@ -892,7 +982,47 @@
      "url": "https://arabiclexicon.hawramani.com/?p=1060#e3b252"
     }
    ]
-  }
+  },
+  "title_tag": "Divorce in Islam: talaq, khula and iddah",
+  "meta_desc": "Divorce in Islam: the Quran’s steps, from arbiters to the waiting period, the kinds of talaq, and how a wife may end the marriage by khula.",
+  "sections": [
+   {
+    "h": "The steps in the Quran",
+    "p": [
+     "The Quran makes divorce the last of several steps:"
+    ],
+    "ul": [
+     "Live together in kindness, even where there is dislike, for “Allah brings about through it a great deal of good” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=19\">4:19</a>).",
+     "Appoint two arbiters, one from each family, when a breach is feared (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=35\">4:35</a>).",
+     "If divorce follows, pronounce it once, when the wife is clean of her period, and count the waiting time (<a href=\"https://corpus.quran.com/translation.jsp?chapter=65&amp;verse=1\">65:1</a>; <a href=\"https://sunnah.com/bukhari:5251\">Sahih al-Bukhari 5251</a>).",
+     "The wife stays in the home during the waiting time, and the couple may be reconciled.",
+     "“A divorce is only permissible twice” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=229\">2:229</a>). After a third the couple may not remarry unless she has married another man and that marriage has ended (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=230\">2:230</a>).",
+     "The husband may take back nothing of the dower, even “a whole treasure” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=20\">4:20</a>)."
+    ]
+   },
+   {
+    "h": "Types of divorce",
+    "p": [
+     "The law books distinguish these forms:"
+    ],
+    "ul": [
+     "<em>Ṭalāq rajʿī</em>, revocable: after the first or second pronouncement the husband may take his wife back during the waiting period.",
+     "<em>Ṭalāq bāʾin</em>, final: the marriage has ended, and only a new contract could join the couple again. After a third divorce even that is closed to them, as above.",
+     "<em>Khulʿ</em>: the wife asks for release and returns the dower or part of it.",
+     "<em>Faskh</em>: a judge dissolves the marriage, for harm, desertion or failure to maintain the wife."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a woman divorce her husband in Islam?",
+    "a": "Yes, by khulʿ or through a judge. She may also have the right of divorce written into the marriage contract."
+   },
+   {
+    "q": "Does saying talaq three times at once end the marriage?",
+    "a": "The Quran spaces the pronouncements out. Jurists differ on three said together: the four Sunni schools count them as three, while Ibn Taymiyya and many modern family laws count them as one."
+   }
+  ]
  },
  {
   "slug": "diya",
@@ -975,11 +1105,11 @@
   "tr": "Qubbat al-Ṣakhra",
   "def": "The shrine on the Temple Mount in Jerusalem, completed in 691–692 CE by the caliph Abd al-Malik, with some of the oldest inscriptions of the Quran.",
   "what": [
-   "Its inscriptions include Quranic verses on God’s oneness (112), on Jesus as the Messiah and servant of God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>) and “the religion with God is Islam” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=19\">3:19</a>), and the declaration that Muhammad (peace be upon him) is the messenger of God. The Dome stands over the rock from which Muslim tradition says the Prophet ascended, while the mosque al-Aqsa is a separate building at the southern end of the platform."
+   "Its inscriptions include Quranic verses on God’s oneness (112), on Jesus as the Messiah and servant of God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>) and “The Religion before Allah is Islam” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=19\">3:19</a>), and the declaration that Muhammad (peace be upon him) is the messenger of God. The Dome stands over the rock from which Muslim tradition says the Prophet (peace be upon him) ascended, while the mosque al-Aqsa is a separate building at the southern end of the platform."
   ],
   "misread": "That its inscriptions are hostile to Jews and Christians.",
   "sources": [
-   "The wording on Jesus is an affirmation: “the Messiah Jesus, son of Mary, was only a messenger of God, and His word which He cast into Mary, and a spirit from Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>), with the warning not to say “three”. Historians see in it a statement of Islam addressed to the Christians of Jerusalem, whose great domed church was nearby."
+   "The wording on Jesus is an affirmation: “Christ Jesus the son of Mary was (no more than) a messenger of Allah, and His Word, which He bestowed on Mary, and a spirit proceeding from Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=171\">4:171</a>), with the warning “Say not ‘Trinity’”. Historians see in it a statement of Islam addressed to the Christians of Jerusalem, whose great domed church was nearby."
   ],
   "terms": [
    "isra-and-miraj",
@@ -989,7 +1119,9 @@
   "articles": [
    "dome-inscriptions"
   ],
-  "aliases": [],
+  "aliases": [
+   "Qubbat al-Sakhra"
+  ],
   "portrait": {
    "file": "dome-of-the-rock.avif",
    "alt": "The Dome of the Rock in Jerusalem",
@@ -998,7 +1130,23 @@
    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Dome_of_the_Rock,_Jerusalem5.jpg",
    "width": 800,
    "height": 551
-  }
+  },
+  "title_tag": "Dome of the Rock: what is it in Islam?",
+  "meta_desc": "The Dome of the Rock is a Muslim shrine in Jerusalem, dated 72 AH (691–692 CE). Who built it, what its inscriptions say, and how it differs from al-Aqsa.",
+  "faq": [
+   {
+    "q": "Is the Dome of the Rock a mosque?",
+    "a": "It is a shrine built over a rock. The congregational mosque is al-Aqsa, at the southern end of the same enclosure. Muslims call the whole enclosure al-Haram al-Sharif, the Noble Sanctuary, and all of it is a place of prayer."
+   },
+   {
+    "q": "Who built the Dome of the Rock?",
+    "a": "The Umayyad caliph Abd al-Malik ibn Marwan. The foundation inscription gives the year 72 AH, which is 691 to 692 CE."
+   },
+   {
+    "q": "What do the inscriptions say?",
+    "a": "They declare that God is one and has no partner, that Muhammad is His messenger, and that Jesus is the Messiah and the servant and messenger of God."
+   }
+  ]
  },
  {
   "slug": "domestic-discipline",
@@ -1150,7 +1298,7 @@
   ],
   "misread": "",
   "sources": [
-   "The Muslim understanding is close to the verse in Matthew (“ask and it will be given to you”). The difference on which Islam insists is that one asks God directly, without a saint or priest between."
+   "The Muslim understanding is close to the verse in Matthew (“Ask, and it will be given to you”, <a href=\"https://thebible.exposed/bible/matthew/7/#v7\">Matthew 7:7</a>). The difference on which Islam insists is that one asks God directly, without a saint or priest between."
   ],
   "terms": [
    "salah",
@@ -1193,7 +1341,38 @@
      "url": "https://arabiclexicon.hawramani.com/?p=8427#b1746e"
     }
    ]
-  }
+  },
+  "title_tag": "Dua in Islam: meaning and how to make it",
+  "meta_desc": "Dua (دعاء) is asking God directly, in any language and at any time. What the Quran promises, the best times, the manners of dua, and why an answer may wait.",
+  "sections": [
+   {
+    "h": "How to make dua",
+    "p": [
+     "The Quran and the Sunnah give its manners:"
+    ],
+    "ul": [
+     "Ask “with humility and in private” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=55\">7:55</a>).",
+     "Begin with the praise of God and blessings on the Prophet.",
+     "Raise the hands, for God “is ashamed to turn away empty the hands of His servant when he raises them to Him” (<a href=\"https://sunnah.com/abudawud:1488\">Sunan Abi Dawud 1488</a>).",
+     "Ask while prostrating in prayer, when a servant is nearest to his Lord (<a href=\"https://sunnah.com/muslim:482\">Sahih Muslim 482</a>).",
+     "Keep asking. A dua is granted so long as one does not grow impatient and say, “I invoked Allah but my request has not been granted” (<a href=\"https://sunnah.com/bukhari:6340\">Sahih al-Bukhari 6340</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between dua and salah?",
+    "a": "Salah is the set prayer, with fixed times, words and movements. Dua is free supplication, at any time and in one’s own words."
+   },
+   {
+    "q": "Can dua be made in English?",
+    "a": "Yes. God hears every language. The words of the Quran and the Prophet’s own supplications are learnt in Arabic because they are the best of words."
+   },
+   {
+    "q": "Why is my dua not answered?",
+    "a": "The answer may come as what was asked, as a harm turned away or as a reward kept for the hereafter. God knows what serves His servant."
+   }
+  ]
  },
  {
   "slug": "dalal",

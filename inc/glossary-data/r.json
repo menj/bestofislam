@@ -842,7 +842,7 @@
   "tr": "al-Risālah",
   "def": "God’s commissioning of a human being to convey and exemplify His message, and the life lived in loyalty to that task.",
   "what": [
-   "<em>Al-Risālah</em> is the message that God entrusts to a human being, together with the commission to carry it. The one commissioned must convey the message and also exemplify it by his own life. It is the office of the messenger (<em>rasūl</em>) and the content that he delivers. The word is also used for the life lived in constant awareness of that purpose and in loyalty to it. The Quran quotes the prophets as saying that they convey the messages of their Lord (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=62\">7:62</a>), and it commands the Prophet Muhammad (peace be upon him) to deliver what was sent down to him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=67\">5:67</a>). Muslims speak of the Muslim community as having its own <em>risālah</em>, to bear witness to the truth."
+   "<em>Al-Risālah</em> is the message that God entrusts to a human being, together with the commission to carry it. The one commissioned must convey the message and also exemplify it by his own life. It is the office of the messenger (<em>rasūl</em>) and the content that he delivers. The word is also used for the life lived in constant awareness of that purpose and in loyalty to it. The Quran quotes the prophets as saying that they convey the messages of their Lord (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=62\">7:62</a>), and it commands the Prophet Muhammad (peace be upon him) to “proclaim the (message)” sent to him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=67\">5:67</a>). Muslims speak of the Muslim community as having its own <em>risālah</em>, to bear witness to the truth."
   ],
   "misread": "That it means simply a letter or a note, when it denotes a divine commission.",
   "sources": [],
@@ -856,7 +856,8 @@
   "aliases": [
    "Al-Risalah",
    "Risalah",
-   "Risala"
+   "Risala",
+   "Risaalah"
   ],
   "faruqi": {
    "page": 33,
@@ -872,7 +873,27 @@
      "url": "https://arabiclexicon.hawramani.com/?p=5643#1aa8b4"
     }
    ]
-  }
+  },
+  "title_tag": "Risalah: meaning in Arabic and Islam",
+  "meta_desc": "Risalah (رسالة) means a message or letter. In Islam it is the mission God gives a messenger, ended with Muhammad. Also the title of al-Shafiʿi’s book.",
+  "sections": [
+   {
+    "h": "Risalah and nubuwwa",
+    "p": [
+     "<em>Nubuwwa</em> is prophethood, the receiving of revelation. <em>Risāla</em> is messengership, the charge to carry it to a people. Every messenger is a prophet. The Quran closes both with Muhammad (peace be upon him), “the Messenger of Allah, and the Seal of the Prophets” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=40\">33:40</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does risalah mean in Arabic?",
+    "a": "A message, a letter, or a treatise. In religion it is the message God sends through a messenger."
+   },
+   {
+    "q": "What is al-Risala of al-Shafiʿi?",
+    "a": "The oldest surviving work on the principles of Islamic law, by Muhammad ibn Idris al-Shafiʿi (d. 820 CE). It explains how rulings are drawn from the Quran, the Sunnah, consensus and analogy."
+   }
+  ]
  },
  {
   "slug": "riwayah-al-hadith",
@@ -912,18 +933,21 @@
    "<em>Rizq</em> is what God provides to His creatures from His bounty: food, wealth, health and all that sustains life. In Islamic teaching it comes from God, who is the Provider, while a person is still told to work to earn it. The Quran says that no creature moves on the earth without its provision resting with God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=6\">11:6</a>), and describes Him as the Provider, firm in strength (<a href=\"https://corpus.quran.com/translation.jsp?chapter=51&amp;verse=58\">51:58</a>). The Quran also asks believers to spend from the <em>rizq</em> that God has given them, so that wealth is a trust and a means of doing good."
   ],
   "misread": "That it is only money or income, when it covers every provision that God grants.",
-  "sources": [],
+  "sources": [
+   "Trust in God and work belong together. The Prophet (peace be upon him) said that if people relied on God as they should, “He would provide for you just as a bird is provided for, it goes out in the morning empty, and returns full” (<a href=\"https://sunnah.com/tirmidhi:2344\">Jamiʿ al-Tirmidhi 2344</a>). The bird goes out. He also said, “Nobody has ever eaten a better meal than that which one has earned by working with one’s own hands” (<a href=\"https://sunnah.com/bukhari:2072\">Sahih al-Bukhari 2072</a>)."
+  ],
   "terms": [
    "raziq-al",
    "zakat",
    "halal-and-haram-food",
-   "trade-and-business"
+   "trade-and-business",
+   "tawakkul"
   ],
   "articles": [],
   "type": "belief",
   "aliases": [
-   "Rizq",
-   "Rizk"
+   "Rizk",
+   "Rizaq"
   ],
   "faruqi": {
    "page": 33,
@@ -939,7 +963,37 @@
      "url": "https://arabiclexicon.hawramani.com/?p=5610#c0743e"
     }
    ]
-  }
+  },
+  "title_tag": "Rizq: meaning in Islam, and how it comes",
+  "meta_desc": "Rizq (رزق) means provision: food, wealth, health, knowledge and all that God grants. What the Quran and hadith say of seeking it and of its increase.",
+  "sections": [
+   {
+    "h": "What increases rizq",
+    "p": [
+     "The Quran and the Sunnah name several causes:"
+    ],
+    "ul": [
+     "Mindfulness of God: “He provides for him from (sources) he never could imagine” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=65&amp;verse=3\">65:3</a>).",
+     "Gratitude: “If ye are grateful, I will add more (favours) unto you” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=7\">14:7</a>).",
+     "Family ties: whoever wants his provision enlarged “should keep good relations with his Kith and kin” (<a href=\"https://sunnah.com/bukhari:2067\">Sahih al-Bukhari 2067</a>).",
+     "Honest work, and avoiding what is unlawful."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does rizq mean in English?",
+    "a": "Provision or sustenance. It covers food, income, health, children, knowledge and faith."
+   },
+   {
+    "q": "Is rizq already written?",
+    "a": "Yes. God knows and has decreed each creature’s provision. A person does not know what is decreed, and is commanded to work, ask and give."
+   },
+   {
+    "q": "What is halal rizq?",
+    "a": "Provision earned lawfully, without theft, fraud, interest or trade in forbidden goods."
+   }
+  ]
  },
  {
   "slug": "ruku",

@@ -7,10 +7,12 @@
   "tr": "al-Kaʿba",
   "def": "The cube-shaped House in the Sacred Mosque in Mecca, built by Abraham and Ishmael, toward which Muslims face in prayer.",
   "what": [
-   "“The first House established for people was that at Bakka, blessed and a guidance to the worlds” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=96\">3:96</a>). Abraham and Ishmael raised its foundations (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=127\">2:127</a>), and God made it “a place of assembly for men and a place of safety” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=125\">2:125</a>). It stands empty, with a black cloth cover renewed each year, and is circled seven times in tawaf. Muslims worldwide pray toward it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=144\">2:144</a>), which unites them in direction while they worship God alone and not the house."
+   "“The first House (of worship) appointed for men was that at Bakka: Full of blessing and of guidance for all kinds of beings” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=96\">3:96</a>). Abraham and Ishmael raised its foundations (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=127\">2:127</a>), and God made it “a place of assembly for men and a place of safety” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=125\">2:125</a>). It stands empty, with a black cloth cover renewed each year, and is circled seven times in tawaf. Muslims worldwide pray toward it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=144\">2:144</a>), which unites them in direction while they worship God alone."
   ],
-  "misread": "Muslims do not worship the Kaaba or the Black Stone. Umar is reported to have said at the Stone: “I know you are only a stone that cannot harm or benefit; had I not seen the Prophet kiss you, I would not” (<a href=\"https://sunnah.com/bukhari:1597\">Sahih al-Bukhari 1597</a>).",
-  "sources": [],
+  "misread": "Muslims do not worship the Kaaba or the Black Stone. Umar said at the Stone, “I know that you are a stone and can neither benefit anyone nor harm anyone. Had I not seen Allah’s Messenger kissing you I would not have kissed you” (<a href=\"https://sunnah.com/bukhari:1597\">Sahih al-Bukhari 1597</a>).",
+  "sources": [
+   "The Prophet (peace be upon him) was asked which mosque was built first on earth. He named the Sacred Mosque in Mecca, and then al-Aqsa in Jerusalem (<a href=\"https://sunnah.com/bukhari:3366\">Sahih al-Bukhari 3366</a>)."
+  ],
   "terms": [
    "hajj",
    "abraham",
@@ -24,14 +26,17 @@
    "kaaba-witnesses",
    "five-pillars-explained",
    "hajj-rites-explained",
-   "black-stone-and-kissing"
+   "black-stone-and-kissing",
+   "did-abraham-build-the-kaaba"
   ],
   "aliases": [
    "Ka'bah",
    "Kaabah",
    "Kabah",
    "Sacred House",
-   "Qibla"
+   "Qibla",
+   "Kaba",
+   "Al-Kaaba"
   ],
   "portrait": {
    "file": "kaaba.avif",
@@ -41,7 +46,31 @@
    "source": "https://commons.wikimedia.org/wiki/File:The_Kaaba_during_Hajj_-_edited.jpg",
    "width": 800,
    "height": 561
-  }
+  },
+  "title_tag": "Kaaba: what it is and who built it",
+  "meta_desc": "The Kaaba is the cube-shaped House of God in Mecca, raised by Abraham and Ishmael. Its history before Islam, what is inside, and why Muslims face it.",
+  "sections": [
+   {
+    "h": "The Kaaba before Islam",
+    "p": [
+     "Abraham and Ishmael raised it for the worship of the one God, and prayed as they built: “Our Lord! Accept (this service) from us” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=127\">2:127</a>). Later generations of Arabs filled it with idols. Quraysh rebuilt it in the Prophet’s lifetime and made it smaller than Abraham’s foundations (<a href=\"https://sunnah.com/bukhari:1583\">Sahih al-Bukhari 1583</a>). On the day Mecca opened to the Muslims there were 360 idols around it. The Prophet struck them down, saying that truth had come (<a href=\"https://sunnah.com/bukhari:4287\">Sahih al-Bukhari 4287</a>), and the House returned to its first purpose."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is inside the Kaaba?",
+    "a": "An almost empty room, with pillars that hold up the roof and lamps hung between them. There is no image or idol in it."
+   },
+   {
+    "q": "Do Muslims worship the Kaaba?",
+    "a": "No. It is the direction of prayer, the qibla. Muslims pray to God, and a Muslim who cannot find the direction prays wherever he can best judge it to be."
+   },
+   {
+    "q": "Who built the Kaaba?",
+    "a": "Abraham and his son Ishmael, by the Quran (2:127)."
+   }
+  ]
  },
  {
   "slug": "kafir",
@@ -305,7 +334,7 @@
   ],
   "misread": "",
   "sources": [
-   "Whether Khidr was a prophet, a saint or an angel, and whether he is alive, are disputed questions. The story’s point is that a human being’s knowledge is limited, and that what looks like harm may hold a hidden good."
+   "The Prophet (peace be upon him) explained the name, which comes from the word for green: he “sat over a barren white land, it turned green with plantation after (his sitting over it)” (<a href=\"https://sunnah.com/bukhari:3402\">Sahih al-Bukhari 3402</a>). He told the story of the journey at length, and ended it by wishing that Moses had been more patient, so that more could have been learnt (<a href=\"https://sunnah.com/bukhari:122\">Sahih al-Bukhari 122</a>)."
   ],
   "terms": [
    "moses",
@@ -317,7 +346,41 @@
   "aliases": [
    "Green One",
    "Khadir",
-   "Khidhr"
+   "Khidhr",
+   "Al-Khidr",
+   "Khizr",
+   "Al-Khadir"
+  ],
+  "title_tag": "Khidr in Islam: who was al-Khidr?",
+  "meta_desc": "Al-Khidr is the servant of God whom Moses followed to learn (Quran 18:60–82). Meaning of his name, the story, and whether he was a prophet or is alive.",
+  "sections": [
+   {
+    "h": "The three acts and their reasons",
+    "p": [
+     "Each act looked wrong, and each was a mercy:"
+    ],
+    "ul": [
+     "He damaged a boat, because a king was seizing every sound boat by force, and its poor owners would keep a damaged one.",
+     "He killed a youth, by God’s command, whose rebellion would have brought grief to his believing parents, and God would give them a better child (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=80\">18:80–81</a>).",
+     "He rebuilt a wall without pay, because a treasure lay under it for two orphans, whose father “had been a righteous man” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=82\">18:82</a>)."
+    ]
+   },
+   {
+    "h": "Was Khidr a prophet?",
+    "p": [
+     "He says of his acts, “I did it not of my own accord” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=82\">18:82</a>), and God says that He taught him “knowledge from Our own Presence” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=65\">18:65</a>). Many scholars conclude from this that he was a prophet, since only revelation could command such acts. Others count him a saint. No one after him may break the law and claim his example, because revelation ended with Muhammad."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Khidr still alive?",
+    "a": "Popular belief says so, and no verse or sound hadith does. The Quran says, “We granted not to any man before thee permanent life (here)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=34\">21:34</a>)."
+   },
+   {
+    "q": "Is Khidr named in the Quran?",
+    "a": "No. The Quran calls him “one of Our servants”. The name comes from the hadith."
+   }
   ]
  },
  {
@@ -328,22 +391,28 @@
   "tr": "qatl",
   "def": "The Quran forbids killing and says that taking one life unjustly is as if one had killed all of humanity.",
   "what": [
-   "“if any one slew a person - unless it be for murder or for spreading mischief in the land - it would be as if he slew the whole people: and if any one saved a life, it would be as if he saved the life of the whole people” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=32\">5:32</a>). “Nor take life - which Allah has made sacred - except for just cause” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=33\">17:33</a>; <a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=151\">6:151</a>; <a href=\"https://corpus.quran.com/translation.jsp?chapter=25&amp;verse=68\">25:68</a>). The law of equal retribution (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=178\">2:178</a>) includes the encouragement to forgive (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=178\">2:178</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=40\">42:40</a>) and blood-money. Women, children and the elderly may not be killed in war (<a href=\"https://sunnah.com/bukhari:3015\">Sahih al-Bukhari 3015</a>)."
+   "“if any one slew a person - unless it be for murder or for spreading mischief in the land - it would be as if he slew the whole people: and if any one saved a life, it would be as if he saved the life of the whole people” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=32\">5:32</a>). “Nor take life - which Allah has made sacred - except for just cause” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=33\">17:33</a>; <a href=\"https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=151\">6:151</a>; <a href=\"https://corpus.quran.com/translation.jsp?chapter=25&amp;verse=68\">25:68</a>). The law of equal retribution (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=178\">2:178</a>) includes the encouragement to forgive (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=178\">2:178</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=40\">42:40</a>) and blood-money. Women and children may not be killed in war (<a href=\"https://sunnah.com/bukhari:3015\">Sahih al-Bukhari 3015</a>)."
   ],
   "misread": "",
   "sources": [
-   "The classical law required a court and due proof for a death sentence; the Prophet (peace be upon him) said that the first matters judged on the Day of Judgement will be blood-shed (<a href=\"https://sunnah.com/bukhari:6864\">Sahih al-Bukhari 6864</a>)."
+   "The classical law required a court and due proof for a death sentence; the Prophet (peace be upon him) said that the first matters judged on the Day of Judgement will be blood-shed (<a href=\"https://sunnah.com/bukhari:6864\">Sahih al-Bukhari 6864</a>).",
+   "Life outside the Muslim community is protected as well: “Whoever killed a person having a treaty with the Muslims, shall not smell the smell of Paradise” (<a href=\"https://sunnah.com/bukhari:3166\">Sahih al-Bukhari 3166</a>). To take one’s own life is forbidden: “Nor kill (or destroy) yourselves: for verily Allah hath been to you Most Merciful!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=29\">4:29</a>; <a href=\"https://sunnah.com/bukhari:5778\">Sahih al-Bukhari 5778</a>)."
   ],
   "terms": [
    "jihad",
    "qisas",
    "justice"
   ],
-  "articles": [],
+  "articles": [
+   "honour-killing-and-islamic-law",
+   "no-compulsion-in-religion",
+   "abrogation-and-the-sword-verse"
+  ],
   "aliases": [
    "Murder",
    "Homicide",
-   "Retaliation"
+   "Retaliation",
+   "Honour Killing"
   ],
   "lexicon": {
    "root": "ق ت ل",
@@ -355,7 +424,33 @@
      "url": "https://arabiclexicon.hawramani.com/?p=5221#481a0b"
     }
    ]
-  }
+  },
+  "title_tag": "What does the Quran say about killing?",
+  "meta_desc": "The Quran makes every life sacred and counts one unjust killing as the killing of all humanity (5:32). Murder, suicide, honour killing and war in Islam.",
+  "sections": [
+   {
+    "h": "Honour killing",
+    "p": [
+     "So-called honour killing is murder in Islamic law. The Quran requires four witnesses to an accusation of adultery and orders those who accuse without them to be flogged (<a href=\"https://corpus.quran.com/translation.jsp?chapter=24&amp;verse=4\">24:4</a>). No father, brother or husband is given the right to judge and kill. Judgement belongs to a court."
+    ]
+   },
+   {
+    "h": "Killing in war",
+    "p": [
+     "War in the Quran has limits: “Fight in the cause of Allah those who fight you, but do not transgress limits; for Allah loveth not transgressors” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=190\">2:190</a>). The often quoted words “slay them wherever ye catch them” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=191\">2:191</a>) come in the next verse and speak of the same attackers. When the enemy inclines to peace, the Muslim must do the same (<a href=\"https://corpus.quran.com/translation.jsp?chapter=8&amp;verse=61\">8:61</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the punishment for murder in Islam?",
+    "a": "The Quran warns of Hell for the one who kills a believer deliberately (4:93). In law the family of the slain may ask for retribution through the court, accept compensation or forgive, and the Quran praises forgiveness."
+   },
+   {
+    "q": "Does the Quran allow killing non-Muslims?",
+    "a": "No one may be killed for his belief. The Quran tells Muslims to be kind and just to those who do not fight them (60:8), and says, “Let there be no compulsion in religion” (2:256)."
+   }
+  ]
  },
  {
   "slug": "kindness",
@@ -490,7 +585,9 @@
    "“Kafara” means to cover, as a farmer covers seed, and the Quran uses it of rejecting the truth and also of being ungrateful for God’s favours (<a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=7\">14:7</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=27&amp;verse=40\">27:40</a>). Kufr in this sense can be of belief or of behaviour. It is not for people to decide in whose heart faith lies: the Prophet (peace be upon him) warned that whoever calls his brother a disbeliever, it returns on one of them (<a href=\"https://sunnah.com/bukhari:6104\">Sahih al-Bukhari 6104</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Quran sets it against thankfulness: “If ye are grateful, I will add more (favours) unto you; But if ye show ingratitude, truly My punishment is terrible indeed” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=7\">14:7</a>). The word translated “show ingratitude” is <em>kafartum</em>. A person forced to speak words of unbelief is no unbeliever, “his heart remaining firm in Faith” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=106\">16:106</a>)."
+  ],
   "terms": [
    "kafir",
    "iman",
@@ -503,7 +600,8 @@
   "aliases": [
    "Kuffar",
    "Disbelief",
-   "Infidel"
+   "Infidel",
+   "Kufur"
   ],
   "faruqi": [
    {
@@ -527,7 +625,31 @@
      "url": "https://arabiclexicon.hawramani.com/?p=3792#4131cd"
     }
    ]
-  }
+  },
+  "title_tag": "Kufr: meaning in Islam and its types",
+  "meta_desc": "Kufr (كفر) means disbelief or ingratitude, from a root meaning “to cover”. Its types, how it differs from shirk, and why Muslims are warned against takfir.",
+  "sections": [
+   {
+    "h": "Greater and lesser kufr",
+    "p": [
+     "Scholars divide the word by its effect:"
+    ],
+    "ul": [
+     "Greater <em>kufr</em> is to reject God, a prophet or what is plainly part of the religion, knowing it. It takes a person out of Islam.",
+     "Lesser <em>kufr</em> is a grave sin or an act of ingratitude that a text calls <em>kufr</em>. The one who does it remains a Muslim and must repent."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between kufr and shirk?",
+    "a": "Shirk is to give God a partner. Kufr is the wider word, for any rejection of faith. Every act of greater shirk is kufr."
+   },
+   {
+    "q": "What is the difference between kufr and kafir?",
+    "a": "Kufr is the disbelief. A kafir is the person who holds it."
+   }
+  ]
  },
  {
   "slug": "kutub",
@@ -554,7 +676,10 @@
    "shared-prophets"
   ],
   "type": "scripture",
-  "aliases": [],
+  "aliases": [
+   "Holy Books",
+   "Suhuf"
+  ],
   "lexicon": {
    "root": "ك ت ب",
    "notes": [
@@ -565,7 +690,40 @@
      "url": "https://arabiclexicon.hawramani.com/?p=3645#c1abab"
     }
    ]
-  }
+  },
+  "title_tag": "Kutub: meaning, and the four holy books",
+  "meta_desc": "Kutub (كتب) means books: the scriptures God revealed. The Torah, Psalms, Gospel and Quran, the prophets who received them, and what belief in them asks.",
+  "sections": [
+   {
+    "h": "The books and their prophets",
+    "p": [
+     "The Quran names these revelations:"
+    ],
+    "ul": [
+     "The scrolls (<em>ṣuḥuf</em>): Abraham and Moses",
+     "The Torah (<em>Tawrāt</em>): Moses",
+     "The Psalms (<em>Zabūr</em>): David",
+     "The Gospel (<em>Injīl</em>): Jesus",
+     "The Quran: Muhammad (peace be upon him)"
+    ]
+   },
+   {
+    "h": "What belief in the books means",
+    "p": [
+     "A Muslim believes that God revealed them all, that each was true guidance for those who received it, and that the Quran is the last and the measure of the rest, “guarding it in safety” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=48\">5:48</a>). What is read under the older names today has passed through many hands, so a Muslim tests it by the Quran."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does kutub mean in Arabic?",
+    "a": "Books. It is the plural of kitab."
+   },
+   {
+    "q": "How many holy books are there in Islam?",
+    "a": "The Quran names four books and the scrolls of Abraham and Moses. God gave revelation to other prophets too, whose names and books He has not told us."
+   }
+  ]
  },
  {
   "slug": "kabbara",

@@ -150,16 +150,18 @@
   "tr": "Hājar",
   "def": "Hagar, mother of Ishmael, whose search for water for her son is remembered in the rite of Safa and Marwa.",
   "what": [
-   "Ibn Abbas relates in Sahih al-Bukhari that Hagar, an Egyptian given to Sarah, was left with her infant son in the barren valley of Mecca. She ran seven times between Safa and Marwa in search of help, until Gabriel struck the ground and the spring of Zamzam came forth. Pilgrims repeat her search in the <em>saʿy</em>."
+   "Abraham brought Hagar and her infant son to the barren valley of Mecca. She asked him, “Has Allah ordered you to do so?” He said yes, and she answered, “Then He will not neglect us” (<a href=\"https://sunnah.com/bukhari:3364\">Sahih al-Bukhari 3364</a>). When the water ran out, she ran seven times between Safa and Marwa in search of help, until Gabriel struck the ground and the spring of Zamzam came forth. Pilgrims repeat her search in the <em>saʿy</em>."
   ],
   "misread": "",
   "sources": [
-   "Where the Bible describes her expulsion (<a href=\"https://thebible.exposed/bible/genesis/21/\">Genesis 21</a>), the Muslim tradition has her settled by Abraham on God’s command. The Prophet (peace be upon him) said, “may God have mercy on the mother of Ishmael; if she had left Zamzam alone, it would be a flowing spring” (<a href=\"https://sunnah.com/bukhari:2368\">Sahih al-Bukhari 2368</a>)."
+   "Where the Bible describes her expulsion (<a href=\"https://thebible.exposed/bible/genesis/21/\">Genesis 21</a>), the Muslim tradition has her settled by Abraham on God’s command. The Prophet (peace be upon him) said, “May Allah be merciful to the mother of Ishmael! If she had left the water of Zamzam (fountain) as it was”, it “would have been a flowing stream” (<a href=\"https://sunnah.com/bukhari:2368\">Sahih al-Bukhari 2368</a>).",
+   "Abraham’s prayer for them is in the Quran: “I have made some of my offspring to dwell in a valley without cultivation, by Thy Sacred House” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=37\">14:37</a>). Genesis also tells of the angel who called to her in the desert and of the well that saved her son (<a href=\"https://thebible.exposed/bible/genesis/21/#v17\">Genesis 21:17–19</a>)."
   ],
   "terms": [
    "ishmael",
    "safa-and-marwa",
-   "hajj"
+   "hajj",
+   "abraham"
   ],
   "articles": [
    "five-pillars-explained",
@@ -169,8 +171,24 @@
   ],
   "aliases": [
    "Hagar",
-   "Hajar",
-   "Ajar"
+   "Ajar",
+   "Hajra"
+  ],
+  "title_tag": "Hajar: Hagar in Islam and Zamzam",
+  "meta_desc": "Hajar (هاجر) is Hagar, wife of Abraham and mother of Ishmael. Her search between Safa and Marwa, the spring of Zamzam, and the rite that recalls her.",
+  "faq": [
+   {
+    "q": "Is Hajar mentioned in the Quran?",
+    "a": "Her name does not appear. Abraham’s prayer in 14:37 speaks of the family he settled at Mecca, and 2:158 makes Safa and Marwa part of the pilgrimage."
+   },
+   {
+    "q": "Who was Hajar to Abraham?",
+    "a": "She was his wife and the mother of his first son, Ishmael, from whose line Muhammad (peace be upon him) came."
+   },
+   {
+    "q": "What does her story teach?",
+    "a": "Trust in God joined with effort. She believed that God would not abandon her, and she ran for water all the same."
+   }
   ]
  },
  {
@@ -1706,7 +1724,9 @@
    "hadith-al-sahih-al",
    "hadith-al-daif-al",
    "isnad",
-   "tirmidhi-al"
+   "tirmidhi-al",
+   "tawatur",
+   "jarh-wal-tadil-al"
   ],
   "articles": [],
   "type": "scripture",
@@ -1728,7 +1748,38 @@
      "url": "https://arabiclexicon.hawramani.com/?p=1566#1cbf8e"
     }
    ]
-  }
+  },
+  "title_tag": "Hasan hadith: meaning and grade",
+  "meta_desc": "A hasan hadith is a “good” report: a connected chain with a narrator slightly below the highest precision. How it ranks beside sahih and daif.",
+  "sections": [
+   {
+    "h": "Sahih, hasan and daʿif",
+    "p": [
+     "The scholars of hadith grade a report by its chain and its text:"
+    ],
+    "ul": [
+     "<em>Ṣaḥīḥ</em>, sound: a connected chain of upright narrators with exact memory, free of hidden defects.",
+     "<em>Ḥasan</em>, good: the same conditions, with a narrator whose memory is a little less exact.",
+     "<em>Ḍaʿīf</em>, weak: a break in the chain, or a narrator who fails the test."
+    ]
+   },
+   {
+    "h": "Two kinds of hasan",
+    "p": [
+     "A report may be <em>ḥasan</em> in itself (<em>li-dhātihi</em>), on the strength of its own chain. It may also be <em>ḥasan</em> through others (<em>li-ghayrihi</em>), when a slight weakness is made good by separate chains that carry the same report."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a hasan hadith be used in law?",
+    "a": "Yes. Jurists accept it as evidence, as they do the sahih, and prefer the sahih where the two conflict."
+   },
+   {
+    "q": "What does hasan sahih mean?",
+    "a": "It is al-Tirmidhi’s phrase. The common explanation is that the report has more than one chain, one hasan and one sahih, or that critics differed between the two grades."
+   }
+  ]
  },
  {
   "slug": "hadith-al-mawdu-al",

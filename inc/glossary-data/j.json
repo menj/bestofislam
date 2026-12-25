@@ -441,7 +441,8 @@
   ],
   "misread": "That it was a ransom or extortion, “convert or pay”.",
   "sources": [
-   "Treaties of the early period, such as that with the Christians of Najran, set a fixed sum and promise safety for their churches and clergy. The Quran’s phrase “while they are subdued” was read by some jurists, among them al-Shafi’i, as accepting the authority of the state’s law. Practice varied by time and ruler, and Muslims do not claim that every ruler honoured the ideal. Today the tax has no place in most states, where non-Muslims are citizens."
+   "Treaties of the early period, such as that with the Christians of Najran, set a fixed sum and promise safety for their churches and clergy. The Quran’s phrase “and feel themselves subdued” was read by some jurists, among them al-Shafi’i, as accepting the authority of the state’s law. The law bound the ruler, and a ruler who wronged the payers broke it. Today the tax has no place in most states, where non-Muslims are citizens.",
+   "The Prophet (peace be upon him) made himself the advocate of the protected person: “if anyone wrongs a contracting man, or diminishes his right, or forces him to work beyond his capacity, or takes from him anything without his consent, I shall plead for him on the Day of Judgment” (<a href=\"https://sunnah.com/abudawud:3052\">Sunan Abi Dawud 3052</a>)."
   ],
   "terms": [
    "dhimmi",
@@ -453,7 +454,8 @@
   ],
   "type": "law",
   "aliases": [
-   "Jizyah"
+   "Jizyah",
+   "Jizya Tax"
   ],
   "lexicon": {
    "root": "ج ز ي",
@@ -469,7 +471,42 @@
   "faruqi": {
    "page": 27,
    "term": "JIZYAH"
-  }
+  },
+  "title_tag": "Jizya: meaning, amount and exemptions",
+  "meta_desc": "Jizya was a yearly tax on non-Muslim men under Muslim rule, in return for protection. How much it was, who was exempt, and when it ended.",
+  "sections": [
+   {
+    "h": "How much was the jizya?",
+    "p": [
+     "Abu Yusuf, chief judge under Harun al-Rashid, records three yearly rates in <em>Kitāb al-Kharāj</em>:"
+    ],
+    "ul": [
+     "48 dirhams for the wealthy",
+     "24 dirhams for those of middling means",
+     "12 dirhams for the labourer and the workman"
+    ]
+   },
+   {
+    "h": "Jizya and zakat",
+    "p": [
+     "Muslims paid the zakat and were liable for military service. Non-Muslim men paid the jizya and were free of both. Women, children, monks devoted to worship and those unable to work paid no jizya. Abu Yusuf tells of Umar meeting an aged non-Muslim who was begging. He said that the community had not been just to the man, and he gave him support from the public treasury."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is jizya in the Quran?",
+    "a": "Yes, once, in Quran 9:29, revealed at a time of war with the Byzantines."
+   },
+   {
+    "q": "Is jizya still used today?",
+    "a": "No Muslim state collects it as a tax on its citizens. The Ottoman state abolished it in 1856."
+   },
+   {
+    "q": "Did people convert to escape the jizya?",
+    "a": "A convert took on the zakat in its place. The jurists forbade forcing anyone to convert, and large Christian and Jewish communities lived under Muslim rule for centuries."
+   }
+  ]
  },
  {
   "slug": "job",
@@ -800,24 +837,27 @@
   "tr": "al-Jarḥ wa-l-Taʿdīl",
   "def": "The science of assessing hadith narrators: their faults (jarḥ) or their reliability (taʿdīl).",
   "what": [
-   "<em>Jarḥ</em> means wounding, that is, finding fault in a narrator, and <em>taʿdīl</em> means declaring him upright. The science investigates the people who passed on hadith so as to judge whether each is trustworthy or not, looking at their honesty, memory and accuracy. It is a main tool for judging the strength of a chain of transmission. The practice rests on the Quranic instruction to verify news brought by a wrongdoer (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=6\">49:6</a>). Early critics such as Yahya ibn Maʿin and Ahmad ibn Hanbal gave opinions on thousands of narrators, and Ibn Abi Hatim al-Razi compiled a large work titled <em>al-Jarḥ wa-l-Taʿdīl</em>. The science produced detailed biographical dictionaries of narrators."
+   "<em>Jarḥ</em> means wounding, that is, finding fault in a narrator, and <em>taʿdīl</em> means declaring him upright. The science investigates the people who passed on hadith so as to judge whether each is trustworthy or not, looking at their honesty, memory and accuracy. It is a main tool for judging the strength of a chain of transmission. The practice rests on the Quran: “If a wicked person comes to you with any news, ascertain the truth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=49&amp;verse=6\">49:6</a>). Early critics such as Yahya ibn Maʿin and Ahmad ibn Hanbal gave opinions on thousands of narrators, and Ibn Abi Hatim al-Razi compiled a large work titled <em>al-Jarḥ wa-l-Taʿdīl</em>. The science produced detailed biographical dictionaries of narrators."
   ],
   "misread": "Some read it as slander or backbiting, though Muslim, in the introduction to his Sahih, treats it as a duty of protecting the religion from false reports.",
   "sources": [
-   "Scholars set rules for the science, including that criticism must be based on knowledge and explained when it is severe, and that it must be done for the sake of the faith and not out of personal dislike."
+   "Scholars set rules for the science, including that criticism must be based on knowledge and explained when it is severe, and that it must be done for the sake of the faith and free of personal dislike."
   ],
   "terms": [
    "hadith",
    "isnad",
    "sahih",
-   "ilal-al-hadith"
+   "ilal-al-hadith",
+   "hadith-al-hasan-al",
+   "tawatur"
   ],
   "articles": [],
   "type": "scripture",
   "aliases": [
    "Al-Jarh wal-Ta'dil",
    "Jarh Wa Tadil",
-   "Jarh And Tadil"
+   "Jarh And Tadil",
+   "Ilm al-Rijal"
   ],
   "faruqi": {
    "page": 49,
@@ -833,7 +873,34 @@
      "url": "https://arabiclexicon.hawramani.com/?p=3260#7b725b"
     }
    ]
-  }
+  },
+  "title_tag": "Jarh wa ta’dil: grading hadith narrators",
+  "meta_desc": "Al-jarh wa al-ta’dil is the science that judges hadith narrators as reliable or weak. Its basis in the Quran, its rules, its terms and its great critics.",
+  "sections": [
+   {
+    "h": "The grades",
+    "p": [
+     "Critics used a set vocabulary, so that a reader could tell at a glance how far to trust a narrator:"
+    ],
+    "ul": [
+     "<em>Thiqa</em>: trustworthy in character and exact in memory.",
+     "<em>Ṣadūq</em>: truthful, with some slips.",
+     "<em>Layyin</em> or <em>ḍaʿīf</em>: weak.",
+     "<em>Matrūk</em>: abandoned; his reports are left aside.",
+     "<em>Kadhdhāb</em>: a liar; his reports are rejected as forged."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the meaning of jarh and ta’dil?",
+    "a": "Jarh is to wound, and so to find fault with a narrator. Ta’dil is to declare him upright and reliable."
+   },
+   {
+    "q": "Why does the science matter?",
+    "a": "It opened every chain to checking. The biographical dictionaries record the teachers, lives and memories of thousands of narrators, so that a reader can test a report by the people who carried it."
+   }
+  ]
  },
  {
   "slug": "jaza",
@@ -965,10 +1032,12 @@
   "tr": "Jubba",
   "def": "A long, loose outer garment, open at the front, worn over other clothes.",
   "what": [
-   "<em>Jubba</em> is an outer garment, commonly long, loose and open at the front, often with wide sleeves, worn over the other clothes. Faruqi lists it among the items of Muslim dress described as outer covering clothes. It is worn by scholars and by many other men in the Arab world and parts of Africa and Asia, in a range of fabrics and cuts. A hadith in Sahih al-Bukhari and Sahih Muslim reports that on a journey the Prophet (peace be upon him) wore a Syrian <em>jubba</em> with narrow sleeves, and washed his arms by drawing them from beneath it. The garment is a matter of custom and not a requirement of the faith."
+   "<em>Jubba</em> is an outer garment, commonly long, loose and open at the front, often with wide sleeves, worn over the other clothes. Faruqi lists it among the items of Muslim dress described as outer covering clothes. It is worn by scholars and by many other men in the Arab world and parts of Africa and Asia, in a range of fabrics and cuts. A hadith in Sahih al-Bukhari and Sahih Muslim reports that on a journey the Prophet (peace be upon him) wore a Syrian <em>jubba</em> with narrow sleeves, and washed his arms by drawing them from beneath it. The garment is a custom. The faith asks for modest and clean dress and leaves the cut to each people."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Al-Mughira ibn Shuʿba, who poured the water for him on that journey, tells of the cloak and its tight sleeves (<a href=\"https://sunnah.com/bukhari:363\">Sahih al-Bukhari 363</a>; <a href=\"https://sunnah.com/bukhari:5798\">Sahih al-Bukhari 5798</a>)."
+  ],
   "terms": [
    "immah",
    "modesty-and-dress",
@@ -995,7 +1064,19 @@
      "url": "https://arabiclexicon.hawramani.com/?p=10577#591350"
     }
    ]
-  }
+  },
+  "title_tag": "Jubbah: meaning and Islamic dress",
+  "meta_desc": "A jubbah (جبة) is a long, loose outer garment worn by Muslim men, and by scholars above all. Its place in the hadith and how it differs from a thobe.",
+  "faq": [
+   {
+    "q": "What is the difference between a jubbah and a thobe?",
+    "a": "A thobe is an ankle-length shirt, worn as the main garment. A jubbah in the older sense is a coat, open in front, worn over it. In South Asia, Malaysia and Britain people often call the thobe itself a jubbah."
+   },
+   {
+    "q": "Must a Muslim man wear a jubbah?",
+    "a": "No. Any clean and modest clothing that covers what must be covered is enough, for prayer as well."
+   }
+  ]
  },
  {
   "slug": "jumuah-al",

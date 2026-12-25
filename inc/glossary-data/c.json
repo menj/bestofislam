@@ -821,13 +821,14 @@
   "type": "topic",
   "ar": "هلال",
   "tr": "Hilāl",
-  "def": "The crescent is a late symbol, not found in the Quran or the first centuries of Islam; Ramadan is begun by sighting the new moon.",
+  "def": "A sign of time in the Quran, where new moons mark the months; as an emblem of Islam it is late, and spread through the Ottoman flag.",
   "what": [
-   "The Quran says that the new moons are “markers of time for people and for the pilgrimage” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=189\">2:189</a>). The early Muslims had plain flags, and the crescent was adopted widely only under the Ottomans, who took it from the city of Constantinople, where it was an emblem of the Byzantines. It appears today on flags and in the name of the Red Crescent."
+   "The Quran speaks of the new moons as a calendar: “They are but signs to mark fixed periods of time in (the affairs of) men, and for Pilgrimage” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=189\">2:189</a>). The Prophet (peace be upon him) said, “Start fasting on seeing the crescent (of Ramadan), and give up fasting on seeing the crescent (of Shawwal)” (<a href=\"https://sunnah.com/bukhari:1909\">Sahih al-Bukhari 1909</a>).",
+   "The crescent as a badge of Islam is much later. The first Muslims had no such emblem. The crescent was known in the ancient world long before Islam, and the city of Byzantium used it on its coins. It became linked with Muslims through the Ottoman state, whose navy was given a red flag with a white star and crescent in 1793. The star and crescent became the Ottoman national flag in 1844, and other Muslim countries later took it up. It appears today on mosques and flags and in the name of the Red Crescent."
   ],
   "misread": "That the crescent shows Islam worships a moon god.",
   "sources": [
-   "Muslim worship is directed to God alone, as the Quran says: “do not prostrate to the sun or the moon, but prostrate to God who created them” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=41&amp;verse=37\">41:37</a>). A symbol on a flag adds no doctrine, and the crescent was as much a Christian-Byzantine emblem as a Muslim one."
+   "Muslim worship is directed to God alone: “Do not prostrate to the sun and the moon, but prostrate to Allah, Who created them” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=41&amp;verse=37\">41:37</a>). An emblem on a flag adds no doctrine and carries no act of worship."
   ],
   "terms": [
    "allah",
@@ -836,10 +837,12 @@
    "allahumma-ahillahu-alayna-bil-yumni"
   ],
   "articles": [
-   "who-is-allah"
+   "who-is-allah",
+   "is-allah-baal-or-hubal"
   ],
   "aliases": [
-   "Crescent Moon Symbol"
+   "Crescent Moon Symbol",
+   "Star And Crescent"
   ],
   "lexicon": {
    "root": "ه ل ل",
@@ -860,7 +863,23 @@
    "source": "https://pixabay.com/photos/moon-crescent-moon-universe-crater-7362632/",
    "width": 800,
    "height": 533
-  }
+  },
+  "title_tag": "Crescent moon and star: is it Islamic?",
+  "meta_desc": "The crescent and star became a Muslim emblem through the Ottoman flag. The Quran gives the new moon one task: to mark months, Ramadan and the Hajj.",
+  "faq": [
+   {
+    "q": "What does the crescent moon and star mean in Islam?",
+    "a": "It has no meaning in the Quran or the hadith. It is a cultural emblem that came through the Ottoman flag. The new moon itself marks the start of each Islamic month."
+   },
+   {
+    "q": "Is the crescent the symbol of Islam?",
+    "a": "Many people use it as one. The religion itself appointed no symbol. The declaration of faith, the prayer and the Kaaba are what Muslims share everywhere."
+   },
+   {
+    "q": "Do Muslims worship the moon?",
+    "a": "No. Quran 41:37 forbids prostrating to the sun and the moon and commands worship of the One who made them."
+   }
+  ]
  },
  {
   "slug": "crucifixion",
