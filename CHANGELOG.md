@@ -6,6 +6,15 @@ versioning.
 
 ## [Unreleased]
 
+## [1.229.1] - 2026-12-25
+
+### Fixed
+
+- ʿAdhab and Hujjah paraphrase Quran 17:15. The checking text of Yusuf Ali has a typing error in that verse, and 1.229.0 had quoted it.
+- Hazrat cites Quran 9:100 for the prayer said after the names of the Companions. Verse 33:56 speaks of the Prophet.
+- Sabir gives the right grammar for the form sabirin, and Hujjah for the ending of Ḥujjat al-Islām.
+- `BOI_GLOSSARY_VERSION` is 41.
+
 ## [1.229.0] - 2026-12-24
 
 ### Changed
