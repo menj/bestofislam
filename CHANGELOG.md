@@ -6,6 +6,19 @@ versioning.
 
 ## [Unreleased]
 
+## [1.234.0] - 2026-12-25
+
+### Changed
+
+- 176 articles, with their notes, captions, abstracts and excerpts, follow the Manual of Style rules of 1.233.0: an en dash in ranges of verses, pages and years, three full stops with a non-breaking space for an ellipsis, and "per cent". No wording and no address changes, apart from the title of the article on political Islam, which now reads "84 per cent".
+- Two Glossary entries, Paul and Shia, have en dashes in ranges written with "to". `BOI_GLOSSARY_VERSION` is 46.
+- `bin/check-voice.py` checks these rules in everything readers see, and catches AD and BC. `tests/abstract-test.php` allows an en dash between numbers.
+
+### Fixed
+
+- Verse links in nine articles that ended in the middle of a reference, such as the 1 of 13, now cover the whole reference.
+- Two captions date Papyrus 46 to about 200 CE, by the site's rule for years.
+
 ## [1.233.0] - 2026-12-25
 
 ### Added

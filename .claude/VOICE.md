@@ -190,4 +190,4 @@ Where the house rule stands and Wikipedia's does not:
 - Pullquotes in articles.
 - Curly or straight quotation marks: either is kept as typed, since WordPress sets them.
 
-`bin/check-voice.py` checks ranges, the ellipsis, "and/or", percentages, eras, decades and dates in the Glossary (the rules named `mos-`). The articles follow the same rules in new and revised text.
+`bin/check-voice.py` checks ranges, the ellipsis, "and/or", percentages, eras, decades and dates in articles, notes, titles, excerpts, abstracts, captions, pages and the Glossary (the rules named `mos-`).
