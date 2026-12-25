@@ -370,5 +370,8 @@
  "php:inc/settings.php": [
   "underscores",
   "highlight"
+ ],
+ "glossary:nation-of-islam": [
+  "percent"
  ]
 }

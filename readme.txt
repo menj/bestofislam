@@ -831,7 +831,7 @@ Earlier releases are in CHANGELOG.md.
 == Upgrade Notice ==
 
 = 1.233.0 =
-Back up the database, replace the theme files, then open any admin page. Sixty-three Glossary entries update. Entries you edited keep your text.
+Back up the database, replace the theme files, then open any admin page. Sixty-four Glossary entries update. Entries you edited keep your text.
 
 = 1.232.0 =
 Back up the database, replace the theme files, then open any admin page. Thirty-two Glossary entries update. Entries you edited keep your text.
