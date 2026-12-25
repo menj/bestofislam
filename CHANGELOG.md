@@ -6,6 +6,10 @@ versioning.
 
 ## [Unreleased]
 
+### Fixed
+
+- The upgrade note for 1.235.0 in `docs/UPGRADING.md` no longer suggests ticking edited articles on the Content tab, which would replace their text.
+
 ## [1.235.0] - 2026-12-25
 
 ### Changed

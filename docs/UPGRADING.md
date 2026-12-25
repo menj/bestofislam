@@ -64,7 +64,7 @@ twice.
 
 ## Upgrading to 1.235.0
 
-Twenty-six seeded articles gain a "Questions people ask" section and small wording changes. Articles that have not been edited since the theme wrote them update on the first page load; any you edited are listed on the Content tab, where you can tick them to take the new text.
+Back up the database, replace the theme files, then open any admin page. Twenty-six seeded articles gain a "Questions people ask" section and small wording changes. An article you edited in WordPress keeps your text and is listed on the Content tab with its differences; tick only articles you have not edited, since a ticked article is replaced with this version's text. No address and no setting changes.
 
 ## Upgrading to 1.234.0
 
