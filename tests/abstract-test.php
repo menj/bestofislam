@@ -79,7 +79,7 @@ check( array() === array_diff( array_keys( $data ), $slugs ), 'no abstract for a
 foreach ( $data as $slug => $text ) {
 	$words = str_word_count( $text );
 	check( $words >= 55 && $words <= 110, "$slug: 55 to 110 words ($words)" );
-	check( ! preg_match( '/\x{2014}|\x{2013}/u', $text ), "$slug: no em or en dash" );
+	check( ! preg_match( '/\x{2014}|(?<!\d)\x{2013}|\x{2013}(?!\d)/u', $text ), "$slug: no em dash, and an en dash only in a range of numbers" );
 	check( ! preg_match( "/\\b\\w+n't\\b|\\b(it|that|there|we|they|what)'s\\b/i", $text ), "$slug: no contractions" );
 	check( false === strpos( $text, 'Muhammad' ) || false !== strpos( $text, 'peace be upon him' ), "$slug: (peace be upon him) with Muhammad" );
 }

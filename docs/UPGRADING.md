@@ -62,6 +62,12 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.234.0
+
+Back up the database, replace the theme files, then open any admin page. The content sync gives 176 articles small punctuation changes, and WordPress records today as the date each was updated. An article you edited in WordPress keeps your text and is listed on the Content tab with its differences. No address and no setting changes.
+
+If you come from an earlier version, follow the notes below as well.
+
 ## Upgrading to 1.233.0
 
 Back up the database, replace the theme files, then open any admin page. The Glossary update expands thirty-nine entries and corrects the punctuation of twenty-five more; `CHANGELOG.md` names the thirty-nine. An entry you edited in WordPress keeps your text and is not listed on the Content tab. No address and no setting changes.

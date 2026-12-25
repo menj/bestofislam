@@ -16,13 +16,13 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.233.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.234.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
 | Settings | One option, `boi_settings` (`BOI_OPTION_KEY`); nine tabs under Appearance, Theme Options (`themes.php?page=boi-settings`): Display, Schema, Voting, Content, Search engines, Access, Security, Images, Errors. Contextual Links has its own screen (`boi_cl`) with Domains, Phrases and Rules |
 | Seeded content | 8 sections, 23 categories, 164 tags (lowercase names), 277 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 806 Glossary entries (`inc/glossary-data/`) |
-| Data versions | `BOI_GLOSSARY_VERSION` 45, `BOI_TERMS_VERSION` 4 |
+| Data versions | `BOI_GLOSSARY_VERSION` 46, `BOI_TERMS_VERSION` 4 |
 | Votes table | `{prefix}_boi_votes` |
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
 | Drop-in marker | `Best of Islam error drop-in` (`BOI_ERR_MARKER`); static copies in `wp-content/bestofislam-errors/` |
@@ -1044,7 +1044,7 @@ The owner asked on 2026-12-19 that tags be lowercase, chosen for search and six 
 
 ### D89. Wikipedia's Manual of Style, adapted
 
-The owner asked on 2026-12-25 that the site adapt Wikipedia's Manual of Style. `.claude/VOICE.md` section 9 states the rules taken from it, on headings, quotations, ranges, dates, numbers, italics, capitals, lists and links, and the points where the house rule stands: the honorific after the Prophet's name, capitals for God's pronouns, the editorial *we*, the site's own point of view, pullquotes, and no em dashes. `bin/check-voice.py` checks the typographic rules in the Glossary (the rules named `mos-`). The articles are outside that check until their older verse and page ranges, written with a hyphen, are changed.
+The owner asked on 2026-12-25 that the site adapt Wikipedia's Manual of Style. `.claude/VOICE.md` section 9 states the rules taken from it, on headings, quotations, ranges, dates, numbers, italics, capitals, lists and links, and the points where the house rule stands: the honorific after the Prophet's name, capitals for God's pronouns, the editorial *we*, the site's own point of view, pullquotes, and no em dashes. `bin/check-voice.py` checks the typographic rules (named `mos-`) in everything readers see: articles, notes, titles, excerpts, abstracts, captions, pages and the Glossary. Law numbers, docket numbers and the dates of legal citations keep their form and are listed in `bin/voice-allow.json`.
 
 ### D88. Every article carries a pullquote
 

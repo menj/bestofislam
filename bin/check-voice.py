@@ -62,12 +62,12 @@ MOS = [('mos-range', re.compile(r'(?<![\d/.-])\d{1,4}-\d{1,4}(?![\d-])'), True),
        ('mos-percent-word', re.compile(r'\bpercent\b', re.I), False),
        ('mos-and-or', re.compile(r'\band/or\b', re.I), False),
        ('mos-range-words', re.compile(r'\b(?:from|between)\s+[\d:]+(?: BCE| CE| AH)?–\d', re.I), False),
-       ('mos-era', re.compile(r'\b(?:B\.C\.(?:E\.)?|C\.E\.|A\.D\.|A\.H\.)'), False),
+       ('mos-era', re.compile(r'\b(?:B\.C\.(?:E\.)?|C\.E\.|A\.D\.|A\.H\.)|\bAD \d|\d (?:AD|BC)\b'), False),
        ('mos-decade', re.compile(r"\b\d{3}0['’]s\b"), False),
        ('mos-date', re.compile(r'\b\d{1,2}(?:st|nd|rd|th) (?:of )?' + MONTH + r'\b|\b' + MONTH + r' \d{1,2}(?:st|nd|rd|th)?,? \d{3,4}\b'), False)]
-# Where they are enforced. The articles are to follow once their older ranges
-# are changed.
-MOS_SCOPE = ('glossary:',)
+# Everything readers see on the site; the documents and the PHP strings are out.
+MOS_SCOPE = ('article:', 'notes:', 'title:', 'excerpt:', 'abstract:', 'seo-title:', 'page:', 'section:', 'category:',
+             'question:', 'caption:', 'meme:', 'glossary:')
 
 RULES = [('vocabulary', re.compile(r'\b(?:' + VOCAB + r')\b', re.I)),
          ('sense', re.compile(r'\b(?:' + SENSE + r')\b', re.I)),
