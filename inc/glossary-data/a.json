@@ -313,20 +313,36 @@
   "epithet": "رضي الله عنه",
   "def": "A wealthy early Companion, one of the ten promised Paradise, known for honest trade and generosity.",
   "what": [
-   "He accepted Islam early, emigrated to Abyssinia and then to Medina, and fought at Badr and Uhud, where he was badly wounded. He was a merchant. A report in Sahih al-Bukhari says that when an Ansari offered him half his wealth he declined and asked only to be shown the market."
+   "He accepted Islam early, emigrated to Abyssinia and then to Medina, and fought at Badr and Uhud, where he was badly wounded. He was a merchant. When Saʿd ibn al-Rabiʿ, the richest man of the Ansar, offered him half his wealth, he answered, “May Allah bless your family and property for you; where is your market?” (<a href=\"https://sunnah.com/bukhari:3780\">Sahih al-Bukhari 3780</a>)."
   ],
   "misread": "",
   "sources": [
-   "He was among the ten to whom the Prophet (peace be upon him) gave news of Paradise, and he gave large sums in charity for the army. He died in 652 CE."
+   "He was among the ten to whom the Prophet (peace be upon him) gave news of Paradise (<a href=\"https://sunnah.com/tirmidhi:3747\">Jamiʿ al-Tirmidhi 3747</a>), and he gave large sums in charity for the army. He died in 652 CE.",
+   "He supplied the hadith that settled what to do in an epidemic: do not go to a land where plague has broken out, and do not flee from it if you are already there (<a href=\"https://sunnah.com/bukhari:5729\">Sahih al-Bukhari 5729</a>). Umar thanked God and turned back."
   ],
   "terms": [
    "companions-of-the-prophet",
-   "zakat"
+   "zakat",
+   "rizq"
   ],
   "articles": [
    "companions-who-started-with-nothing"
   ],
-  "aliases": []
+  "aliases": [
+   "Abd Al-Rahman Ibn Awf"
+  ],
+  "title_tag": "Abdul Rahman ibn Awf: the merchant",
+  "meta_desc": "Abdul Rahman ibn Awf came to Medina with nothing, asked only for the market, and became one of the richest and most generous of the Companions.",
+  "faq": [
+   {
+    "q": "What can a Muslim in business learn from him?",
+    "a": "He refused charity, worked with his hands in the open market, traded honestly and gave without counting. In his hands wealth was a trust from God."
+   },
+   {
+    "q": "What part did he play in choosing the third caliph?",
+    "a": "He was one of the six whom Umar named. He gave up his own claim, consulted the people of Medina, and gave his hand to Uthman."
+   }
+  ]
  },
  {
   "slug": "abdullah-ibn-abd-al-muttalib",
@@ -722,11 +738,13 @@
   "tr": "Abū Jahl",
   "def": "A leader of Quraysh and a bitter enemy of the Prophet (peace be upon him), killed at Badr in 624 CE.",
   "what": [
-   "His name was Amr ibn Hisham, and the Prophet’s followers called him Abu Jahl, “father of folly”. He led the opposition in Mecca, mocking the Prophet and persecuting the weak Muslims, among them Sumayya, who is regarded as the first martyr of Islam. He was killed at the battle of Badr in 2 AH."
+   "His name was Amr ibn Hisham, and the Prophet’s followers called him Abu Jahl, “father of ignorance”. He led the opposition in Mecca, mocking the Prophet and persecuting the weak Muslims, among them Sumayya, who is regarded as the first martyr of Islam. He was killed at the battle of Badr in 2 AH."
   ],
   "misread": "",
   "sources": [
-   "The Prophet is reported to have called him “the pharaoh of this community” (Musnad Ahmad). His son Ikrima later accepted Islam and was forgiven."
+   "The Prophet is reported to have called him “the pharaoh of this community” (Musnad Ahmad). His son Ikrima later accepted Islam and was forgiven.",
+   "He swore that if he saw Muhammad (peace be upon him) praying at the Kaaba he would tread on his neck. The Prophet said, “If he does so, the Angels will snatch him away” (<a href=\"https://sunnah.com/bukhari:4958\">Sahih al-Bukhari 4958</a>). The verses “Seest thou one who forbids- A votary when he (turns) to pray?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=96&amp;verse=9\">96:9–10</a>) are explained by this.",
+   "At Badr two young men of Medina struck him down (<a href=\"https://sunnah.com/bukhari:3141\">Sahih al-Bukhari 3141</a>), and Ibn Masʿud found him dying (<a href=\"https://sunnah.com/bukhari:3963\">Sahih al-Bukhari 3963</a>)."
   ],
   "terms": [
    "badr",
@@ -738,8 +756,23 @@
    "companions-who-started-with-nothing"
   ],
   "aliases": [
-   "Amr Ibn Hisham",
-   "Abu Jahl"
+   "Amr Ibn Hisham"
+  ],
+  "title_tag": "Abu Jahl: enemy of the Prophet",
+  "meta_desc": "Abu Jahl, “father of ignorance”, was the name Muslims gave ʿAmr ibn Hisham, the chief enemy of Islam in Mecca. His deeds, his death at Badr, and his son.",
+  "faq": [
+   {
+    "q": "What does Abu Jahl mean?",
+    "a": "“Father of ignorance”. Quraysh had called him Abu al-Hakam, “father of wisdom”."
+   },
+   {
+    "q": "Was Abu Jahl the Prophet’s uncle?",
+    "a": "No. He was of the clan of Makhzum. The uncle who opposed the Prophet was Abu Lahab."
+   },
+   {
+    "q": "Did he know that the Prophet was truthful?",
+    "a": "The biographers report his admission that his clan had competed with the clan of Hashim in every honour, and would not accept a prophet from them. His refusal was rivalry."
+   }
   ]
  },
  {
@@ -777,7 +810,10 @@
    "Abu Sufyan ibn Harb led the Meccan forces at Uhud and the Trench. When the Muslim army came to Mecca in 630 CE the Prophet (peace be upon him) announced that whoever enters the house of Abu Sufyan is safe. His son Muawiya later founded the Umayyad dynasty."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Before Islam he was called before the emperor Heraclius and asked about the Prophet. Though an enemy, he admitted that no one had known Muhammad to lie or to break his word (<a href=\"https://sunnah.com/bukhari:7\">Sahih al-Bukhari 7</a>). He said later that from that day he became sure that the Prophet would prevail.",
+   "His wife Hind told the Prophet that no family on earth had been more hateful to her than his, and that now none was dearer (<a href=\"https://sunnah.com/bukhari:3825\">Sahih al-Bukhari 3825</a>)."
+  ],
   "terms": [
    "quraysh",
    "mecca",
@@ -789,6 +825,22 @@
   ],
   "aliases": [
    "Abu Sufyan Ibn Harb"
+  ],
+  "title_tag": "Abu Sufyan: from enemy to Muslim",
+  "meta_desc": "Abu Sufyan ibn Harb led Mecca against the Muslims at Uhud and the Trench, bore witness before Heraclius, and accepted Islam in 630 CE.",
+  "faq": [
+   {
+    "q": "When did Abu Sufyan become a Muslim?",
+    "a": "On the eve of the conquest of Mecca, in January 630 CE (8 AH)."
+   },
+   {
+    "q": "Who were his children?",
+    "a": "Among them were Umm Habiba, who had accepted Islam early and married the Prophet, and Muʿawiya, the first Umayyad caliph."
+   },
+   {
+    "q": "Why did the Prophet honour his house?",
+    "a": "He gave safety to all who entered it, or who stayed behind their own doors. It won over a proud man and spared the city a battle."
+   }
   ]
  },
  {
@@ -803,7 +855,8 @@
   ],
   "misread": "",
   "sources": [
-   "He is not reported to have accepted Islam. Verses such as <a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=56\">28:56</a> say that guidance is God’s to give."
+   "The Quran reminds the Prophet of this care: “Did He not find thee an orphan and give thee shelter (and care)?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=93&amp;verse=6\">93:6</a>).",
+   "As Abu Talib was dying the Prophet asked him to say, “None has the right to be worshipped but Allah”. Abu Jahl, who was in the room, pressed him to keep the religion of his fathers, and his last words were that he was on the religion of Abd al-Muttalib (<a href=\"https://sunnah.com/bukhari:1360\">Sahih al-Bukhari 1360</a>). The Prophet grieved for him. The verse “thou wilt not be able to guide every one, whom thou lovest” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=56\">28:56</a>) is linked with that day."
   ],
   "terms": [
    "abdul-muttalib",
@@ -816,6 +869,22 @@
   ],
   "aliases": [
    "Abu Talib Ibn Abd Al-Muttalib"
+  ],
+  "title_tag": "Abu Talib: uncle of the Prophet",
+  "meta_desc": "Abu Talib raised Muhammad (peace be upon him) and shielded him from Quraysh for years. His life, the boycott, and the question of his faith.",
+  "faq": [
+   {
+    "q": "Did Abu Talib become a Muslim?",
+    "a": "The reports in al-Bukhari and Muslim say that he did not, and Sunni scholars follow them. Shiʿi scholars hold that he believed and kept his faith hidden so as to protect his nephew."
+   },
+   {
+    "q": "What does his story teach?",
+    "a": "Love, kinship and even service to the Prophet cannot stand in place of faith. The Prophet himself could only call. Guidance is from God."
+   },
+   {
+    "q": "Why is 619 CE called the Year of Sorrow?",
+    "a": "Abu Talib and Khadija both died in it, and the Prophet lost his protector and his wife within a short time."
+   }
   ]
  },
  {
@@ -2243,10 +2312,13 @@
   "tr": "Āmina",
   "def": "The mother of the Prophet (peace be upon him), who died about 577 CE, when he was six.",
   "what": [
-   "Aminah bint Wahb married Abdullah ibn Abdul Muttalib. After his early death she raised Muhammad with help from a wet-nurse of the Banu Sa’d, Halima, and died on the road from a visit to Medina at Abwa when he was about six. He was then cared for by his grandfather and then his uncle."
+   "Aminah bint Wahb married Abdullah ibn Abdul Muttalib. After his early death she raised Muhammad with help from a wet-nurse of the Banu Sa’d, Halima, and died on the road from a visit to Medina at Abwa when he was about six. He was then cared for by his grandfather and then his uncle.",
+   "She came from the clan of Zuhra, of Quraysh, whose line joins that of her husband a few generations back. Abdullah died on a trading trip before their son was born, or soon after by another account."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Quran speaks of the orphan’s childhood as a favour from God: “Did He not find thee an orphan and give thee shelter (and care)?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=93&amp;verse=6\">93:6</a>). The boy who lost father and mother grew to be the one who told his followers that whoever cares for an orphan will be beside him in Paradise (<a href=\"https://sunnah.com/bukhari:5304\">Sahih al-Bukhari 5304</a>)."
+  ],
   "terms": [
    "abdul-muttalib",
    "abdullah-ibn-abd-al-muttalib",
@@ -2255,7 +2327,25 @@
   "articles": [
    "women-in-the-prophets-life"
   ],
-  "aliases": []
+  "aliases": [
+   "Aminah Bint Wahb"
+  ],
+  "title_tag": "Aminah bint Wahb: mother of the Prophet",
+  "meta_desc": "Aminah bint Wahb was the mother of Muhammad (peace be upon him). Her family, her marriage to Abdullah, and her death at al-Abwa when he was six.",
+  "faq": [
+   {
+    "q": "Where is Aminah buried?",
+    "a": "At al-Abwa, between Mecca and Medina, where she died on the way home."
+   },
+   {
+    "q": "Who nursed the Prophet?",
+    "a": "Halima of the tribe of Saʿd, with whom he spent his first years in the desert, by the custom of the Meccan families."
+   },
+   {
+    "q": "Who raised him after she died?",
+    "a": "His grandfather Abd al-Muttalib for about two years, and then his uncle Abu Talib."
+   }
+  ]
  },
  {
   "slug": "anatomy",
@@ -3800,7 +3890,7 @@
   "faq": [
    {
     "q": "What is the difference between adhab and adab?",
-    "a": "They are unrelated words. ʿAdhab (عذاب) is punishment. Adab (أدب) is good manners and refinement."
+    "a": "They are unrelated words. ʿAdhab (<span lang=\"ar\" dir=\"rtl\">عذاب</span>) is punishment. Adab (<span lang=\"ar\" dir=\"rtl\">أدب</span>) is good manners and refinement."
    },
    {
     "q": "What does azab mean?",
@@ -4032,7 +4122,7 @@
   "faq": [
    {
     "q": "What is the difference between muhsin and muhsan?",
-    "a": "A muhsin (محسن) does good. A muhsan (محصن) is guarded by marriage and chastity. The Arabic roots are different."
+    "a": "A muhsin (<span lang=\"ar\" dir=\"rtl\">محسن</span>) does good. A muhsan (<span lang=\"ar\" dir=\"rtl\">محصن</span>) is guarded by marriage and chastity. The Arabic roots are different."
    }
   ]
  },
@@ -5109,7 +5199,7 @@
    },
    {
     "q": "Is Amal the same word as the girl’s name?",
-    "a": "No. The name Amal is usually أمل, “hope”, written with a different first letter from عمل, “deed”."
+    "a": "No. The name Amal is usually <span lang=\"ar\" dir=\"rtl\">أمل</span>, “hope”, written with a different first letter from <span lang=\"ar\" dir=\"rtl\">عمل</span>, “deed”."
    }
   ]
  },
@@ -5563,7 +5653,7 @@
    },
    {
     "q": "How is auzubillah spelt?",
-    "a": "أعوذ بالله. English spellings include a’udhu billah, auzubillah, audhubillah and authubillah."
+    "a": "<span lang=\"ar\" dir=\"rtl\">أعوذ بالله</span>. English spellings include a’udhu billah, auzubillah, audhubillah and authubillah."
    }
   ]
  },

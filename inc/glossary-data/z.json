@@ -284,11 +284,12 @@
   "tr": "al-Zabūr",
   "def": "The scripture God gave to David, usually identified with the Psalms.",
   "what": [
-   "The Quran says, “To David We gave the Zabur” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=163\">4:163</a>, <a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=55\">17:55</a>). It also quotes the Zabur: “We wrote in the Zabur, after the Reminder, that My righteous servants shall inherit the earth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=105\">21:105</a>), a line that matches <a href=\"https://thebible.exposed/bible/psalms/37/#v29\">Psalm 37:29</a>."
+   "The Quran says, “We gave to David (the gift of) the Psalms” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=55\">17:55</a>; also <a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=163\">4:163</a>). The Arabic word is <em>zabūr</em>, a writing. The Quran also quotes it: “Before this We wrote in the Psalms, after the Message (given to Moses): My servants the righteous, shall inherit the earth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=105\">21:105</a>). The line matches <a href=\"https://thebible.exposed/bible/psalms/37/#v29\">Psalm 37:29</a>."
   ],
   "misread": "",
   "sources": [
-   "The Book of Psalms as it now stands gathers poems ascribed to many authors beside David. Muslims believe in the Zabur that David received, and the Quran’s own quotation of it is found in the Psalms today."
+   "The Book of Psalms as it now stands gathers poems ascribed to many authors beside David. Muslims believe in the Zabur that David received, and the Quran’s own quotation of it is found in the Psalms today.",
+   "The Prophet (peace be upon him) said that “The reciting of the Zabur (i.e. Psalms) was made easy for David”, and that he ate only from what he earned with his own hands (<a href=\"https://sunnah.com/bukhari:3417\">Sahih al-Bukhari 3417</a>)."
   ],
   "terms": [
    "david",
@@ -302,7 +303,24 @@
   ],
   "aliases": [
    "Psalms",
-   "Zaboor"
+   "Zaboor",
+   "Zabur Of David"
+  ],
+  "title_tag": "Zabur: the book of David in Islam",
+  "meta_desc": "Zabur (الزبور) is the scripture God gave the prophet David, linked with the Psalms. What the Quran says of it, and how it relates to the Psalms today.",
+  "faq": [
+   {
+    "q": "Which prophet was given the Zabur?",
+    "a": "David, Dawud in Arabic."
+   },
+   {
+    "q": "Is the Zabur the same as the Book of Psalms?",
+    "a": "The Psalms hold what remains of it, together with the work of others. The book itself ascribes some of its poems to Asaph, to the sons of Korah, to Solomon and to Moses. A Muslim believes in the Zabur that God gave and tests today’s text by the Quran."
+   },
+   {
+    "q": "What does the Zabur contain?",
+    "a": "Praise, prayer and wisdom, by the common view of the commentators. It brought no new law, and David judged by the law of Moses."
+   }
   ]
  }
 ]

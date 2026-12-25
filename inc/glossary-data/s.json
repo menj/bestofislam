@@ -179,10 +179,13 @@
   "epithet": "رضي الله عنه",
   "def": "A Persian Companion who is said to have advised digging the trench around Medina.",
   "what": [
-   "Salman is reported to have come from Persia in search of the truth, passed through Christian teachers, and found the Prophet (peace be upon him) in Medina. Though once a slave, he was freed and honoured; the Prophet said, “Salman is of us, the people of the house” (al-Hakim). He proposed the trench at the battle of 627."
+   "Salman is reported to have come from Persia in search of the truth, passed through Christian teachers, and found the Prophet (peace be upon him) in Medina. He had been sold “by one master to another for more than ten times” (<a href=\"https://sunnah.com/bukhari:3946\">Sahih al-Bukhari 3946</a>), and the Muslims helped him to buy his freedom. He proposed the trench at the battle of 627."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet laid his hand on Salman and said that if faith were as far away as the Pleiades, men from his people would reach it (<a href=\"https://sunnah.com/bukhari:4897\">Sahih al-Bukhari 4897</a>). The great scholars who came from Persian lands, al-Bukhari and Muslim among them, are often named as its fulfilment.",
+   "He told his friend Abu al-Dardaʾ, who fasted and prayed without rest, “Your Lord has a right on you, your soul has a right on you, and your family has a right on you”. The Prophet said, “Salman has spoken the truth” (<a href=\"https://sunnah.com/bukhari:1968\">Sahih al-Bukhari 1968</a>)."
+  ],
   "terms": [
    "trench-battle-of-the",
    "companions-of-the-prophet"
@@ -191,7 +194,20 @@
    "companions-who-started-with-nothing"
   ],
   "aliases": [
-   "Salman The Persian"
+   "Salman The Persian",
+   "Salman Al-Farsi"
+  ],
+  "title_tag": "Salman al-Farisi: Salman the Persian",
+  "meta_desc": "Salman al-Farisi left Persia to look for the truth, passed through many masters and found the Prophet in Medina. His search, the trench and his wisdom.",
+  "faq": [
+   {
+    "q": "What was Salman’s religion before Islam?",
+    "a": "His family were Zoroastrians, by his own account in the biographies. He became a Christian, served several holy men in turn, and was told by the last of them that a prophet was about to appear in Arabia."
+   },
+   {
+    "q": "Where is Salman buried?",
+    "a": "At al-Madaʾin, south of Baghdad, where he had been governor. The town is called Salman Pak after him."
+   }
   ]
  },
  {
@@ -1360,7 +1376,7 @@
    },
    {
     "q": "How is salam written in Arabic?",
-    "a": "سلام. The full greeting is السلام عليكم."
+    "a": "<span lang=\"ar\" dir=\"rtl\">سلام</span>. The full greeting is <span lang=\"ar\" dir=\"rtl\">السلام عليكم</span>."
    },
    {
     "q": "Is salam the same as shalom?",

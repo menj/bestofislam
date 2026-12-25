@@ -64,17 +64,35 @@
    "Hafsa bint Umar married the Prophet after her first husband died at Badr. After the collection of the Quran’s leaves under Abu Bakr, the copy was kept in her care, and Uthman later borrowed it to make the standard copies, then returned it (<a href=\"https://sunnah.com/bukhari:4987\">Sahih al-Bukhari 4987</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Umar told how he sought a husband for his widowed daughter. He offered her to Uthman and to Abu Bakr, and then the Prophet himself asked for her hand (<a href=\"https://sunnah.com/bukhari:5122\">Sahih al-Bukhari 5122</a>). Her first husband, Khunays ibn Hudhafa, had fought at Badr.",
+   "The leaves gathered by Zayd ibn Thabit after the battle of Yamama stayed with Abu Bakr, then with Umar, and then with Hafsa (<a href=\"https://sunnah.com/bukhari:4986\">Sahih al-Bukhari 4986</a>)."
+  ],
   "terms": [
    "quran",
    "mushaf",
-   "abu-bakr"
+   "abu-bakr",
+   "umar-ibn-al-khattab"
   ],
   "articles": [
-   "women-in-the-prophets-life"
+   "women-in-the-prophets-life",
+   "uthman-copies"
   ],
   "aliases": [
-   "Hafsah"
+   "Hafsah",
+   "Hafsa Bint Umar"
+  ],
+  "title_tag": "Hafsa bint Umar: keeper of the Quran",
+  "meta_desc": "Hafsa bint Umar, wife of the Prophet and daughter of the second caliph, kept the first complete written copy of the Quran. Her life and her part in history.",
+  "faq": [
+   {
+    "q": "Why was the Quran kept with Hafsa?",
+    "a": "Umar left the leaves in her care when he died. She was a Mother of the Believers, and she is counted among the women who knew the Quran by heart and could read and write."
+   },
+   {
+    "q": "When did Hafsa die?",
+    "a": "In Medina, about 665 CE (45 AH), by the usual date."
+   }
   ]
  },
  {
@@ -403,14 +421,42 @@
    "Hamza accepted Islam in the second year after the Prophet’s call, after he struck Abu Jahl for insulting him, and was among the strongest of the Muslims. He fought at Badr, and was killed at Uhud by Wahshi, a slave of the Quraysh, and his body was mutilated. The Prophet is said to have wept for him, and called him “the master of the martyrs”."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He and the Prophet had been nursed by the same woman, and the Prophet called him “my foster brother” (<a href=\"https://sunnah.com/bukhari:2645\">Sahih al-Bukhari 2645</a>).",
+   "Wahshi told the story of the killing himself. He had been promised his freedom for it. He later accepted Islam, and in the wars after the Prophet’s death he went out against the false prophet Musaylima to “make amends for killing Hamza”, and struck him with the same weapon, a spear (<a href=\"https://sunnah.com/bukhari:4072\">Sahih al-Bukhari 4072</a>)."
+  ],
   "terms": [
    "aggression",
-   "badr"
+   "badr",
+   "abu-jahl",
+   "quraysh"
   ],
-  "articles": [],
+  "articles": [
+   "raids-badr-and-the-conquest-of-mecca"
+  ],
   "aliases": [
-   "Hamza Ibn Abd Al-Muttalib"
+   "Hamza Ibn Abd Al-Muttalib",
+   "Lion Of God"
+  ],
+  "title_tag": "Hamza ibn Abd al-Muttalib",
+  "meta_desc": "Hamza, uncle of the Prophet and “the Lion of God”, accepted Islam in Mecca and was killed at Uhud in 625 CE. His life, his death, and what followed.",
+  "sections": [
+   {
+    "h": "After Uhud",
+    "p": [
+     "The enemy had cut the bodies of the dead. The commentators connect with that day the verse that limits any answer: “catch them out no worse than they catch you out: But if ye show patience, that is indeed the best (course)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=16&amp;verse=126\">16:126</a>). The Prophet chose patience, and forbade mutilation. When Mecca fell to him in 630 CE, he took no revenge for his uncle."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How was Hamza related to the Prophet?",
+    "a": "He was his father’s brother, close to him in age, and his brother by nursing."
+   },
+   {
+    "q": "Where is Hamza buried?",
+    "a": "At the foot of Mount Uhud, north of Medina, with the other martyrs of the battle."
+   }
   ]
  },
  {
@@ -568,26 +614,51 @@
   "epithet": "رضي الله عنه",
   "def": "The elder grandson of the Prophet (peace be upon him) (625–670), who made peace with Muawiya to end the civil war.",
   "what": [
-   "Hasan, son of Ali and Fatima, was the Prophet’s grandson. The Prophet said of him “this son of mine is a master; God will make peace between two great groups of Muslims through him” (<a href=\"https://sunnah.com/bukhari:2704\">Sahih al-Bukhari 2704</a>). He became caliph after Ali’s death in 661 CE and gave up the office to Muawiya within months, to end the fighting. He died in 670 CE, reportedly poisoned."
+   "Hasan, son of Ali and Fatima, was the Prophet’s grandson. The Prophet said of him “This son of mine is a Saiyid (i.e. chief) and perhaps Allah will bring about an agreement between two sects of the Muslims through him” (<a href=\"https://sunnah.com/bukhari:3746\">Sahih al-Bukhari 3746</a>). He became caliph after Ali’s death in 661 CE and gave up the office to Muawiya within months, to end the fighting. He died in 670 CE, reportedly poisoned."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "Al-Baraʾ saw the Prophet carrying him on his shoulder and saying, “O Allah! I love him, so please love him” (<a href=\"https://sunnah.com/bukhari:3749\">Sahih al-Bukhari 3749</a>). Of the two brothers he said, “Al-Hasan and Al-Husain are the chiefs of the youths of Paradise” (<a href=\"https://sunnah.com/tirmidhi:3768\">Jamiʿ al-Tirmidhi 3768</a>), and called them “my two sweet basils in this world” (<a href=\"https://sunnah.com/bukhari:3753\">Sahih al-Bukhari 3753</a>)."
+  ],
   "terms": [
    "ali-ibn-abi-talib",
    "ahl-al-bayt",
    "fatima",
-   "husayn-ibn-ali"
+   "husayn-ibn-ali",
+   "caliph"
   ],
   "articles": [
    "scholars-who-shaped-islamic-study"
   ],
   "aliases": [
-   "Hasan B. Ali. B. Abi Talib"
+   "Hasan B. Ali. B. Abi Talib",
+   "Imam Hasan",
+   "Hasan Ibn Ali Ibn Abi Talib"
   ],
   "faruqi": [
    {
     "page": 29,
     "term": "AL ḤASAN"
+   }
+  ],
+  "title_tag": "Hasan ibn Ali: grandson of the Prophet",
+  "meta_desc": "Hasan ibn Ali (625–670 CE), elder grandson of the Prophet, gave up the caliphate to end a civil war among Muslims. His life, and what the Prophet said of him.",
+  "sections": [
+   {
+    "h": "The peace of 661 CE",
+    "p": [
+     "Hasan had an army “like mountains” behind him (<a href=\"https://sunnah.com/bukhari:2704\">Sahih al-Bukhari 2704</a>). He made terms with Muʿawiya and laid down his office to spare Muslim lives. Muslims called it the Year of Unity, and saw in it the fulfilment of the Prophet’s words, spoken when Hasan was a child."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why did Hasan give up the caliphate?",
+    "a": "To stop the bloodshed. He had the claim and the men, and he chose the unity of the community."
+   },
+   {
+    "q": "Where is Hasan buried?",
+    "a": "In al-Baqiʿ, the cemetery of Medina."
    }
   ]
  },
@@ -805,7 +876,8 @@
   "tr": "Hirakl",
   "def": "The Byzantine emperor (610–641), who according to Muslim sources received a letter from the Prophet (peace be upon him) inviting him to Islam.",
   "what": [
-   "Sahih al-Bukhari (the seventh hadith) relates that Heraclius, receiving the letter, sent for Arab traders in his territory. He asked Abu Sufyan, then still an enemy of the Prophet, about his family, his followers, his honesty and his teaching. Heraclius said that if what Abu Sufyan said was true, “he will rule the ground beneath my feet”. He did not accept Islam. The Byzantine and Armenian sources have little on this meeting."
+   "The Prophet (peace be upon him) sent Heraclius a letter after the treaty of Hudaybiyya. The emperor looked for someone who knew the sender, and Abu Sufyan, who was trading in Syria and was still an enemy of Islam, was brought to him (<a href=\"https://sunnah.com/bukhari:7\">Sahih al-Bukhari 7</a>).",
+   "Heraclius asked about the Prophet’s family, his followers, his honesty and his teaching. Abu Sufyan answered truthfully, since his companions stood behind him and would have reported a lie. Heraclius concluded: “If what you have said is true, he will very soon occupy this place underneath my feet”. His chiefs were in uproar, and he kept his throne and his religion."
   ],
   "misread": "",
   "sources": [],
@@ -813,8 +885,36 @@
    "byzantines",
    "abu-sufyan"
   ],
-  "articles": [],
-  "aliases": []
+  "articles": [
+   "muhammad-false-prophet-claim"
+  ],
+  "aliases": [],
+  "title_tag": "Heraclius and the Prophet’s letter",
+  "meta_desc": "The Byzantine emperor Heraclius (r. 610–641 CE) received a letter from the Prophet. What it said, what he asked Abu Sufyan, and how he answered.",
+  "sections": [
+   {
+    "h": "What the letter said",
+    "p": [
+     "It is addressed from “Muhammad the slave of Allah and His Apostle”. It greets “him, who follows the right path”, invites the emperor to Islam, and closes with the verse that calls the People of the Book “to common terms as between us and you: That we worship none but Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=64\">3:64</a>)."
+    ]
+   },
+   {
+    "h": "Heraclius in the Quran’s prophecy",
+    "p": [
+     "When the Persians had crushed his armies, the Quran foretold that the defeated Romans “will soon be victorious- Within a few years” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=30&amp;verse=3\">30:3–4</a>). Heraclius turned the war in the 620s and recovered Jerusalem from the Persians."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Did Heraclius become a Muslim?",
+    "a": "No. The report says that he recognised the signs of a prophet and drew back when his chiefs refused."
+   },
+   {
+    "q": "What did Heraclius ask Abu Sufyan?",
+    "a": "About the Prophet’s family, any earlier claim like his, the kind of people who followed him, their growing number, and his record of truth and good faith. He judged the answers to be those of a true prophet."
+   }
+  ]
  },
  {
   "slug": "hijab",
@@ -1220,7 +1320,8 @@
   "epithet": "عليه السلام",
   "def": "The prophet sent to the people of ʿĀd (7:65–72, 11:50–60), who rejected him.",
   "what": [
-   "Hud told his people to worship God alone, and said he asked no reward for it (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=50\">11:50–51</a>). They called him foolish and said that their gods had afflicted him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=53\">11:53–54</a>). He answered: “I put my trust in Allah, My Lord and your Lord! There is not a moving creature, but He hath grasp of its fore-lock” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=56\">11:56</a>). A violent wind destroyed them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=69&amp;verse=6\">69:6–8</a>). Chapter 11 is named after him."
+   "Hud told his people, “worship Allah! ye have no other god but Him”, and said that he asked no reward of them (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=50\">11:50–51</a>). They called him a fool and a liar (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=66\">7:66</a>) and said that one of their gods had struck him with madness (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=54\">11:54</a>). He answered: “I put my trust in Allah, My Lord and your Lord! There is not a moving creature, but He hath grasp of its fore-lock” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=56\">11:56</a>).",
+   "ʿAd were proud of their strength and their buildings. Hud asked them, “do ye get for yourselves fine buildings in the hope of living therein (for ever)?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=26&amp;verse=129\">26:129</a>)."
   ],
   "misread": "",
   "sources": [],
@@ -1229,10 +1330,38 @@
    "thamud",
    "kutub",
    "iram",
-   "ant"
+   "ant",
+   "prophets",
+   "noah"
   ],
   "articles": [],
-  "aliases": []
+  "aliases": [
+   "Prophet Hud"
+  ],
+  "title_tag": "Hud: the prophet of ʿAd in the Quran",
+  "meta_desc": "Hud (هود) is the Arab prophet sent to the powerful people of ʿAd. What he taught, how they answered, and the wind that destroyed them.",
+  "sections": [
+   {
+    "h": "The end of ʿAd",
+    "p": [
+     "They saw a cloud coming towards their valleys and said, “This cloud will give us rain!” It was the punishment they had dared him to bring (<a href=\"https://corpus.quran.com/translation.jsp?chapter=46&amp;verse=24\">46:24</a>). A furious wind raged against them “seven nights and eight days in succession” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=69&amp;verse=7\">69:7</a>), and by the morning nothing could be seen but their houses (<a href=\"https://corpus.quran.com/translation.jsp?chapter=46&amp;verse=25\">46:25</a>). God saved Hud and those who believed with him (<a href=\"https://corpus.quran.com/translation.jsp?chapter=11&amp;verse=58\">11:58</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Where did Hud live?",
+    "a": "The Quran places his people at al-Ahqaf, “the winding Sand-tracts” (46:21). Muslim tradition sets it in the south of Arabia, and a shrine in the Hadramawt valley of Yemen bears his name."
+   },
+   {
+    "q": "Is Hud in the Bible?",
+    "a": "The Bible does not tell of him or of ʿAd. Some writers compare his name with Eber in Genesis. The Quran makes no such link."
+   },
+   {
+    "q": "Which surah is named after Hud?",
+    "a": "Surah 11. It tells of Noah, Hud, Salih, Abraham, Lot, Shuʿayb and Moses."
+   }
+  ]
  },
  {
   "slug": "hudaybiyya",

@@ -265,10 +265,12 @@
   "tr": "Quraysh",
   "def": "The leading tribe of Mecca, guardians of the Kaaba and the tribe of the Prophet (peace be upon him).",
   "what": [
-   "The Quran has a surah named for them, which reminds them of the security of their trade caravans and bids them “worship the Lord of this House” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=106&amp;verse=1\">106:1–4</a>). The Prophet belonged to the clan of Hashim. Most Quraysh opposed him for years and many entered Islam after the conquest of Mecca in 630 CE."
+   "The Quran has a surah named for them, which reminds them of the security of their trade caravans and bids them “adore the Lord of this House” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=106&amp;verse=1\">106:1–4</a>). The Prophet (peace be upon him) belonged to the clan of Hashim. Most Quraysh opposed him for years and many entered Islam after the conquest of Mecca in 630 CE."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet said that God chose Kinana from the children of Ishmael, Quraysh from Kinana, Banu Hashim from Quraysh, and him from Banu Hashim (<a href=\"https://sunnah.com/muslim:2276\">Sahih Muslim 2276</a>). Nobility of birth earned no one a pass. He said that the best of them before Islam are the best in Islam “provided they comprehend the religious knowledge” (<a href=\"https://sunnah.com/bukhari:3495\">Sahih al-Bukhari 3495</a>)."
+  ],
   "terms": [
    "mecca",
    "kaaba",
@@ -277,10 +279,41 @@
   ],
   "articles": [
    "companions-who-started-with-nothing",
-   "questions-about-aisha"
+   "questions-about-aisha",
+   "what-the-pagans-of-mecca-said-about-allah"
   ],
   "aliases": [
-   "Quraish"
+   "Quraish",
+   "Koreish"
+  ],
+  "title_tag": "Quraysh: the tribe of the Prophet",
+  "meta_desc": "Quraysh (قريش) was the tribe that held Mecca and the Kaaba when Muhammad (peace be upon him) was born. Its clans, its trade, its opposition and its Islam.",
+  "sections": [
+   {
+    "h": "Clans of Quraysh",
+    "p": [
+     "The tribe was a group of clans, and many of the first Muslims and their fiercest enemies came from it:"
+    ],
+    "ul": [
+     "Hashim: the Prophet, Ali, Hamza and al-ʿAbbas",
+     "Taym: Abu Bakr",
+     "ʿAdi: Umar",
+     "Umayya, of ʿAbd Shams: Uthman and Abu Sufyan",
+     "Makhzum: Khalid ibn al-Walid and Abu Jahl",
+     "Asad: Khadija and al-Zubayr",
+     "Zuhra: Aminah and Abdul Rahman ibn Awf"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does the name Quraysh mean?",
+    "a": "The dictionaries offer several origins. One takes it from a word for gathering, because the tribe was gathered around Mecca by their ancestor Qusayy. Another takes it from trade and earning."
+   },
+   {
+    "q": "Why did Quraysh oppose the Prophet?",
+    "a": "His message struck at the idols that brought tribes and trade to Mecca, at the religion of their fathers, and at the rank of their chiefs over the poor and the enslaved."
+   }
   ]
  },
  {

@@ -392,10 +392,13 @@
   "tr": "Jālūt",
   "def": "The Quran’s story of David’s defeat of Goliath, in the kingship of Talut (Saul).",
   "what": [
-   "The Israelites asked their prophet for a king, and he told them “God has sent Talut as a king” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=247\">2:247</a>). When Talut tested the army at a river, only a few obeyed (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=249\">2:249</a>). Those who did said: “How oft, by Allah's will, Hath a small force vanquished a big one?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=249\">2:249</a>). “David killed Goliath, and God gave him kingship and wisdom” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=251\">2:251</a>)."
+   "After the time of Moses the Israelites asked their prophet for a king to lead them in battle. He told them, “Allah hath appointed Talut as king over you” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=247\">2:247</a>). They objected that he had no wealth. The prophet answered that God had chosen him and gifted him with “knowledge and bodily prowess”.",
+   "Talut tested his army at a stream, and most of them failed. The few who crossed with him said: “How oft, by Allah’s will, Hath a small force vanquished a big one? Allah is with those who steadfastly persevere” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=249\">2:249</a>). They prayed for firmness, and “David slew Goliath; and Allah gave him power and wisdom” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=251\">2:251</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Companions who fought at Badr used to say that their number was that of Talut’s companions who crossed the river, “over three-hundred-and-ten men” (<a href=\"https://sunnah.com/bukhari:3957\">Sahih al-Bukhari 3957</a>)."
+  ],
   "terms": [
    "david",
    "kutub"
@@ -408,7 +411,37 @@
    "Goliath",
    "Talut",
    "Saul",
-   "Jalut"
+   "Jalut",
+   "Talut And Jalut"
+  ],
+  "title_tag": "Talut and Jalut: Saul and Goliath",
+  "meta_desc": "Talut is Saul and Jalut is Goliath in the Quran (2:246–251). The king God chose, the test at the river, and how the young David won the battle.",
+  "sections": [
+   {
+    "h": "What the story teaches",
+    "p": [
+     "Three lessons stand out in the verses themselves:"
+    ],
+    "ul": [
+     "Leadership goes by knowledge and strength. Wealth and birth give no claim to it.",
+     "Discipline comes first. An army that cannot refuse a drink will not stand in battle.",
+     "Tyranny is checked by those who resist it: without this “the earth would indeed be full of mischief” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=251\">2:251</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Talut the same as Saul?",
+    "a": "Yes. He is the first king of Israel, in whose army David fought Goliath."
+   },
+   {
+    "q": "Who is Jalut?",
+    "a": "Goliath, the enemy champion whom David killed."
+   },
+   {
+    "q": "Who was the prophet in the story?",
+    "a": "The Quran does not name him. The Bible and most commentators call him Samuel."
+   }
   ]
  },
  {

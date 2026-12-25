@@ -8,10 +8,13 @@
   "epithet": "رضي الله عنه",
   "def": "The second caliph (r. 634–644 CE), known for justice, who expanded the state from Egypt to Persia.",
   "what": [
-   "Umar accepted Islam in Mecca and strengthened the early community. As caliph he took Jerusalem, set up courts and the diwan, and counted the calendar from the Hijra. A famous report has him walking at night to see that the poor were fed. He was killed by a Persian slave in 644 CE. The Prophet (peace be upon him) called him “al-Faruq”, the one who separates truth from falsehood."
+   "Umar accepted Islam in Mecca and strengthened the early community. As caliph he took Jerusalem, set up courts and the diwan, and counted the calendar from the Hijra. A famous report has him walking at night to see that the poor were fed. He was killed by a Persian slave in 644 CE. Muslims call him “al-Faruq”, the one who separates truth from falsehood."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet (peace be upon him) said, “Indeed Allah has put the truth upon the tongue and in the heart of ‘Umar” (<a href=\"https://sunnah.com/tirmidhi:3682\">Jamiʿ al-Tirmidhi 3682</a>). Ibn Masʿud said, “We have been powerful since ʿUmar embraced Islam” (<a href=\"https://sunnah.com/bukhari:3684\">Sahih al-Bukhari 3684</a>), and Ali prayed over his body and said that he had left behind no one whose deeds he would more like to have as his own (<a href=\"https://sunnah.com/bukhari:3685\">Sahih al-Bukhari 3685</a>).",
+   "When plague broke out in Syria he turned the army back. Asked whether he was running from God’s decree, he said, “Yes, we are running from what Allah had ordained to what Allah has ordained” (<a href=\"https://sunnah.com/bukhari:5729\">Sahih al-Bukhari 5729</a>)."
+  ],
   "terms": [
    "caliph",
    "abu-bakr",
@@ -28,7 +31,37 @@
   "aliases": [
    "Umar",
    "Omar",
-   "Al-Faruq"
+   "Al-Faruq",
+   "Umar Ibn Khattab",
+   "Umar Bin Khattab"
+  ],
+  "title_tag": "Umar ibn al-Khattab: the second caliph",
+  "meta_desc": "Umar ibn al-Khattab (r. 634–644 CE), called al-Faruq, was the second caliph. His Islam, his justice, Jerusalem, the Hijri calendar, and his death.",
+  "sections": [
+   {
+    "h": "What he built",
+    "p": [
+     "Much of the shape of the early Muslim state goes back to his ten years:"
+    ],
+    "ul": [
+     "The register (<em>dīwān</em>) that paid stipends to soldiers, widows and orphans.",
+     "Judges appointed to the provinces, apart from the governors.",
+     "The new cities of Basra, Kufa and Fustat.",
+     "The Hijri calendar, counted from the Prophet’s emigration.",
+     "The terms given to Jerusalem, which left its people their lives, property and churches.",
+     "A council of six leading Companions to choose the next caliph, set up as he lay dying."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How did Umar become a Muslim?",
+    "a": "The biographers tell that he set out to kill the Prophet, learnt on the way that his own sister was a Muslim, read a page of the Quran in her house, and went to the Prophet to accept Islam."
+   },
+   {
+    "q": "How did Umar die?",
+    "a": "A Persian slave, Abu Luʾluʾa, stabbed him as he led the dawn prayer in Medina, in November 644 CE. He was buried beside the Prophet and Abu Bakr."
+   }
   ]
  },
  {

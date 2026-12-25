@@ -71,10 +71,13 @@
   "tr": "Bābil",
   "def": "The Quran mentions Babylon in the story of Harut and Marut (2:102).",
   "what": [
-   "The verse says that the devils taught people magic, and “such things as came down at babylon to the angels Harut and Marut”, who warned that they were only a test (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=102\">2:102</a>). The Quran does not mention the Tower of Babel. The Bible’s story of the confusion of languages (<a href=\"https://thebible.exposed/bible/genesis/11/\">Genesis 11</a>) has a different setting."
+   "The Quran names Babylon once. It says that devils taught people magic, and “such things as came down at babylon to the angels Harut and Marut”. The two taught no one without the warning, “We are only for trial; so do not blaspheme” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=102\">2:102</a>). What people learnt could harm no one “except by Allah’s permission”.",
+   "The ruins of the city lie near al-Hilla, on the Euphrates south of Baghdad. It was famous in the ancient world for its astrologers and spells."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The same verse clears Solomon: he did not disbelieve, and the magic laid to his name was the work of devils. The Bible says that Solomon turned to other gods in his old age (<a href=\"https://thebible.exposed/bible/1-kings/11/#v4\">1 Kings 11:4</a>). The Quran restores the prophet’s honour."
+  ],
   "terms": [
    "harut-and-marut",
    "angels",
@@ -86,7 +89,8 @@
    "quran-mysteries-in-the-stories"
   ],
   "aliases": [
-   "Babylon"
+   "Babylon",
+   "Babil"
   ],
   "portrait": {
    "file": "babel.avif",
@@ -96,7 +100,19 @@
    "source": "https://commons.wikimedia.org/wiki/File:Ruins_of_Babylon,_Mesopotamia,_Iraq.jpg",
    "width": 800,
    "height": 533
-  }
+  },
+  "title_tag": "Babel (Babylon) in the Quran",
+  "meta_desc": "Babel, Babil (بابل), is Babylon, named once in the Quran (2:102) in the story of Harut and Marut. What the verse says of magic, and of Solomon.",
+  "faq": [
+   {
+    "q": "Is the Tower of Babel in the Quran?",
+    "a": "No. The story of the tower and the confusion of languages is in <a href=\"https://thebible.exposed/bible/genesis/11/#v1\">Genesis 11:1–9</a>. The Quran treats the variety of languages as one of God’s signs (30:22)."
+   },
+   {
+    "q": "Is Haman’s tower the Tower of Babel?",
+    "a": "No. That is a different building, in Egypt, which Pharaoh told Haman to raise (28:38)."
+   }
+  ]
  },
  {
   "slug": "baburs-will",
@@ -723,19 +739,40 @@
    "Bilal ibn Rabah accepted Islam early and was tortured by his master Umayya ibn Khalaf, who laid a rock on his chest in the sun, until Abu Bakr bought and freed him. The Prophet (peace be upon him) appointed him to call the prayer, and he climbed on the Kaaba to call after the conquest of Mecca. His story is told as proof that the faith overrides race and rank."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He was among the first to declare his Islam in public. His tormentors had boys drag him through the streets of Mecca while he repeated, “<em>Aḥad, Aḥad</em>”, “One, One” (<a href=\"https://sunnah.com/ibnmajah:150\">Sunan Ibn Majah 150</a>). Umar used to say, “Abu Bakr is our chief, and he manumitted our chief”, meaning Bilal (<a href=\"https://sunnah.com/bukhari:3754\">Sahih al-Bukhari 3754</a>).",
+   "In Medina the Prophet ordered him to give the first call to prayer (<a href=\"https://sunnah.com/bukhari:604\">Sahih al-Bukhari 604</a>). He told Bilal that he had heard his footsteps in Paradise, and asked what he had done to deserve it. Bilal answered that he prayed whenever he had made ablution (<a href=\"https://sunnah.com/bukhari:1149\">Sahih al-Bukhari 1149</a>)."
+  ],
   "terms": [
    "abu-bakr",
    "equality",
    "ibn-umm-maktum",
-   "race-and-skin-colour"
+   "race-and-skin-colour",
+   "adhan"
   ],
   "articles": [
    "companions-who-started-with-nothing",
    "slavery-in-islam"
   ],
   "aliases": [
-   "Bilal Ibn Rabah"
+   "Bilal Ibn Rabah",
+   "Bilal The Muezzin"
+  ],
+  "title_tag": "Bilal ibn Rabah: the first muezzin",
+  "meta_desc": "Bilal ibn Rabah (بلال) was a slave tortured for his faith who became the first muezzin of Islam. His life, his “One, One”, and what the Prophet said of him.",
+  "faq": [
+   {
+    "q": "Why was Bilal chosen to call the adhan?",
+    "a": "The Prophet said that his voice was the louder (<a href=\"https://sunnah.com/abudawud:499\">Sunan Abi Dawud 499</a>). The honour of the first call went to a man whom Mecca had sold as property."
+   },
+   {
+    "q": "What does Bilal’s story say about race?",
+    "a": "It puts Quran 49:13 into practice: the most honoured in the sight of God is the most righteous."
+   },
+   {
+    "q": "Where did Bilal die?",
+    "a": "In Syria, about 640 CE, where he had gone after the Prophet’s death. Damascus is the place usually named."
+   }
   ]
  },
  {
@@ -961,7 +998,7 @@
    },
    {
     "q": "Is it Zakaria Botros or Zakaria Boutros?",
-    "a": "Both spell the same Arabic name, زكريا بطرس. Botros is the Arabic form of Peter."
+    "a": "Both spell the same Arabic name, <span lang=\"ar\" dir=\"rtl\">زكريا بطرس</span>. Botros is the Arabic form of Peter."
    }
   ]
  },

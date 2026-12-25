@@ -182,22 +182,27 @@
   "type": "topic",
   "ar": "",
   "tr": "",
-  "def": "The Quran mentions the manna and quails God gave the Israelites in the wilderness, and their asking for herbs and onions instead (2:57, 2:61).",
+  "def": "The food God gave the Israelites in the wilderness, which they tired of and asked to exchange for herbs and onions (2:57, 2:61).",
   "what": [
-   "“We shaded you with clouds and sent down to you manna and quails: eat of the good things We have provided you” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=57\">2:57</a>). They then said: “Moses, we cannot endure one kind of food; ask your Lord to bring forth for us of what the earth grows: its herbs, cucumbers, garlic, lentils and onions” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=61\">2:61</a>)."
+   "“And We gave you the shade of clouds and sent down to you Manna and quails, saying: ‘Eat of the good things We have provided for you’” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=57\">2:57</a>). The Quran repeats the gift in <a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=160\">7:160</a> and <a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=80\">20:80–81</a>. Manna, <em>al-mann</em>, was a sweet food that came down for them, and <em>al-salwā</em> is the quail.",
+   "They grew tired of it: “O Moses! we cannot endure one kind of food (always)”, and they asked for herbs, cucumbers, garlic, lentils and onions. Moses answered, “Will ye exchange the better for the worse?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=61\">2:61</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet (peace be upon him) said, “Truffles are like Manna”, for they grow without anyone’s labour, and he added that their water is good for the eyes (<a href=\"https://sunnah.com/bukhari:5708\">Sahih al-Bukhari 5708</a>). The Bible tells of the manna and the quails in <a href=\"https://thebible.exposed/bible/exodus/16/#v13\">Exodus 16:13–15</a>."
+  ],
   "terms": [
    "moses",
-   "kutub"
+   "kutub",
+   "israel"
   ],
   "articles": [],
   "aliases": [
    "Herbs",
    "Manna",
    "Quails",
-   "Salwa"
+   "Salwa",
+   "Mann Wa Salwa"
   ],
   "portrait": {
    "file": "manna-and-quails.avif",
@@ -207,7 +212,19 @@
    "source": "https://pixabay.com/photos/quail-bird-nature-wildlife-504658/",
    "width": 800,
    "height": 533
-  }
+  },
+  "title_tag": "Manna and salwa in the Quran",
+  "meta_desc": "Manna and salwa (quails) are the food God sent the Israelites in the desert. The verses, the meaning of the words, and the lesson of their complaint.",
+  "faq": [
+   {
+    "q": "What does mann wa salwa mean?",
+    "a": "Manna and quails. In Urdu and Persian the phrase is used for any blessing that comes without effort."
+   },
+   {
+    "q": "What is the lesson of the story?",
+    "a": "Gratitude. They had been freed from slavery and fed by God, and they longed for the onions of the land where they had been slaves."
+   }
+  ]
  },
  {
   "slug": "mariya-al-qibtiyya",
@@ -221,16 +238,34 @@
    "Mariya was sent to the Prophet by the Muqawqis, governor of Egypt, in about 628 CE with her sister Sirin. She accepted Islam and bore him a son, Ibrahim, who died as an infant. She is counted among his household and was honoured after his death."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "When Ibrahim was dying the Prophet took him in his arms and wept. He said, “The eyes are shedding tears and the heart is grieved, and we will not say except what pleases our Lord, O Ibrahim! Indeed we are grieved by your separation” (<a href=\"https://sunnah.com/bukhari:1303\">Sahih al-Bukhari 1303</a>).",
+   "The sun was eclipsed on the day of the child’s death, and people said that it was mourning him. The Prophet refused the honour: “The sun and the moon do not eclipse because of the death or life (i.e. birth) of someone” (<a href=\"https://sunnah.com/bukhari:1043\">Sahih al-Bukhari 1043</a>). A false prophet would have let them believe it."
+  ],
   "terms": [
-   "ibrahim-ibn-muhammad"
+   "ibrahim-ibn-muhammad",
+   "egypt"
   ],
   "articles": [
-   "women-in-the-prophets-life"
+   "women-in-the-prophets-life",
+   "prophets-marriages-zaynab-and-others"
   ],
   "aliases": [
    "Mariya",
-   "Maria The Copt"
+   "Maria The Copt",
+   "Maria Al-Qibtiyya"
+  ],
+  "title_tag": "Mariya al-Qibtiyya: Maria the Copt",
+  "meta_desc": "Mariya al-Qibtiyya, the Coptic woman of Egypt, was the mother of the Prophet’s son Ibrahim. How she came to Medina, her son, and how she was honoured.",
+  "faq": [
+   {
+    "q": "Was Mariya a wife of the Prophet?",
+    "a": "The early sources differ. Many describe her as a member of his household who bore him a son, and others count her as a wife. The birth of Ibrahim gave her the standing of a free woman, and the caliphs supported her until her death."
+   },
+   {
+    "q": "When did Mariya die?",
+    "a": "In Medina, about 637 CE, in the caliphate of Umar, who called the people to her funeral. She is buried in al-Baqiʿ."
+   }
   ]
  },
  {
@@ -361,10 +396,12 @@
   "tr": "Makka",
   "def": "The holy city of Islam, birthplace of the Prophet (peace be upon him) and site of the Kaaba.",
   "what": [
-   "Mecca lies in a valley of the Hijaz in Saudi Arabia. The Quran calls it “this secure land” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=95&amp;verse=3\">95:3</a>) and “Bakka” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=96\">3:96</a>). Abraham prayed to make it a safe place (<a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=35\">14:35</a>). The Prophet was born there, received the first revelation nearby, and returned in 630 CE as a conqueror who forgave his opponents. Only Muslims may enter its sanctuary."
+   "Mecca lies in a valley of the Hijaz in Saudi Arabia. The Quran calls it “this City of security” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=95&amp;verse=3\">95:3</a>) and “Bakka” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=96\">3:96</a>). Abraham prayed to make it a safe place (<a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=35\">14:35</a>). The Prophet was born there, received the first revelation nearby, and returned in 630 CE as a conqueror who forgave his opponents. Only Muslims may enter its sanctuary."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "On the day he returned in victory the Prophet (peace be upon him) declared the city a sanctuary “since the creation of the heavens and the earth”, where no thorn-bush is cut and no game is chased (<a href=\"https://sunnah.com/bukhari:1834\">Sahih al-Bukhari 1834</a>). When he had been driven out he looked back and said, “You are the best of Allah’s earth, and the most beloved of Allah’s earth to Allah, and if it were not that I was expelled from you I would not have left” (<a href=\"https://sunnah.com/tirmidhi:3925\">Jamiʿ al-Tirmidhi 3925</a>)."
+  ],
   "terms": [
    "kaaba",
    "hajj",
@@ -377,13 +414,15 @@
    "kaaba-witnesses",
    "qibla-change",
    "five-pillars-explained",
-   "prophet-died-poisoning"
+   "prophet-died-poisoning",
+   "did-abraham-build-the-kaaba"
   ],
   "aliases": [
    "Makkah",
    "Bakka",
    "Makka",
-   "Bakkah"
+   "Bakkah",
+   "Umm Al-Qura"
   ],
   "portrait": {
    "file": "mecca.avif",
@@ -393,7 +432,37 @@
    "source": "https://commons.wikimedia.org/wiki/File:Masjidul-HaramAerialView_(cropped).jpg",
    "width": 800,
    "height": 600
-  }
+  },
+  "title_tag": "Mecca (Makkah): the holy city of Islam",
+  "meta_desc": "Mecca, Makkah (مكة), is the city of the Kaaba and the birthplace of the Prophet. Its names, Abraham’s prayer, the sanctuary and why Muslims face it.",
+  "sections": [
+   {
+    "h": "Its names in the Quran",
+    "p": [
+     "The city has several names:"
+    ],
+    "ul": [
+     "Bakka, the site of the first House of worship (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=96\">3:96</a>).",
+     "Makka, “in the midst of Makka” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=48&amp;verse=24\">48:24</a>).",
+     "The Mother of Cities, <em>Umm al-Qurā</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=7\">42:7</a>).",
+     "This City of security, <em>al-balad al-amīn</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=95&amp;verse=3\">95:3</a>)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why is Mecca important to Muslims?",
+    "a": "It holds the Kaaba, the House that Abraham and Ishmael raised for the worship of the one God. Muslims turn towards it in prayer and make the Hajj there."
+   },
+   {
+    "q": "Why can non-Muslims not enter Mecca?",
+    "a": "The sanctuary is set apart for the worship of the one God, by Quran 9:28. It is a place of pilgrimage, and visitors come to it in worship."
+   },
+   {
+    "q": "Is Bakka the same as Mecca?",
+    "a": "Yes. The commentators explain Bakka as another name for Mecca, or for the ground around the Kaaba."
+   }
+  ]
  },
  {
   "slug": "modesty-and-dress",
@@ -449,26 +518,64 @@
   "epithet": "عليه السلام",
   "def": "The prophet most often named in the Quran, to whom God spoke and gave the Torah.",
   "what": [
-   "Moses is named about 136 times. The Quran tells of his birth and rescue from the river, his flight to Midian, God’s call at the burning bush (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=9\">20:9–14</a>), his confrontation with Pharaoh, the crossing of the sea and the giving of the Torah (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=142\">7:142–145</a>). “God spoke to Moses directly” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=164\">4:164</a>)."
+   "Moses is named about 136 times. The Quran tells of his birth and rescue from the river, his flight to Midian, God’s call at the burning bush (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=9\">20:9–14</a>), his confrontation with Pharaoh, the crossing of the sea and the giving of the Torah (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=142\">7:142–145</a>). “to Moses Allah spoke direct” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=164\">4:164</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet (peace be upon him) found the Jews of Medina fasting on ʿAshuraʾ, in thanks for the day God saved Moses. He said, “I am closer to Moses than they”, and fasted it and told the Muslims to fast (<a href=\"https://sunnah.com/bukhari:3397\">Sahih al-Bukhari 3397</a>). He also stopped a quarrel over rank with the words “Don’t give me superiority over Moses” (<a href=\"https://sunnah.com/bukhari:3408\">Sahih al-Bukhari 3408</a>)."
+  ],
   "terms": [
    "israel",
    "pharaoh",
    "aaron",
    "prophets",
    "jews",
-   "golden-calf"
+   "golden-calf",
+   "tawrat",
+   "khidr"
   ],
   "articles": [
    "haman-anachronism",
    "shared-prophets",
    "who-is-allah",
-   "ezra-and-mary"
+   "ezra-and-mary",
+   "prophet-like-moses-from-israel"
   ],
   "aliases": [
-   "Musa"
+   "Musa",
+   "Prophet Musa"
+  ],
+  "title_tag": "Moses (Musa) in the Quran: his story",
+  "meta_desc": "Moses, Musa (موسى), is named in the Quran more than any other prophet. His birth, the call at the fire, Pharaoh, the sea, the Torah, and his rank in Islam.",
+  "sections": [
+   {
+    "h": "His life in the Quran",
+    "p": [
+     "The story is spread over many surahs. In order:"
+    ],
+    "ul": [
+     "His mother is told to cast him into the river, and is promised, “We shall restore him to thee” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=7\">28:7</a>).",
+     "He strikes a man who dies, asks forgiveness, and flees to Midian, where he marries (<a href=\"https://corpus.quran.com/translation.jsp?chapter=28&amp;verse=15\">28:15–28</a>).",
+     "At the fire God speaks to him: “Verily, I am Allah: There is no god but I” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=14\">20:14</a>).",
+     "He goes to Pharaoh with Aaron and is told to “speak to him mildly” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=44\">20:44</a>).",
+     "Trapped at the sea he says, “By no means! my Lord is with me! Soon will He guide me!” and the sea divides (<a href=\"https://corpus.quran.com/translation.jsp?chapter=26&amp;verse=62\">26:62–63</a>).",
+     "On the mountain he receives the tablets (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=145\">7:145</a>), while his people turn to the calf."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How many times is Moses mentioned in the Quran?",
+    "a": "About 136 times by name, more than any other prophet."
+   },
+   {
+    "q": "What book was given to Moses?",
+    "a": "The Torah, in Arabic al-Tawrat. The Quran calls it guidance and light (5:44)."
+   },
+   {
+    "q": "Did Moses see God?",
+    "a": "He asked to. God answered, “By no means canst thou see Me”, and when He showed His glory to the mountain it became dust (7:143)."
+   }
   ]
  },
  {
@@ -549,30 +656,77 @@
   "epithet": "ﷺ",
   "def": "The final prophet of Islam (570–632), to whom the Quran was revealed.",
   "what": [
-   "Born in Mecca, orphaned young and known as al-Amin, “the trustworthy”, he received the first revelation in the cave of Hira at about forty. After thirteen years of preaching and persecution he migrated to Medina in 622 CE, and returned to Mecca in 630 CE, forgiving his enemies. He died in 632 CE. The Quran calls him “a Mercy for all creatures” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=107\">21:107</a>) and “an excellent example” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=21\">33:21</a>)."
+   "Born in Mecca in about 570 CE, orphaned young and known as al-Amin, “the trustworthy”, he received the first revelation in the cave of Hira at about forty. After thirteen years of preaching and persecution he migrated to Medina in 622 CE, and returned to Mecca in 630 CE, forgiving his enemies. He died in 632 CE. The Quran calls him “a Mercy for all creatures” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=107\">21:107</a>) and “a beautiful pattern (of conduct)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=21\">33:21</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "He said, “I am Muhammad and Ahmad” (<a href=\"https://sunnah.com/bukhari:3532\">Sahih al-Bukhari 3532</a>), and compared the prophets to a fine house with one brick missing: “I am that brick, and I am the last of the Prophets” (<a href=\"https://sunnah.com/bukhari:3535\">Sahih al-Bukhari 3535</a>). The Quran calls him “the Messenger of Allah, and the Seal of the Prophets” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=40\">33:40</a>)."
+  ],
   "terms": [
    "quran",
    "khadija",
    "sunnah",
    "sira",
    "uswah-hasanah",
-   "bashir"
+   "bashir",
+   "hijra"
   ],
   "articles": [
    "al-zutt-allegation",
    "quran-preservation-reddit",
    "who-is-allah",
    "who-saw-gabriel",
-   "muhammad-false-prophet-claim"
+   "muhammad-false-prophet-claim",
+   "charges-against-muhammad-answered",
+   "seal-of-the-prophets",
+   "do-muslims-worship-muhammad"
   ],
   "aliases": [
    "Prophet Muhammad",
    "Mohammed",
    "The Prophet",
    "Messenger Of God"
+  ],
+  "title_tag": "Muhammad: Prophet of Islam",
+  "meta_desc": "Muhammad (570–632 CE), peace be upon him, is the last prophet. His birth in Mecca, the first revelation, the Hijra, his character, and what Muslims believe.",
+  "sections": [
+   {
+    "h": "A short timeline",
+    "p": [
+     "The dates before the Hijra are approximate:"
+    ],
+    "ul": [
+     "About 570 CE: born in Mecca, of the clan of Hashim. His father has already died.",
+     "About 577 CE: his mother Aminah dies. His grandfather and then his uncle Abu Talib raise him.",
+     "About 595 CE: he marries Khadija.",
+     "610 CE: the first revelation, in the cave of Hira.",
+     "622 CE: the Hijra to Medina.",
+     "624, 625 and 627 CE: the battles of Badr, Uhud and the Trench.",
+     "628 CE: the treaty of Hudaybiyya.",
+     "630 CE: Mecca opens to him, and the idols are removed.",
+     "632 CE: the Farewell Pilgrimage, and his death in Medina."
+    ]
+   },
+   {
+    "h": "His character",
+    "p": [
+     "God says to him, “thou (standest) on an exalted standard of character” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=68&amp;verse=4\">68:4</a>). His wife Aisha said that he “never took revenge (over anybody) for his own sake” (<a href=\"https://sunnah.com/bukhari:3560\">Sahih al-Bukhari 3560</a>). He lived the message he carried, and Muslims take him as the pattern for theirs."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do Muslims worship Muhammad?",
+    "a": "No. He is a man and a messenger. The Quran says, “Muhammad is no more than a messenger: many Were the messenger that passed away before him” (3:144)."
+   },
+   {
+    "q": "Why do Muslims say “peace be upon him”?",
+    "a": "The Quran commands believers to send blessings on him and salute him (33:56)."
+   },
+   {
+    "q": "Was Muhammad sent only to the Arabs?",
+    "a": "No. The Quran calls him “a universal (Messenger) to men” (34:28)."
+   }
   ]
  },
  {
@@ -750,7 +904,7 @@
    },
    {
     "q": "How is it written in Arabic?",
-    "a": "ما شاء الله, in three words: mā, what; shāʾa, He willed; Allāh, God."
+    "a": "<span lang=\"ar\" dir=\"rtl\">ما شاء الله</span>, in three words: mā, what; shāʾa, He willed; Allāh, God."
    }
   ]
  },

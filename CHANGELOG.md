@@ -6,6 +6,19 @@ versioning.
 
 ## [Unreleased]
 
+## [1.231.0] - 2026-12-25
+
+### Changed
+
+- Thirty-three Glossary entries under a hundred words are expanded, the first part of the 104 marked for it: Elijah, Hud, Idris, Joseph, Jacob, Job, Moses, Yahya, Ezekiel, Goliath and Talut, Pharaoh, Muhammad, Manna and quails, Judi, Zabur, Mecca, Quraysh, Battle of the Trench, Abu Talib, Abu Jahl, Abu Sufyan, Aminah, Bilal, Hamza, Fatima, Hafsa, Hasan ibn Ali, Mariya al-Qibtiyya, Salman al-Farisi, Umar ibn al-Khattab, Abdul Rahman ibn Awf, Heraclius and Babel. Each has a search title, a description, sources and a "Questions people ask" section. `BOI_GLOSSARY_VERSION` is 43.
+- Quran quotations in them are in Yusuf Ali's wording, and the hadith carry their numbers.
+
+### Fixed
+
+- Salman al-Farisi no longer quotes a report without a number; Sahih al-Bukhari 4897 takes its place.
+- Arabic script inside the answers at seven entries (Adhab, Ahsana, Amala, Aʿudhu billahi, Zakaria Botros, Ma shaʾa Allah and Salam) is marked as Arabic for screen readers.
+- Umar ibn al-Khattab no longer says without a source that the Prophet gave him the name al-Faruq.
+
 ## [1.230.0] - 2026-12-25
 
 ### Changed

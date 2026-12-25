@@ -464,7 +464,10 @@
    "About 10,000 men came against Medina, and the Muslims, on the advice of Salman the Persian, dug a trench across the open side of the city. The siege lasted weeks, and a storm and divisions among the allies led to the withdrawal. The Quran recalls it in chapter 33, “the Clans” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=9\">33:9–11</a>)."
   ],
   "misread": "",
-  "sources": [],
+  "sources": [
+   "The Prophet (peace be upon him) dug with his men and carried earth until it covered his stomach (<a href=\"https://sunnah.com/bukhari:4104\">Sahih al-Bukhari 4104</a>). They were hungry. When a rock stopped them he came down with a stone tied to his belly, for he had not eaten in three days, and broke it (<a href=\"https://sunnah.com/bukhari:4101\">Sahih al-Bukhari 4101</a>).",
+   "The Quran describes the fear: “the eyes became dim and the hearts gaped up to the throats” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=10\">33:10</a>). It then describes the believers, who said, “This is what Allah and his Messenger had promised us” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=22\">33:22</a>)."
+  ],
   "terms": [
    "salman-al-farisi",
    "qurayza",
@@ -472,11 +475,36 @@
    "khaybar",
    "abu-sufyan"
   ],
-  "articles": [],
+  "articles": [
+   "medina-jewish-tribes-and-qurayza",
+   "raids-badr-and-the-conquest-of-mecca"
+  ],
   "aliases": [
    "Clans, Battle Of The",
    "Ahzab",
-   "Khandaq"
+   "Khandaq",
+   "Battle Of The Trench",
+   "Battle Of Khandaq"
+  ],
+  "title_tag": "Battle of the Trench (Khandaq), 627 CE",
+  "meta_desc": "The Battle of the Trench, or al-Ahzab, was the siege of Medina in 5 AH (627 CE). How the trench was dug, what the Quran says, and how the siege ended.",
+  "sections": [
+   {
+    "h": "How it ended",
+    "p": [
+     "God “sent against them a hurricane and forces that ye saw not” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=9\">33:9</a>), and the allies went home without a victory (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=25\">33:25</a>). The Prophet said that from then on the Muslims would march to Quraysh, and “they will not come to attack us” (<a href=\"https://sunnah.com/bukhari:4109\">Sahih al-Bukhari 4109</a>). So it proved. Within three years Mecca had opened its gates."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why is it called the Battle of the Trench?",
+    "a": "For the ditch the Muslims dug where Medina lay open to horsemen. It is also called al-Ahzab, “the allied clans”, the name of surah 33."
+   },
+   {
+    "q": "Who suggested digging the trench?",
+    "a": "Salman the Persian, by the account of the historians. It was a method known in Persia and new to the Arabs."
+   }
   ]
  },
  {
