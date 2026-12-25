@@ -46,6 +46,7 @@ $reviewed = array(
 	'mursal', 'armour', 'shirk', 'olive', 'arbitration', 'philosophy', 'dowry', 'beget', 'apologetics', 'akbar', 'fitra', 'dhikr',
 	'bible', 'companions', 'hajj', 'imam', 'quran', 'sahih', 'tawhid',
 	'dogs', 'forbidden', 'creed', 'sunnah', 'waiting', 'compulsion', 'virgin', 'night', 'free', 'no',
+	'hijab', 'homosexuality', 'houris', 'hypocrisy',
 );
 
 $stop = boi_gl_stoplist();
