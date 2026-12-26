@@ -6,6 +6,14 @@ versioning.
 
 ## [Unreleased]
 
+## [1.240.0] - 2026-12-26
+
+### Added
+
+- `david-and-the-ninety-nine-ewes`: seven answers on Quran 38:21-26 and the charge that it lost Bathsheba and Uriah, from the Quran's own context, the Sunni commentators, 1 Chronicles 20 and the Talmud.
+- `isaac-ishmael-and-the-covenant`: seven answers to the claim that God's covenant ran through Isaac alone, from Genesis 17, the Bible's prophets, Paul and the Quran.
+- Each has three images (CC0), a pullquote, an abstract, a place in the reading order and pinned related articles. The theme ships 297 articles. The sources are recorded in `docs/CITATIONS.md`.
+
 ## [1.239.0] - 2026-12-26
 
 ### Added

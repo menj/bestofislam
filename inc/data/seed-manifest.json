@@ -46,6 +46,7 @@
         "content\/crucifixion-quran.json": "0c32991fd1e810513e560e71ae2b9b3a",
         "content\/crusades-facts.json": "414a9e93ba152840ed2d792311568f26",
         "content\/curses-in-the-quran.json": "61fad1a27c24a5027f42329c00e27ffa",
+        "content\/david-and-the-ninety-nine-ewes.json": "a23b73a6b9954c690e3db5e9436a11f2",
         "content\/david-wood-islam-beheaded.json": "041755b07100698f4642f516f259ba3e",
         "content\/deuteronomy-prophecy-and-the-paraclete.json": "bd30beed7a21a47af3c109405f84df08",
         "content\/did-abraham-build-the-kaaba.json": "44fd2bf4d6d1e9bb97cc583119d71aa4",
@@ -108,6 +109,7 @@
         "content\/is-the-mahdi-the-antichrist.json": "ed9e302f29daa1d5265abde6d87784b4",
         "content\/is-yahweh-satan.json": "6b82421aa6076d986fc050104933533b",
         "content\/is-yahweh-the-same-as-allah.json": "e0648ef289ca41b9bcfb403bbfff468e",
+        "content\/isaac-ishmael-and-the-covenant.json": "c06075c4f0a4d76445c9fa473034a74c",
         "content\/isaiah-virgin-birth-double-fulfilment.json": "a5603dc66dee158feef4951e0d95eaab",
         "content\/ishmael-in-the-quran-and-genesis.json": "f2187b5a16901689dad595c9726d487e",
         "content\/islam-and-evolution.json": "8cce3942cb0fbefa8a542262da7e632c",
@@ -295,8 +297,8 @@
         "content\/women-in-the-prophets-life.json": "6a113acef812590e32f10e22ed1e07a6",
         "content\/women-leading-prayer.json": "e5f528c8d680b4c5db20c0d5023de921",
         "content\/worst-of-creatures-verse.json": "fc638889f76a778006de3974eee2ca30",
-        "inc\/data\/seed.json": "75cff3b40d8ddc135fcb506cace51706",
+        "inc\/data\/seed.json": "17e9a524e1d72101701fe21a3915e32b",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "b5f1e5c8f49ffcfcce62a1ff2f34f082"
+    "checksum": "254a85d925b9ff4fbc36c46eb40e3fda"
 }

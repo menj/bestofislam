@@ -9421,5 +9421,61 @@
     "source": "https://clevelandart.org/art/2012.232"
    }
   ]
+ },
+ "david-and-the-ninety-nine-ewes": {
+  "featured": {
+   "file": "david-and-the-ninety-nine-ewes.avif",
+   "alt": "A shepherd driving a flock of sheep along a track toward a line of trees.",
+   "caption": "Shepherd with His Flock, by Anton Mauve, about 1870 (Cleveland Museum of Art). The dispute brought to David was over ninety-nine ewes and one.",
+   "artist": "Anton Mauve, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/2003.287"
+  },
+  "inline": [
+   {
+    "file": "david-and-the-ninety-nine-ewes-1.avif",
+    "alt": "Riders on camels in a steep valley, with a ruined town on the hill beyond.",
+    "caption": "Semua, in the hills south of Hebron, by David Roberts, 1839 (Cleveland Museum of Art). David ruled from Hebron before Jerusalem.",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.99"
+   },
+   {
+    "file": "david-and-the-ninety-nine-ewes-2.avif",
+    "alt": "A small flock of sheep on a road at dusk beside a large leafless tree.",
+    "caption": "The Return of the Flock, by Théophile Chauvel, about 1870 (Cleveland Museum of Art).",
+    "artist": "Théophile Chauvel, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1921.975"
+   }
+  ]
+ },
+ "isaac-ishmael-and-the-covenant": {
+  "featured": {
+   "file": "isaac-ishmael-and-the-covenant.avif",
+   "alt": "Travellers with camels and a tent on a plain below a leaning cliff.",
+   "caption": "A watch tower on the approach to Petra, by David Roberts, 1839 (Cleveland Museum of Art). Genesis settles Ishmael in the desert south of Canaan.",
+   "artist": "David Roberts, Cleveland Museum of Art",
+   "licence": "CC0",
+   "source": "https://clevelandart.org/art/1927.128"
+  },
+  "inline": [
+   {
+    "file": "isaac-ishmael-and-the-covenant-1.avif",
+    "alt": "A town on a low hill near the sea, with broken marble blocks in front.",
+    "caption": "Gaza, by David Roberts, 1839 (Cleveland Museum of Art), on the old road between Canaan and Egypt.",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.138"
+   },
+   {
+    "file": "isaac-ishmael-and-the-covenant-2.avif",
+    "alt": "A great bare mountain of layered rock among cliffs.",
+    "caption": "Mount Hor, near Petra, by David Roberts, 1839 (Cleveland Museum of Art).",
+    "artist": "David Roberts, Cleveland Museum of Art",
+    "licence": "CC0",
+    "source": "https://clevelandart.org/art/1927.125"
+   }
+  ]
  }
 }
