@@ -176,7 +176,7 @@
         "content\/paul-peter-antioch-confrontation.json": "1e6f512a218f83e220a0e9861d3bbbaa",
         "content\/pauline-letters-authorship.json": "cdbadb2cf3881399e6214bbcf03e90bf",
         "content\/pauline-teachings-that-shaped-christian-theology.json": "ce076b370796eb8bc562bbae86ed42fe",
-        "content\/polygamy-in-the-bible-and-the-quran.json": "e73880fefa78c7bbbae62eb8e47bf5bb",
+        "content\/polygamy-in-the-bible-and-the-quran.json": "97826a86cad979c482c14122230b0091",
         "content\/preservation-and-truth.json": "f4898a3710d4587018a39e2733edf855",
         "content\/principles-of-dawah-in-the-quran.json": "aec39f0759a89208fb97c6d1b4f2b227",
         "content\/prophet-died-poisoning.json": "b2983587f0cf072e4249f09d1731a691",
@@ -298,5 +298,5 @@
         "inc\/data\/seed.json": "75cff3b40d8ddc135fcb506cace51706",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "78076f891a87a07f7244ca7e18904c77"
+    "checksum": "b5f1e5c8f49ffcfcce62a1ff2f34f082"
 }
