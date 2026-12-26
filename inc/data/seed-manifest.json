@@ -208,7 +208,7 @@
         "content\/revisionist-case-weighed.json": "821edc22f981ed612005db0286a6ccee",
         "content\/ridda-wars-abu-bakr-fadak.json": "f35d8f8c8abeca6bf8fd695a60f9e214",
         "content\/sadness-and-depression-in-islam.json": "a6355f719ca1dd989a1e8f9529f4855a",
-        "content\/safiyya-and-the-women-captured-in-war.json": "9c9e997ebbf94172d4032630b4b931ac",
+        "content\/safiyya-and-the-women-captured-in-war.json": "99007ac7fd063672b2462765d24f18ac",
         "content\/salvation-in-islam-by-works-claim.json": "f3d564a9a210daf94a1bce7fed171f70",
         "content\/sam-shamoun-against-himself.json": "c5966e3d8b9bfedbf60b1fb7317b61bc",
         "content\/sam-shamoun-on-two-podcasts.json": "223485de2defecc8d0adfa473d4d00b8",
@@ -262,7 +262,7 @@
         "content\/where-did-jesus-say-he-is-god.json": "82ac2c96544d55c17d6073783e3bd205",
         "content\/where-is-the-injil.json": "c2f94fdf88806d4ac36078a19492d7e8",
         "content\/who-changed-the-bible.json": "22c24891b82a6ca02a23fdfe96d838c2",
-        "content\/who-is-allah.json": "e0c4ba8225a5b60ec660304bc0a642de",
+        "content\/who-is-allah.json": "2cf3ac34d13e1f6c44f5e5b341eaa9a9",
         "content\/who-is-the-holy-spirit.json": "9ed2a692fa784833e7388d9d1771ed6e",
         "content\/who-saw-gabriel.json": "d621f76f786c1ae0f30e2d1f70382863",
         "content\/who-sold-joseph-ishmaelites-or-midianites.json": "7edcd7f09ac8df7441f875a5b1317620",
@@ -280,5 +280,5 @@
         "inc\/data\/seed.json": "bd84616702c03be85578350bf72a964e",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "acf31a3182fa12f692a7acb3974d27ef"
+    "checksum": "e5170a387db93f2b7c33fedb0abffd27"
 }
