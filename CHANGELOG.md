@@ -6,6 +6,30 @@ versioning.
 
 ## [Unreleased]
 
+## [1.239.0] - 2026-12-26
+
+### Added
+
+- Seven articles, each on one claim from the video answered in `things-i-dont-like-about-the-quran`: `curses-in-the-quran`, `worst-of-creatures-verse`, `can-muslims-greet-non-muslims`, `wives-are-a-tilth-verse`, `polygamy-in-the-bible-and-the-quran`, `mischief-in-the-land-verse` and `who-is-the-saviour-in-islam`.
+- Each has six or seven entries, three images (CC0), a pullquote, an abstract, a place in the reading order and pinned related articles. The theme ships 295 articles. The sources are recorded in `docs/CITATIONS.md`.
+
+### Changed
+
+- The related articles of `things-i-dont-like-about-the-quran` are six of the seven new ones; the seventh follows it in the reading order. Its text is unchanged.
+
+## [1.238.0] - 2026-12-26
+
+### Added
+
+- `things-jesus-shared-with-his-disciples`: seven things quoted for the divinity of Jesus that the New Testament also gives to his followers.
+- `was-jesus-worshipped-in-the-gospels`: all thirteen gospel verses in which someone bows to Jesus, with the Greek verb, the Septuagint's use of it and the manuscripts of John 9:38.
+- `things-i-dont-like-about-the-quran`: seven answers to a video on curses, double standards, women, violence and the lack of a saviour, with a count of the Quran's word for cursing (36 of 6,236 verses).
+- Each has three images (CC0), a pullquote, an abstract, a place in the reading order and pinned related articles. The theme ships 288 articles.
+
+### Changed
+
+- `where-did-jesus-say-he-is-god` says that the words of John 9:38 are absent from early manuscripts, and that "only" in Matthew 4:10 stands with *latreuō*. It links to the new article.
+
 ## [1.237.0] - 2026-12-26
 
 ### Added

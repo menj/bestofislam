@@ -614,3 +614,39 @@ Every quotation was read in the source on 25 and 26 December 2026, and each was 
 - *Open Letter to al-Baghdadi* (2014), livingislam.org; Al Jazeera and Reuters, 13 March 2005, on the fatwa of the Islamic Commission of Spain; Omar Suleiman, CNN, reprinted by Southern Methodist University; *South African Revenue Service v CCMA* [2016] ZACC 38, politicsweb.co.za; Merriam-Webster on "infidel" and "shirk"; Wiktionary on *ojala*; Wikipedia on the abolition of the caliphate.
 - The count of ninety-four takbirs is worked out from Sahih al-Bukhari 788 (twenty-two in a prayer of four units). The date of Eid al-Adha in 2027 is an estimate, marked as one.
 - Images: Cleveland Museum of Art open access (CC0), 1915.716, 1932.31, 1933.481.a, 1933.481.b, 1939.451, 1940.563, 1942.1430, 1942.854.c, 1947.192, 1950.9, 1953.532, 1956.225, 1959.48, 1972.32, 1977.91.b, 1999.113, 2010.557, 2012.266, 2013.102.a, 2013.102.b, 2015.452, 2019.185, 2019.248, 2022.58.22, records read through its API. The verses on 2013.102.a (23:32-42) and 2013.102.b (23:43-54) were read from the images. None is used elsewhere on the site.
+
+## Two articles on the divinity of Jesus (1.238.0, 2026-12-26)
+
+Written from the owner's two briefs. Every quotation was read in the source on 26 December 2026 and compared by script with the text read.
+
+- Bible: English Standard Version, each verse read on the page it links to. *Proskyneō* (G4352), *latreuō* (G3000) and *kathōs* (G2531) were counted in the interlinear text of all eighty-nine gospel chapters. Thirteen verses have *proskyneō* of Jesus. *Latreuō* comes four times, always of God.
+- Septuagint of Genesis 23:7, 33:3 and 42:6, 1 Kingdoms 24:9, 1 Chronicles 29:20 and Deuteronomy 6:13, Greek and Brenton, read on the Bible site. Some copies of Deuteronomy 6:13 are reported to have *proskyneō*; the Göttingen apparatus was not seen, so the article names the text it quotes.
+- John 9:38-39a: the witnesses are from Wieland Willker's *Textual Commentary*, vol. 4 (omit: P75, the first hand of Sinaiticus, W, b, l, some Coptic). P66 is not listed among the copies that omit the words, so the article says "early manuscripts" and never "the earliest". Porter's argument and Brown's comment are cited as Willker reports them; Porter's details are from Crossref.
+- Novatian 27, Origen 8.12 and Athanasius 3.17, newadvent.org. The brief gave Athanasius 3.10-11; his answer on John 17 is at 3.17. Calvin on John 10:30, ccel.org.
+- Johansson 2011: abstract only, through Crossref. Dunn 2010, 150: quoted from Zarley's review. Hurtado: *JSNT* 27.1 (2004), author's copy, read; his 2010 review of Dunn could not be opened and is not cited. Metzger on Luke 24:52, as reproduced at bible-researcher.com.
+- Left out as not opened: Hägerland, Grindheim, Steegen, Reynolds, Lozano, Leim, McGrath and Truex.
+- Quran 3:49, 3:79, 3:135, 5:116-117, 12:100 and 41:37, A. Yusuf Ali, Quran.com API.
+- Images: Cleveland Museum of Art open access (CC0), 1927.75, 1927.89, 1927.91, 1927.114, 1927.121, 1927.127. None is used elsewhere on the site.
+
+## The answer to "5 Things I Don't Like About the Quran" (1.238.0, 2026-12-26)
+
+Written at the owner's request against a video of 20 June 2026 by the channel Christian from Muslim. Title and channel were confirmed through YouTube's oEmbed record. Spoken words are quoted from the transcript the owner supplied, and the written description separately; every quotation was compared by script with its source.
+
+- The count: the root l-ʿ-n in the imlaei text of the Quran.com API, 6,236 verses. 41 words in 36 verses, each checked by hand. Look-alikes were set aside (4:25, 29:41, 37:54, 49:7).
+- Quran in A. Yusuf Ali's wording, Quran.com API. Bible verses were each read on the page they link to.
+- Bukhari 4528 and 6463: English text of the public hadith collection, numbered as on sunnah.com.
+- Oakland, November 2005: *Contra Costa Times*, 4 January 2006, as reprinted by the Cult Education Institute; NBC's report of the arrests agrees that the suspects were not members of the Nation of Islam. The video names no case, and the article speaks of these two shops only.
+- Images: Cleveland Museum of Art open access (CC0), 1933.493, 1933.494.b, 1993.39.1.b. None is used elsewhere on the site.
+
+## Seven articles on single claims from the video (1.239.0, 2026-12-26)
+
+Each takes one claim from the video answered in `things-i-dont-like-about-the-quran`. Every quotation was compared by script with the text read.
+
+- Quran in A. Yusuf Ali's wording, Quran.com API. Counts of *ḥarth* (13 nouns), *najjā* (37) and *anjā* (23): the Quranic Arabic Corpus. The count of l-ʿ-n (41 words in 36 verses) is from the entry above and was repeated independently.
+- Hadith in English from the public hadith collection, numbered as on sunnah.com, with the grades that it carries. Abu Dawud 2133 is graded weak by Zubair Ali Zai and sahih by al-Albani, Shuayb al-Arnaut and Muhammad Muhyi al-Din Abd al-Hamid; the note names al-Albani.
+- Al-Tabari on 2:223, 4:86 and 98:6 and al-Qurtubi on 5:33 and 19:47: read in Arabic on Quran.com and translated by us. Ibn Kathir on 2:223, 5:33 and 5:34: the abridged English text on Quran.com.
+- Al-Qurtubi's words on consensus (5:33, eleventh point) concern who has charge of the offender. The jurists differ on the order of the penalties and on whether the crime can take place inside a town, and the article says that they debated the penalties.
+- Augustine, *On the Good of Marriage* 17, and Justin Martyr, *Dialogue with Trypho* 134: newadvent.org. Augustine held that polygamy was no longer lawful in his day, and the article says so.
+- Left out as not opened in a primary source: Luther and Melanchthon on Philip of Hesse.
+- Bible verses were each read on the page they link to.
+- Images: Cleveland Museum of Art open access (CC0), 1915.688, 1921.1468, 1924.746.2.a, 1924.848.10, 1933.473.1.a, 1933.488.a, 1993.39.2.b, 2012.146, 2012.158, 2012.170, 2012.171, 2012.172, 2012.189, 2012.190, 2012.193, 2012.229, 2012.232, 2012.243, 2012.248, 2012.249, 2012.259. None is used elsewhere on the site.

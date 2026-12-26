@@ -112,6 +112,16 @@ PINS = {
     'what-does-inshallah-mean': ['bismillah', 'fate-and-free-will', 'what-does-allahu-akbar-mean', 'relationship-with-god'],
     'what-is-the-shahada': ['five-pillars-explained', 'before-you-convert-to-islam', 'what-is-shirk-in-islam', 'do-muslims-worship-muhammad'],
     'what-is-shirk-in-islam': ['who-is-allah', 'what-the-pagans-of-mecca-said-about-allah', 'what-is-the-shahada', 'black-stone-and-kissing'],
+    'things-jesus-shared-with-his-disciples': ['where-did-jesus-say-he-is-god', 'was-jesus-worshipped-in-the-gospels', 'jesus-not-god', 'sons-of-god-in-the-bible'],
+    'was-jesus-worshipped-in-the-gospels': ['things-jesus-shared-with-his-disciples', 'where-did-jesus-say-he-is-god', 'jesus-prostrated-in-prayer', 'oldest-bible-codices'],
+    'things-i-dont-like-about-the-quran': ['worst-of-creatures-verse', 'can-muslims-greet-non-muslims', 'wives-are-a-tilth-verse', 'polygamy-in-the-bible-and-the-quran', 'mischief-in-the-land-verse', 'who-is-the-saviour-in-islam'],
+    'curses-in-the-quran': ['things-i-dont-like-about-the-quran', 'worst-of-creatures-verse', 'a-god-who-hates', 'blasphemy-and-insults-to-the-prophet'],
+    'worst-of-creatures-verse': ['quran-on-christians', 'will-every-non-muslim-go-to-hell', 'things-i-dont-like-about-the-quran', 'can-a-muslim-befriend-a-non-muslim'],
+    'can-muslims-greet-non-muslims': ['can-a-muslim-befriend-a-non-muslim', 'can-muslims-say-merry-christmas', 'things-i-dont-like-about-the-quran', 'worst-of-creatures-verse'],
+    'wives-are-a-tilth-verse': ['does-the-quran-allow-wife-beating', 'before-you-convert-women-and-marriage', 'women-in-islamic-law-testimony-inheritance', 'things-i-dont-like-about-the-quran'],
+    'polygamy-in-the-bible-and-the-quran': ['women-in-islamic-law-testimony-inheritance', 'prophets-marriages-zaynab-and-others', 'wives-are-a-tilth-verse', 'things-i-dont-like-about-the-quran'],
+    'mischief-in-the-land-verse': ['sharia-and-hudud', 'fighting-verses-in-context', 'war-and-killing-in-islam', 'things-i-dont-like-about-the-quran'],
+    'who-is-the-saviour-in-islam': ['salvation-in-islam-by-works-claim', 'islamic-repentance-and-christian-atonement', 'does-god-require-blood-to-forgive', 'things-i-dont-like-about-the-quran'],
 }
 
 related = {}
