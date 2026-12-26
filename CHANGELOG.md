@@ -6,6 +6,21 @@ versioning.
 
 ## [Unreleased]
 
+## [1.236.0] - 2026-12-26
+
+### Added
+
+- A preview card for footnotes: hovering, focusing or tapping a note number shows the full note with its links. Escape, a tap elsewhere or moving away closes it (`assets/js/notes.js`).
+- Notes in the margin on a wide screen, each level with the line that cites it.
+- Links from each note back to every place that cites it, a label for its kind of source, and a count by kind on the Notes heading.
+- `tests/anatomy-test.php` checks that every article keeps the full text of its notes.
+
+### Changed
+
+- Note numbers are small Platypi numerals with a gold hairline. Their brackets stay in the markup, hidden from view.
+- The Notes list is one column with eight-pointed star markers. Hadith collections are in small capitals, figures line up, and the note a reader arrives at glows gold and fades, or stays tinted under reduced motion.
+- A printed article leaves out the source labels and the links back.
+
 ### Fixed
 
 - The Safiyya article's answer on Khaybar no longer places the raising of the confederacy there: Huyayy went to Quraysh to raise it. The Who is Allah answer on Surah al-Ikhlas cites 112:1–4, the verses it sums up.

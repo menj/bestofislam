@@ -114,16 +114,327 @@
 	margin-block: 1.5rem;
 }
 
-.boi-article .wp-block-post-content :is(h2, h3, ol:last-child > li)[id] {
+.boi-article .wp-block-post-content :is(h2, h3, .boi-notes > li)[id] {
 	scroll-margin-block-start: 5rem;
 }
 
+/* Notes ----------------------------------------------------------------------
+   The reference in the text is a small numeral in the heading face with a gold
+   hairline; its brackets stay in the markup, for copying and for readers without
+   styles, and are hidden here. The Notes list is one column, each note hung on a
+   gold eight-pointed star that carries its number, with a label for its kind of
+   source and links back to the text. assets/js/notes.js adds the preview card and
+   the notes in the margin. */
+.boi-article .wp-block-post-content sup:has(> .boi-note-ref) {
+	font-size: 0.68em;
+	line-height: 0;
+	vertical-align: 0.62em;
+}
+
 .boi-article .boi-note-ref {
+	padding: 0.08em 0.22em 0.02em;
+	border-radius: 0.25em;
+	border-block-end: 1px solid var(--boi-gold);
+	font-family: var(--wp--preset--font-family--platypi, serif);
+	font-weight: 600;
+	font-variant-numeric: lining-nums tabular-nums;
+	text-decoration: none;
+	color: var(--boi-blue);
+	white-space: nowrap;
+	transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.boi-article .boi-note-ref[id] {
+	scroll-margin-block: 40vh;
+}
+
+.boi-article .boi-note-ref + .boi-note-ref {
+	margin-inline-start: 0.2em;
+}
+
+.boi-article .boi-note-ref:is(:hover, :focus-visible, [aria-expanded="true"], .is-active) {
+	background: color-mix(in srgb, var(--boi-gold) 38%, transparent);
+	color: var(--boi-ink);
+	text-decoration: none;
+}
+
+.boi-article .boi-note-ref:focus-visible {
+	outline: 2px solid var(--boi-blue);
+	outline-offset: 2px;
+}
+
+.boi-note-ref__b {
+	position: absolute;
+	inline-size: 1px;
+	block-size: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
 	white-space: nowrap;
 }
 
-.boi-article .wp-block-post-content > ol:last-child > li:target {
+/* The heading: a gold rule broken by a diamond, "Notes" in spaced capitals, and
+   the count of notes by kind (data-tally, from inc/anatomy.php). */
+.boi-article .wp-block-post-content > .boi-notes-heading {
+	position: relative;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.35rem 0.9rem;
+	margin-block: 3.5rem 1.5rem;
+	padding-block-start: 1.6rem;
+	background: linear-gradient(var(--boi-gold), var(--boi-gold)) top / 100% 1px no-repeat;
+	font-family: var(--wp--preset--font-family--ysabeau-office, sans-serif);
+	font-size: 0.8rem;
+	font-weight: 600;
+	letter-spacing: 0.24em;
+	text-transform: uppercase;
+	color: var(--boi-ink);
+}
+
+.boi-article .wp-block-post-content > .boi-notes-heading::before {
+	content: "";
+	position: absolute;
+	inset-block-start: -0.32rem;
+	inset-inline-start: calc(50% - 0.32rem);
+	inline-size: 0.64rem;
+	block-size: 0.64rem;
+	background: var(--wp--preset--color--base, #fff);
+	border: 1px solid var(--boi-gold);
+	transform: rotate(45deg);
+}
+
+.boi-article .wp-block-post-content > .boi-notes-heading[data-tally]::after {
+	content: attr(data-tally);
+	margin-inline-start: auto;
+	font-family: var(--wp--preset--font-family--vollkorn, serif);
+	font-size: 0.85rem;
+	font-weight: 400;
+	font-style: italic;
+	letter-spacing: 0.02em;
+	text-transform: none;
+	color: var(--boi-mute);
+}
+
+/* The list: one column, every note hung on its star. */
+.boi-article .wp-block-post-content > .boi-notes {
+	columns: auto;
+	counter-reset: boi-note;
+	margin-inline: 0;
+	padding-inline-start: 0;
+	list-style: none;
+	font-size: 0.95rem;
+	line-height: 1.6;
+	font-variant-numeric: lining-nums tabular-nums;
+	color: color-mix(in srgb, var(--boi-ink) 82%, var(--boi-mute));
+}
+
+.boi-article .wp-block-post-content > .boi-notes > li {
+	position: relative;
+	counter-increment: boi-note;
+	margin-block-end: 0.85rem;
+	padding-block: 0.3rem;
+	padding-inline: 2.85rem 0.6rem;
+	border-radius: var(--wp--custom--radius--sm, 6px);
+	text-align: start;
+	hyphens: manual;
+}
+
+.boi-article .wp-block-post-content > .boi-notes > li::before,
+.boi-article .wp-block-post-content > .boi-notes > li::after {
+	position: absolute;
+	inset-block-start: 0.1rem;
+	inset-inline-start: 0.15rem;
+	inline-size: 2.05rem;
+	block-size: 2.05rem;
+}
+
+.boi-article .wp-block-post-content > .boi-notes > li::before {
+	content: "";
+	background: var(--boi-gold);
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.6' stroke-linejoin='round'%3E%3Crect x='8.5' y='8.5' width='23' height='23'/%3E%3Crect x='8.5' y='8.5' width='23' height='23' transform='rotate(45 20 20)'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.6' stroke-linejoin='round'%3E%3Crect x='8.5' y='8.5' width='23' height='23'/%3E%3Crect x='8.5' y='8.5' width='23' height='23' transform='rotate(45 20 20)'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.boi-article .wp-block-post-content > .boi-notes > li::after {
+	content: counter(boi-note);
+	display: grid;
+	place-items: center;
+	font-family: var(--wp--preset--font-family--platypi, serif);
+	font-size: 0.74rem;
+	font-weight: 700;
+	line-height: 1;
+	color: var(--boi-blue);
+}
+
+/* The kind of source, a quiet label before the note. */
+.boi-note-kind {
+	display: inline-block;
+	margin-inline-end: 0.4em;
+	padding: 0.1em 0.5em 0.05em;
+	border-radius: 999px;
 	background: var(--boi-tint);
+	font-family: var(--wp--preset--font-family--ysabeau-office, sans-serif);
+	font-size: 0.64rem;
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	line-height: 1.5;
+	text-transform: uppercase;
+	vertical-align: 0.12em;
+	color: var(--boi-mute);
+}
+
+.boi-note-kind--quran {
+	background: color-mix(in srgb, var(--boi-gold) 22%, transparent);
+	color: var(--boi-ink);
+}
+
+.boi-note-kind--hadith {
+	background: color-mix(in srgb, var(--boi-blue) 14%, transparent);
+	color: var(--boi-ink);
+}
+
+.boi-note-kind--bible {
+	background: color-mix(in srgb, var(--boi-mute) 16%, transparent);
+	color: var(--boi-ink);
+}
+
+/* The hadith collections in small capitals. */
+.boi-src {
+	font-variant-caps: small-caps;
+	letter-spacing: 0.03em;
+}
+
+/* Back to the text. */
+.boi-note-back {
+	white-space: nowrap;
+	font-family: var(--wp--preset--font-family--platypi, serif);
+	font-size: 0.85em;
+	color: var(--boi-mute);
+}
+
+.boi-article .boi-note-back__link {
+	padding-inline: 0.15em;
+	font-style: italic;
+	text-decoration: none;
+	color: var(--boi-blue);
+}
+
+.boi-article .boi-note-back__link:hover {
+	text-decoration: underline;
+}
+
+/* Arriving at a note, or back at a reference: a gold glow that fades. */
+@keyframes boi-note-glow {
+	0%,
+	25% {
+		background-color: color-mix(in srgb, var(--boi-gold) 34%, transparent);
+		box-shadow: 0 0 0 4px color-mix(in srgb, var(--boi-gold) 34%, transparent);
+	}
+
+	100% {
+		background-color: transparent;
+		box-shadow: 0 0 0 4px transparent;
+	}
+}
+
+.boi-article .wp-block-post-content > .boi-notes > li:target,
+.boi-article .boi-note-ref:target {
+	animation: boi-note-glow 2.4s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.boi-article .wp-block-post-content > .boi-notes > li:target,
+	.boi-article .boi-note-ref:target {
+		animation: none;
+		background-color: color-mix(in srgb, var(--boi-gold) 24%, transparent);
+	}
+}
+
+/* The preview card (assets/js/notes.js). */
+.boi-note-card {
+	position: absolute;
+	z-index: 60;
+	box-sizing: border-box;
+	inline-size: min(26rem, calc(100vw - 2rem));
+	padding: 0.95rem 1.1rem 0.9rem 3.1rem;
+	border: 1px solid var(--boi-rule);
+	border-block-start: 3px solid var(--boi-gold);
+	border-radius: var(--wp--custom--radius--sm, 6px);
+	background: var(--wp--preset--color--base, #fff);
+	box-shadow: 0 14px 34px -12px rgb(0 0 0 / 0.45);
+	font-family: var(--wp--preset--font-family--eb-garamond, serif);
+	font-size: 0.92rem;
+	line-height: 1.55;
+	color: var(--boi-ink);
+	text-align: start;
+}
+
+.boi-note-card[hidden] {
+	display: none;
+}
+
+.boi-note-card__n {
+	position: absolute;
+	inset-block-start: 0.85rem;
+	inset-inline-start: 0.95rem;
+	font-family: var(--wp--preset--font-family--platypi, serif);
+	font-size: 1.35rem;
+	font-weight: 700;
+	line-height: 1;
+	color: var(--boi-blue);
+}
+
+.boi-note-card a {
+	color: var(--boi-blue);
+}
+
+.boi-note-card__go {
+	display: block;
+	margin-block-start: 0.5rem;
+	font-family: var(--wp--preset--font-family--ysabeau-office, sans-serif);
+	font-size: 0.72rem;
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	text-decoration: none;
+}
+
+/* Notes in the margin on a wide screen (assets/js/notes.js). */
+.boi-has-sidenotes {
+	position: relative;
+}
+
+.boi-sidenote {
+	position: absolute;
+	box-sizing: border-box;
+	padding-inline-start: 0.85rem;
+	border-inline-start: 2px solid color-mix(in srgb, var(--boi-gold) 55%, transparent);
+	font-family: var(--wp--preset--font-family--vollkorn, serif);
+	font-size: 0.78rem;
+	line-height: 1.5;
+	color: var(--boi-mute);
+	text-align: start;
+	transition: border-color 0.18s ease, color 0.18s ease;
+}
+
+.boi-sidenote.is-active {
+	border-inline-start-color: var(--boi-gold);
+	color: var(--boi-ink);
+}
+
+.boi-sidenote__n {
+	margin-inline-end: 0.35em;
+	font-family: var(--wp--preset--font-family--platypi, serif);
+	font-weight: 700;
+	color: var(--boi-blue);
+}
+
+.boi-sidenote .boi-note-kind {
+	font-size: 0.58rem;
+}
+
+.boi-sidenote a {
+	color: var(--boi-blue);
 }
 
 /* Next step, in the middle of the text. */

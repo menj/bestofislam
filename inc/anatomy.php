@@ -371,6 +371,12 @@ function boi_anatomy_notes_id( $html ) {
  * Existing links and anchors are kept. Plain, sequential notes get the same
  * fragment ids as the article's citation data.
  *
+ * Each reference gets an id of its own, and each note links back to every
+ * place that cites it. A note also carries a label for its kind of source
+ * (Quran, hadith, Bible, book or web page), the names of the hadith
+ * collections are set in small capitals, and the Notes heading carries a
+ * count of the notes by kind for the stylesheet to show.
+ *
  * @param string $html Rendered article.
  * @return string
  */
@@ -417,19 +423,29 @@ function boi_anatomy_link_notes( $html ) {
 		);
 
 		$heading_at = $section[0][1];
+		$refs       = array(); // Note number => ids of the references to it, in order.
 		$body       = preg_replace_callback(
 			'#(?:<!--.*?-->|<(a|code|pre|script|style)\b[^>]*>.*?</\1\s*>)(*SKIP)(*F)|(<sup(?:\s[^>]*)?>)((?:\[[1-9][0-9]*\]\s*)+)</sup>|<[^>]+>(*SKIP)(*F)#is',
-			static function ( $m ) use ( $targets ) {
+			static function ( $m ) use ( $targets, &$refs, &$used ) {
 				$links = preg_replace_callback(
 					'/\[([1-9][0-9]*)\]/',
-					static function ( $ref ) use ( $targets ) {
-						$number = $ref[1];
+					static function ( $ref ) use ( $targets, &$refs, &$used ) {
+						$number = (int) $ref[1];
 						if ( ! isset( $targets[ $number ] ) ) {
 							return $ref[0];
 						}
+
+						$base = 'ref-' . $number;
+						$id   = $base;
+						for ( $n = 2; isset( $used[ $id ] ); ++$n ) {
+							$id = $base . '-' . $n;
+						}
+						$used[ $id ]       = true;
+						$refs[ $number ][] = $id;
+
 						/* translators: %s: footnote number. */
 						$label = sprintf( __( 'Note %s', 'bestofislam' ), $number );
-						return '<a class="boi-note-ref" href="#' . rawurlencode( $targets[ $number ] ) . '" aria-label="' . esc_attr( $label ) . '">' . $ref[0] . '</a>';
+						return '<a class="boi-note-ref" id="' . esc_attr( $id ) . '" href="#' . rawurlencode( $targets[ $number ] ) . '" aria-label="' . esc_attr( $label ) . '"><span class="boi-note-ref__b">[</span>' . $number . '<span class="boi-note-ref__b">]</span></a>';
 					},
 					$m[3]
 				);
@@ -442,10 +458,153 @@ function boi_anatomy_link_notes( $html ) {
 			return $html;
 		}
 
-		return $body . substr( $html, $heading_at, $list_at - $heading_at ) . $notes . substr( $html, $list_at + strlen( $list ) );
+		$heading = substr( $html, $heading_at, $list_at - $heading_at );
+		if ( false === strpos( $notes, 'boi-note-kind' ) ) {
+			list( $notes, $tally ) = boi_anatomy_dress_notes( $notes, $refs );
+			if ( '' !== $tally && false === stripos( $heading, 'data-tally' ) ) {
+				$heading = preg_replace( '#^<(h[2-4])\b#i', '<$1 data-tally="' . esc_attr( $tally ) . '"', boi_anatomy_add_class( $heading, 'boi-notes-heading' ), 1 );
+			}
+		}
+
+		return $body . $heading . $notes . substr( $html, $list_at + strlen( $list ) );
 	}
 
 	return $html;
+}
+
+/**
+ * Adds a class to the first tag of a piece of HTML.
+ *
+ * @param string $html  HTML that starts with a tag.
+ * @param string $class Class name.
+ * @return string
+ */
+function boi_anatomy_add_class( $html, $class ) {
+	if ( preg_match( '#^<[a-z][a-z0-9]*\b[^>]*?\sclass\s*=\s*["\']#i', $html, $m ) ) {
+		return $m[0] . $class . ' ' . substr( $html, strlen( $m[0] ) );
+	}
+	return preg_replace( '#^<[a-z][a-z0-9]*\b#i', '$0 class="' . $class . '"', $html, 1 );
+}
+
+/**
+ * The kind of source a note cites, read from its opening words or its first link.
+ *
+ * @param string $note Inner HTML of the note.
+ * @return string One of quran, hadith, bible, book or web.
+ */
+function boi_anatomy_note_kind( $note ) {
+	// A note that opens with the name of its source is of that kind, whatever it links first.
+	$text = ltrim( html_entity_decode( wp_strip_all_tags( $note ), ENT_QUOTES, 'UTF-8' ) );
+	if ( preg_match( '/^(?:Sahih (?:al-Bukhari|Muslim)|Sunan |Jami. al-Tirmidhi|Jami al-Tirmidhi|Musnad Ahmad|Muwatta)/u', $text ) ) {
+		return 'hadith';
+	}
+	if ( preg_match( '/^Quran \d/u', $text ) ) {
+		return 'quran';
+	}
+
+	if ( ! preg_match( '/<a\b[^>]*\shref\s*=\s*["\']([^"\']+)["\']/i', $note, $m ) ) {
+		return 'book';
+	}
+
+	$host = strtolower( (string) wp_parse_url( html_entity_decode( $m[1], ENT_QUOTES, 'UTF-8' ), PHP_URL_HOST ) );
+	$host = preg_replace( '/^www\./', '', $host );
+	if ( preg_match( '#^https?://[^/]+/bible/[a-z0-9-]+/\d+/#', $m[1] ) ) {
+		return 'bible';
+	}
+	$map  = array(
+		'quran'  => array( 'corpus.quran.com', 'quran.com', 'api.quran.com' ),
+		'hadith' => array( 'sunnah.com', 'dorar.net' ),
+		'book'   => array( 'shamela.ws', 'archive.org', 'books.google.com', 'ccel.org', 'newadvent.org', 'sefaria.org', 'openiti.org', 'bible.usccb.org', 'jstor.org', 'doi.org' ),
+	);
+
+	foreach ( $map as $kind => $hosts ) {
+		foreach ( $hosts as $known ) {
+			if ( $host === $known || str_ends_with( $host, '.' . $known ) ) {
+				return $kind;
+			}
+		}
+	}
+
+	return '' === $host ? 'book' : 'web';
+}
+
+/**
+ * Adds the kind label, the small capitals and the links back to the text to
+ * each note, and counts the notes by kind.
+ *
+ * @param string $notes The Notes list, with ids on its items.
+ * @param array  $refs  Note number => ids of the references to it.
+ * @return array The list, and the count for the heading ('' when empty).
+ */
+function boi_anatomy_dress_notes( $notes, $refs ) {
+	$labels = array(
+		'quran'  => __( 'Quran', 'bestofislam' ),
+		'hadith' => __( 'Hadith', 'bestofislam' ),
+		'bible'  => __( 'Bible', 'bestofislam' ),
+		'book'   => __( 'Book', 'bestofislam' ),
+		'web'    => __( 'Web', 'bestofislam' ),
+	);
+	$count  = array_fill_keys( array_keys( $labels ), 0 );
+	$number = 0;
+
+	$collections = '(?:Sahih al-Bukhari|Sahih Muslim|Sunan Abi Dawud|Sunan Abu Dawud|Jami(?:\'|&#8217;|’) al-Tirmidhi|Sunan an-Nasa(?:\'|&#8217;|’)i|Sunan al-Nasa(?:\'|&#8217;|’)i|Sunan Ibn Majah|Musnad Ahmad|Muwatta Malik|Muwatta(?:\'|&#8217;|’) Malik|Riyad as-Salihin|Mishkat al-Masabih)';
+
+	$dressed = preg_replace_callback(
+		'#<li\b([^>]*)>(.*?)</li>#is',
+		static function ( $m ) use ( &$number, &$count, $labels, $refs, $collections ) {
+			++$number;
+			$inner = $m[2];
+			$kind  = boi_anatomy_note_kind( $inner );
+			++$count[ $kind ];
+
+			// Small capitals for the collections, in text only, never inside a tag.
+			$inner = preg_replace( '~<[^>]+>(*SKIP)(*F)|\b' . $collections . '~u', '<span class="boi-src">$0</span>', $inner ) ?? $inner;
+
+			$back = '';
+			if ( ! empty( $refs[ $number ] ) ) {
+				$ids = $refs[ $number ];
+				if ( 1 === count( $ids ) ) {
+					/* translators: %s: footnote number. */
+					$back = '<a class="boi-note-back__link" href="#' . rawurlencode( $ids[0] ) . '" aria-label="' . esc_attr( sprintf( __( 'Back to reference %s in the text', 'bestofislam' ), $number ) ) . '">↩</a>';
+				} else {
+					$back = '<span aria-hidden="true">↩</span>';
+					foreach ( $ids as $i => $id ) {
+						$letter = $i < 26 ? chr( 97 + $i ) : (string) ( $i + 1 );
+						/* translators: 1: footnote number, 2: which citation of it, counted from 1. */
+						$back .= ' <a class="boi-note-back__link" href="#' . rawurlencode( $id ) . '" aria-label="' . esc_attr( sprintf( __( 'Back to reference %1$s in the text, citation %2$d', 'bestofislam' ), $number, $i + 1 ) ) . '">' . $letter . '</a>';
+					}
+				}
+				$back = ' <span class="boi-note-back">' . $back . '</span>';
+			}
+
+			$label = '<span class="boi-note-kind boi-note-kind--' . $kind . '" aria-hidden="true">' . esc_html( $labels[ $kind ] ) . '</span> ';
+
+			return '<li' . $m[1] . '>' . $label . $inner . $back . '</li>';
+		},
+		$notes
+	);
+
+	if ( null === $dressed || 0 === $number ) {
+		return array( $notes, '' );
+	}
+
+	/* translators: %d: number of notes. */
+	$parts = array( sprintf( _n( '%d note', '%d notes', $number, 'bestofislam' ), $number ) );
+	$formats = array(
+		/* translators: %d: number of notes citing the Quran. */
+		'quran'  => __( '%d Quran', 'bestofislam' ),
+		/* translators: %d: number of notes citing hadith. */
+		'hadith' => __( '%d hadith', 'bestofislam' ),
+		/* translators: %d: number of notes citing the Bible. */
+		'bible'  => __( '%d Bible', 'bestofislam' ),
+	);
+	foreach ( $formats as $kind => $format ) {
+		if ( $count[ $kind ] > 0 ) {
+			$parts[] = sprintf( $format, $count[ $kind ] );
+		}
+	}
+
+	return array( boi_anatomy_add_class( $dressed, 'boi-notes' ), implode( ' · ', $parts ) );
 }
 
 /**
@@ -1363,6 +1522,11 @@ add_action( 'save_post_post', 'boi_anatomy_save' );
 function boi_anatomy_assets() {
 	if ( is_singular( 'post' ) || ( is_page() && ! is_front_page() ) ) {
 		wp_enqueue_style( 'boi-anatomy', BOI_URI . '/assets/css/anatomy.css', array( 'boi-article' ), boi_asset_version( '/assets/css/anatomy.css' ) );
+	}
+
+	// The note cards and the margin notes: only where an article has notes.
+	if ( is_singular( 'post' ) && false !== stripos( (string) get_post_field( 'post_content', get_queried_object_id() ), '>Notes</h' ) ) {
+		wp_enqueue_script( 'boi-notes', BOI_URI . '/assets/js/notes.js', array(), boi_asset_version( '/assets/js/notes.js' ), array( 'in_footer' => true, 'strategy' => 'defer' ) );
 	}
 }
 add_action( 'wp_enqueue_scripts', 'boi_anatomy_assets', 20 );
