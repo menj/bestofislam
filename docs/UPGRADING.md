@@ -62,6 +62,12 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.237.0
+
+Back up the database, replace the theme files, then open any admin page. The content sync publishes eight new articles and links nine Glossary entries to them. Their featured images reach the media library three at a time as pages load. No existing article changes its text, and no address or setting changes.
+
+If you come from an earlier version, follow the notes below as well.
+
 ## Upgrading to 1.236.0
 
 Back up the database, replace the theme files, then open any admin page. The new file is `assets/js/notes.js`. The design of the footnotes changes in every article as it is shown, with no change to the stored text; if a cache plugin or a CDN is active, clear it so the new styles and script load together. Two articles take a corrected answer. An article you edited in WordPress keeps your text and is listed on the Content tab with its differences. No address and no setting changes.

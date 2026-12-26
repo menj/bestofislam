@@ -4103,6 +4103,134 @@
 				"polemics",
 				"quran preservation"
 			]
+		},
+		{
+			"slug": "what-is-eid-al-adha",
+			"title": "What is Eid al-Adha? 7 answers on the feast of sacrifice",
+			"excerpt": "What is Eid al-Adha, when does it fall and why is an animal sacrificed? Seven answers from the Quran and hadith. Follow Abraham's story.",
+			"topic": "belief-and-practices",
+			"seo_title": "What is Eid al-Adha? Feast of sacrifice",
+			"category": "worship-rituals",
+			"tags": [
+				"hajj",
+				"abraham",
+				"ishmael",
+				"worship",
+				"quran",
+				"ethics"
+			]
+		},
+		{
+			"slug": "what-does-allahu-akbar-mean",
+			"title": "What does Allahu Akbar mean? 7 answers to a misread phrase",
+			"excerpt": "Allahu Akbar means \"God is greater\". See where Muslims say it, what the Quran asks of it, and why critics misread it.",
+			"topic": "belief-and-practices",
+			"seo_title": "What does Allahu Akbar mean? 7 answers",
+			"category": "worship-rituals",
+			"tags": [
+				"prayer",
+				"dhikr",
+				"allah",
+				"islamophobia",
+				"terrorism",
+				"worship"
+			]
+		},
+		{
+			"slug": "what-is-a-caliphate",
+			"title": "What is a caliphate? 7 facts about the caliphs of Islam",
+			"excerpt": "What is a caliphate, who were the four rightly guided caliphs, and who ended the office in 1924? Read seven facts from the sources.",
+			"topic": "history",
+			"seo_title": "What is a caliphate? The caliphs of Islam",
+			"category": "companions-early-muslims",
+			"tags": [
+				"abu bakr",
+				"umar ibn al-khattab",
+				"uthman",
+				"early muslims",
+				"extremism",
+				"justice"
+			]
+		},
+		{
+			"slug": "kafir-meaning-in-islam",
+			"title": "Kafir meaning in Islam: 7 answers about the word \"infidel\"",
+			"excerpt": "Kafir meaning in Islam: one who covers the truth. See why \"infidel\" misleads, and what the Quran says about unbelievers.",
+			"topic": "history",
+			"seo_title": "Kafir meaning in Islam: is it \"infidel\"?",
+			"category": "islam-other-peoples",
+			"tags": [
+				"people of the book",
+				"christians",
+				"jews",
+				"fighting verses",
+				"islamophobia",
+				"race"
+			]
+		},
+		{
+			"slug": "what-is-a-fatwa",
+			"title": "What is a fatwa? 7 facts about Islamic legal opinions",
+			"excerpt": "What is a fatwa? A scholar's answer to a question, open to correction. Learn who may give one and what went wrong in 1989 and 1998.",
+			"topic": "belief-and-practices",
+			"seo_title": "What is a fatwa? Meaning and limits",
+			"category": "law-ethics",
+			"tags": [
+				"fiqh",
+				"sharia",
+				"islamic scholarship",
+				"terrorism",
+				"blasphemy",
+				"ethics"
+			]
+		},
+		{
+			"slug": "what-does-inshallah-mean",
+			"title": "What does inshallah mean? 7 answers on what Muslims say daily",
+			"excerpt": "Inshallah means \"if God wills\". Learn when Muslims say it, and what mashallah, alhamdulillah and wallahu a'lam mean.",
+			"topic": "belief-and-practices",
+			"seo_title": "What does inshallah mean? 7 answers",
+			"category": "worship-rituals",
+			"tags": [
+				"dhikr",
+				"divine decree",
+				"allah",
+				"arabic",
+				"dua",
+				"ethics"
+			]
+		},
+		{
+			"slug": "what-is-the-shahada",
+			"title": "What is the Shahada? 7 answers on the declaration of faith",
+			"excerpt": "What is the Shahada? The words that make a person a Muslim, in Arabic and English, with their meaning and proof. See what they ask.",
+			"topic": "belief-and-practices",
+			"seo_title": "What is the Shahada? Words and meaning",
+			"category": "creed-theology",
+			"tags": [
+				"five pillars",
+				"tawhid",
+				"conversion",
+				"prophet muhammad",
+				"allah",
+				"freedom of religion"
+			]
+		},
+		{
+			"slug": "what-is-shirk-in-islam",
+			"title": "What is shirk in Islam? 7 answers on the gravest sin",
+			"excerpt": "What is shirk in Islam? Giving God a partner. Read how it began, its greater and lesser forms, and how God forgives it.",
+			"topic": "belief-and-practices",
+			"seo_title": "What is shirk in Islam? Meaning and types",
+			"category": "creed-theology",
+			"tags": [
+				"shirk",
+				"tawhid",
+				"polytheism",
+				"repentance",
+				"allah",
+				"black stone"
+			]
 		}
 	],
 	"pages": {
@@ -4624,7 +4752,7 @@
 		"bible": "The Bible as Muslims read it: honoured as a record that carries revelation, and examined as a text.",
 		"biblical contradictions": "Places where two passages of the Bible give different numbers, names or events.",
 		"biblical prophecy": "Old Testament passages read as prophecies, and what they say in their own setting.",
-		"black stone": "",
+		"black stone": "The Black Stone of the Kaaba, and why pilgrims greet it.",
 		"blasphemy": "Articles on blasphemy and insults to the Prophet, and what Islamic law and Muslim courts have done with them.",
 		"calligraphy": "Arabic script as an art, on paper, on tile and on the walls of mosques.",
 		"cave of hira": "The cave near Mecca where the first revelation came to the Prophet.",
@@ -4730,7 +4858,7 @@
 		"quran and science": "Scientific claims made for the Quran, and an honest grading of them.",
 		"quran commentary": "How the classical commentators read a verse, in tafsir.",
 		"quran preservation": "How the Quran was recorded, collected and passed down.",
-		"race": "",
+		"race": "Race in the Quran, the hadith and Muslim history.",
 		"ramadan": "The month of fasting and the Night of Power within it.",
 		"repentance": "Tawbah, turning back to God: its conditions in Islamic teaching, and the practice of contrition and confession in the churches.",
 		"revelation": "How God spoke to the Prophet, and how the Quran came down.",

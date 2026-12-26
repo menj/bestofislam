@@ -133,6 +133,7 @@
         "content\/justin-martyr-missing-verses.json": "43087149332e579514418494565df1bc",
         "content\/kaab-ibn-al-ashraf-and-the-poets.json": "26d7f59b353b66d1d134bce82d01a59c",
         "content\/kaaba-witnesses.json": "4c6a38bd104e84b77ee97d7527d951cb",
+        "content\/kafir-meaning-in-islam.json": "a94ebc7c9f2939417cc3dc302fb96cdf",
         "content\/kharijites-and-takfir.json": "4b2660795521c671eb0f221e38c30ed4",
         "content\/kings-and-chronicles-numbers.json": "ea7234cb78cbe7e7ddf86affb2db94fd",
         "content\/library-of-alexandria.json": "262816d1b71f1546a0f032943e06575e",
@@ -254,8 +255,15 @@
         "content\/was-muhammad-illiterate-ummi.json": "3e8910f7ab215a2278b9434e02315ea2",
         "content\/was-yahweh-one-of-many-gods.json": "96cb576329ce8d7304bccd984bc8aa7a",
         "content\/western-scholars-of-islam.json": "577d0735e80d498dac19482f09ee0fbf",
+        "content\/what-does-allahu-akbar-mean.json": "5af9d5c54b6693e91c323cb8966626ee",
+        "content\/what-does-inshallah-mean.json": "1dbffce9f4e8443fd0dfe4fe8ea5c176",
         "content\/what-former-muslims-testimonies-show.json": "c4295657f911b0d12e757ab5fd2e8b11",
+        "content\/what-is-a-caliphate.json": "0170dbb4e29b3d610390e891cc0ce00e",
+        "content\/what-is-a-fatwa.json": "f20a331e6de6beff3507325ae3dd18fa",
         "content\/what-is-chrislam.json": "2dd633cb56e53fefcb1338b26f6eef00",
+        "content\/what-is-eid-al-adha.json": "c6cc413ae80e5fce488f29a5c094ae53",
+        "content\/what-is-shirk-in-islam.json": "fad74750c2784455102ece41f527b378",
+        "content\/what-is-the-shahada.json": "f6cdc100478d07b1c8855a1640f045fb",
         "content\/what-the-pagans-of-mecca-said-about-allah.json": "4400f7e85376859b288430e05fdcd054",
         "content\/what-the-talmud-says-about-jesus.json": "0a1609120fb4ba639e4c854ea62a7559",
         "content\/when-a-stranger-online-calls-islam-a-cult.json": "2ebad0e557e8d7501f19a338f449a62c",
@@ -277,8 +285,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "f92b5fad8bb640be272c81c4947c3795",
         "content\/women-in-the-prophets-life.json": "6a113acef812590e32f10e22ed1e07a6",
         "content\/women-leading-prayer.json": "e5f528c8d680b4c5db20c0d5023de921",
-        "inc\/data\/seed.json": "bd84616702c03be85578350bf72a964e",
+        "inc\/data\/seed.json": "8999f394e4e5d8a7d5742e9845740611",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "e5170a387db93f2b7c33fedb0abffd27"
+    "checksum": "6f66ac10bd5af74016b05e9408c9ca06"
 }

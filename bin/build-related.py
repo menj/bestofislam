@@ -104,6 +104,14 @@ PINS = {
     'pauline-teachings-that-shaped-christian-theology': ['paul-and-circumcision', 'original-sin', 'does-god-require-blood-to-forgive', 'jesus-not-god'],
     'jesus-prayed-at-night-and-before-dawn': ['jesus-prostrated-in-prayer', 'did-jesus-pray-to-whom', 'did-jesus-fast', 'jesus-and-the-sabbath'],
     'religious-practices-of-jesus-muslims-recognise': ['jesus-prayed-at-night-and-before-dawn', 'jesus-prostrated-in-prayer', 'did-jesus-fast', 'jesus-and-the-sabbath'],
+    'what-is-eid-al-adha': ['hajj-rites-explained', 'altar-in-islam', 'ishmael-in-the-quran-and-genesis', 'does-god-require-blood-to-forgive'],
+    'what-does-allahu-akbar-mean': ['who-is-allah', 'why-five-prayers', 'war-and-killing-in-islam', 'what-does-inshallah-mean'],
+    'what-is-a-caliphate': ['ridda-wars-abu-bakr-fadak', 'kharijites-and-takfir', 'what-is-a-fatwa', 'scholars-who-shaped-islamic-study'],
+    'kafir-meaning-in-islam': ['abrogation-and-the-sword-verse', 'jizya', 'kharijites-and-takfir', 'can-a-muslim-befriend-a-non-muslim'],
+    'what-is-a-fatwa': ['sharia-and-hudud', 'what-is-a-caliphate', 'satanic-verses-report', 'scholars-who-shaped-islamic-study'],
+    'what-does-inshallah-mean': ['bismillah', 'fate-and-free-will', 'what-does-allahu-akbar-mean', 'relationship-with-god'],
+    'what-is-the-shahada': ['five-pillars-explained', 'before-you-convert-to-islam', 'what-is-shirk-in-islam', 'do-muslims-worship-muhammad'],
+    'what-is-shirk-in-islam': ['who-is-allah', 'what-the-pagans-of-mecca-said-about-allah', 'what-is-the-shahada', 'black-stone-and-kissing'],
 }
 
 related = {}
