@@ -6,6 +6,19 @@ versioning.
 
 ## [Unreleased]
 
+## [1.238.0] - 2026-12-26
+
+### Added
+
+- `things-jesus-shared-with-his-disciples`: seven things quoted for the divinity of Jesus that the New Testament also gives to his followers.
+- `was-jesus-worshipped-in-the-gospels`: all thirteen gospel verses in which someone bows to Jesus, with the Greek verb, the Septuagint's use of it and the manuscripts of John 9:38.
+- `things-i-dont-like-about-the-quran`: seven answers to a video on curses, double standards, women, violence and the lack of a saviour, with a count of the Quran's word for cursing (36 of 6,236 verses).
+- Each has three images (CC0), a pullquote, an abstract, a place in the reading order and pinned related articles. The theme ships 288 articles.
+
+### Changed
+
+- `where-did-jesus-say-he-is-god` says that the words of John 9:38 are absent from early manuscripts, and that "only" in Matthew 4:10 stands with *latreuō*. It links to the new article.
+
 ## [1.237.0] - 2026-12-26
 
 ### Added

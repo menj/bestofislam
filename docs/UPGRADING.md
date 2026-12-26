@@ -62,6 +62,12 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.238.0
+
+Back up the database, replace the theme files, then open any admin page. The content sync publishes three new articles, `/things-jesus-shared-with-his-disciples/`, `/was-jesus-worshipped-in-the-gospels/` and `/things-i-dont-like-about-the-quran/`, and adds two sentences to `/where-did-jesus-say-he-is-god/`. If you edited that article in WordPress it keeps your text and is listed on the Content tab with its differences. No address and no setting changes.
+
+If you come from an earlier version, follow the notes below as well.
+
 ## Upgrading to 1.237.0
 
 Back up the database, replace the theme files, then open any admin page. The content sync publishes eight new articles and links nine Glossary entries to them. The Glossary sync runs once (`BOI_GLOSSARY_VERSION` 47) to add those links; an entry you have edited keeps your text. Their featured images reach the media library three at a time as pages load. No existing article changes its text, and no address or setting changes.

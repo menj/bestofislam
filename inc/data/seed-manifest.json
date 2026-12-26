@@ -242,6 +242,8 @@
         "content\/temporary-marriage-mutah.json": "e6f987a62da39f398dd15a7293372c20",
         "content\/terrorism-and-muslims-the-data.json": "1ed24edeb3f36b9a371b04d39c5636d9",
         "content\/test-of-a-prophet-in-deuteronomy.json": "0ead6d336febc577001871f402d9c0ac",
+        "content\/things-i-dont-like-about-the-quran.json": "c60d9cda2b9b1e259e283081c9e59279",
+        "content\/things-jesus-shared-with-his-disciples.json": "2661c68bd949bab93453aee0ba8c0c48",
         "content\/three-divorces-and-the-one-night-marriage.json": "6cc820b525bc1d9e13d1e29064c289c4",
         "content\/torah-on-the-cushion-hadith.json": "44e3982094d4c281983b4e664f5a8195",
         "content\/trinity-in-the-hebrew-bible-tested.json": "36981fd7a5eec8ceed72c2a04ede302b",
@@ -251,6 +253,7 @@
         "content\/verses-read-differently.json": "d56c572923fd591bddbeec8862287178",
         "content\/war-and-killing-in-islam.json": "2e50a8d147365b3549083d82d61e8ce9",
         "content\/was-jesus-born-on-christmas-day.json": "ae6b6a336591856f0637d255bc8e2c89",
+        "content\/was-jesus-worshipped-in-the-gospels.json": "59e44628fd11f35b75822a915b3bc75a",
         "content\/was-muhammad-a-narcissist.json": "e7feb08c0f3830b69a3fb17abba6a851",
         "content\/was-muhammad-illiterate-ummi.json": "3e8910f7ab215a2278b9434e02315ea2",
         "content\/was-yahweh-one-of-many-gods.json": "96cb576329ce8d7304bccd984bc8aa7a",
@@ -267,7 +270,7 @@
         "content\/what-the-pagans-of-mecca-said-about-allah.json": "4400f7e85376859b288430e05fdcd054",
         "content\/what-the-talmud-says-about-jesus.json": "0a1609120fb4ba639e4c854ea62a7559",
         "content\/when-a-stranger-online-calls-islam-a-cult.json": "2ebad0e557e8d7501f19a338f449a62c",
-        "content\/where-did-jesus-say-he-is-god.json": "82ac2c96544d55c17d6073783e3bd205",
+        "content\/where-did-jesus-say-he-is-god.json": "b99cb3bc3c3656f0a54d972d32cb95ab",
         "content\/where-is-the-injil.json": "c2f94fdf88806d4ac36078a19492d7e8",
         "content\/who-changed-the-bible.json": "22c24891b82a6ca02a23fdfe96d838c2",
         "content\/who-is-allah.json": "2cf3ac34d13e1f6c44f5e5b341eaa9a9",
@@ -285,8 +288,8 @@
         "content\/women-in-islamic-law-testimony-inheritance.json": "f92b5fad8bb640be272c81c4947c3795",
         "content\/women-in-the-prophets-life.json": "6a113acef812590e32f10e22ed1e07a6",
         "content\/women-leading-prayer.json": "e5f528c8d680b4c5db20c0d5023de921",
-        "inc\/data\/seed.json": "8999f394e4e5d8a7d5742e9845740611",
+        "inc\/data\/seed.json": "ae48859d134dd06020d454133c1a1ebc",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "6f66ac10bd5af74016b05e9408c9ca06"
+    "checksum": "cbbb966eed92d35801a27ae40aeef54b"
 }

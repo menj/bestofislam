@@ -48,6 +48,7 @@ $reviewed = array(
 	'dogs', 'forbidden', 'creed', 'sunnah', 'waiting', 'compulsion', 'virgin', 'night', 'free', 'no',
 	'hijab', 'homosexuality', 'houris', 'hypocrisy',
 	'kafir', // Reviewed on 2026-12-26: the article on the word itself.
+	'curses', // Reviewed on 2026-12-26: the entry on cursing is the sense the articles use.
 );
 
 $stop = boi_gl_stoplist();

@@ -112,6 +112,9 @@ PINS = {
     'what-does-inshallah-mean': ['bismillah', 'fate-and-free-will', 'what-does-allahu-akbar-mean', 'relationship-with-god'],
     'what-is-the-shahada': ['five-pillars-explained', 'before-you-convert-to-islam', 'what-is-shirk-in-islam', 'do-muslims-worship-muhammad'],
     'what-is-shirk-in-islam': ['who-is-allah', 'what-the-pagans-of-mecca-said-about-allah', 'what-is-the-shahada', 'black-stone-and-kissing'],
+    'things-jesus-shared-with-his-disciples': ['where-did-jesus-say-he-is-god', 'was-jesus-worshipped-in-the-gospels', 'jesus-not-god', 'sons-of-god-in-the-bible'],
+    'was-jesus-worshipped-in-the-gospels': ['things-jesus-shared-with-his-disciples', 'where-did-jesus-say-he-is-god', 'jesus-prostrated-in-prayer', 'oldest-bible-codices'],
+    'things-i-dont-like-about-the-quran': ['does-god-require-blood-to-forgive', 'women-in-islamic-law-testimony-inheritance', 'holy-war-in-the-bible', 'bill-warner-political-islam-claims'],
 }
 
 related = {}
