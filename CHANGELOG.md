@@ -8,6 +8,7 @@ versioning.
 
 ### Fixed
 
+- The Safiyya article's answer on Khaybar no longer places the raising of the confederacy there: Huyayy went to Quraysh to raise it. The Who is Allah answer on Surah al-Ikhlas cites 112:1–4, the verses it sums up.
 - The upgrade note for 1.235.0 in `docs/UPGRADING.md` no longer suggests ticking edited articles on the Content tab, which would replace their text.
 
 ## [1.235.0] - 2026-12-25
