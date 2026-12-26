@@ -16,7 +16,7 @@ versioning.
 
 ### Changed
 
-- The Glossary entries on Kafir, Kufr, Eid, Shirk, Caliph, Khalifah, Fatwa, Allahu Akbar and al-Shahadah link to the new articles.
+- The Glossary entries on Kafir, Kufr, Eid, Shirk, Caliph, Khalifah, Fatwa, Allahu Akbar and al-Shahadah link to the new articles (`BOI_GLOSSARY_VERSION` 47).
 
 ## [1.236.0] - 2026-12-26
 

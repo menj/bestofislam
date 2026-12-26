@@ -64,7 +64,7 @@ twice.
 
 ## Upgrading to 1.237.0
 
-Back up the database, replace the theme files, then open any admin page. The content sync publishes eight new articles and links nine Glossary entries to them. Their featured images reach the media library three at a time as pages load. No existing article changes its text, and no address or setting changes.
+Back up the database, replace the theme files, then open any admin page. The content sync publishes eight new articles and links nine Glossary entries to them. The Glossary sync runs once (`BOI_GLOSSARY_VERSION` 47) to add those links; an entry you have edited keeps your text. Their featured images reach the media library three at a time as pages load. No existing article changes its text, and no address or setting changes.
 
 If you come from an earlier version, follow the notes below as well.
 
