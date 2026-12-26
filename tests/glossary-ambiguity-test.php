@@ -47,6 +47,7 @@ $reviewed = array(
 	'bible', 'companions', 'hajj', 'imam', 'quran', 'sahih', 'tawhid',
 	'dogs', 'forbidden', 'creed', 'sunnah', 'waiting', 'compulsion', 'virgin', 'night', 'free', 'no',
 	'hijab', 'homosexuality', 'houris', 'hypocrisy',
+	'kafir', // Reviewed on 2026-12-26: the article on the word itself.
 );
 
 $stop = boi_gl_stoplist();

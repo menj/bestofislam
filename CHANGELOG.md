@@ -6,6 +6,18 @@ versioning.
 
 ## [Unreleased]
 
+## [1.237.0] - 2026-12-26
+
+### Added
+
+- Eight articles on words readers look up: `what-is-eid-al-adha`, `what-does-allahu-akbar-mean`, `what-is-a-caliphate`, `kafir-meaning-in-islam`, `what-is-a-fatwa`, `what-does-inshallah-mean`, `what-is-the-shahada` and `what-is-shirk-in-islam`. The theme ships 285 articles.
+- Each has seven entries, three images (CC0), a pullquote, an abstract, a place in the reading order and pinned related articles. The sources are recorded in `docs/CITATIONS.md`.
+- Descriptions for the tags "black stone" and "race", which now have two articles each.
+
+### Changed
+
+- The Glossary entries on Kafir, Kufr, Eid, Shirk, Caliph, Khalifah, Fatwa, Allahu Akbar and al-Shahadah link to the new articles (`BOI_GLOSSARY_VERSION` 47).
+
 ## [1.236.0] - 2026-12-26
 
 ### Added
