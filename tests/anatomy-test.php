@@ -72,7 +72,7 @@ $note_html = '<p id="note-1">Text<sup>[1]</sup> repeated<sup>[1]</sup> and anoth
 	. '<ol class="wp-block-list"><li>Source one</li><li id="own-note"><a href="https://example.org/">Source two</a></li></ol>';
 $linked_notes = boi_anatomy_link_notes( $note_html );
 check( 2 === substr_count( $linked_notes, 'href="#note-1-2" aria-label="Note 1"><span class="boi-note-ref__b">[</span>1<span class="boi-note-ref__b">]</span></a>' ) && false !== strpos( $linked_notes, '<li id="note-1-2">Source one&nbsp;<span class="boi-note-back">' ), 'repeated references share a collision-free note id' );
-check( false !== strpos( $linked_notes, 'href="#own-note" aria-label="Note 2"><span class="boi-note-ref__b">[</span>2<span class="boi-note-ref__b">]</span></a>' ) && false !== strpos( $linked_notes, '<li id="own-note"><span class="boi-note-kind boi-note-kind--web" aria-hidden="true">Web</span> <a href="https://example.org/">' ), 'a note keeps its own anchor and source link' );
+check( false !== strpos( $linked_notes, 'href="#own-note" aria-label="Note 2"><span class="boi-note-ref__b">[</span>2<span class="boi-note-ref__b">]</span></a>' ) && false !== strpos( $linked_notes, '<li id="own-note"><span class="boi-note-kind boi-note-kind--web">Web</span> <a href="https://example.org/">' ), 'a note keeps its own anchor and source link' );
 check( false !== strpos( $linked_notes, 'missing<sup>[3]</sup>' ) && false !== strpos( $linked_notes, '<a href="/source/">Quoted<sup>[1]</sup></a> <code><sup>[2]</sup></code>' ), 'missing targets, existing links and code samples are untouched' );
 check( false !== strpos( $linked_notes, '<ol><li>Unrelated</li></ol>' ) && $linked_notes === boi_anatomy_link_notes( $linked_notes ), 'other lists stay untouched and filtering twice is safe' );
 $unlinked = '<p>Text<sup>[1]</sup></p><h3>Notes</h3><ol start="2"><li>Source</li></ol>';
@@ -100,7 +100,7 @@ foreach ( glob( dirname( __DIR__ ) . '/content/*.json' ) as $file ) {
 	$text = (string) ( json_decode( (string) file_get_contents( $file ), true )['content'] ?? '' );
 	$text = (string) preg_replace( '/<!--.*?-->/s', '', $text ); // As WordPress renders it.
 	$out  = boi_anatomy_link_notes( $text );
-	if ( strip_tags( $text ) !== $bare( $out ) || ( false !== strpos( $text, '>Notes</h' ) && false === strpos( $out, 'data-tally' ) ) ) {
+	if ( strip_tags( $text ) !== $bare( $out ) || ( 1 === preg_match( '~>Notes(?:</span>)?</h~', $text ) && false === strpos( $out, 'data-tally' ) ) ) {
 		$lost[] = basename( $file );
 	}
 }

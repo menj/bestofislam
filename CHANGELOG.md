@@ -10,7 +10,7 @@ versioning.
 
 ### Added
 
-- A preview card for footnotes: hovering, focusing or tapping a note number shows the full note with its links. Escape, a tap elsewhere or moving away closes it (`assets/js/notes.js`).
+- A preview card for footnotes: hovering, focusing or tapping a note number shows the full note with its links. Tab moves into the card and out again. Escape, a tap elsewhere or moving away closes it (`assets/js/notes.js`).
 - Notes in the margin on a wide screen, each level with the line that cites it.
 - Links from each note back to every place that cites it, a label for its kind of source, and a count by kind on the Notes heading.
 - `tests/anatomy-test.php` checks that every article keeps the full text of its notes.

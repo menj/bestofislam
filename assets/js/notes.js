@@ -123,9 +123,14 @@
 		side.forEach( function ( s ) {
 			s.box.style.width = r.width + 'px';
 			s.box.style.left = r.left + 'px';
+		} );
+		// Every measurement first, then every move, so the page is laid out once.
+		side.map( function ( s ) {
 			var top = Math.max( s.note.ref.getBoundingClientRect().top - origin - 4, floor );
-			s.box.style.top = top + 'px';
 			floor = top + s.box.offsetHeight + SPACE;
+			return top;
+		} ).forEach( function ( top, i ) {
+			side[ i ].box.style.top = top + 'px';
 		} );
 		return true;
 	}
@@ -147,6 +152,16 @@
 			clearTimeout( timer );
 		} );
 		card.addEventListener( 'mouseleave', closeSoon );
+		// The card stays while the keyboard is in it.
+		card.addEventListener( 'focusin', function () {
+			clearTimeout( timer );
+		} );
+		card.addEventListener( 'focusout', function ( e ) {
+			if ( ! card.contains( e.relatedTarget ) ) {
+				closeSoon();
+			}
+		} );
+		card.addEventListener( 'keydown', cardKeys );
 	}
 
 	function open( n ) {
@@ -181,7 +196,12 @@
 		n.ref.setAttribute( 'aria-expanded', 'true' );
 		n.ref.setAttribute( 'aria-describedby', 'boi-note-card' );
 
-		var at = n.ref.getBoundingClientRect();
+		position();
+	}
+
+	/** Sets the open card above its reference, or below when there is no room. */
+	function position() {
+		var at = current.ref.getBoundingClientRect();
 		var width = card.offsetWidth;
 		var height = card.offsetHeight;
 		var left = Math.min( Math.max( at.left + at.width / 2 - width / 2, 16 ), document.documentElement.clientWidth - width - 16 );
@@ -211,7 +231,38 @@
 
 	function closeSoon() {
 		clearTimeout( timer );
-		timer = setTimeout( close, 220 );
+		timer = setTimeout( function () {
+			if ( ! card || ! card.contains( document.activeElement ) ) {
+				close();
+			}
+		}, 220 );
+	}
+
+	/** Closes the card and puts the keyboard back on its reference. */
+	function backToRef() {
+		var ref = current && current.ref;
+		close();
+		if ( ref ) {
+			quiet = true;
+			ref.focus();
+			quiet = false;
+		}
+	}
+
+	/* The card stands at the end of the article in the page's order, so Tab is
+	   led into it from the reference, and out of it to whatever follows. */
+	var quiet = false;
+	function cardKeys( e ) {
+		if ( 'Tab' !== e.key ) {
+			return;
+		}
+		var links = card.querySelectorAll( 'a[href]' );
+		if ( e.shiftKey && document.activeElement === links[ 0 ] ) {
+			e.preventDefault();
+			backToRef();
+		} else if ( ! e.shiftKey && document.activeElement === links[ links.length - 1 ] ) {
+			backToRef(); // The browser then moves on from the reference.
+		}
 	}
 
 	/** The margin note of a reference, when the margin holds them. */
@@ -269,12 +320,18 @@
 			}
 		} );
 		n.ref.addEventListener( 'focus', function () {
-			if ( n.ref.matches( ':focus-visible' ) ) {
+			if ( ! quiet && n.ref.matches( ':focus-visible' ) ) {
 				show( n, true );
 			}
 		} );
 		n.ref.addEventListener( 'blur', function () {
 			hide( n );
+		} );
+		n.ref.addEventListener( 'keydown', function ( e ) {
+			if ( 'Tab' === e.key && ! e.shiftKey && current === n ) {
+				e.preventDefault();
+				card.querySelector( 'a[href]' ).focus();
+			}
 		} );
 		// A tap opens the card first; its link, or a second tap, goes to the note.
 		n.ref.addEventListener( 'click', function ( e ) {
@@ -294,7 +351,11 @@
 	} );
 	document.addEventListener( 'keydown', function ( e ) {
 		if ( 'Escape' === e.key && current ) {
-			close();
+			if ( card.contains( document.activeElement ) ) {
+				backToRef();
+			} else {
+				close();
+			}
 		}
 	} );
 
@@ -303,7 +364,13 @@
 	var frame = 0;
 	function relayout() {
 		cancelAnimationFrame( frame );
-		frame = requestAnimationFrame( place );
+		frame = requestAnimationFrame( function () {
+			if ( place() ) {
+				close(); // The margin holds the note now.
+			} else if ( current ) {
+				position();
+			}
+		} );
 	}
 
 	place();

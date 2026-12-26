@@ -578,7 +578,7 @@ function boi_anatomy_dress_notes( $notes, $refs ) {
 				$back = '&nbsp;<span class="boi-note-back">' . $back . '</span>';
 			}
 
-			$label = 'other' === $kind ? '' : '<span class="boi-note-kind boi-note-kind--' . $kind . '" aria-hidden="true">' . esc_html( $labels[ $kind ] ) . '</span> ';
+			$label = 'other' === $kind ? '' : '<span class="boi-note-kind boi-note-kind--' . $kind . '">' . esc_html( $labels[ $kind ] ) . '</span> ';
 
 			return '<li' . $m[1] . '>' . $label . $inner . $back . '</li>';
 		},
