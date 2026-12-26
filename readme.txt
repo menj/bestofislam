@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.238.0
+Stable tag: 1.239.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -14,7 +14,7 @@ The child theme of Twenty Twenty-Five that runs bestofislam.org: numbered object
 
 Best of Islam is a block child theme for one site, bestofislam.org. Each article is a numbered list. An entry states an objection to Islam in the objector's own terms, then answers it.
 
-Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 288 articles, each with a featured image and at least 2 more in its text. A Glossary of 806 Arabic and Islamic terms sits at /glossary/.
+Apart from its parent theme, Twenty Twenty-Five, everything the site needs ships in this theme. There is no companion plugin. The theme builds the site on activation: 8 sections, the standing pages, the menus and 295 articles, each with a featured image and at least 2 more in its text. A Glossary of 806 Arabic and Islamic terms sits at /glossary/.
 
 Twenty Twenty-Five 1.5 or later must stay installed. Best of Islam takes its templates and base styles from it.
 
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.239.0 =
+Seven new articles, each on one claim made in the video "5 Things I Don't Like About the Quran": the curses in the Quran, the "worst of creatures" in 98:6, greeting non-Muslims, the tilth in 2:223, polygamy in the Bible and the Quran, "mischief in the land" in 5:33, and the saviour in Islam. The original answer keeps its text.
 
 = 1.238.0 =
 Three new articles. Two are on the divinity of Jesus: seven things he shared with his disciples, and every gospel verse in which someone bows to him. The third answers the video "5 Things I Don't Like About the Quran" claim by claim. The article on where Jesus said he is God takes a note on the manuscripts of John 9:38 and on the Greek of Matthew 4:10.
@@ -844,6 +847,9 @@ The questions link opens the full list. Ten pairs of Glossary entries now share 
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.239.0 =
+Back up the database, replace the theme files, then open any admin page. Seven new articles are published. Existing articles keep their text.
 
 = 1.238.0 =
 Back up the database, replace the theme files, then open any admin page. Three new articles are published and one existing article gains two sentences.

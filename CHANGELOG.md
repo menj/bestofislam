@@ -6,6 +6,17 @@ versioning.
 
 ## [Unreleased]
 
+## [1.239.0] - 2026-12-26
+
+### Added
+
+- Seven articles, each on one claim from the video answered in `things-i-dont-like-about-the-quran`: `curses-in-the-quran`, `worst-of-creatures-verse`, `can-muslims-greet-non-muslims`, `wives-are-a-tilth-verse`, `polygamy-in-the-bible-and-the-quran`, `mischief-in-the-land-verse` and `who-is-the-saviour-in-islam`.
+- Each has six or seven entries, three images (CC0), a pullquote, an abstract, a place in the reading order and pinned related articles. The theme ships 295 articles. The sources are recorded in `docs/CITATIONS.md`.
+
+### Changed
+
+- The related articles of `things-i-dont-like-about-the-quran` are six of the seven new ones; the seventh follows it in the reading order. Its text is unchanged.
+
 ## [1.238.0] - 2026-12-26
 
 ### Added
