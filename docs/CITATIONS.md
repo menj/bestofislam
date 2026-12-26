@@ -650,3 +650,16 @@ Each takes one claim from the video answered in `things-i-dont-like-about-the-qu
 - Left out as not opened in a primary source: Luther and Melanchthon on Philip of Hesse.
 - Bible verses were each read on the page they link to.
 - Images: Cleveland Museum of Art open access (CC0), 1915.688, 1921.1468, 1924.746.2.a, 1924.848.10, 1933.473.1.a, 1933.488.a, 1993.39.2.b, 2012.146, 2012.158, 2012.170, 2012.171, 2012.172, 2012.189, 2012.190, 2012.193, 2012.229, 2012.232, 2012.243, 2012.248, 2012.249, 2012.259. None is used elsewhere on the site.
+
+## David and the ewes, and the covenant (1.240.0, 2026-12-26)
+
+Written after two articles the owner supplied from Muslim Skeptic (12 June and 7 December 2026). Their subjects were taken up and their wording was not. Every quotation was compared by script with the source read.
+
+- The ex-Muslim critic on David is quoted from the Muslim Skeptic article, which does not name them. John Gilchrist and Sam Shamoun are quoted from their own pages on Answering Islam.
+- Al-Qurtubi on 38:24 and 29:27: read in Arabic on Quran.com and translated or summarised by us. Muslim Skeptic takes David's test to be a ruling given after hearing one side. Al-Qurtubi gives that view from al-Halimi and also Ibn al-Arabi's rejection of it, so the article reports both and rests on Ibn Kathir.
+- The saying of Ali about lashing whoever repeats the tale is left out: Ibn al-Arabi says that it is not authentic.
+- Babylonian Talmud, Shabbat 56a: William Davidson edition, Sefaria.
+- 2 Samuel 11-12 and 1 Chronicles 20:1-3 were compared verse by verse. Both have David at Rabbah for the crown; only Samuel has Bathsheba, Uriah and Nathan's parable.
+- Tirmidhi 1331 and Abu Dawud 3582 are graded hasan by al-Albani. Zubair Ali Zai grades both weak, and Shuayb al-Arnaut grades the second weak. Abu Dawud 5116 is graded hasan.
+- Bible verses were each read on the page they link to.
+- Images: Cleveland Museum of Art open access (CC0), 1921.975, 1927.125, 1927.128, 1927.138, 1927.99, 2003.287. None is used elsewhere on the site.

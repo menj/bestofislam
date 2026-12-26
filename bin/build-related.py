@@ -122,6 +122,8 @@ PINS = {
     'polygamy-in-the-bible-and-the-quran': ['women-in-islamic-law-testimony-inheritance', 'prophets-marriages-zaynab-and-others', 'wives-are-a-tilth-verse', 'things-i-dont-like-about-the-quran'],
     'mischief-in-the-land-verse': ['sharia-and-hudud', 'fighting-verses-in-context', 'war-and-killing-in-islam', 'things-i-dont-like-about-the-quran'],
     'who-is-the-saviour-in-islam': ['salvation-in-islam-by-works-claim', 'islamic-repentance-and-christian-atonement', 'does-god-require-blood-to-forgive', 'things-i-dont-like-about-the-quran'],
+    'david-and-the-ninety-nine-ewes': ['muhammad-and-the-hebrew-prophets', 'talmud-midrash-apocrypha-borrowing', 'did-the-quran-say-muhammad-sinned', 'shared-prophets'],
+    'isaac-ishmael-and-the-covenant': ['ishmael-in-the-quran-and-genesis', 'jeremiah-new-covenant-hebrews-and-the-quran', 'covenant-of-the-prophets', 'prophet-like-moses-from-israel'],
 }
 
 related = {}
