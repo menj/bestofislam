@@ -71,7 +71,7 @@ $note_html = '<p id="note-1">Text<sup>[1]</sup> repeated<sup>[1]</sup> and anoth
 	. '<h3 class="has-hicon"><svg aria-hidden="true"></svg><span>Notes</span></h3>'
 	. '<ol class="wp-block-list"><li>Source one</li><li id="own-note"><a href="https://example.org/">Source two</a></li></ol>';
 $linked_notes = boi_anatomy_link_notes( $note_html );
-check( 2 === substr_count( $linked_notes, 'href="#note-1-2" aria-label="Note 1"><span class="boi-note-ref__b">[</span>1<span class="boi-note-ref__b">]</span></a>' ) && false !== strpos( $linked_notes, '<li id="note-1-2"><span class="boi-note-kind boi-note-kind--book" aria-hidden="true">Book</span> Source one <span class="boi-note-back">' ), 'repeated references share a collision-free note id' );
+check( 2 === substr_count( $linked_notes, 'href="#note-1-2" aria-label="Note 1"><span class="boi-note-ref__b">[</span>1<span class="boi-note-ref__b">]</span></a>' ) && false !== strpos( $linked_notes, '<li id="note-1-2">Source one&nbsp;<span class="boi-note-back">' ), 'repeated references share a collision-free note id' );
 check( false !== strpos( $linked_notes, 'href="#own-note" aria-label="Note 2"><span class="boi-note-ref__b">[</span>2<span class="boi-note-ref__b">]</span></a>' ) && false !== strpos( $linked_notes, '<li id="own-note"><span class="boi-note-kind boi-note-kind--web" aria-hidden="true">Web</span> <a href="https://example.org/">' ), 'a note keeps its own anchor and source link' );
 check( false !== strpos( $linked_notes, 'missing<sup>[3]</sup>' ) && false !== strpos( $linked_notes, '<a href="/source/">Quoted<sup>[1]</sup></a> <code><sup>[2]</sup></code>' ), 'missing targets, existing links and code samples are untouched' );
 check( false !== strpos( $linked_notes, '<ol><li>Unrelated</li></ol>' ) && $linked_notes === boi_anatomy_link_notes( $linked_notes ), 'other lists stay untouched and filtering twice is safe' );
@@ -88,12 +88,12 @@ check( false !== strpos( $dressed, '<h3 data-tally="3 notes · 1 Quran · 1 hadi
 check( false !== strpos( $dressed, '<span class="boi-src">Jami&#8217; al-Tirmidhi</span> 1</a>' ) && false !== strpos( $dressed, '<a title="Sahih Muslim" href=' ), 'collection names are marked in text and left alone in attributes' );
 check( 1 === preg_match( '~ href="#ref-1"[^>]*>a</a> <a [^>]*href="#ref-1-2"[^>]*>b</a>~', $dressed ) && 1 === preg_match( '~ href="#ref-2"[^>]*>↩</a>~', $dressed ), 'a note links back to each place that cites it' );
 
-check( 'hadith' === boi_anatomy_note_kind( 'Sahih Muslim, Book of Faith; <a href="https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=103">Quran 6:103</a>' ) && 'web' === boi_anatomy_note_kind( '<a href="https://example.org/a/">A page</a>' ) && 'book' === boi_anatomy_note_kind( 'Al-Tabari, <em>Tarikh</em>' ), 'the kind of a note follows its opening words, then its first link' );
+check( 'hadith' === boi_anatomy_note_kind( 'Sahih Muslim, Book of Faith; <a href="https://corpus.quran.com/translation.jsp?chapter=6&amp;verse=103">Quran 6:103</a>' ) && 'web' === boi_anatomy_note_kind( '<a href="https://example.org/a/">A page</a>' ) && 'book' === boi_anatomy_note_kind( 'Al-Tabari, <em>Tarikh</em>' ) && 'other' === boi_anatomy_note_kind( 'Egypt Child Law of 2008' ), 'the kind of a note follows its opening words, then its first link' );
 
 // Dressing the notes never loses or changes a word of them, in any article.
 $lost = array();
 $bare = static function ( $html ) {
-	$html = preg_replace( '~<span class="boi-note-kind[^>]*>[^<]*</span> | <span class="boi-note-back">.*?</span>(?=</li>)~su', '', $html );
+	$html = preg_replace( '~<span class="boi-note-kind[^>]*>[^<]*</span> |&nbsp;<span class="boi-note-back">.*?</span>(?=</li>)~su', '', $html );
 	return strip_tags( $html );
 };
 foreach ( glob( dirname( __DIR__ ) . '/content/*.json' ) as $file ) {

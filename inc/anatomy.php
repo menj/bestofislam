@@ -459,7 +459,7 @@ function boi_anatomy_link_notes( $html ) {
 		}
 
 		$heading = substr( $html, $heading_at, $list_at - $heading_at );
-		if ( false === strpos( $notes, 'boi-note-kind' ) ) {
+		if ( ! preg_match( '/boi-note-(?:kind|back)/', $notes ) ) {
 			list( $notes, $tally ) = boi_anatomy_dress_notes( $notes, $refs );
 			if ( '' !== $tally && false === stripos( $heading, 'data-tally' ) ) {
 				$heading = preg_replace( '#^<(h[2-4])\b#i', '<$1 data-tally="' . esc_attr( $tally ) . '"', boi_anatomy_add_class( $heading, 'boi-notes-heading' ), 1 );
@@ -490,7 +490,7 @@ function boi_anatomy_add_class( $html, $class ) {
  * The kind of source a note cites, read from its opening words or its first link.
  *
  * @param string $note Inner HTML of the note.
- * @return string One of quran, hadith, bible, book or web.
+ * @return string One of quran, hadith, bible, book, web or other.
  */
 function boi_anatomy_note_kind( $note ) {
 	// A note that opens with the name of its source is of that kind, whatever it links first.
@@ -503,7 +503,8 @@ function boi_anatomy_note_kind( $note ) {
 	}
 
 	if ( ! preg_match( '/<a\b[^>]*\shref\s*=\s*["\']([^"\']+)["\']/i', $note, $m ) ) {
-		return 'book';
+		// No link: a title in italics is a book; a law, a count or a remark gets no label.
+		return preg_match( '/<(?:em|i|cite)\b/i', $note ) ? 'book' : 'other';
 	}
 
 	$host = strtolower( (string) wp_parse_url( html_entity_decode( $m[1], ENT_QUOTES, 'UTF-8' ), PHP_URL_HOST ) );
@@ -544,7 +545,7 @@ function boi_anatomy_dress_notes( $notes, $refs ) {
 		'book'   => __( 'Book', 'bestofislam' ),
 		'web'    => __( 'Web', 'bestofislam' ),
 	);
-	$count  = array_fill_keys( array_keys( $labels ), 0 );
+	$count  = array_fill_keys( array_keys( $labels ), 0 ) + array( 'other' => 0 );
 	$number = 0;
 
 	$collections = '(?:Sahih al-Bukhari|Sahih Muslim|Sunan Abi Dawud|Sunan Abu Dawud|Jami(?:\'|&#8217;|’) al-Tirmidhi|Sunan an-Nasa(?:\'|&#8217;|’)i|Sunan al-Nasa(?:\'|&#8217;|’)i|Sunan Ibn Majah|Musnad Ahmad|Muwatta Malik|Muwatta(?:\'|&#8217;|’) Malik|Riyad as-Salihin|Mishkat al-Masabih)';
@@ -574,10 +575,10 @@ function boi_anatomy_dress_notes( $notes, $refs ) {
 						$back .= ' <a class="boi-note-back__link" href="#' . rawurlencode( $id ) . '" aria-label="' . esc_attr( sprintf( __( 'Back to reference %1$s in the text, citation %2$d', 'bestofislam' ), $number, $i + 1 ) ) . '">' . $letter . '</a>';
 					}
 				}
-				$back = ' <span class="boi-note-back">' . $back . '</span>';
+				$back = '&nbsp;<span class="boi-note-back">' . $back . '</span>';
 			}
 
-			$label = '<span class="boi-note-kind boi-note-kind--' . $kind . '" aria-hidden="true">' . esc_html( $labels[ $kind ] ) . '</span> ';
+			$label = 'other' === $kind ? '' : '<span class="boi-note-kind boi-note-kind--' . $kind . '" aria-hidden="true">' . esc_html( $labels[ $kind ] ) . '</span> ';
 
 			return '<li' . $m[1] . '>' . $label . $inner . $back . '</li>';
 		},
