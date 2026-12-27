@@ -322,5 +322,38 @@
     "a": "Praise, prayer and wisdom, by the common view of the commentators. It brought no new law, and David judged by the law of Moses."
    }
   ]
+ },
+ {
+  "slug": "zamzam",
+  "title": "Zamzam",
+  "type": "place",
+  "ar": "زمزم",
+  "tr": "Zamzam",
+  "def": "The well in the Sacred Mosque in Mecca that God opened for Hagar and the infant Ishmael.",
+  "what": [
+   "Abraham left Hagar and Ishmael in an empty valley at God’s command. When their water ran out, she ran seven times between Safa and Marwa looking for help. Then she saw an angel “digging the earth with his heel (or his wing), till water flowed from that place” (<a href=\"https://sunnah.com/bukhari:3364\">Sahih al-Bukhari 3364</a>). The tribe of Jurhum settled there with her leave, and Mecca grew around the water.",
+   "Pilgrims drink it after the circling, as the Prophet (peace be upon him) did on his Farewell Hajj (<a href=\"https://sunnah.com/muslim:1218a\">Sahih Muslim 1218a</a>). He told Abu Dharr, who had lived on nothing else for thirty days: “It is blessed (water) and it also serves as food” (<a href=\"https://sunnah.com/muslim:2473a\">Sahih Muslim 2473a</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "The report that “the water of Zamzam is for whatever it is drunk for” is in <a href=\"https://sunnah.com/ibnmajah:3062\">Sunan Ibn Majah 3062</a>. Al-Albani graded it sahih (<a href=\"https://shamela.ws/book/1198/4197\">Arabic text</a>). Shuayb al-Arnaʾut held that it could be graded hasan, as Ibn al-Qayyim and al-Mundhiri did, and noted that Ibn Hajar found its chains together fit to argue from (<a href=\"https://shamela.ws/book/98138/2164\">Arabic text</a>)."
+  ],
+  "terms": [
+   "hajar",
+   "ishmael",
+   "safa-and-marwa",
+   "mecca",
+   "hajj"
+  ],
+  "articles": [
+   "ishmael-in-the-quran-and-genesis",
+   "did-abraham-build-the-kaaba",
+   "hajj-rites-explained"
+  ],
+  "aliases": [
+   "Zam Zam",
+   "Zamzam Water",
+   "Well of Zamzam"
+  ]
  }
 ]

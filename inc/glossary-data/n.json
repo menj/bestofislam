@@ -369,5 +369,43 @@
    "al-Nasai",
    "Sunan an-Nasai"
   ]
+ },
+ {
+  "slug": "nadhr",
+  "title": "Nadhr",
+  "type": "worship",
+  "ar": "نذر",
+  "tr": "nadhr",
+  "def": "A vow by which a person binds themselves to an act of worship that was not a duty before.",
+  "what": [
+   "The Quran praises those who “perform (their) vows, and they fear a Day whose evil flies far and wide” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=76&amp;verse=7\">76:7</a>). The mother of Mary vowed the child in her womb to the service of God (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=35\">3:35</a>). A vow is worship, so it is made to God alone.",
+   "A good vow must be kept and a sinful one must not: “Whoever vows that he will be obedient to Allah, should remain obedient to Him; and whoever made a vow that he will disobey Allah, should not disobey Him” (<a href=\"https://sunnah.com/bukhari:6696\">Sahih al-Bukhari 6696</a>). Breaking a vow carries the same expiation as breaking an oath (<a href=\"https://sunnah.com/muslim:1645\">Sahih Muslim 1645</a>)."
+  ],
+  "misread": "That a vow buys an answer from God. The Prophet (peace be upon him) said that it “neither hastens nor delays anything” (<a href=\"https://sunnah.com/bukhari:6692\">Sahih al-Bukhari 6692</a>) and draws wealth from a miser.",
+  "sources": [
+   "When Saʿd ibn ʿUbada’s mother died with a vow unfulfilled, the Prophet told him to fulfil it for her (<a href=\"https://sunnah.com/bukhari:6698\">Sahih al-Bukhari 6698</a>)."
+  ],
+  "terms": [
+   "ibadah",
+   "kaffarah",
+   "maryam",
+   "tawhid"
+  ],
+  "articles": [],
+  "aliases": [
+   "Nazr",
+   "Religious Vow"
+  ],
+  "lexicon": {
+   "root": "ن ذ ر",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "النّذر: أن تُوجِب على نفسك ما ليس بواجب لحدوثِ أمر",
+     "gloss": "Al-Rāghib defines <em>nadhr</em> as binding oneself to what is not a duty because of something that has happened.",
+     "url": "https://arabiclexicon.hawramani.com/?p=4544#13d0d7"
+    }
+   ]
+  }
  }
 ]

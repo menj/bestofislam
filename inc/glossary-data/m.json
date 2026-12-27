@@ -596,7 +596,9 @@
    "itikaf",
    "mihrab",
    "qiblah",
-   "al-bayt-al-haram"
+   "al-bayt-al-haram",
+   "minbar",
+   "minaret"
   ],
   "articles": [
    "indonesia",
@@ -2475,6 +2477,234 @@
   "aliases": [
    "Marcionites",
    "Marcionism"
+  ]
+ },
+ {
+  "slug": "minbar",
+  "title": "Minbar",
+  "type": "worship",
+  "ar": "منبر",
+  "tr": "minbar",
+  "def": "The stepped pulpit in a mosque from which the Friday sermon is given.",
+  "what": [
+   "The Prophet (peace be upon him) first preached beside the trunk of a palm. He then asked a woman of Medina to have her carpenter make him a pulpit of tamarisk wood (<a href=\"https://sunnah.com/bukhari:917\">Sahih al-Bukhari 917</a>). When he moved to it, the trunk was heard crying, and he came down and laid his hand on it (<a href=\"https://sunnah.com/bukhari:918\">Sahih al-Bukhari 918</a>).",
+   "The minbar stands to the right of the prayer niche as one faces it, and the preacher sits on it between the two parts of the sermon. The Prophet said of his own: “Between my house and my pulpit there is a garden of the gardens of Paradise” (<a href=\"https://sunnah.com/bukhari:1196\">Sahih al-Bukhari 1196</a>)."
+  ],
+  "misread": "",
+  "sources": [],
+  "terms": [
+   "mosque",
+   "khutbah",
+   "mihrab",
+   "jumuah-al",
+   "minaret"
+  ],
+  "articles": [
+   "before-your-first-friday-prayer",
+   "mosques-adapt-to-place"
+  ],
+  "aliases": [
+   "Mimbar"
+  ],
+  "lexicon": {
+   "root": "ن ب ر",
+   "notes": [
+    {
+     "src": "al-Jawharī, al-Ṣiḥāḥ (d. about 1003 CE)",
+     "ar": "نبرت الشئ أنبره نبرا: رفعته. ومنه سمِّي المِنْبَرُ",
+     "gloss": "Al-Jawharī says that <em>nabara</em> means to raise a thing, and that the <em>minbar</em> is named from it.",
+     "url": "https://arabiclexicon.hawramani.com/?p=4537#186a7f"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "minaret",
+  "title": "Minaret",
+  "type": "worship",
+  "ar": "منارة / مئذنة",
+  "tr": "manāra, miʾdhana",
+  "def": "The tower of a mosque from which the call to prayer is given.",
+  "what": [
+   "The mosque of the Prophet (peace be upon him) had no tower. Bilal gave the dawn call from the roof of the highest house near it (<a href=\"https://sunnah.com/abudawud:519\">Sunan Abi Dawud 519</a>). Towers came as cities grew and the call had to carry further, and each land built them in its own style.",
+   "A mosque needs no minaret, and many have none. Where there is one, the muezzin’s call now usually reaches the street through loudspeakers."
+  ],
+  "misread": "That the minaret is a mark of conquest. It was built so that people could hear the call to prayer, which invites them to worship God.",
+  "sources": [
+   "The historian of architecture K. A. C. Creswell wrote that “in the time of Muhammad no such thing as a minaret was known”, and dated the first to 673 CE (quoted in <a href=\"https://archive.aramcoworld.com/issue/196402/towers.of.islam.htm\">“Towers of Islam”</a>, <em>Aramco World</em>, 1964)."
+  ],
+  "terms": [
+   "adhan",
+   "mosque",
+   "bilal",
+   "minbar",
+   "mihrab"
+  ],
+  "articles": [
+   "mosques-adapt-to-place"
+  ],
+  "aliases": [
+   "Minarets",
+   "Manara",
+   "Mi'dhana"
+  ],
+  "lexicon": {
+   "root": "ن و ر",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "والمَنَارَة : مفعلة من النّور، أو من النار كمنارة السّراج، أو ما يؤذّن عليه",
+     "gloss": "Al-Rāghib derives <em>manāra</em> from <em>nūr</em>, light, or <em>nār</em>, fire. It is the stand of a lamp, or the place from which the call to prayer is given.",
+     "url": "https://arabiclexicon.hawramani.com/?p=4563#1f22a4"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "miqat",
+  "title": "Miqat",
+  "type": "place",
+  "ar": "ميقات",
+  "tr": "mīqāt",
+  "def": "One of the set places on the roads to Mecca where a pilgrim enters ihram.",
+  "what": [
+   "The Prophet (peace be upon him) fixed Dhu al-Hulayfa for the people of Medina, al-Juhfa for Syria, Qarn al-Manazil for Najd and Yalamlam for Yemen. They serve those who live there and all who pass through them for the Hajj or the Umrah (<a href=\"https://sunnah.com/bukhari:1524\">Sahih al-Bukhari 1524</a>). Whoever lives nearer to Mecca starts from home.",
+   "Dhat Irq serves the people of Iraq. Umar named it for them when Qarn lay off their road (<a href=\"https://sunnah.com/bukhari:1531\">Sahih al-Bukhari 1531</a>). A pilgrim who arrives by air enters ihram on the aircraft before it passes the line."
+  ],
+  "misread": "",
+  "sources": [
+   "Ibn Rushd reports the majority view that a pilgrim who passes the miqat without ihram owes a sacrifice. Al-Shafiʿi lifts the debt from one who goes back and enters ihram there, and Malik does not (Ibn Rushd (d. 1198 CE), <em>Bidāyat al-mujtahid</em>, on the Hajj, <a href=\"https://ar.wikisource.org/wiki/بداية_المجتهد_-_كتاب_الحج\">Arabic text</a>)."
+  ],
+  "terms": [
+   "ihram",
+   "hajj",
+   "umrah",
+   "talbiyah",
+   "mecca"
+  ],
+  "articles": [
+   "hajj-rites-explained"
+  ],
+  "aliases": [
+   "Meeqat",
+   "Mawaqit"
+  ],
+  "lexicon": {
+   "root": "و ق ت",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "والمِيقَاتُ: الوقتُ المضروبُ للشيء، والوعد الذي جعل له وَقْتٌ.قال عزّ وجلّ: إِنَّ يَوْمَ الْفَصْلِ مِيقاتُهُمْ[الدخان/ 40] ، إِنَّ يَوْمَ الْفَصْلِ كانَ مِيقاتاً[النبأ/ 17] ، إِلى مِيقاتِ يَوْمٍ مَعْلُومٍ[الواقعة/ 50] ، وقد يقال المِيقَاتُ للمكان الذي يجعل وَقْتاً للشيء، كمِيقَاتِ الحجّ",
+     "gloss": "Al-Rāghib says that a <em>mīqāt</em> is a time set for a thing, and adds that the word is also used for a place, such as the <em>mīqāt</em> of the Hajj.",
+     "url": "https://arabiclexicon.hawramani.com/?p=6812#0a77df"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "muzdalifah",
+  "title": "Muzdalifah",
+  "type": "place",
+  "ar": "مزدلفة",
+  "tr": "Muzdalifa",
+  "def": "The open plain between Arafat and Mina where pilgrims spend the night after the standing at Arafat.",
+  "what": [
+   "The Quran names its landmark: “when ye pour down from (Mount) Arafat, celebrate the praises of Allah at the Sacred Monument” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=198\">2:198</a>), <em>al-Mashʿar al-Ḥarām</em>. The Prophet (peace be upon him) joined the sunset and night prayers there (<a href=\"https://sunnah.com/bukhari:1673\">Sahih al-Bukhari 1673</a>), slept until dawn, prayed, and stood remembering God until it was light (<a href=\"https://sunnah.com/muslim:1218a\">Sahih Muslim 1218a</a>).",
+   "He left before sunrise, against the custom of the pagans, who waited for the sun to strike Mount Thabir (<a href=\"https://sunnah.com/bukhari:1684\">Sahih al-Bukhari 1684</a>). He let women and the weak go ahead at night (<a href=\"https://sunnah.com/bukhari:1679\">Sahih al-Bukhari 1679</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "The Quraysh used to stop at Muzdalifah and hold themselves above going out to Arafat with other people. Quran <a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=199\">2:199</a> sent them with everyone else (<a href=\"https://sunnah.com/muslim:1219a\">Sahih Muslim 1219a</a>).",
+   "Ibn Rushd reports that the jurists of the great cities do not count the night there among the pillars of the Hajj, and that whoever misses it owes a sacrifice (Ibn Rushd (d. 1198 CE), <em>Bidāyat al-mujtahid</em>, on the Hajj, <a href=\"https://ar.wikisource.org/wiki/بداية_المجتهد_-_كتاب_الحج\">Arabic text</a>)."
+  ],
+  "terms": [
+   "hajj",
+   "arafat",
+   "mina",
+   "jamarat",
+   "wuquf"
+  ],
+  "articles": [
+   "hajj-rites-explained",
+   "islamic-rites-before-islam"
+  ],
+  "aliases": [
+   "Muzdalifa",
+   "Sacred Monument"
+  ],
+  "lexicon": {
+   "root": "ز ل ف",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "وليلة الْمُزْدَلِفَةِ: خصّت بذلك لقربهم من منى بعد الإفاضة",
+     "gloss": "Al-Rāghib says that the night of Muzdalifah is so called because the pilgrims draw near to Mina after pouring down from Arafat.",
+     "url": "https://arabiclexicon.hawramani.com/?p=7309#202fec"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "mina",
+  "title": "Mina",
+  "type": "place",
+  "ar": "منى",
+  "tr": "Minā",
+  "def": "The valley east of Mecca where pilgrims camp, throw the pebbles and offer the sacrifice.",
+  "what": [
+   "Pilgrims stay at Mina on the eighth of Dhu al-Hijja before going out to Arafat, and come back to it on the tenth. They remain for the days that follow, called the days of <em>tashrīq</em>: “Celebrate the praises of Allah during the Appointed Days. But if any one hastens to leave in two days, there is no blame on him, and if any one stays on, there is no blame on him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=203\">2:203</a>).",
+   "The Prophet (peace be upon him) called them “the days of eating and drinking” (<a href=\"https://sunnah.com/muslim:1141a\">Sahih Muslim 1141a</a>). He preached there on the day of sacrifice and declared life and property as sacred as the day, the month and the city (<a href=\"https://sunnah.com/bukhari:1741\">Sahih al-Bukhari 1741</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "Al-Abbas had leave to spend those nights in Mecca, since he gave the pilgrims water (<a href=\"https://sunnah.com/bukhari:1634\">Sahih al-Bukhari 1634</a>)."
+  ],
+  "terms": [
+   "hajj",
+   "jamarat",
+   "muzdalifah",
+   "arafat",
+   "udhiyah"
+  ],
+  "articles": [
+   "hajj-rites-explained"
+  ],
+  "aliases": [
+   "Valley of Mina",
+   "Days of Tashriq"
+  ]
+ },
+ {
+  "slug": "maqam-ibrahim",
+  "title": "Maqam Ibrahim",
+  "type": "place",
+  "ar": "مقام إبراهيم",
+  "tr": "maqām Ibrāhīm",
+  "def": "The Station of Abraham, the stone beside the Kaaba on which Abraham stood as he built it.",
+  "what": [
+   "When the walls grew too high to reach, Ishmael set a stone for his father to stand on, and both prayed that God would accept their work (<a href=\"https://sunnah.com/bukhari:3364\">Sahih al-Bukhari 3364</a>). The Quran counts the station among the “Signs Manifest” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=97\">3:97</a>) of the House and commands: “take ye the station of Abraham as a place of prayer” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=125\">2:125</a>).",
+   "Umar had wished for this before the verse came down (<a href=\"https://sunnah.com/bukhari:402\">Sahih al-Bukhari 402</a>). After circling the Kaaba, pilgrims pray two units behind the station, as the Prophet (peace be upon him) did (<a href=\"https://sunnah.com/bukhari:395\">Sahih al-Bukhari 395</a>)."
+  ],
+  "misread": "That Muslims pray to the stone. They stand behind it, face the Kaaba and pray to God, who chose the place.",
+  "sources": [
+   "The stone once stood against the wall of the Kaaba. Umar moved it back in his caliphate, and none of the Companions objected (<a href=\"https://quran.com/2:125/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 2:125</a>)."
+  ],
+  "terms": [
+   "abraham",
+   "kaaba",
+   "tawaf",
+   "ishmael",
+   "umar-ibn-al-khattab"
+  ],
+  "articles": [
+   "did-abraham-build-the-kaaba",
+   "kaaba-witnesses",
+   "black-stone-and-kissing"
+  ],
+  "aliases": [
+   "Station of Abraham",
+   "Maqam of Abraham",
+   "Station of Ibrahim"
   ]
  }
 ]

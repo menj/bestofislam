@@ -17,7 +17,8 @@
    "hajj",
    "ishmael",
    "abraham",
-   "hajar"
+   "hajar",
+   "zamzam"
   ],
   "articles": [
    "hajj-rites-explained",
@@ -115,7 +116,9 @@
    "ibadah",
    "east-and-west",
    "salah-al-fard",
-   "ablutions"
+   "ablutions",
+   "tashahhud",
+   "witr"
   ],
   "articles": [
    "why-five-prayers",
@@ -231,7 +234,9 @@
    "hijri-calendar",
    "five-pillars",
    "fidya",
-   "allahumma-ahillahu-alayna-bil-yumni"
+   "allahumma-ahillahu-alayna-bil-yumni",
+   "tarawih",
+   "kaffarah"
   ],
   "articles": [
    "five-pillars-explained"
@@ -1241,7 +1246,10 @@
    "salah",
    "salah-al-fard",
    "salah-al-sunnah",
-   "dua"
+   "dua",
+   "tahajjud",
+   "witr",
+   "tarawih"
   ],
   "articles": [],
   "type": "worship",

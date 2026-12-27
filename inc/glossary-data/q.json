@@ -617,7 +617,8 @@
   "terms": [
    "salah",
    "ruku",
-   "dhikr"
+   "dhikr",
+   "tashahhud"
   ],
   "articles": [],
   "type": "worship",
@@ -702,5 +703,44 @@
     "a": "No. Several scholars are called al-Qurtubi, “the man of Cordoba”. The commentator is Abu ʿAbd Allah Muhammad ibn Ahmad."
    }
   ]
+ },
+ {
+  "slug": "qunut",
+  "title": "Qunut",
+  "type": "worship",
+  "ar": "قنوت",
+  "tr": "qunūt",
+  "def": "A supplication made while standing in the ritual prayer, most often in the witr or the dawn prayer.",
+  "what": [
+   "The Quran uses the word for devotion: “stand before Allah in a devout (frame of mind)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=238\">2:238</a>). In the prayer it names a supplication said standing, near the bowing of the last unit. Al-Hasan ibn Ali learnt these words for the witr from his grandfather, the Prophet (peace be upon him): “O Allah, guide me among those Thou hast guided, grant me security among those Thou hast granted security” (<a href=\"https://sunnah.com/abudawud:1425\">Sunan Abi Dawud 1425</a>).",
+   "The Prophet also made qunut in times of calamity. After tribesmen killed some seventy of his Companions who knew the Quran by heart, he prayed against the killers for a month (<a href=\"https://sunnah.com/bukhari:1002\">Sahih al-Bukhari 1002</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "Malik holds the qunut of the dawn prayer to be recommended and al-Shafiʿi holds it to be a Sunna. Abu Hanifa places the qunut in the witr alone (Ibn Rushd (d. 1198 CE), <em>Bidāyat al-mujtahid</em>, on prayer, <a href=\"https://ar.wikisource.org/wiki/بداية_المجتهد_-_كتاب_الصلاة\">Arabic text</a>)."
+  ],
+  "terms": [
+   "dua",
+   "witr",
+   "salah",
+   "ruku"
+  ],
+  "articles": [],
+  "aliases": [
+   "Dua Qunut",
+   "Qunoot",
+   "Dua al-Qunut"
+  ],
+  "lexicon": {
+   "root": "ق ن ت",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "القُنُوتُ: لزوم الطّاعة مع الخضوع",
+     "gloss": "Al-Rāghib defines <em>qunūt</em> as holding to obedience with humility.",
+     "url": "https://arabiclexicon.hawramani.com/?p=4903#4b7082"
+    }
+   ]
+  }
  }
 ]
