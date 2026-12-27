@@ -61,7 +61,7 @@
         "content\/do-muslims-worship-muhammad.json": "8d73645839793d5f6f37b98e02275c17",
         "content\/does-god-require-blood-to-forgive.json": "abeef0feaee3fd008400a2d7e07b62e8",
         "content\/does-islam-teach-the-bible-was-corrupted.json": "43bd43258a4a068fd870cb37e3a4f78b",
-        "content\/does-the-quran-allow-wife-beating.json": "81def72d7eea011edcd63960807c400f",
+        "content\/does-the-quran-allow-wife-beating.json": "109c0a2812b075ac870176192a6a7cd4",
         "content\/does-the-virgin-birth-make-jesus-divine.json": "c7834cade7867279e1a23088f6905245",
         "content\/dome-inscriptions.json": "500b2edfb0901aba516ae5bf322b2bf5",
         "content\/earliest-new-testament-lists.json": "1239753ea5dc0902fc9963c578e3d90d",
@@ -205,7 +205,7 @@
         "content\/quranic-stories-and-history.json": "0ba4999c81018df8df5315d354118c5f",
         "content\/race-in-quran-and-hadith.json": "802ff411d58fbd4c1545320a9626ec73",
         "content\/raids-badr-and-the-conquest-of-mecca.json": "8a210b009090a5be7352e283116c519e",
-        "content\/ramadan-last-ten-nights.json": "dcd150c47274b1c562b5d210205371d9",
+        "content\/ramadan-last-ten-nights.json": "c3e14e585369ae660fe1199890fab924",
         "content\/ransom-bible-quran.json": "7e4a99e2728c6876c994d52acbbb46e5",
         "content\/relationship-with-god.json": "e31a37bef4290426b7e5e504944c5f77",
         "content\/religious-pluralism-and-islam.json": "c5e5276871e496e3a6430b573607c3c9",
@@ -300,5 +300,5 @@
         "inc\/data\/seed.json": "17e9a524e1d72101701fe21a3915e32b",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "d7487b9625401f43420a07ff664513ec"
+    "checksum": "6c9592166dbf8f2a005055ae944c830a"
 }
