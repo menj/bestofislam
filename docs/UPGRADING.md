@@ -64,7 +64,7 @@ twice.
 
 ## Upgrading to 1.241.0
 
-Back up the database, replace the theme files, then open any admin page. The Glossary sync publishes twenty new entries under `/glossary/` and adds related terms to twenty existing ones. Fifteen articles are updated with corrected hadith gradings and references. An entry edited in WordPress keeps its text. No address or setting changes.
+Back up the database, replace the theme files, then open any admin page. The Glossary sync publishes twenty new entries under `/glossary/` and adds related terms to twenty existing ones. It also corrects the gradings in two older entries, Bahira and Fatiha. Fifteen articles carry corrected hadith gradings and references, and the content sync updates those that have not been edited in WordPress. An edited article is listed on the Content tab and keeps its old text until it is updated there. An entry edited in WordPress keeps its text, so a correction to it has to be made by hand. No address or setting changes.
 
 If you come from an earlier version, follow the notes below as well.
 

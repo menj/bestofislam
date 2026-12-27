@@ -17,7 +17,7 @@
         "content\/authority-of-the-sunnah-quran-alone.json": "ee0cce4ee1e480cf49a39d771d1519c0",
         "content\/before-you-convert-apostates-and-lgbt-friends.json": "543030ead362c625fd37e65be821e733",
         "content\/before-you-convert-to-islam.json": "7d450287af2979de50645dbfaaab18ad",
-        "content\/before-you-convert-women-and-marriage.json": "84180f8ba711ccce052e37b870afa6ee",
+        "content\/before-you-convert-women-and-marriage.json": "34646d419761561c70ce664745e0aaee",
         "content\/before-your-first-friday-prayer.json": "5ea566ecea1b5f179a7948bb2169fcdf",
         "content\/bible-alteration-claim-before-islam.json": "a965f6acdeabf6fa5bba7afdbcf7c12b",
         "content\/biblical-anthropomorphism.json": "f52921e12016cbece1763c7c51404415",
@@ -154,7 +154,7 @@
         "content\/morality-without-god.json": "ed0cd75b33dfd5ae305fb2a34c2de3f4",
         "content\/mosques-adapt-to-place.json": "b8da822373f8cdd32008813a32c3a3f2",
         "content\/muhammad-and-the-hebrew-prophets.json": "4d6b7372ecb0c39b6b858345cd3853e0",
-        "content\/muhammad-false-prophet-claim.json": "438f081545023a58f9c9f46d326d20f0",
+        "content\/muhammad-false-prophet-claim.json": "9f64f1afb10e10b4df00cff5d1fd1b9a",
         "content\/muhammad-never-wrote-it-down.json": "39f4a0d15ee688f858a8f9e380412733",
         "content\/muslim-societies-backwardness-claim.json": "6267240617d21a3b2d1956be967c4858",
         "content\/muslims-by-the-numbers.json": "874b4fff7171e7b816ae7b82df02dede",
@@ -300,5 +300,5 @@
         "inc\/data\/seed.json": "17e9a524e1d72101701fe21a3915e32b",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "6c9592166dbf8f2a005055ae944c830a"
+    "checksum": "99ed5f108a58a0b20cf0abedb0137901"
 }
