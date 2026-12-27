@@ -62,6 +62,12 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.241.0
+
+Back up the database, replace the theme files, then open any admin page. The Glossary sync publishes twenty new entries under `/glossary/` and adds related terms to twenty existing ones. An entry edited in WordPress keeps its text. No address or setting changes.
+
+If you come from an earlier version, follow the notes below as well.
+
 ## Upgrading to 1.240.0
 
 Back up the database, replace the theme files, then open any admin page. The content sync publishes two new articles, `/david-and-the-ninety-nine-ewes/` and `/isaac-ishmael-and-the-covenant/`. No existing article changes its text, and no address or setting changes.

@@ -6,6 +6,16 @@ versioning.
 
 ## [Unreleased]
 
+## [1.241.0] - 2026-12-27
+
+### Added
+
+- Twenty Glossary entries on worship and the Hajj, bringing the Glossary to 826: Witr, Tahajjud, Tarawih, Khutbah, Tashahhud, Qunut, Minbar, Minaret, Aqiqah, Nadhr, Kaffarah, Udhiyah, Zamzam, Kiswah, Talbiyah, Miqat, Muzdalifah, Mina, Jamarat and Maqam Ibrahim. Fifteen quote a classical dictionary. The sources are recorded in `docs/CITATIONS.md`.
+
+### Changed
+
+- Twenty existing entries, among them Hajj, Salah and Kaaba, list the new ones as related terms. `BOI_GLOSSARY_VERSION` is 48.
+
 ## [1.240.0] - 2026-12-26
 
 ### Added

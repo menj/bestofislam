@@ -1297,7 +1297,8 @@
    "kaaba",
    "hajj",
    "umrah",
-   "hajar-al-aswad"
+   "hajar-al-aswad",
+   "maqam-ibrahim"
   ],
   "articles": [],
   "type": "worship",
@@ -1745,6 +1746,167 @@
     "q": "Who were the Montanists?",
     "a": "Followers of Montanus, who claimed new prophecy in Asia Minor. Tertullian took their side, and the Church never made him a saint."
    }
+  ]
+ },
+ {
+  "slug": "tahajjud",
+  "title": "Tahajjud",
+  "type": "worship",
+  "ar": "تهجد",
+  "tr": "tahajjud",
+  "def": "The voluntary prayer offered in the night after sleep, which the Quran commends to the Prophet and the believers.",
+  "what": [
+   "God told His Prophet (peace be upon him): “And pray in the small watches of the morning: (it would be) an additional prayer (or spiritual profit) for thee” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=79\">17:79</a>). The believers are praised as people whose “limbs do forsake their beds of sleep, the while they call on their Lord, in Fear and Hope” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=32&amp;verse=16\">32:16</a>).",
+   "It is prayed in pairs of units and closed with witr. The Prophet called it “the most excellent prayer after what is prescribed” (<a href=\"https://sunnah.com/muslim:1163a\">Sahih Muslim 1163a</a>). He stood so long that his feet swelled, and when asked why, he said: “Should I not be a thankful slave?” (<a href=\"https://sunnah.com/bukhari:1130\">Sahih al-Bukhari 1130</a>). The best time is the last third of the night, when God answers those who call on Him (<a href=\"https://sunnah.com/bukhari:1145\">Sahih al-Bukhari 1145</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "The prayer that God loves most, the Prophet said, was that of David (peace be upon him), who slept half the night, prayed for a third of it and slept again for a sixth (<a href=\"https://sunnah.com/bukhari:3420\">Sahih al-Bukhari 3420</a>). Aisha reported that the Prophet used to pray eleven units at night (<a href=\"https://sunnah.com/bukhari:1123\">Sahih al-Bukhari 1123</a>)."
+  ],
+  "terms": [
+   "salah-al-nafilah",
+   "witr",
+   "tarawih",
+   "dua",
+   "david"
+  ],
+  "articles": [
+   "jesus-prayed-at-night-and-before-dawn",
+   "ramadan-last-ten-nights"
+  ],
+  "aliases": [
+   "Night Vigil",
+   "Qiyam al-Layl"
+  ],
+  "lexicon": {
+   "root": "ه ج د",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "الهُجُود: النّوم، والهَاجِد: النّائم",
+     "gloss": "Al-Rāghib explains <em>hujūd</em> as sleep. <em>Tahajjud</em> is putting that sleep aside, and the <em>mutahajjid</em> is the one who prays at night.",
+     "url": "https://arabiclexicon.hawramani.com/?p=2987#657434"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "tarawih",
+  "title": "Tarawih",
+  "type": "worship",
+  "ar": "تراويح",
+  "tr": "tarāwīḥ",
+  "def": "The night prayers of Ramadan, offered in the mosque or at home after the night prayer.",
+  "what": [
+   "The Prophet (peace be upon him) prayed in the mosque on some nights of Ramadan and people gathered behind him in growing numbers. Then he stayed in, and told them that “nothing but the fear that it (i.e. the prayer) might be enjoined on you, stopped me from coming to you” (<a href=\"https://sunnah.com/bukhari:1129\">Sahih al-Bukhari 1129</a>). He promised that whoever prays through the nights of Ramadan in faith, hoping for reward, has past sins forgiven (<a href=\"https://sunnah.com/bukhari:37\">Sahih al-Bukhari 37</a>).",
+   "After his death that fear had passed, since no new duty could be revealed. Umar found people praying in scattered groups and gathered them behind one reciter, Ubayy ibn Kaʿb (<a href=\"https://sunnah.com/bukhari:2010\">Sahih al-Bukhari 2010</a>). In many mosques the whole Quran is recited in these prayers over the month."
+  ],
+  "misread": "That Umar invented the prayer. The Prophet (peace be upon him) prayed it with his Companions, and Umar brought back the single congregation.",
+  "sources": [
+   "On the number of units, Abu Hanifa, al-Shafiʿi, Ahmad and Malik in one of his two views chose twenty besides the witr; another report from Malik prefers thirty-six (Ibn Rushd (d. 1198 CE), <em>Bidāyat al-mujtahid</em>, on prayer, <a href=\"https://ar.wikisource.org/wiki/بداية_المجتهد_-_كتاب_الصلاة\">Arabic text</a>). Aisha said that the Prophet did not pray more than eleven at night, in Ramadan or outside it (<a href=\"https://sunnah.com/bukhari:2013\">Sahih al-Bukhari 2013</a>).",
+   "Seeing the people behind one reciter, Umar said: “What an excellent Bid'a (i.e. innovation in religion) this is” (<a href=\"https://sunnah.com/bukhari:2010\">Sahih al-Bukhari 2010</a>). He used the word in its plain sense, a new arrangement, for a prayer the Prophet himself had led."
+  ],
+  "terms": [
+   "sawm",
+   "witr",
+   "tahajjud",
+   "salah-al-nafilah",
+   "umar-ibn-al-khattab",
+   "bidah"
+  ],
+  "articles": [
+   "ramadan-last-ten-nights"
+  ],
+  "aliases": [
+   "Taraweeh",
+   "Tarawih Prayer",
+   "Taraweeh Prayer"
+  ],
+  "lexicon": {
+   "root": "ر و ح",
+   "notes": [
+    {
+     "src": "al-Fayyūmī, al-Miṣbāḥ al-munīr (d. about 1368 CE)",
+     "ar": "وَصَلَاةُ التَّرَاوِيحِ مُشْتَقَّةٌ مِنْ ذَلِكَ لِأَنَّ التَّرْوِيحَةَ أَرْبَعُ رَكَعَاتٍ فَالْمُصَلِّي يَسْتَرِيحُ بَعْدَهَا",
+     "gloss": "Al-Fayyūmī derives the name from rest: a <em>tarwīḥa</em> is a set of four units, after which the worshipper rests.",
+     "url": "https://arabiclexicon.hawramani.com/?p=5452#a82979"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "tashahhud",
+  "title": "Tashahhud",
+  "type": "worship",
+  "ar": "تشهد",
+  "tr": "tashahhud",
+  "def": "The words of greeting and testimony said while sitting in the ritual prayer.",
+  "what": [
+   "Ibn Masʿud said that the Prophet (peace be upon him) taught him the tashahhud “as he taught me a Sura from the Qur'an” (<a href=\"https://sunnah.com/bukhari:6265\">Sahih al-Bukhari 6265</a>). Its words are: “all the best compliments and the prayers and the good things are for Allah. Peace and Allah's Mercy and Blessings be on you, O Prophet! Peace be on us and on the pious slaves of Allah, I testify that none has the right to be worshipped but Allah, and I also testify that Muhammad is Allah's slave and His Apostle” (<a href=\"https://sunnah.com/bukhari:6265\">Sahih al-Bukhari 6265</a>).",
+   "It is said after every second unit and at the close of the prayer. In the last sitting the worshipper asks God to bless Muhammad and his family as He blessed Abraham and his family (<a href=\"https://sunnah.com/bukhari:3370\">Sahih al-Bukhari 3370</a>), and seeks refuge from Hell, the grave, the trials of life and death, and the Antichrist (<a href=\"https://sunnah.com/muslim:588a\">Sahih Muslim 588a</a>)."
+  ],
+  "misread": "That the greeting to the Prophet is a prayer to him. The same words call him the slave of God and testify that God alone is worshipped.",
+  "sources": [
+   "Al-Shafiʿi, Ahmad and Dawud al-Zahiri hold the tashahhud to be obligatory. Ibn Rushd reports that Malik and Abu Hanifa do not (Ibn Rushd (d. 1198 CE), <em>Bidāyat al-mujtahid</em>, on prayer, <a href=\"https://ar.wikisource.org/wiki/بداية_المجتهد_-_كتاب_الصلاة\">Arabic text</a>)."
+  ],
+  "terms": [
+   "salah",
+   "quud",
+   "muhammad-khatam-al-nabiyyin-wa-sayyid-al-mursalin",
+   "al-salatu-wal-salamu-ala-sayyidina-muhammad"
+  ],
+  "articles": [
+   "do-muslims-worship-muhammad"
+  ],
+  "aliases": [
+   "Tahiyyat",
+   "At-Tahiyyat",
+   "Attahiyat"
+  ],
+  "lexicon": {
+   "root": "ش ه د",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "والتَّشَهُّدُ هو أن يقول: أشهد أن لا إله إلا الله وأشهد أنّ محمدا رسول الله، وصار في التّعارف اسما للتّحيّات المقروءة في الصّلاة",
+     "gloss": "Al-Rāghib says that <em>tashahhud</em> is to say “I testify that there is no god but God, and I testify that Muhammad is the messenger of God”, and that in common usage it became the name of the greetings recited in the prayer.",
+     "url": "https://arabiclexicon.hawramani.com/?p=6117#761d5c"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "talbiyah",
+  "title": "Talbiyah",
+  "type": "worship",
+  "ar": "تلبية",
+  "tr": "talbiya",
+  "def": "The pilgrim’s call, “Here I am, O God”, repeated from entering ihram.",
+  "what": [
+   "The words of the Prophet (peace be upon him) were <em>labbayka Allāhumma labbayk, labbayka lā sharīka laka labbayk, inna al-ḥamda wa-l-niʿmata laka wa-l-mulk, lā sharīka lak</em>: “Here I am at Thy service. O Allah, here I am at Thy service, here I am at Thy service. There is no associate with Thee; here I am at Thy service. Verily all praise and grace is due to Thee, and the sovereignty (too). There is no associate with Thee” (<a href=\"https://sunnah.com/muslim:1184a\">Sahih Muslim 1184a</a>).",
+   "It answers the summons that God told Abraham to give: “proclaim the Pilgrimage among men: they will come to thee” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=27\">22:27</a>). The Prophet kept saying it until he threw the pebbles at the last pillar on the day of sacrifice (<a href=\"https://sunnah.com/bukhari:1543\">Sahih al-Bukhari 1543</a>)."
+  ],
+  "misread": "That Islam took the call over from the pagans. The Meccans had added a partner for God to it, and the Prophet (peace be upon him) stopped them at “no associate”.",
+  "sources": [
+   "Ibn Abbas reported the pagan ending, “But one associate with Thee, you possess mastery over him, but he does not possess mastery (over you)” (<a href=\"https://sunnah.com/muslim:1185\">Sahih Muslim 1185</a>), and the Prophet’s rebuke of it."
+  ],
+  "terms": [
+   "hajj",
+   "umrah",
+   "ihram",
+   "miqat",
+   "tawhid",
+   "shirk"
+  ],
+  "articles": [
+   "what-the-pagans-of-mecca-said-about-allah",
+   "islamic-rites-before-islam",
+   "hajj-rites-explained"
+  ],
+  "aliases": [
+   "Talbiya",
+   "Labbayk",
+   "Labbaik"
   ]
  }
 ]

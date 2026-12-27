@@ -172,7 +172,9 @@
    "ihram",
    "kaaba",
    "mecca",
-   "tawaf"
+   "tawaf",
+   "miqat",
+   "talbiyah"
   ],
   "articles": [],
   "aliases": [
@@ -281,6 +283,52 @@
      "ar": "الأُسْوَة والإِسْوَةُ كالقدوة والقدوة، وهي الحالة التي يكون الإنسان عليها في اتباع غيره إن حسنا وإن قبيحا، وإن سارّا وإن ضارّا، ولهذا قال تعالى: لَقَدْ كانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ [الأحزاب/ 21] ، فوصفها بالحسنة",
      "gloss": "Al-Rāghib says <em>uswa</em> is like <em>qudwa</em>: the state of a person who follows another, for good or for ill. That is why 33:21, on the example in the Messenger of God, calls it \"good\".",
      "url": "https://arabiclexicon.hawramani.com/?p=61726#e7107b"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "udhiyah",
+  "title": "Udhiyah",
+  "type": "worship",
+  "ar": "أضحية",
+  "tr": "uḍḥiya",
+  "def": "The animal sacrificed at Eid al-Adha in remembrance of Abraham, with its meat shared and given to the poor.",
+  "what": [
+   "God ransomed Abraham’s son “with a momentous sacrifice” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=107\">37:107</a>), and Muslims remember it each year on the tenth of Dhu al-Hijja and the days after it. The Quran says what the act means: “It is not their meat nor their blood, that reaches Allah: it is your piety that reaches Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=37\">22:37</a>). It gives the meat to people: “eat ye thereof and feed the distressed ones in want” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=22&amp;verse=28\">22:28</a>).",
+   "The sacrifice comes after the Eid prayer, and one slaughtered earlier is ordinary meat (<a href=\"https://sunnah.com/bukhari:5545\">Sahih al-Bukhari 5545</a>). The Prophet (peace be upon him) slaughtered two horned rams with his own hands (<a href=\"https://sunnah.com/bukhari:5554\">Sahih al-Bukhari 5554</a>). One sheep is enough for a household (<a href=\"https://sunnah.com/tirmidhi:1505\">al-Tirmidhi 1505</a>)."
+  ],
+  "misread": "That the blood is meant to appease God or pay for sin. The Quran says that neither meat nor blood reaches Him.",
+  "sources": [
+   "In a year of hardship the Prophet told people to keep none of the meat beyond three days so that the needy would eat. The next year he said: “Eat of it and feed of it to others and store of it” (<a href=\"https://sunnah.com/bukhari:5569\">Sahih al-Bukhari 5569</a>).",
+   "An animal that is plainly one-eyed, sick or lame is not accepted (<a href=\"https://sunnah.com/abudawud:2802\">Sunan Abi Dawud 2802</a>)."
+  ],
+  "terms": [
+   "eid",
+   "abraham",
+   "ishmael",
+   "hajj",
+   "aqiqah"
+  ],
+  "articles": [
+   "what-is-eid-al-adha",
+   "does-god-require-blood-to-forgive",
+   "altar-in-islam"
+  ],
+  "aliases": [
+   "Udhiya",
+   "Qurbani",
+   "Qurban",
+   "Eid Sacrifice"
+  ],
+  "lexicon": {
+   "root": "ض ح و",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "والأُضْحِيَّةُ جمعُها أَضَاحِي وقيل: ضَحِيَّةٌ وضَحَايَا، وأَضْحَاةٌ وأَضْحًى، وتسميتها بذلك في الشّرع لقوله عليه السلام: «من ذبح قبل صلاتنا هذه فليُعِدْ»",
+     "gloss": "Al-Rāghib links the name to <em>ḍuḥā</em>, the forenoon, and gives the reason in the law: the Prophet said that whoever slaughters before the prayer must do it again.",
+     "url": "https://arabiclexicon.hawramani.com/?p=10171#9cd60e"
     }
    ]
   }

@@ -469,5 +469,46 @@
     "a": "No. Being present on the plain of Arafat within the time is what counts. A pilgrim may sit, rest or ride."
    }
   ]
+ },
+ {
+  "slug": "witr",
+  "title": "Witr",
+  "type": "worship",
+  "ar": "وتر",
+  "tr": "witr",
+  "def": "The prayer with an odd number of units that closes the night, offered after the night prayer and before dawn.",
+  "what": [
+   "<em>Witr</em> means odd, and the prayer takes its name from its last unit. The Prophet (peace be upon him) taught that the night prayer goes two units by two, and that a person who fears the dawn prays one more, “and this will be a Witr for all the rakʿat which he has prayed before” (<a href=\"https://sunnah.com/bukhari:990\">Sahih al-Bukhari 990</a>). He also said: “Make witr as your last prayer at night” (<a href=\"https://sunnah.com/bukhari:998\">Sahih al-Bukhari 998</a>).",
+   "It may be prayed at any point between the night prayer and dawn (<a href=\"https://sunnah.com/bukhari:996\">Sahih al-Bukhari 996</a>). Whoever fears sleeping through prays it early, and whoever expects to rise prays it at the end of the night, which is better (<a href=\"https://sunnah.com/muslim:755a\">Sahih Muslim 755a</a>). The Prophet (peace be upon him) taught his grandson al-Hasan a supplication for it (<a href=\"https://sunnah.com/abudawud:1425\">Sunan Abi Dawud 1425</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "Malik and al-Shafiʿi hold that only the five daily prayers are obligatory and that witr is a stressed Sunna. Abu Hanifa and his companions hold it to be <em>wājib</em>, a duty that ranks just below the five (Ibn Rushd (d. 1198 CE), <em>Bidāyat al-mujtahid</em>, on prayer, <a href=\"https://ar.wikisource.org/wiki/بداية_المجتهد_-_كتاب_الصلاة\">Arabic text</a>). The Companion Ali said that it “is not incumbent like your obligatory prayers, but it is a Sunnah” (<a href=\"https://sunnah.com/tirmidhi:453\">al-Tirmidhi 453</a>)."
+  ],
+  "terms": [
+   "salah",
+   "tahajjud",
+   "qunut",
+   "salah-al-nafilah",
+   "tarawih"
+  ],
+  "articles": [
+   "why-five-prayers"
+  ],
+  "aliases": [
+   "Witr Prayer",
+   "Salat al-Witr"
+  ],
+  "lexicon": {
+   "root": "و ت ر",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "الوَتْرُ في العدد خلاف الشّفع",
+     "gloss": "Al-Rāghib says that <em>witr</em> in counting is the opposite of <em>shafʿ</em>, the even. Both words stand together in the oath of 89:3.",
+     "url": "https://arabiclexicon.hawramani.com/?p=6886#dec4eb"
+    }
+   ]
+  }
  }
 ]

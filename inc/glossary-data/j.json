@@ -1275,7 +1275,9 @@
    "iqamah",
    "mosque",
    "inni-dain-fa-amminu",
-   "istawu-yarhamukum-allah"
+   "istawu-yarhamukum-allah",
+   "khutbah",
+   "minbar"
   ],
   "articles": [
    "before-your-first-friday-prayer"
@@ -1385,5 +1387,48 @@
    "Antiquities of the Jews",
    "Testimonium Flavianum"
   ]
+ },
+ {
+  "slug": "jamarat",
+  "title": "Jamarat",
+  "type": "worship",
+  "ar": "جمرات",
+  "tr": "jamarāt",
+  "def": "The three pillars at Mina at which pilgrims throw small pebbles during the Hajj.",
+  "what": [
+   "On the tenth of Dhu al-Hijja pilgrims throw seven pebbles at the largest, Jamrat al-Aqaba, and on the days after it seven at each of the three. The Prophet (peace be upon him) said “God is greater” with every pebble, then stood facing the Kaaba to call on God at length after the first and the second (<a href=\"https://sunnah.com/bukhari:1753\">Sahih al-Bukhari 1753</a>).",
+   "The pebbles are small. The Prophet held up some the size of a fingertip and said: “Like these. And beware of going to extremes in religious matters” (<a href=\"https://sunnah.com/nasai:3057\">Sunan al-Nasa’i 3057</a>)."
+  ],
+  "misread": "That pilgrims believe Satan lives in the pillars. The rite follows Abraham, and every throw is a remembrance of God.",
+  "sources": [
+   "Ibn Abbas related that Satan appeared to Abraham at these places and that Abraham threw seven pebbles at him until he vanished (<a href=\"https://quran.com/37:103/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 37:103</a>, from Ahmad). Hence the popular name, the stoning of the devil."
+  ],
+  "terms": [
+   "hajj",
+   "mina",
+   "abraham",
+   "muzdalifah",
+   "allahu-akbar"
+  ],
+  "articles": [
+   "hajj-rites-explained"
+  ],
+  "aliases": [
+   "Jamrah",
+   "Stoning of the Devil",
+   "Rami al-Jamarat",
+   "Jamrat al-Aqaba"
+  ],
+  "lexicon": {
+   "root": "ج م ر",
+   "notes": [
+    {
+     "src": "Zayn al-Dīn al-Rāzī, Mukhtār al-Ṣiḥāḥ (d. about 1266 CE)",
+     "ar": "وَالْجَمْرَةُ أَيْضًا وَاحِدَةُ (جَمَرَاتِ) الْمَنَاسِكِ وَهِيَ ثَلَاثُ جَمَرَاتٍ يُرْمَيْنَ بِالْجِمَارِ، وَ (الْجَمْرَةُ) الْحَصَاةُ",
+     "gloss": "Al-Rāzī says that <em>jamra</em> is one of the three <em>jamarāt</em> of the pilgrimage, and that <em>jamra</em> also means a pebble.",
+     "url": "https://arabiclexicon.hawramani.com/?p=3339#25f55e"
+    }
+   ]
+  }
  }
 ]

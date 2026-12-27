@@ -663,3 +663,15 @@ Written after two articles the owner supplied from Muslim Skeptic (12 June and 7
 - Tirmidhi 1331 and Abu Dawud 3582 are graded hasan by al-Albani. Zubair Ali Zai grades both weak, and Shuayb al-Arnaut grades the second weak. Abu Dawud 5116 is graded hasan.
 - Bible verses were each read on the page they link to.
 - Images: Cleveland Museum of Art open access (CC0), 1921.975, 1927.125, 1927.128, 1927.138, 1927.99, 2003.287. None is used elsewhere on the site.
+
+## Twenty Glossary entries on worship and the Hajj (1.241.0, 2026-12-27)
+
+The list of missing terms came from comparing the Glossary with the headwords of T. P. Hughes, *A Dictionary of Islam* (1895), which the owner supplied. Nothing in the entries is taken from Hughes. He was a missionary, and the scan is unreliable.
+
+- Quran: A. Yusuf Ali, each quotation compared by script with the text on Quran.com.
+- Hadith: each number and quotation compared by script with the English editions of the six collections. Where the graders differ, the entry says so: Tirmidhi 1519 (hasan, al-Albani; weak, Zubair Ali Zai) and Ibn Majah 3062 (sahih, al-Albani; weak, Shuayb al-Arnaut and Zubair Ali Zai). Abu Dawud 2802, on the blemishes of a sacrifice, is listed as weak under al-Albani's name in the edition used, against sahih from Muhammad Muhyi al-Din Abd al-Hamid and Zubair Ali Zai and hasan sahih from Shuayb al-Arnaut.
+- Differences between the schools: Ibn Rushd, *Bidayat al-mujtahid*, the books of prayer and of the Hajj, read in Arabic on Wikisource.
+- Umar moving the Station of Abraham (2:125) and Abraham throwing pebbles at Satan (37:103): Ibn Kathir, abridged English, Quran.com.
+- Dictionaries: al-Raghib, al-Jawhari, al-Fayyumi and Zayn al-Din al-Razi, copied by script from arabiclexicon.hawramani.com.
+- Minaret: Creswell's words and his date of 673 CE as quoted in "Towers of Islam", *Aramco World*, 1964. His own study was not seen.
+- Kiswah: the change of date from *Arab News*, July 2022.

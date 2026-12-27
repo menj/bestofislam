@@ -546,7 +546,9 @@
    "kaaba",
    "arabs",
    "isaac",
-   "ishmael"
+   "ishmael",
+   "maqam-ibrahim",
+   "udhiyah"
   ],
   "articles": [
    "shared-prophets",
@@ -1034,7 +1036,8 @@
    "allahu-akbar",
    "afternoon-prayer",
    "aflaha",
-   "akbar"
+   "akbar",
+   "minaret"
   ],
   "articles": [
    "before-your-first-friday-prayer"
@@ -3322,7 +3325,9 @@
   "terms": [
    "hajj",
    "riba",
-   "wuquf"
+   "wuquf",
+   "muzdalifah",
+   "mina"
   ],
   "articles": [
    "five-pillars-explained",
@@ -6365,6 +6370,35 @@
     "q": "Did Athanasius write the Athanasian Creed?",
     "a": "No. It is a Latin text of a later time that was given his name."
    }
+  ]
+ },
+ {
+  "slug": "aqiqah",
+  "title": "Aqiqah",
+  "type": "worship",
+  "ar": "عقيقة",
+  "tr": "ʿaqīqa",
+  "def": "The sacrifice offered in thanks for the birth of a child, usually on the seventh day.",
+  "what": [
+   "The Prophet (peace be upon him) said that with a boy there is an aqiqah (<a href=\"https://sunnah.com/bukhari:5472\">Sahih al-Bukhari 5472</a>), and that “Sacrifice is made for him on the seventh day, his head is shaved and he is given name” (<a href=\"https://sunnah.com/abudawud:2838\">Sunan Abi Dawud 2838</a>). Two sheep are offered for a boy and one for a girl (<a href=\"https://sunnah.com/tirmidhi:1513\">al-Tirmidhi 1513</a>).",
+   "He offered it for his own grandsons, al-Hasan and al-Husayn (<a href=\"https://sunnah.com/nasai:4213\">Sunan al-Nasa’i 4213</a>). The family eats from the meat and shares it with neighbours, relatives and the poor. It is common to give the weight of the child’s hair in silver as charity."
+  ],
+  "misread": "",
+  "sources": [
+   "The charity of silver rests on a report that the Prophet told his daughter Fatima to shave al-Hasan’s head and give the weight of the hair in silver (<a href=\"https://sunnah.com/tirmidhi:1519\">al-Tirmidhi 1519</a>, graded hasan by al-Albani and weak by Zubair Ali Zai).",
+   "The Prophet left the matter to the parent’s wish, for whoever “wishes to offer a sacrifice” for a child (<a href=\"https://sunnah.com/abudawud:2842\">Sunan Abi Dawud 2842</a>)."
+  ],
+  "terms": [
+   "birth",
+   "children",
+   "udhiyah",
+   "hasan-ibn-ali"
+  ],
+  "articles": [],
+  "aliases": [
+   "Aqeeqah",
+   "Aqiqa",
+   "Naming Ceremony"
   ]
  }
 ]

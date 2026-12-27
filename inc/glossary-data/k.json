@@ -19,7 +19,9 @@
    "ishmael",
    "bayt-al",
    "salah",
-   "mecca"
+   "mecca",
+   "kiswah",
+   "maqam-ibrahim"
   ],
   "articles": [
    "qibla-change",
@@ -1152,6 +1154,133 @@
      "ar": "والخِلافةُ النّيابة عن الغير إمّا لغيبة المنوب عنه، وإمّا لموته، وإمّا لعجزه، وإمّا لتشريف المستخلف.",
      "gloss": "Al-Rāghib defines <em>khilāfa</em> as standing in for another, because the other is absent, has died or cannot act, or to honour the one appointed.",
      "url": "https://arabiclexicon.hawramani.com/?p=8780#fc3fb9"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "khutbah",
+  "title": "Khutbah",
+  "type": "worship",
+  "ar": "خطبة",
+  "tr": "khuṭba",
+  "def": "The sermon given from the pulpit before the Friday prayer, and after the prayer on the two Eids.",
+  "what": [
+   "The Quran calls the believers on Friday to “hasten earnestly to the Remembrance of Allah, and leave off business (and traffic)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=62&amp;verse=9\">62:9</a>). The Prophet (peace be upon him) “used to deliver two Khutbas and sit in between them” (<a href=\"https://sunnah.com/bukhari:928\">Sahih al-Bukhari 928</a>). He recited the Quran in them and exhorted the people (<a href=\"https://sunnah.com/muslim:862a\">Sahih Muslim 862a</a>).",
+   "The listener keeps silent, and even telling a neighbour to be quiet is a fault (<a href=\"https://sunnah.com/bukhari:934\">Sahih al-Bukhari 934</a>). The preacher is told to be brief: “lengthen the prayer and shorten the sermon” (<a href=\"https://sunnah.com/muslim:869\">Sahih Muslim 869</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "Ibn Rushd reports the majority view that the Friday sermon is a condition of the prayer. Al-Shafiʿi requires two, given standing and parted by a short sitting, with praise of God, blessings on the Prophet, a call to be mindful of God, a passage of the Quran and a supplication (Ibn Rushd (d. 1198 CE), <em>Bidāyat al-mujtahid</em>, on prayer, <a href=\"https://ar.wikisource.org/wiki/بداية_المجتهد_-_كتاب_الصلاة\">Arabic text</a>).",
+   "On the day of the Eid sacrifice the Prophet gave the sermon after the prayer (<a href=\"https://sunnah.com/bukhari:955\">Sahih al-Bukhari 955</a>)."
+  ],
+  "terms": [
+   "jumuah-al",
+   "minbar",
+   "imam",
+   "mosque",
+   "eid"
+  ],
+  "articles": [
+   "before-your-first-friday-prayer"
+  ],
+  "aliases": [
+   "Khutba",
+   "Friday Sermon",
+   "Khutbat al-Jumuʿa"
+  ],
+  "lexicon": {
+   "root": "خ ط ب",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "الخَطْبُ والمُخَاطَبَة والتَّخَاطُب: المراجعة في الكلام، ومنه: الخُطْبَة والخِطْبَة لكن الخطبة تختصّ بالموعظة",
+     "gloss": "Al-Rāghib ties <em>khuṭba</em> to <em>mukhāṭaba</em>, speech that goes back and forth, and says that <em>khuṭba</em> is used for exhortation in particular.",
+     "url": "https://arabiclexicon.hawramani.com/?p=3954#5040f4"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "kaffarah",
+  "title": "Kaffarah",
+  "type": "law",
+  "ar": "كفارة",
+  "tr": "kaffāra",
+  "def": "The set act that makes amends for certain sins and broken oaths, by freeing a slave, feeding the poor or fasting.",
+  "what": [
+   "The Quran fixes it case by case. For a broken oath: “feed ten indigent persons, on a scale of the average for the food of your families; or clothe them; or give a slave his freedom” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=89\">5:89</a>), and whoever cannot do so fasts three days. Killing by mistake (<a href=\"https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=92\">4:92</a>) and the pre-Islamic divorce called <em>ẓihār</em> (<a href=\"https://corpus.quran.com/translation.jsp?chapter=58&amp;verse=3\">58:3–4</a>) call for freeing a slave, or two months of fasting in a row.",
+   "A man who had broken the fast of Ramadan with his wife could not free a slave, fast two months or feed sixty poor people. The Prophet (peace be upon him) gave him a basket of dates to give away, and in the end let him feed his own family with it (<a href=\"https://sunnah.com/bukhari:1936\">Sahih al-Bukhari 1936</a>)."
+  ],
+  "misread": "That it is a payment that buys forgiveness. It goes to the poor and the enslaved, it goes with repentance, and no priest receives it.",
+  "sources": [
+   "An oath that stands in the way of something better is broken and expiated: “whenever you take an oath to do something and later you find that something else is better than the first, then do the better one and make expiation for your oath” (<a href=\"https://sunnah.com/bukhari:6622\">Sahih al-Bukhari 6622</a>)."
+  ],
+  "terms": [
+   "fidya",
+   "nadhr",
+   "sawm",
+   "slavery-and-concubinage",
+   "atonement-and-repentance"
+  ],
+  "articles": [
+   "does-god-require-blood-to-forgive"
+  ],
+  "aliases": [
+   "Kaffara",
+   "Kafarah",
+   "Expiation of Oaths"
+  ],
+  "lexicon": {
+   "root": "ك ف ر",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "والْكَفَّارَةُ: ما يغطّي الإثم",
+     "gloss": "Al-Rāghib defines <em>kaffāra</em> as that which covers the sin, from the root meaning to cover.",
+     "url": "https://arabiclexicon.hawramani.com/?p=3792#4131cd"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "kiswah",
+  "title": "Kiswah",
+  "type": "worship",
+  "ar": "كسوة",
+  "tr": "kiswa",
+  "def": "The black silk cloth, embroidered with verses of the Quran, that covers the Kaaba.",
+  "what": [
+   "The custom is older than Islam. Aisha said that before the fast of Ramadan was made a duty the Kaaba was covered on the day of Ashura (<a href=\"https://sunnah.com/bukhari:1592\">Sahih al-Bukhari 1592</a>). On the day Mecca was opened the Prophet (peace be upon him) said: “today the Kaʿba will be covered with a (cloth) covering” (<a href=\"https://sunnah.com/bukhari:4280\">Sahih al-Bukhari 4280</a>).",
+   "The cloth is made in Mecca and embroidered in gold and silver thread. Since 2022 it has been changed on the eve of 1 Muharram, the first day of the Hijri year; before then it was changed during the Hajj."
+  ],
+  "misread": "That Muslims worship the cloth or the building under it. It honours the House that God told Abraham to raise, and worship is for God alone.",
+  "sources": [
+   "The change of date was announced by the authority for the two mosques and reported in <a href=\"https://www.arabnews.com/node/2132396/amp\"><em>Arab News</em></a>, July 2022."
+  ],
+  "terms": [
+   "kaaba",
+   "mecca",
+   "hajj",
+   "al-bayt-al-haram"
+  ],
+  "articles": [
+   "kaaba-witnesses",
+   "black-stone-and-kissing"
+  ],
+  "aliases": [
+   "Kiswa",
+   "Kiswah al-Kaaba",
+   "Cover of the Kaaba"
+  ],
+  "lexicon": {
+   "root": "ك س و",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "الكِسَاءُ والْكِسْوَةُ: اللّباس",
+     "gloss": "Al-Rāghib says that <em>kisāʾ</em> and <em>kiswa</em> both mean clothing. The Quran uses <em>kiswa</em> for clothing the poor in 5:89.",
+     "url": "https://arabiclexicon.hawramani.com/?p=8648#ecc5a2"
     }
    ]
   }
