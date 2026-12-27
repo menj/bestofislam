@@ -1574,5 +1574,39 @@
     }
    ]
   }
+ },
+ {
+  "slug": "firdaws",
+  "title": "Firdaws",
+  "type": "belief",
+  "ar": "الفردوس",
+  "tr": "al-Firdaws",
+  "def": "The highest and best part of Paradise, beneath the Throne of God.",
+  "what": [
+   "The Prophet (peace be upon him) told the believers to aim for it: “when you ask Allah (for something), ask for Al-firdaus which is the best and highest part of Paradise” (<a href=\"https://sunnah.com/bukhari:2790\">Sahih al-Bukhari 2790</a>). Above it is the Throne, and the rivers of Paradise rise from it.",
+   "The Quran promises it by name to those who believe and do good (18:107). It also describes the people who will inherit it: they are humble in prayer, turn away from idle talk, give in charity, guard their chastity and keep their trusts (23:1–11)."
+  ],
+  "misread": "",
+  "sources": [
+   "Haritha was killed by a stray arrow at Badr, and his mother asked the Prophet whether he was in Paradise. He answered: “There are Gardens in Paradise and your son got the Firdaus al-ala” (<a href=\"https://sunnah.com/bukhari:2809\">Sahih al-Bukhari 2809</a>).",
+   "When the Prophet died, his daughter Fatima said that his dwelling was the garden of Firdaws (<a href=\"https://sunnah.com/bukhari:4462\">Sahih al-Bukhari 4462</a>)."
+  ],
+  "terms": [
+   "paradise",
+   "throne-of-god",
+   "kawthar",
+   "akhira",
+   "fatima"
+  ],
+  "articles": [
+   "paradise-in-islam-and-christianity",
+   "houris-and-paradise"
+  ],
+  "aliases": [
+   "Al-Firdaws",
+   "Firdaus",
+   "Jannat al-Firdaws",
+   "Jannatul Firdaus"
+  ]
  }
 ]

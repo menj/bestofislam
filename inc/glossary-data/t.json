@@ -325,7 +325,9 @@
    "isa",
    "trinity",
    "begotten",
-   "deification"
+   "deification",
+   "ayat-al-kursi",
+   "throne-of-god"
   ],
   "articles": [
    "jesus-not-god",
@@ -1908,5 +1910,81 @@
    "Labbayk",
    "Labbaik"
   ]
+ },
+ {
+  "slug": "trumpet",
+  "title": "Trumpet",
+  "type": "belief",
+  "ar": "الصور",
+  "tr": "al-ṣūr",
+  "def": "The horn that will be blown to end the life of this world and again to raise the dead.",
+  "what": [
+   "A Bedouin asked the Prophet (peace be upon him) what the <em>ṣūr</em> was, and he answered: “A horn that will be blown into” (<a href=\"https://sunnah.com/tirmidhi:2430\">al-Tirmidhi 2430</a>). The Quran describes two soundings. At the first, “all that are in the heavens and on earth will swoon, except such as it will please Allah (to exempt)”. At the second they will be “standing and looking on” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=39&amp;verse=68\">39:68</a>).",
+   "People will then “rush forth to their Lord” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=36&amp;verse=51\">36:51</a>) from their graves. Family ties will be of no use on that day (23:101). Between the two soundings there will be “forty”. Abu Hurayra, asked whether he meant days or years, would not say more than he had heard (<a href=\"https://sunnah.com/bukhari:4814\">Sahih al-Bukhari 4814</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "Al-Tirmidhi called the report of the Bedouin hasan, and al-Albani graded it sahih (<a href=\"https://shamela.ws/book/1435/4192\">Arabic text</a>).",
+   "A report that two angels hold two horns (<a href=\"https://sunnah.com/ibnmajah:4273\">Sunan Ibn Majah 4273</a>) is rejected by al-Albani, who keeps the wording “the one with the horn” (<a href=\"https://shamela.ws/book/1198/5837\">Arabic text</a>)."
+  ],
+  "terms": [
+   "israfil",
+   "last-hour",
+   "hashr-al",
+   "death"
+  ],
+  "articles": [
+   "end-of-time"
+  ],
+  "aliases": [
+   "The Trumpet",
+   "Blowing of the Trumpet",
+   "As-Sur",
+   "Al-Sur"
+  ]
+ },
+ {
+  "slug": "throne-of-god",
+  "title": "Throne of God",
+  "type": "belief",
+  "ar": "العرش",
+  "tr": "al-ʿarsh",
+  "def": "The greatest of created things, above the heavens, of which God is Lord.",
+  "what": [
+   "The Quran names God “the Lord of the Throne (of Glory) Supreme” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=129\">9:129</a>). Angels bear it and praise Him (40:7), and on the Day of Judgement eight will carry it (69:17). The Quran also says that He “is firmly established on the throne (of authority)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=20&amp;verse=5\">20:5</a>).",
+   "Sunnis affirm these words and compare God to nothing, for “there is nothing whatever like unto Him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=42&amp;verse=11\">42:11</a>). When He completed creation He wrote in a book that is with Him above the Throne: “My Mercy overpowers My Anger” (<a href=\"https://sunnah.com/bukhari:3194\">Sahih al-Bukhari 3194</a>)."
+  ],
+  "misread": "That God needs a seat, as a king does. Al-Ṭaḥāwī writes that the Throne is real and that God has no need of the Throne or of anything below it. He made it, and He sustains it.",
+  "sources": [
+   "Ibn Kathir names Malik, al-Shafiʿi and Ahmad among those who accepted <em>istiwāʾ</em>, God’s rising over the Throne, “without discussing its true essence, equating it (with the attributes of the creation), or altering or denying it” (<a href=\"https://quran.com/7:54/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 7:54</a>).",
+   "Al-Ṭaḥāwī’s words are in his creed (<a href=\"https://ar.wikisource.org/wiki/متن_العقيدة_الطحاوية\">Arabic text</a>). The Prophet (peace be upon him) said that the Throne shook at the death of Saʿd ibn Muʿadh (<a href=\"https://sunnah.com/bukhari:3803\">Sahih al-Bukhari 3803</a>)."
+  ],
+  "terms": [
+   "tawhid",
+   "allah",
+   "ayat-al-kursi",
+   "angels",
+   "firdaws",
+   "divine-attributes"
+  ],
+  "articles": [
+   "six-articles-of-faith"
+  ],
+  "aliases": [
+   "Al-ʿArsh",
+   "Al-Arsh",
+   "Arsh"
+  ],
+  "lexicon": {
+   "root": "ع ر ش",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "وعَرْشُ اللهِ: ما لا يعلمه البشر على الحقيقة إلّا بالاسم، وليس كما تذهب إليه أوهام العامّة، فإنه لو كان كذلك لكان حاملا له، تعالى عن ذلك، لا محمولا",
+     "gloss": "Al-Rāghib says that humans know the Throne of God in truth only by name. It is unlike what common fancy imagines, for then it would be carrying Him, and He is exalted above being carried.",
+     "url": "https://arabiclexicon.hawramani.com/?p=561#e09c8c"
+    }
+   ]
+  }
  }
 ]

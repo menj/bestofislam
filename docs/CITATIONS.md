@@ -689,3 +689,12 @@ The owner pointed to shamela.ws for checking gradings. A script collected the 11
 The same reading found numbers that the year sweep of 1.176.0 had turned into dates: *al-Musnad* vol. 43, p. 343 and *Sharh Mushkil al-Athar* vol. 11, p. 486, Vienna inventory 5821/5822, and General Assembly resolution 76/254. All are put back.
 
 Zubair Ali Zai's gradings, 2026-12-27: his books are not on shamela.ws. The 21 hadith whose grading the site gives under his name or that of Darussalam, whose editions of the Sunan print his rulings, were looked up on islamicurdubooks.com, which quotes his ruling under each hadith, along with nine more named in this file. One was wrong. Ibn Majah 3850 (`ramadan-last-ten-nights`) was given as sahih per Darussalam, while he grades it weak and al-Albani grades it sahih; the note now cites al-Albani, and al-Tirmidhi 3513, which al-Tirmidhi calls hasan sahih. The note on Ibn Majah 2340 (`does-the-quran-allow-wife-beating`) now gives al-Albani's grade of sahih beside his grade of weak. He also grades al-Tirmidhi 1519, 1331 and 3620, Ibn Majah 3062 and Abu Dawud 2133 weak, and Abu Dawud 2802 sahih.
+
+## Glossary entries on the unseen, 2026-12-27 (1.242.0)
+
+- Quran quotations were compared word for word with Yusuf Ali's text for the 45 or so verses quoted or cited, and hadith quotations with the English text of the collections. Verse links go to corpus.quran.com and hadith links to sunnah.com.
+- Rulings read on shamela.ws: al-Tirmidhi 1071 (hasan gharib; al-Albani hasan), 2430 (hasan; sahih), 2542 (hasan; hasan sahih), 2585 (hasan sahih; al-Albani weak), 2639 (hasan gharib), 3131 (hasan gharib; chain sahih), 3243 (hasan; sahih); Abu Dawud 4700, 4753 and 4799 (al-Albani sahih; the ruling on 4753 stands after 4754, its second chain); Ibn Majah 4300 (al-Albani sahih) and 4273 (al-Albani: munkar, the sound wording being "the one with the horn").
+- Creed: al-Tahawi, *Matn al-Aqida al-Tahawiyya*, Arabic text on ar.wikisource.org, names the Throne and the kursi, the Tablet and the Pen, the ascension, the basin, the noble scribes, Munkar and Nakir, the reading of the record, the bridge, the scales and the signs of the Hour.
+- Ibn Kathir on 2:98, 2:255, 7:54, 19:71, 27:82, 37:62, 83:7 and 83:18, read in the abridged English edition on quran.com.
+- Dictionary notes are from al-Raghib's *al-Mufradat*. Qadi Iyad on the Lote Tree is reported in Lane's *Lexicon* under s-d-r.
+- The name Israfil is not in the Quran, and the sound hadith of the Trumpet say "the one with the horn". The entry says so.

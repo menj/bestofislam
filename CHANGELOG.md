@@ -6,6 +6,16 @@ versioning.
 
 ## [Unreleased]
 
+## [1.242.0] - 2026-12-27
+
+### Added
+
+- Twenty Glossary entries on the unseen and the life to come, bringing the Glossary to 846: Buraq, Israfil, Michael, Munkar and Nakir, the recording angels, the Trumpet, the Last Hour, the Signs of the Hour, the beast of the earth, the Scales, the record of deeds, Illiyyun and Sijjin, the Bridge over Hell, Kawthar, Firdaws, Zaqqum, the Preserved Tablet, the Throne of God, Ayat al-Kursi and the Lote Tree. Nine quote a classical dictionary. The sources are recorded in `docs/CITATIONS.md`.
+
+### Changed
+
+- Twenty-one existing entries, among them Angels, Hell and Paradise, list the new ones as related terms. `BOI_GLOSSARY_VERSION` is 49.
+
 ## [1.241.0] - 2026-12-27
 
 ### Added

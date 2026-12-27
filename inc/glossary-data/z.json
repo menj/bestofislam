@@ -355,5 +355,47 @@
    "Zamzam Water",
    "Well of Zamzam"
   ]
+ },
+ {
+  "slug": "zaqqum",
+  "title": "Zaqqum",
+  "type": "belief",
+  "ar": "الزقوم",
+  "tr": "al-zaqqūm",
+  "def": "The tree that grows in Hell and is the food of its people.",
+  "what": [
+   "The Quran describes it as “a tree that springs out of the bottom of Hell-Fire” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=64\">37:64</a>) with fruit “like the heads of devils” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=65\">37:65</a>). It is “the food of the Sinful” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=44&amp;verse=44\">44:44</a>) and boils in the belly “like the boiling of scalding water” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=44&amp;verse=46\">44:46</a>). Those who went astray and denied the truth will eat their fill of it (56:51–53).",
+   "The Meccans laughed at the idea. How, they asked, could a tree live in fire? God answered that He had made it “a trial for the wrong-doers” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=37&amp;verse=63\">37:63</a>). The Maker of fire and of trees can join the two as He wills."
+  ],
+  "misread": "That a tree in fire is a contradiction in the Quran. Fire burns wood here because God gave both their properties, and the next life follows the order He sets for it.",
+  "sources": [
+   "Abu Jahl joked that Zaqqum meant dates and butter. Qatada linked the mockers’ question to the reply in 37:64 (<a href=\"https://quran.com/37:62/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 37:62</a>).",
+   "The Prophet (peace be upon him) said that one drop of it would spoil the livelihood of everyone on earth (<a href=\"https://sunnah.com/tirmidhi:2585\">al-Tirmidhi 2585</a>). Al-Tirmidhi called this hasan sahih, while al-Albani graded it weak (<a href=\"https://shamela.ws/book/1435/4440\">Arabic text</a>)."
+  ],
+  "terms": [
+   "hell",
+   "adhab",
+   "akhira",
+   "abu-jahl"
+  ],
+  "articles": [
+   "will-every-non-muslim-go-to-hell"
+  ],
+  "aliases": [
+   "Tree of Zaqqum",
+   "Zaqqoum",
+   "Az-Zaqqum"
+  ],
+  "lexicon": {
+   "root": "ز ق م",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "عبارة عن أطعمة كريهة في النار، ومنه استعير: زَقَمَ فلان وتَزَقَّمَ: إذا ابتلع شيئا كريها",
+     "gloss": "Al-Rāghib says that the word stands for loathsome foods in the Fire, and that from it people say <em>tazaqqama</em> of someone who swallows a hateful thing.",
+     "url": "https://arabiclexicon.hawramani.com/?p=7391#6756a7"
+    }
+   ]
+  }
  }
 ]

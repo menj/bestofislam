@@ -2353,5 +2353,109 @@
    "Old Testament canon",
    "canon of the Bible"
   ]
+ },
+ {
+  "slug": "buraq",
+  "title": "Buraq",
+  "type": "belief",
+  "ar": "البراق",
+  "tr": "al-Burāq",
+  "def": "The white riding animal that carried the Prophet from Mecca to Jerusalem on the Night Journey.",
+  "what": [
+   "The Prophet (peace be upon him) described Buraq as “a white animal, smaller than a mule and bigger than a donkey” (<a href=\"https://sunnah.com/bukhari:3207\">Sahih al-Bukhari 3207</a>). Each stride fell as far away as the eye could see. He rode it to Jerusalem, tied it to the ring that the prophets used, prayed two units in the mosque and was then taken up through the heavens (<a href=\"https://sunnah.com/muslim:162a\">Sahih Muslim 162a</a>).",
+   "The Quran tells of that night without naming the animal: “Glory to (Allah) Who did take His servant for a Journey by night from the Sacred Mosque to the farthest Mosque” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=1\">17:1</a>)."
+  ],
+  "misread": "That Buraq has a human face, as in some later paintings. The sound hadith describe a white riding animal and mention no such face.",
+  "sources": [
+   "When the animal shied, Gabriel told it that it had never had a rider dearer to God, and it broke into a sweat (<a href=\"https://sunnah.com/tirmidhi:3131\">al-Tirmidhi 3131</a>). Al-Tirmidhi called the report hasan gharib, and al-Albani graded its chain sahih (<a href=\"https://shamela.ws/book/1435/5240\">Arabic text</a>).",
+   "Al-Ṭaḥāwī (d. 933 CE) lists the ascension in his statement of Sunni belief (<a href=\"https://ar.wikisource.org/wiki/متن_العقيدة_الطحاوية\">Arabic text</a>). He says that the Prophet was carried up in person and awake."
+  ],
+  "terms": [
+   "isra-and-miraj",
+   "isra-al",
+   "miraj-al",
+   "jerusalem",
+   "gabriel"
+  ],
+  "articles": [
+   "buraq-and-miracle-stories"
+  ],
+  "aliases": [
+   "Al-Buraq",
+   "Al-Burāq"
+  ],
+  "lexicon": {
+   "root": "ب ر ق",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "والبُرَاق، قيل: هو دابة ركبها النبيّ صلّى الله عليه وسلم لمّا عرج به، والله أعلم بكيفيته",
+     "gloss": "Al-Rāghib places the name under <em>barq</em>, lightning and whatever flashes, and says that Buraq is the mount the Prophet rode when he was taken up, adding that God knows best what it was like.",
+     "url": "https://arabiclexicon.hawramani.com/?p=1899#f7ed46"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "beast-of-the-earth",
+  "title": "Beast of the earth",
+  "type": "belief",
+  "ar": "دابة الأرض",
+  "tr": "dābbat al-arḍ",
+  "def": "The creature that God will bring out of the earth near the end of time to speak to humankind.",
+  "what": [
+   "One verse describes it: “And when the Word is fulfilled against them (the unjust), we shall produce from the earth a beast to (face) them: He will speak to them, for that mankind did not believe with assurance in Our Signs” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=27&amp;verse=82\">27:82</a>).",
+   "The Prophet (peace be upon him) counted it among the ten great signs (<a href=\"https://sunnah.com/muslim:2901b\">Sahih Muslim 2901b</a>). He said that it will appear to the people in the forenoon, close in time to the rising of the sun from the west (<a href=\"https://sunnah.com/muslim:2941a\">Sahih Muslim 2941a</a>). He told his followers to hasten to good deeds before such things come (<a href=\"https://sunnah.com/muslim:2947a\">Sahih Muslim 2947a</a>)."
+  ],
+  "misread": "That it is the beast of <a href=\"https://thebible.exposed/bible/revelation/13/#v4\">Revelation 13:4–6</a>, who is worshipped and blasphemes God. The beast in the Quran is sent by God and speaks against unbelief.",
+  "sources": [
+   "Ibn Kathir gathers early reports on where it will emerge and what it looks like (<a href=\"https://quran.com/27:82/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 27:82</a>). The Quran and the reports in Muslim cited here leave its shape undescribed.",
+   "Al-Ṭaḥāwī (d. 933 CE) lists its emergence among the signs of the Hour in his statement of Sunni belief (<a href=\"https://ar.wikisource.org/wiki/متن_العقيدة_الطحاوية\">Arabic text</a>)."
+  ],
+  "terms": [
+   "signs-of-the-hour",
+   "last-hour",
+   "dajjal",
+   "gog-and-magog"
+  ],
+  "articles": [
+   "end-of-time"
+  ],
+  "aliases": [
+   "Dabbat al-Ard",
+   "Dabbat al-Arḍ"
+  ]
+ },
+ {
+  "slug": "bridge-over-hell",
+  "title": "Bridge over Hell",
+  "type": "belief",
+  "ar": "الصراط",
+  "tr": "al-ṣirāṭ",
+  "def": "The bridge laid across Hell on the Day of Judgement, which people cross at a speed that matches their deeds.",
+  "what": [
+   "The Prophet (peace be upon him) said that “the bridge will be laid across Hell” (<a href=\"https://sunnah.com/bukhari:7439\">Sahih al-Bukhari 7439</a>) and that it is slippery and set with hooks. Some believers will cross “as quickly as the wink of an eye” (<a href=\"https://sunnah.com/bukhari:7439\">Sahih al-Bukhari 7439</a>), others like lightning, wind or fast horses, and the last will be dragged over. Those who are safe will plead with God for their brothers.",
+   "Believers who have crossed stop at a further bridge between Hell and Paradise. There they settle the wrongs they did to each other, and they enter Paradise once they are purified (<a href=\"https://sunnah.com/bukhari:2440\">Sahih al-Bukhari 2440</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "Ibn Masʿud read “Not one of you but will pass over it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=19&amp;verse=71\">19:71</a>) as this crossing and compared the bridge to the edge of a sword (<a href=\"https://quran.com/19:71/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 19:71</a>), and Abu Saʿid al-Khudri said that he had heard it is thinner than a hair and sharper than a sword (<a href=\"https://sunnah.com/muslim:183b\">Sahih Muslim 183b</a>).",
+   "Al-Ṭaḥāwī (d. 933 CE) lists the bridge in his statement of Sunni belief (<a href=\"https://ar.wikisource.org/wiki/متن_العقيدة_الطحاوية\">Arabic text</a>)."
+  ],
+  "terms": [
+   "sirat-al",
+   "hell",
+   "paradise",
+   "intercession",
+   "scales"
+  ],
+  "articles": [
+   "will-every-non-muslim-go-to-hell"
+  ],
+  "aliases": [
+   "Bridge of Sirat",
+   "Sirat Bridge",
+   "Jisr Jahannam"
+  ]
  }
 ]

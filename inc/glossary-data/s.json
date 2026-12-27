@@ -1871,7 +1871,8 @@
    "salah",
    "quran",
    "muhammad",
-   "hukm"
+   "hukm",
+   "bridge-over-hell"
   ],
   "articles": [],
   "type": "term",
@@ -2448,5 +2449,95 @@
   "aliases": [
    "LXX"
   ]
+ },
+ {
+  "slug": "signs-of-the-hour",
+  "title": "Signs of the Hour",
+  "type": "belief",
+  "ar": "أشراط الساعة",
+  "tr": "ashrāṭ al-sāʿa",
+  "def": "The events that the Quran and the hadith say will come before the end of the world.",
+  "what": [
+   "The Quran says of the Hour that “already have come some tokens thereof” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=47&amp;verse=18\">47:18</a>). Scholars divide the signs into lesser and greater. Among the lesser ones the Prophet (peace be upon him) named the loss of religious knowledge, widespread drinking and open fornication (<a href=\"https://sunnah.com/bukhari:80\">Sahih al-Bukhari 80</a>), and barefoot herdsmen competing in tall buildings (<a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8a</a>).",
+   "The greater signs come close to the end. He listed ten: three landslides, in the east, the west and Arabia; the smoke; the Dajjal; the beast of the earth; Gog and Magog; the sun rising from the west; a fire from Aden; and the descent of Jesus, son of Mary (peace be upon him) (<a href=\"https://sunnah.com/muslim:2901b\">Sahih Muslim 2901b</a>)."
+  ],
+  "misread": "That the signs allow anyone to work out the date. They call for repentance, and the time stays with God (33:63).",
+  "sources": [
+   "One version of the report gives the tenth sign as a wind in place of the descent of Jesus, which other sound hadith establish. Al-Ṭaḥāwī (d. 933 CE) lists the Dajjal, the descent of Jesus, the sun rising from the west and the beast in his statement of Sunni belief (<a href=\"https://ar.wikisource.org/wiki/متن_العقيدة_الطحاوية\">Arabic text</a>)."
+  ],
+  "terms": [
+   "last-hour",
+   "dajjal",
+   "gog-and-magog",
+   "beast-of-the-earth",
+   "mahdi",
+   "isa"
+  ],
+  "articles": [
+   "end-of-time",
+   "jesus-sign-of-the-hour",
+   "end-of-the-world-prediction"
+  ],
+  "aliases": [
+   "Ashrat al-Saʿa",
+   "Signs of the End Times",
+   "Signs of the Last Hour",
+   "Signs of the Day of Judgement"
+  ],
+  "lexicon": {
+   "root": "ش ر ط",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "وأَشْرَاطُ السّاعة علاماتها، قال تعالى: فَقَدْ جاءَ أَشْراطُها",
+     "gloss": "Al-Rāghib says that <em>sharaṭ</em> is a sign, and that the <em>ashrāṭ</em> of the Hour are its signs, citing 47:18.",
+     "url": "https://arabiclexicon.hawramani.com/?p=6224#0ee86b"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "scales",
+  "title": "Scales of Judgement",
+  "type": "belief",
+  "ar": "الميزان",
+  "tr": "al-mīzān",
+  "def": "The scales that God will set up on the Day of Judgement to weigh human deeds.",
+  "what": [
+   "God says: “We shall set up scales of justice for the Day of Judgment, so that not a soul will be dealt with unjustly in the least” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=21&amp;verse=47\">21:47</a>). A deed that weighs no more than a mustard seed will be brought to account, and “those whose scale (of good) will be heavy, will prosper” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=8\">7:8</a>).",
+   "The Prophet (peace be upon him) taught what weighs most. Two phrases are light on the tongue and heavy in the scales: “Glory to God, and praise be to Him” and “Glory to God, the Mighty” (<a href=\"https://sunnah.com/bukhari:7563\">Sahih al-Bukhari 7563</a>). He also said: “There is nothing heavier than good character put in the scale of a believer on the Day of Resurrection” (<a href=\"https://sunnah.com/abudawud:4799\">Sunan Abi Dawud 4799</a>)."
+  ],
+  "misread": "That salvation in Islam is cold arithmetic. A man with ninety-nine scrolls of sins will see them outweighed by one card that bears his testimony of faith (<a href=\"https://sunnah.com/tirmidhi:2639\">al-Tirmidhi 2639</a>).",
+  "sources": [
+   "Al-Albani graded the report on good character sahih (<a href=\"https://shamela.ws/book/1726/6557\">Arabic text</a>). Al-Tirmidhi called the report of the card hasan gharib (<a href=\"https://shamela.ws/book/1435/4525\">Arabic text</a>), and al-Albani graded the version in <a href=\"https://sunnah.com/ibnmajah:4300\">Sunan Ibn Majah 4300</a> sahih (<a href=\"https://shamela.ws/book/1198/5866\">Arabic text</a>).",
+   "Al-Ṭaḥāwī (d. 933 CE) lists the scales in his statement of Sunni belief (<a href=\"https://ar.wikisource.org/wiki/متن_العقيدة_الطحاوية\">Arabic text</a>)."
+  ],
+  "terms": [
+   "hisab-al",
+   "record-of-deeds",
+   "bridge-over-hell",
+   "judgement",
+   "shahadah-al"
+  ],
+  "articles": [
+   "salvation-in-islam-by-works-claim",
+   "who-is-the-saviour-in-islam"
+  ],
+  "aliases": [
+   "Al-Mizan",
+   "Scales of Justice",
+   "Weighing of Deeds"
+  ],
+  "lexicon": {
+   "root": "و ز ن",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "وذكر في مواضع المِيزَانَ بلفظ الواحد اعتبارا بالمحاسب، وفي مواضع بالجمع اعتبارا بالمحاسبين",
+     "gloss": "Al-Rāghib notes that the Quran speaks of the scale in the singular with regard to the One who takes account, and of scales in the plural with regard to those whose account is taken.",
+     "url": "https://arabiclexicon.hawramani.com/?p=7088#49c438"
+    }
+   ]
+  }
  }
 ]

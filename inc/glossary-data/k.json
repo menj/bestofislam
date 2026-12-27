@@ -1284,5 +1284,49 @@
     }
    ]
   }
+ },
+ {
+  "slug": "kawthar",
+  "title": "Kawthar",
+  "type": "belief",
+  "ar": "الكوثر",
+  "tr": "al-Kawthar",
+  "def": "The river in Paradise that God gave to the Prophet, and the abundance of good that its name means.",
+  "what": [
+   "The shortest surah opens with it: “To thee have We granted the Fount (of Abundance)” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=108&amp;verse=1\">108:1</a>). When it was revealed the Prophet (peace be upon him) told his Companions that Kawthar is a river his Lord had promised him, with much good in it, and a basin to which his community will come on the Day of Resurrection (<a href=\"https://sunnah.com/muslim:400a\">Sahih Muslim 400a</a>).",
+   "He said of the basin, <em>al-ḥawḍ</em>: “Its water is whiter than milk” (<a href=\"https://sunnah.com/bukhari:6579\">Sahih al-Bukhari 6579</a>), its cups are as many as the stars, and whoever drinks from it will never be thirsty. He will be there ahead of his people to receive them (<a href=\"https://sunnah.com/bukhari:6583\">Sahih al-Bukhari 6583</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "Ibn Abbas explained Kawthar as all the good that God gave the Prophet, and his student Saʿid ibn Jubayr said that the river is part of that good (<a href=\"https://sunnah.com/bukhari:4966\">Sahih al-Bukhari 4966</a>).",
+   "The Prophet called it a river that God had given him in Paradise, “whiter than milk and sweeter than honey” (<a href=\"https://sunnah.com/tirmidhi:2542\">al-Tirmidhi 2542</a>). Al-Tirmidhi graded the report hasan and al-Albani hasan sahih (<a href=\"https://shamela.ws/book/1435/4372\">Arabic text</a>).",
+   "Some people will be turned back from the basin for what they brought into the religion after him (<a href=\"https://sunnah.com/muslim:400a\">Sahih Muslim 400a</a>).",
+   "Al-Ṭaḥāwī (d. 933 CE) lists the basin in his statement of Sunni belief (<a href=\"https://ar.wikisource.org/wiki/متن_العقيدة_الطحاوية\">Arabic text</a>)."
+  ],
+  "terms": [
+   "paradise",
+   "muhammad",
+   "hashr-al",
+   "bidah"
+  ],
+  "articles": [
+   "paradise-in-islam-and-christianity"
+  ],
+  "aliases": [
+   "Al-Kawthar",
+   "Kauthar",
+   "Kausar"
+  ],
+  "lexicon": {
+   "root": "ك ث ر",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "قيل: هو نهر في الجنّة يتشعّب عنه الأنهار، وقيل: بل هو الخير العظيم الذي أعطاه النبيّ صلّى الله عليه وسلم",
+     "gloss": "Al-Rāghib records two explanations: a river in Paradise from which other rivers branch, and the great good that God gave the Prophet.",
+     "url": "https://arabiclexicon.hawramani.com/?p=3775#a181f8"
+    }
+   ]
+  }
  }
 ]
