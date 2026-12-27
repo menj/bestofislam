@@ -120,7 +120,9 @@
    "hell",
    "adam",
    "jaza",
-   "people-of-the-heights"
+   "people-of-the-heights",
+   "firdaws",
+   "kawthar"
   ],
   "articles": [
    "houris-and-paradise",
@@ -509,6 +511,50 @@
      "ar": "والنُّبُوَّةُ: سِفَارَةٌ بين الله وبين ذوي العقول من عباده لإزاحة عللهم في أمر مَعادِهم ومَعاشِهم.",
      "gloss": "Al-Rāghib defines <em>nubuwwa</em> as an embassy between God and the beings with reason among His servants, to remove what ails them in the affairs of their life to come and their life here.",
      "url": "https://arabiclexicon.hawramani.com/?p=4410#ed2ee5"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "preserved-tablet",
+  "title": "Preserved Tablet",
+  "type": "belief",
+  "ar": "اللوح المحفوظ",
+  "tr": "al-lawḥ al-maḥfūẓ",
+  "def": "The tablet with God on which the Quran and the decree of all things are written.",
+  "what": [
+   "The Quran says of itself: “this is a Glorious Qur'an”, “(Inscribed) in a Tablet Preserved!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=85&amp;verse=22\">85:22</a>). Elsewhere it speaks of a record of everything, down to a falling leaf (6:59). No misfortune strikes unless it was “recorded in a decree before We bring it into existence” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=57&amp;verse=22\">57:22</a>).",
+   "The Prophet (peace be upon him) said that God set down the measures of creation “fifty thousand years before He created the heavens and the earth” (<a href=\"https://sunnah.com/muslim:2653b\">Sahih Muslim 2653b</a>). He also said that the Pen was told: “Write what was decreed about everything till the Last Hour comes” (<a href=\"https://sunnah.com/abudawud:4700\">Sunan Abi Dawud 4700</a>)."
+  ],
+  "misread": "That a written decree makes effort pointless. The Companions raised this very question, and the Prophet told them: “Carry on doing good deeds” (<a href=\"https://sunnah.com/bukhari:4947\">Sahih al-Bukhari 4947</a>). The writing records what God knows, and each person still chooses and is answerable.",
+  "sources": [
+   "Al-Albani graded the report of the Pen in Abu Dawud sahih (<a href=\"https://shamela.ws/book/1726/6434\">Arabic text</a>).",
+   "Al-Ṭaḥāwī writes that Sunnis believe in the Tablet and the Pen and in all that is inscribed there, and that all creation together could not alter it (<a href=\"https://ar.wikisource.org/wiki/متن_العقيدة_الطحاوية\">Arabic text</a>)."
+  ],
+  "terms": [
+   "qadar",
+   "quran",
+   "record-of-deeds",
+   "throne-of-god",
+   "wahy"
+  ],
+  "articles": [
+   "fate-and-free-will"
+  ],
+  "aliases": [
+   "Al-Lawh al-Mahfuz",
+   "Lawh Mahfuz",
+   "Lauh Mahfuz",
+   "Mother of the Book"
+  ],
+  "lexicon": {
+   "root": "ل و ح",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "وقوله تعالى: فِي لَوْحٍ مَحْفُوظٍ [البروج/ 22] فكيفيّته تخفى علينا إلا بقدر ما روي لنا في الأخبار",
+     "gloss": "Al-Rāghib says of the “tablet preserved” that how it is remains hidden from us, except as far as the reports tell.",
+     "url": "https://arabiclexicon.hawramani.com/?p=7910#b39622"
     }
    ]
   }

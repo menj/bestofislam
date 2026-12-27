@@ -1137,5 +1137,69 @@
     "a": "Yes, in law, and an Ashʿari in theology."
    }
   ]
+ },
+ {
+  "slug": "recording-angels",
+  "title": "Recording angels",
+  "type": "belief",
+  "ar": "الكرام الكاتبون",
+  "tr": "al-kirām al-kātibūn",
+  "def": "The angels who stay with every person and write down each word and deed.",
+  "what": [
+   "The Quran calls them “Kind and honourable” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=82&amp;verse=11\">82:11</a>) and says that “They know (and understand) all that ye do” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=82&amp;verse=12\">82:12</a>). Two sit with each person, “one sitting on the right and one on the left” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=50&amp;verse=17\">50:17</a>), so that “Not a word does he utter but there is a sentinel by him” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=50&amp;verse=18\">50:18</a>).",
+   "Their writing leans towards mercy. A good deed that was intended and left undone is written as one, and when done it counts from ten to seven hundred times over. An evil deed that was intended and then given up is also written as a good deed (<a href=\"https://sunnah.com/bukhari:6491\">Sahih al-Bukhari 6491</a>)."
+  ],
+  "misread": "That God needs the angels to tell Him what people do. He asks them about His servants while “He is the best informed about them” (<a href=\"https://sunnah.com/muslim:632a\">Sahih Muslim 632a</a>). The record is shown to each person as fair evidence.",
+  "sources": [
+   "Al-Ṭaḥāwī (d. 933 CE) lists the noble scribes in his statement of Sunni belief (<a href=\"https://ar.wikisource.org/wiki/متن_العقيدة_الطحاوية\">Arabic text</a>).",
+   "Angels take turns among people by night and day and meet at the dawn and afternoon prayers (<a href=\"https://sunnah.com/bukhari:7429\">Sahih al-Bukhari 7429</a>)."
+  ],
+  "terms": [
+   "angels",
+   "record-of-deeds",
+   "hisab-al",
+   "judgement"
+  ],
+  "articles": [
+   "six-articles-of-faith"
+  ],
+  "aliases": [
+   "Kiraman Katibin",
+   "Al-Kiram al-Katibun",
+   "Guardian Angels",
+   "Raqib and Atid"
+  ]
+ },
+ {
+  "slug": "record-of-deeds",
+  "title": "Record of deeds",
+  "type": "belief",
+  "ar": "كتاب الأعمال",
+  "tr": "kitāb al-aʿmāl",
+  "def": "The written account of a life, handed to each person on the Day of Judgement to read.",
+  "what": [
+   "God says that He “shall bring out for him a scroll, which he will see spread open”, and the owner will be told: “Read thine (own) record: Sufficient is thy soul this day to make out an account against thee” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=17&amp;verse=14\">17:14</a>). The guilty will ask what kind of book it is that “leaves out nothing small or great” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=49\">18:49</a>).",
+   "Whoever receives it in the right hand will call out in joy: “Ah here! Read ye my Record!” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=69&amp;verse=19\">69:19</a>). Others are given it in the left hand (69:25) or behind the back (84:10). The verse on the book closes with a promise: “not one will thy Lord treat with injustice” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=18&amp;verse=49\">18:49</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "Aisha asked the Prophet (peace be upon him) about the “easy reckoning” of 84:8. He answered that it means only the showing of the record, and that anyone who is questioned over it closely will be punished (<a href=\"https://sunnah.com/bukhari:6537\">Sahih al-Bukhari 6537</a>).",
+   "Al-Ṭaḥāwī (d. 933 CE) lists the reading of the record in his statement of Sunni belief (<a href=\"https://ar.wikisource.org/wiki/متن_العقيدة_الطحاوية\">Arabic text</a>)."
+  ],
+  "terms": [
+   "recording-angels",
+   "hisab-al",
+   "scales",
+   "illiyyun-and-sijjin",
+   "judgement"
+  ],
+  "articles": [
+   "salvation-in-islam-by-works-claim"
+  ],
+  "aliases": [
+   "Book of Deeds",
+   "Kitab al-Aʿmal",
+   "Scroll of Deeds"
+  ]
  }
 ]

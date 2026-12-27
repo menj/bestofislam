@@ -185,5 +185,75 @@
    "page": 57,
    "term": "LĀ ILĀHA ILLĀ ALLAH. LĀ SHARĪKA LAH. LAHU AL MULK WA LAHU AL ḤAMD. WA HUWA ‘ALĀ KULLI SHAY’IN QADĪR."
   }
+ },
+ {
+  "slug": "last-hour",
+  "title": "Last Hour",
+  "type": "belief",
+  "ar": "الساعة",
+  "tr": "al-sāʿa",
+  "def": "The Quran’s name for the moment when this world ends and the judgement begins, a time known to God alone.",
+  "what": [
+   "People asked the Prophet (peace be upon him) when it would come, and the Quran gave him the reply: “The knowledge thereof is with my Lord (alone): None but He can reveal as to when it will occur”. It will come “all of a sudden” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=7&amp;verse=187\">7:187</a>). Gabriel put the same question to him and he answered: “One who is asked knows no more than the one who is inquiring” (<a href=\"https://sunnah.com/muslim:8a\">Sahih Muslim 8a</a>).",
+   "He turned such questions towards conduct. To a man who asked when the Hour would be, he said: “What have you prepared for it?” (<a href=\"https://sunnah.com/bukhari:3688\">Sahih al-Bukhari 3688</a>). The man had nothing to offer except his love for God and His messenger, and was told that he would be with those he loved."
+  ],
+  "misread": "That the Prophet set a date for the end. The Quran and the hadith say that he had no such knowledge and never claimed it.",
+  "sources": [
+   "He held up two fingers and said that he and the Hour had been sent like these two (<a href=\"https://sunnah.com/bukhari:6504\">Sahih al-Bukhari 6504</a>). He is the last prophet, and no other comes between him and the end.",
+   "The Quran calls Jesus “a Sign (for the coming of) the Hour” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=43&amp;verse=61\">43:61</a>)."
+  ],
+  "terms": [
+   "signs-of-the-hour",
+   "trumpet",
+   "akhira",
+   "hashr-al",
+   "judgement"
+  ],
+  "articles": [
+   "end-of-the-world-prediction",
+   "end-of-time",
+   "jesus-sign-of-the-hour"
+  ],
+  "aliases": [
+   "Hour of Judgement",
+   "As-Saʿa",
+   "Al-Saʿa",
+   "The Last Hour"
+  ]
+ },
+ {
+  "slug": "lote-tree",
+  "title": "Lote Tree of the Boundary",
+  "type": "belief",
+  "ar": "سدرة المنتهى",
+  "tr": "sidrat al-muntahā",
+  "def": "The tree at the furthest limit of the heavens, near which the Prophet saw Gabriel in his true form.",
+  "what": [
+   "Surah 53 says that he saw him “near the Lote-tree beyond which none may pass”, beside the Garden of Abode, when the tree was covered by something beyond description (53:13–16). His sight held steady, and he saw “of the Signs of his Lord, the Greatest” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=53&amp;verse=18\">53:18</a>).",
+   "The Prophet (peace be upon him) reached it on the night of the ascension. Its fruits were like the jars of Hajar and its leaves like the ears of elephants (<a href=\"https://sunnah.com/bukhari:3887\">Sahih al-Bukhari 3887</a>). What rises from the earth ends there, and so does what comes down from above (<a href=\"https://sunnah.com/muslim:173\">Sahih Muslim 173</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "Some hadith place it in the seventh heaven and one in the sixth (<a href=\"https://sunnah.com/muslim:173\">Sahih Muslim 173</a>). Al-Qadi ʿIyad (d. 1149 CE) joined the two: its root is in the sixth and it rises above the seventh (Edward William Lane, <em>Arabic–English Lexicon</em>, under <em>s-d-r</em>, <a href=\"https://arabiclexicon.hawramani.com/?p=9224\">entry</a>).",
+   "Near it the Prophet saw the Frequented House, <em>al-Bayt al-Maʿmūr</em>, which seventy thousand angels enter each day and never enter again (<a href=\"https://sunnah.com/muslim:164a\">Sahih Muslim 164a</a>)."
+  ],
+  "terms": [
+   "isra-and-miraj",
+   "miraj-al",
+   "gabriel",
+   "paradise",
+   "angels"
+  ],
+  "articles": [
+   "who-saw-gabriel",
+   "buraq-and-miracle-stories"
+  ],
+  "aliases": [
+   "Sidrat al-Muntaha",
+   "Sidratul Muntaha",
+   "Lote Tree",
+   "Bayt al-Maʿmur",
+   "Al-Bayt al-Mamur"
+  ]
  }
 ]

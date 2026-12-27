@@ -115,7 +115,8 @@
    "isa",
    "dajjal",
    "black-flag",
-   "huda"
+   "huda",
+   "signs-of-the-hour"
   ],
   "articles": [
    "end-of-time",
@@ -1413,7 +1414,9 @@
    "isra-and-miraj",
    "muhammad",
    "salah",
-   "jerusalem"
+   "jerusalem",
+   "lote-tree",
+   "buraq"
   ],
   "articles": [],
   "type": "event",
@@ -2705,6 +2708,71 @@
    "Station of Abraham",
    "Maqam of Abraham",
    "Station of Ibrahim"
+  ]
+ },
+ {
+  "slug": "michael",
+  "title": "Michael (angel)",
+  "type": "belief",
+  "ar": "ميكائيل",
+  "tr": "Mīkāʾīl",
+  "def": "One of the great angels, named beside Gabriel in the Quran.",
+  "what": [
+   "The Quran names him once. “Whoever is an enemy to Allah and His angels and messengers, to Gabriel and Michael” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=98\">2:98</a>) is told that “Allah is an enemy to those who reject Faith”. The Arabic text reads Mīkāl, and the longer form Mīkāʾīl is common in hadith.",
+   "Saʿd ibn Abi Waqqas saw two men in white on either side of the Prophet (peace be upon him) at the battle of Uhud, men he had never seen before and never saw again. They were Gabriel and Michael (<a href=\"https://sunnah.com/muslim:2306a\">Sahih Muslim 2306a</a>). The Prophet also named both in his prayer at night (<a href=\"https://sunnah.com/muslim:770\">Sahih Muslim 770</a>)."
+  ],
+  "misread": "That a believer may love one angel and reject another. The verse makes enmity to any of them enmity to God.",
+  "sources": [
+   "Al-Tabari reports that scholars of Quran commentary agree on the occasion of 2:97–98: some Jews of Medina had called Gabriel their enemy and Michael their friend (<a href=\"https://quran.com/2:98/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 2:98</a>)."
+  ],
+  "terms": [
+   "angels",
+   "gabriel",
+   "israfil",
+   "iman"
+  ],
+  "articles": [
+   "six-articles-of-faith",
+   "who-saw-gabriel"
+  ],
+  "aliases": [
+   "Angel Michael",
+   "Mikail",
+   "Mikaʾil",
+   "Mīkāʾīl",
+   "Mikal"
+  ]
+ },
+ {
+  "slug": "munkar-and-nakir",
+  "title": "Munkar and Nakir",
+  "type": "belief",
+  "ar": "منكر ونكير",
+  "tr": "Munkar wa-Nakīr",
+  "def": "The two angels who question the dead in the grave about their Lord, their religion and their Prophet.",
+  "what": [
+   "When a dead person has been buried and the mourners walk away, two angels come and ask what he used to say about Muhammad (peace be upon him). The believer answers: “I testify that he is Allah's slave and His Apostle” (<a href=\"https://sunnah.com/bukhari:1374\">Sahih al-Bukhari 1374</a>). Then he is shown the place in Hell that God has exchanged for a place in Paradise. In a longer report the angels ask: “Who is your Lord?” and “What is your religion?” (<a href=\"https://sunnah.com/abudawud:4753\">Sunan Abi Dawud 4753</a>).",
+   "The names come from a hadith in al-Tirmidhi: “One of them is called Al-Munkar, and the other An-Nakir” (<a href=\"https://sunnah.com/tirmidhi:1071\">al-Tirmidhi 1071</a>). The Prophet linked the questioning with the Quran’s promise that “Allah will establish in strength those who believe, with the word that stands firm, in this world and in the Hereafter” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=14&amp;verse=27\">14:27</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "Al-Tirmidhi called the report that names them hasan gharib, and al-Albani graded it hasan (<a href=\"https://shamela.ws/book/1435/1858\">Arabic text</a>). Al-Albani graded the longer report in Abu Dawud sahih (<a href=\"https://shamela.ws/book/1726/6498\">Arabic text</a>).",
+   "Al-Ṭaḥāwī (d. 933 CE) lists the questioning by Munkar and Nakir in his statement of Sunni belief (<a href=\"https://ar.wikisource.org/wiki/متن_العقيدة_الطحاوية\">Arabic text</a>)."
+  ],
+  "terms": [
+   "grave",
+   "angels",
+   "death",
+   "akhira"
+  ],
+  "articles": [
+   "six-articles-of-faith"
+  ],
+  "aliases": [
+   "Munkar",
+   "Nakir",
+   "Questioning in the Grave",
+   "Angels of the Grave"
   ]
  }
 ]

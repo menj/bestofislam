@@ -1714,7 +1714,9 @@
    "hell",
    "judgement",
    "jaza",
-   "people-of-the-heights"
+   "people-of-the-heights",
+   "last-hour",
+   "trumpet"
   ],
   "articles": [
    "apostasy-in-islam"
@@ -2633,7 +2635,11 @@
    "azrail",
    "ruh",
    "shooting-stars-and-the-jinn",
-   "gabriel"
+   "gabriel",
+   "israfil",
+   "michael",
+   "recording-angels",
+   "munkar-and-nakir"
   ],
   "articles": [
    "ezra-and-mary",
@@ -6400,5 +6406,50 @@
    "Aqiqa",
    "Naming Ceremony"
   ]
+ },
+ {
+  "slug": "ayat-al-kursi",
+  "title": "Ayat al-Kursi",
+  "type": "scripture",
+  "ar": "آية الكرسي",
+  "tr": "āyat al-kursī",
+  "def": "The Throne Verse, Quran 2:255, which the Prophet called the greatest verse in the Quran.",
+  "what": [
+   "The verse is about God alone: “the Living, the Self-subsisting, Eternal. No slumber can seize Him nor sleep. His are all things in the heavens and on earth”. No one intercedes with Him except by His leave. He knows what lies ahead of His creatures and behind them, and “He feeleth no fatigue in guarding and preserving them” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=2&amp;verse=255\">2:255</a>).",
+   "The Prophet (peace be upon him) asked Ubayy ibn Kaʿb which verse of the Quran was the greatest. When he answered with this one, the Prophet struck his chest and said: “May knowledge be pleasant for you” (<a href=\"https://sunnah.com/muslim:810\">Sahih Muslim 810</a>). Muslims recite it before sleep, and whoever does so is guarded by God until morning (<a href=\"https://sunnah.com/bukhari:2311\">Sahih al-Bukhari 2311</a>)."
+  ],
+  "misread": "That it works as a charm. Its words declare that everything belongs to God and that He alone protects, and the one who recites it asks Him for that care.",
+  "sources": [
+   "Yusuf Ali translates <em>kursī</em> as “Throne”. The Throne itself is <em>al-ʿarsh</em>, and Ibn Abbas called the <em>kursī</em> the footstool (<a href=\"https://quran.com/2:255/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 2:255</a>).",
+   "Al-Ṭaḥāwī (d. 933 CE) lists the Throne and the <em>kursī</em> in his statement of Sunni belief (<a href=\"https://ar.wikisource.org/wiki/متن_العقيدة_الطحاوية\">Arabic text</a>)."
+  ],
+  "terms": [
+   "throne-of-god",
+   "quran",
+   "tawhid",
+   "intercession",
+   "asma-allah-al-husna"
+  ],
+  "articles": [
+   "quran-intercedes-on-judgement-day"
+  ],
+  "aliases": [
+   "Throne Verse",
+   "Ayatul Kursi",
+   "Ayat ul Kursi",
+   "Verse of the Throne",
+   "Kursi"
+  ],
+  "lexicon": {
+   "root": "ك ر س",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "فقد روي عن ابن عباس أنّ الكُرْسِيَّ العلم ، وقيل:كُرْسِيُّهُ ملكه",
+     "gloss": "Al-Rāghib transmits from Ibn Abbas that the <em>kursī</em> in this verse is God’s knowledge, and adds that others take it as His dominion.",
+     "url": "https://arabiclexicon.hawramani.com/?p=3817#2dca2e"
+    }
+   ]
+  }
  }
 ]

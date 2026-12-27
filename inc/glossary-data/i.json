@@ -982,7 +982,8 @@
    "tawhid",
    "akhira",
    "shafa",
-   "wali"
+   "wali",
+   "ayat-al-kursi"
   ],
   "articles": [
    "end-of-time",
@@ -1500,7 +1501,9 @@
    "wahy",
    "miraj-al",
    "dome-of-the-rock",
-   "isra-al"
+   "isra-al",
+   "buraq",
+   "lote-tree"
   ],
   "articles": [
    "dome-inscriptions",
@@ -2161,7 +2164,8 @@
    "isra-and-miraj",
    "jerusalem",
    "muhammad",
-   "kaaba"
+   "kaaba",
+   "buraq"
   ],
   "articles": [
    "buraq-and-miracle-stories"
@@ -2973,5 +2977,79 @@
     "a": "Marcion’s followers used one, a form of Luke. Others used the Gospel of the Hebrews, or of Thomas, or of Peter. In Syria many churches read the four woven into one book, the Diatessaron."
    }
   ]
+ },
+ {
+  "slug": "israfil",
+  "title": "Israfil",
+  "type": "belief",
+  "ar": "إسرافيل",
+  "tr": "Isrāfīl",
+  "def": "The angel who, in Muslim tradition, will blow the Trumpet at the end of the world and again at the resurrection.",
+  "what": [
+   "The Prophet (peace be upon him) opened his night prayer by calling on God as “Lord of Gabriel, and Michael, and Israfil, the Creator of the heavens and the earth” (<a href=\"https://sunnah.com/muslim:770\">Sahih Muslim 770</a>). The Quran does not name Israfil. It speaks of the Trumpet and leaves the one who blows it unnamed (39:68).",
+   "The Prophet said of him: “How can I be comfortable when the one with the horn is holding it in his lips and his forehead is leaning forward, waiting to be given permission to blow?” (<a href=\"https://sunnah.com/tirmidhi:3243\">al-Tirmidhi 3243</a>). He told his Companions to answer with the words: “Allah is sufficient for us and what a good protector He is.”"
+  ],
+  "misread": "",
+  "sources": [
+   "Al-Tirmidhi called the report of the horn hasan, and al-Albani graded it sahih (<a href=\"https://shamela.ws/book/1435/5373\">Arabic text</a>). It says “the one with the horn”. Ibn Kathir names him, saying that “Israfil is entrusted with the job of blowing the Trumpet” (<a href=\"https://quran.com/2:98/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 2:98</a>)."
+  ],
+  "terms": [
+   "trumpet",
+   "angels",
+   "michael",
+   "gabriel",
+   "last-hour"
+  ],
+  "articles": [
+   "six-articles-of-faith",
+   "end-of-time"
+  ],
+  "aliases": [
+   "Angel Israfil",
+   "Isrāfīl",
+   "Angel of the Trumpet"
+  ]
+ },
+ {
+  "slug": "illiyyun-and-sijjin",
+  "title": "Illiyyun and Sijjin",
+  "type": "belief",
+  "ar": "عليون وسجين",
+  "tr": "ʿIlliyyūn wa-Sijjīn",
+  "def": "The two places named in surah 83 for the records of the righteous and of the wicked.",
+  "what": [
+   "Surah 83 sets them side by side: “the record of the wicked is (preserved) in Sijjin” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=83&amp;verse=7\">83:7</a>), and “the record of the Righteous is (preserved) in 'Illiyin” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=83&amp;verse=18\">83:18</a>). Of each it asks what will explain the name, and it answers: “a Register (fully) inscribed” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=83&amp;verse=9\">83:9</a>). The nearest to God bear witness to the record of the righteous (83:21).",
+   "The surah opens with traders who give short measure (83:1–3). Their cheating is on record too, and the reader learns where such a record is kept."
+  ],
+  "misread": "",
+  "sources": [
+   "Ibn Kathir derives ʿIlliyyūn from <em>ʿuluww</em>, highness. He cites Ibn Abbas, who explained it as Paradise, and others who placed it in the seventh heaven or by the Lote Tree (<a href=\"https://quran.com/83:18/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 83:18</a>). He derives Sijjīn from <em>sijn</em>, prison (<a href=\"https://quran.com/83:7/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 83:7</a>)."
+  ],
+  "terms": [
+   "record-of-deeds",
+   "recording-angels",
+   "paradise",
+   "hell",
+   "lote-tree"
+  ],
+  "articles": [],
+  "aliases": [
+   "Illiyyin",
+   "Illiyun",
+   "ʿIlliyyūn",
+   "Sijjin",
+   "Sijjīn"
+  ],
+  "lexicon": {
+   "root": "س ج ن",
+   "notes": [
+    {
+     "src": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī gharīb al-Qurʾān (d. about 1109)",
+     "ar": "والسِّجِّينُ: اسم لجهنم، بإزاء علّيّين، وزيد لفظه تنبيها على زيادة معناه، وقيل:هو اسم للأرض السابعة",
+     "gloss": "Al-Rāghib says that <em>Sijjīn</em> is a name for Hell, set opposite <em>ʿIlliyyūn</em>, its longer form pointing to an added sense, and that some take it as a name for the seventh earth.",
+     "url": "https://arabiclexicon.hawramani.com/?p=5995#2bf8a1"
+    }
+   ]
+  }
  }
 ]
