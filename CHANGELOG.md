@@ -6,6 +6,16 @@ versioning.
 
 ## [Unreleased]
 
+## [1.243.0] - 2026-12-27
+
+### Added
+
+- Twenty Glossary entries on people, events and the early schools of belief, bringing the Glossary to 866: Khalid ibn al-Walid, Safiyya bint Huyayy, Zaynab bint Jahsh, Umm Salama, Zayd ibn Haritha, Ibn Masʿud, Ibn Umar, the Negus, Waraqa ibn Nawfal, Musaylima, Luqman, Uhud, the Battle of Muʾta, Tabuk, the migration to Abyssinia, the Farewell Pilgrimage, the Constitution of Medina, the Muʿtazila, the Murjiʾa and al-Maturidi. The sources are recorded in `docs/CITATIONS.md`.
+
+### Changed
+
+- Twenty-eight existing entries, among them Badr, Hijra and the Kharijites, list the new ones as related terms. `BOI_GLOSSARY_VERSION` is 50.
+
 ## [1.242.0] - 2026-12-27
 
 ### Added

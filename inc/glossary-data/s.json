@@ -461,7 +461,8 @@
    "ahl-al-kitab",
    "pre-islamic-arab-deities",
    "allah",
-   "trinity"
+   "trinity",
+   "luqman"
   ],
   "articles": [
    "what-is-shirk-in-islam",
@@ -2539,5 +2540,41 @@
     }
    ]
   }
+ },
+ {
+  "slug": "safiyya-bint-huyayy",
+  "title": "Safiyya bint Huyayy",
+  "type": "person",
+  "ar": "صفية بنت حيي",
+  "tr": "Ṣafiyya bint Ḥuyayy",
+  "def": "Wife of the Prophet and Mother of the Believers, from the Jewish tribe of Banu al-Nadir and of the line of Aaron.",
+  "what": [
+   "Safiyya was the daughter of Huyayy ibn Akhtab, a chief of Banu al-Nadir. She was among the captives of Khaybar in 7 AH (628 CE), where her husband was killed. The Prophet (peace be upon him) freed her and married her, and her freedom was her dower (<a href=\"https://sunnah.com/bukhari:371\">Sahih al-Bukhari 371</a>). He gave a wedding meal of dates, dried yogurt and butter on the road to Medina. When he screened her behind him on his camel, the Muslims knew that she was his wife (<a href=\"https://sunnah.com/bukhari:4213\">Sahih al-Bukhari 4213</a>).",
+   "Hafsa once called her “the daughter of a Jew”, and she wept. The Prophet told her: “you are the daughter of a Prophet, and your uncle is a Prophet, and you are married to a Prophet” (<a href=\"https://sunnah.com/tirmidhi:3894\">al-Tirmidhi 3894</a>). He meant Aaron and Moses."
+  ],
+  "misread": "That she remained a slave in his house. The reports say that he freed her first, and she was given the veil and the title of the Prophet’s wives.",
+  "sources": [
+   "Al-Tirmidhi called the report about Hafsa hasan sahih gharib, and al-Albani graded it sahih (<a href=\"https://shamela.ws/book/1435/6387\">Arabic text</a>).",
+   "Al-Dhahabi calls her noble, intelligent and forbearing. Told that she still kept ties with Jews, she answered Umar that she had kin among them and kept the bonds of kinship. She then set free the servant who had complained of her (<em>Siyar aʿlām al-nubalāʾ</em>, <a href=\"https://ar.wikisource.org/wiki/سير_أعلام_النبلاء/صفية_بنت_حيي\">Arabic text</a>)."
+  ],
+  "terms": [
+   "khaybar",
+   "hafsa",
+   "al-nadir-banu",
+   "aaron",
+   "marriage"
+  ],
+  "articles": [
+   "safiyya-and-the-women-captured-in-war",
+   "prophets-marriages-zaynab-and-others"
+  ],
+  "aliases": [
+   "Safiyya",
+   "Ṣafiyya bint Ḥuyayy",
+   "Safiyyah",
+   "Safiyya bint Huyay",
+   "Ṣafiyya"
+  ],
+  "epithet": "رضي الله عنها"
  }
 ]

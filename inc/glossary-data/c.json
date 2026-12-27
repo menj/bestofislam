@@ -228,7 +228,8 @@
    "wahy",
    "khadija",
    "gabriel",
-   "muddaththir"
+   "muddaththir",
+   "waraqa-ibn-nawfal"
   ],
   "articles": [
    "who-saw-gabriel",
@@ -728,7 +729,10 @@
    "isnad",
    "abu-hurayra",
    "tabi-al",
-   "ibn-abbas"
+   "ibn-abbas",
+   "ibn-masud",
+   "ibn-umar",
+   "khalid-ibn-al-walid"
   ],
   "articles": [
    "quran-preservation-reddit",
@@ -1233,6 +1237,38 @@
   ],
   "aliases": [
    "Sinaiticus"
+  ]
+ },
+ {
+  "slug": "constitution-of-medina",
+  "title": "Constitution of Medina",
+  "type": "event",
+  "ar": "صحيفة المدينة",
+  "tr": "ṣaḥīfat al-Madīna",
+  "def": "The written pact that the Prophet made in Medina after the Hijra between the emigrants, the Ansar and the Jews of the city.",
+  "what": [
+   "Ibn Ishaq gives the text. It opens as a document from Muhammad the Prophet (peace be upon him) between the believers of Quraysh and Yathrib and those who joined them, and calls them one community, <em>umma</em>. Each clan pays its own blood money and ransoms its captives. The believers stand together against the wrongdoer, even if he is the son of one of them.",
+   "The Jews of the named clans are “a community with the believers”: “to the Jews their religion and to the Muslims theirs”. All parties defend the city together and owe one another good counsel. Disputes go to God and to His Messenger."
+  ],
+  "misread": "That non-Muslims had no rights in the first Muslim state. Its founding document writes down their religion and their share in the common defence.",
+  "sources": [
+   "The document is in Ibn Hisham (d. about 833 CE), <em>al-Sīra al-nabawiyya</em>: the opening (<a href=\"https://shamela.ws/book/23833/524\">Arabic text</a>), the Jewish clans (<a href=\"https://shamela.ws/book/23833/526\">Arabic text</a>) and the common defence (<a href=\"https://shamela.ws/book/23833/527\">Arabic text</a>). The words quoted above are our translation.",
+   "Ali kept a sheet from the Prophet with provisions of the same kind: Medina is a sanctuary, and the protection granted by any Muslim binds them all (<a href=\"https://sunnah.com/bukhari:1870\">Sahih al-Bukhari 1870</a>)."
+  ],
+  "terms": [
+   "hijra",
+   "ansar",
+   "jews",
+   "covenant",
+   "qurayza"
+  ],
+  "articles": [
+   "medina-jewish-tribes-and-qurayza"
+  ],
+  "aliases": [
+   "Charter of Medina",
+   "Medina Charter",
+   "Pact of Medina"
   ]
  }
 ]

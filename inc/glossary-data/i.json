@@ -703,7 +703,8 @@
    "din",
    "islam",
    "qadar",
-   "akhira"
+   "akhira",
+   "murjia"
   ],
   "articles": [],
   "aliases": [
@@ -3051,5 +3052,76 @@
     }
    ]
   }
+ },
+ {
+  "slug": "ibn-masud",
+  "title": "Ibn Masʿud",
+  "type": "person",
+  "ar": "عبد الله بن مسعود",
+  "tr": "ʿAbd Allāh ibn Masʿūd",
+  "def": "One of the first Muslims and a leading Companion in the recitation and understanding of the Quran; he died in Medina in 32 AH (653 CE).",
+  "what": [
+   "Abdullah ibn Masʿud, called Ibn Umm ʿAbd after his mother, was a man of Hudhayl who fought at Badr. The Prophet (peace be upon him) named him first when he said: “Learn the Qur'an from (any of these) four persons” (<a href=\"https://sunnah.com/bukhari:3760\">Sahih al-Bukhari 3760</a>). He once asked Ibn Masʿud to recite to him, saying: “I like to hear (the Qur'an) from others” (<a href=\"https://sunnah.com/bukhari:4582\">Sahih al-Bukhari 4582</a>). At 4:41 he told him to stop, and his eyes were overflowing with tears.",
+   "Ibn Masʿud said that he knew of every surah where it had come down and of every verse about whom, and that he would ride to anyone who knew the Book of God better (<a href=\"https://sunnah.com/bukhari:5002\">Sahih al-Bukhari 5002</a>). He taught at Kufa in Iraq."
+  ],
+  "misread": "",
+  "sources": [
+   "Abu Bakr and Umar told him the Prophet’s words: whoever would like to recite the Quran as fresh as when it was revealed should recite it like Ibn Umm ʿAbd (<a href=\"https://sunnah.com/ibnmajah:138\">Sunan Ibn Majah 138</a>). Al-Albani graded the report sahih (<a href=\"https://shamela.ws/book/1198/162\">Arabic text</a>).",
+   "Al-Dhahabi names Abu ʿAbd al-Rahman al-Sulami among those who took the recitation from him (<em>Siyar aʿlām al-nubalāʾ</em>, <a href=\"https://ar.wikisource.org/wiki/سير_أعلام_النبلاء/عبد_الله_بن_مسعود\">Arabic text</a>). Al-Sulami taught ʿAsim, whose reading is the one most Muslims recite today."
+  ],
+  "terms": [
+   "companions-of-the-prophet",
+   "qiraat",
+   "quran",
+   "tafsir",
+   "ibn-abbas"
+  ],
+  "articles": [
+   "uthman-copies",
+   "seven-ahruf-cairo-edition-stoning-verse"
+  ],
+  "aliases": [
+   "Ibn Masud",
+   "Ibn Mas'ud",
+   "Abdullah ibn Masʿud",
+   "Ibn Masʿūd",
+   "Abdullah ibn Masud"
+  ],
+  "epithet": "رضي الله عنه"
+ },
+ {
+  "slug": "ibn-umar",
+  "title": "Ibn Umar",
+  "type": "person",
+  "ar": "عبد الله بن عمر",
+  "tr": "ʿAbd Allāh ibn ʿUmar",
+  "def": "Son of the caliph Umar and one of the most prolific narrators of hadith, known for the care with which he followed the Prophet.",
+  "what": [
+   "Abdullah ibn Umar accepted Islam as a child and emigrated with his father. The Prophet (peace be upon him) turned him away from the army at Uhud, when he was fourteen, and let him fight at the Trench, when he was fifteen (<a href=\"https://sunnah.com/bukhari:4097\">Sahih al-Bukhari 4097</a>).",
+   "After he had seen the Fire in a dream, the Prophet said of him: “Abdullah is a good man. I wish he prayed Tahajjud” (<a href=\"https://sunnah.com/bukhari:1122\">Sahih al-Bukhari 1122</a>). From then on he slept little at night. He passed on the counsel: “Be in this world as if you were a stranger or a traveler” (<a href=\"https://sunnah.com/bukhari:6416\">Sahih al-Bukhari 6416</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "In the civil wars people offered him the caliphate, and he refused to let a drop of blood be shed on his account (al-Dhahabi, <em>Siyar aʿlām al-nubalāʾ</em>, <a href=\"https://ar.wikisource.org/wiki/سير_أعلام_النبلاء/عبد_الله_بن_عمر\">Arabic text</a>).",
+   "Scholars of hadith prize the chain from Malik, from his teacher Nafiʿ, from Ibn Umar. Nafiʿ was the freedman of Ibn Umar."
+  ],
+  "terms": [
+   "umar-ibn-al-khattab",
+   "hafsa",
+   "hadith",
+   "malik-ibn-anas",
+   "companions-of-the-prophet"
+  ],
+  "articles": [
+   "five-pillars-explained",
+   "qibla-change"
+  ],
+  "aliases": [
+   "Abdullah ibn Umar",
+   "Ibn ʿUmar",
+   "ʿAbd Allāh ibn ʿUmar",
+   "Abdullah bin Umar"
+  ],
+  "epithet": "رضي الله عنه"
  }
 ]

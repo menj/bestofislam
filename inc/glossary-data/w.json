@@ -510,5 +510,37 @@
     }
    ]
   }
+ },
+ {
+  "slug": "waraqa-ibn-nawfal",
+  "title": "Waraqa ibn Nawfal",
+  "type": "person",
+  "ar": "ورقة بن نوفل",
+  "tr": "Waraqa ibn Nawfal",
+  "def": "Khadija’s cousin, a Meccan who had become a Christian and who recognised in the first revelation the angel sent to Moses.",
+  "what": [
+   "After the first revelation in the cave of Hira, Khadija took the Prophet (peace be upon him) to Waraqa, an old man who had gone blind and who used to write from the Gospel. He listened and said: “This is the same one who keeps the secrets (angel Gabriel) whom Allah had sent to Moses” (<a href=\"https://sunnah.com/bukhari:3\">Sahih al-Bukhari 3</a>). He wished that he were young, and warned that the people would drive the Prophet out as they had opposed everyone who had brought the like.",
+   "He promised his strong support if he lived to see that day. He died a few days later."
+  ],
+  "misread": "That Waraqa was a teacher behind the Quran. The report shows one meeting at which Waraqa asks and listens, and he was dead within days, while the revelation went on for some twenty-three years.",
+  "sources": [
+   "Ibn Ishaq names him with ʿUbayd Allah ibn Jahsh, ʿUthman ibn al-Huwayrith and Zayd ibn ʿAmr as the four men of Mecca who left the idols to look for the religion of Abraham (<a href=\"https://shamela.ws/book/23833/245\">Arabic text</a>).",
+   "His words echo what the Quran says of itself. The Quran compares the mission of Muhammad with that of Moses: “We have sent to you, (O men!) a messenger, to be a witness concerning you, even as We sent a messenger to Pharaoh” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=73&amp;verse=15\">73:15</a>)."
+  ],
+  "terms": [
+   "khadija",
+   "gabriel",
+   "cave-of-hira",
+   "hanif",
+   "injil"
+  ],
+  "articles": [
+   "hanif-poets-and-musaylima",
+   "first-revelation-demonic-claim"
+  ],
+  "aliases": [
+   "Waraqah ibn Nawfal",
+   "Waraqa bin Nawfal"
+  ]
  }
 ]

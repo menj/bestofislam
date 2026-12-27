@@ -1608,5 +1608,37 @@
    "Jannat al-Firdaws",
    "Jannatul Firdaus"
   ]
+ },
+ {
+  "slug": "farewell-pilgrimage",
+  "title": "Farewell Pilgrimage",
+  "type": "event",
+  "ar": "حجة الوداع",
+  "tr": "ḥajjat al-wadāʿ",
+  "def": "The Prophet’s only Hajj from Medina, in 10 AH (632 CE), about three months before his death.",
+  "what": [
+   "The Prophet (peace be upon him) preached at Arafat and again at Mina: “Verily your blood, your property are as sacred and inviolable as the sacredness of this day of yours, in this month of yours, in this town of yours” (<a href=\"https://sunnah.com/muslim:1218a\">Sahih Muslim 1218a</a>). He abolished the blood feuds and the usury of the days of ignorance, and began with the claims of his own family. He told the men to fear God in their treatment of women. Then he asked the crowd to bear witness that he had delivered the message.",
+   "At Arafat, on a Friday, this verse came down: “This day have I perfected your religion for you, completed My favour upon you, and have chosen for you Islam as your religion” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=3\">5:3</a>) (<a href=\"https://sunnah.com/bukhari:45\">Sahih al-Bukhari 45</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "Muslims learned the rites of the Hajj from what he did that year. Jabir ibn Abdullah’s account of it is the fullest (<a href=\"https://sunnah.com/muslim:1218a\">Sahih Muslim 1218a</a>).",
+   "Ibn Umar said that they used the name before they knew what it meant (<a href=\"https://sunnah.com/bukhari:4402\">Sahih al-Bukhari 4402</a>). At Mina the Prophet bade the people farewell, and they said: “This is Hajjat-al-Wada” (<a href=\"https://sunnah.com/bukhari:1742\">Sahih al-Bukhari 1742</a>)."
+  ],
+  "terms": [
+   "hajj",
+   "arafat",
+   "mina",
+   "riba",
+   "sunnah"
+  ],
+  "articles": [
+   "hajj-rites-explained",
+   "why-no-interest"
+  ],
+  "aliases": [
+   "Farewell Hajj",
+   "Hajjat al-Wada"
+  ]
  }
 ]

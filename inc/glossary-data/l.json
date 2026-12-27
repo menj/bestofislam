@@ -253,5 +253,37 @@
    "Sidratul Muntaha",
    "Lote Tree"
   ]
+ },
+ {
+  "slug": "luqman",
+  "title": "Luqman",
+  "type": "person",
+  "ar": "لقمان",
+  "tr": "Luqmān",
+  "def": "The wise man after whom Surah 31 is named, known for the counsel he gave his son.",
+  "what": [
+   "God says: “We bestowed (in the past) Wisdom on Luqman: ‘Show (thy) gratitude to Allah.’” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=31&amp;verse=12\">31:12</a>). His advice begins with <em>tawḥīd</em>: “join not in worship (others) with Allah: for false worship is indeed the highest wrong-doing” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=31&amp;verse=13\">31:13</a>).",
+   "He goes on to prayer, enjoining right, patience and humble manners: “swell not thy cheek (for pride) at men, nor walk in insolence through the earth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=31&amp;verse=18\">31:18</a>). God’s own command to honour parents stands in the middle of his speech (31:14–15)."
+  ],
+  "misread": "That he was a prophet. Ibn Kathir reports the difference among the early Muslims and says that most held him to be a righteous servant to whom God gave wisdom.",
+  "sources": [
+   "The Companions were troubled by 6:82, which speaks of those who do not mix their faith with wrong, and asked who had never done wrong. The Prophet (peace be upon him) explained the word by Luqman’s saying: “joining others in worship with Allah is a great wrong indeed” (<a href=\"https://sunnah.com/bukhari:3429\">Sahih al-Bukhari 3429</a>).",
+   "Ibn Abbas called him an Abyssinian slave who worked as a carpenter. Told to bring the best parts of a sheep and then the worst, he brought the tongue and the heart both times: “There is nothing better than these if they are good, and there is nothing worse than these if they are bad” (<a href=\"https://quran.com/31:12/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 31:12</a>)."
+  ],
+  "terms": [
+   "shirk",
+   "tawhid",
+   "salah",
+   "bilal"
+  ],
+  "articles": [
+   "what-is-shirk-in-islam",
+   "race-in-quran-and-hadith"
+  ],
+  "aliases": [
+   "Luqmān",
+   "Luqman the Wise",
+   "Lukman"
+  ]
  }
 ]
