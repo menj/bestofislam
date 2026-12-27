@@ -196,7 +196,8 @@
    "muhammad",
    "gabriel",
    "fatra",
-   "abu-talib"
+   "abu-talib",
+   "waraqa-ibn-nawfal"
   ],
   "articles": [
    "women-in-the-prophets-life"
@@ -273,7 +274,8 @@
    "caliph",
    "arbitration",
    "extremism",
-   "hukm"
+   "hukm",
+   "murjia"
   ],
   "articles": [
    "kharijites-and-takfir"
@@ -348,7 +350,8 @@
   "terms": [
    "trench-battle-of-the",
    "hudaybiyya",
-   "jews"
+   "jews",
+   "safiyya-bint-huyayy"
   ],
   "articles": [
    "prophet-died-poisoning"
@@ -1328,5 +1331,40 @@
     }
    ]
   }
+ },
+ {
+  "slug": "khalid-ibn-al-walid",
+  "title": "Khalid ibn al-Walid",
+  "type": "person",
+  "ar": "خالد بن الوليد",
+  "tr": "Khālid ibn al-Walīd",
+  "def": "Companion and commander, called the Sword of God, who fought at Muʾta, led the army against Musaylima and helped open Syria; he died in 642 CE.",
+  "what": [
+   "Khalid belonged to the clan of Makhzum in Quraysh. He led the Meccan cavalry against the Muslims at the time of Hudaybiyya (<a href=\"https://sunnah.com/bukhari:2731\">Sahih al-Bukhari 2731</a>). In 8 AH (629 CE) he accepted Islam and moved to Medina.",
+   "A few months later he fought at Muʾta. When all three appointed commanders had fallen he took the banner, and the Prophet (peace be upon him) told the people of Medina: “the flag was taken by a Sword amongst the Swords of Allah” (<a href=\"https://sunnah.com/bukhari:4262\">Sahih al-Bukhari 4262</a>). Khalid remembered that nine swords broke in his hand that day (<a href=\"https://sunnah.com/bukhari:4265\">Sahih al-Bukhari 4265</a>). Abu Bakr sent him against Musaylima and then to Iraq and Syria. He died in his bed at Homs."
+  ],
+  "misread": "That Umar removed him from command in disgrace. Umar is reported to have said that he wanted people to know that God is the one who gives victory to His religion.",
+  "sources": [
+   "Al-Dhahabi counts the wars of apostasy, Iraq, Syria and the siege of Damascus among his campaigns (<em>Siyar aʿlām al-nubalāʾ</em>, <a href=\"https://ar.wikisource.org/wiki/سير_أعلام_النبلاء/خالد_بن_الوليد\">Arabic text</a>).",
+   "The Prophet held his commanders to account. Men of Banu Jadhima tried to say that they had accepted Islam, used the wrong word, and were put to death on Khalid’s order. The Prophet raised his hands and said twice: “O Allah! I am free from what Khalid has done” (<a href=\"https://sunnah.com/bukhari:4339\">Sahih al-Bukhari 4339</a>). On another campaign he sent him word “not to kill a woman or a hired servant” (<a href=\"https://sunnah.com/abudawud:2669\">Sunan Abi Dawud 2669</a>). Al-Albani graded that report hasan sahih (<a href=\"https://shamela.ws/book/1726/3651\">Arabic text</a>)."
+  ],
+  "terms": [
+   "companions-of-the-prophet",
+   "muta-battle-of",
+   "musaylima",
+   "abu-bakr",
+   "umar-ibn-al-khattab"
+  ],
+  "articles": [
+   "ridda-wars-abu-bakr-fadak",
+   "jizya"
+  ],
+  "aliases": [
+   "Khalid bin al-Walid",
+   "Khālid ibn al-Walīd",
+   "Khalid ibn Walid",
+   "Khalid bin Walid"
+  ],
+  "epithet": "رضي الله عنه"
  }
 ]

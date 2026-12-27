@@ -19,7 +19,8 @@
    "caliph",
    "abu-bakr",
    "jerusalem",
-   "futuhat-al"
+   "futuhat-al",
+   "ibn-umar"
   ],
   "articles": [
    "sharia-and-hudud",
@@ -332,5 +333,69 @@
     }
    ]
   }
+ },
+ {
+  "slug": "umm-salama",
+  "title": "Umm Salama",
+  "type": "person",
+  "ar": "أم سلمة",
+  "tr": "Umm Salama",
+  "def": "Wife of the Prophet, one of the first emigrants to Abyssinia, whose counsel ended the deadlock at Hudaybiyya.",
+  "what": [
+   "Her name was Hind bint Abi Umayya, of the clan of Makhzum. She emigrated to Abyssinia with her husband Abu Salama, and the longest account of the Muslims before the Negus is hers. Abu Salama died of a wound from Uhud. She said the prayer taught for a calamity, wondering who could be better than him: “I then said the words, and Allah gave me God's Messenger” (<a href=\"https://sunnah.com/muslim:918a\">Sahih Muslim 918a</a>). When he proposed she spoke of her child and her jealous temper, and the Prophet (peace be upon him) promised to pray for both.",
+   "At Hudaybiyya the Companions, grieved by the treaty, did not move when he told them to sacrifice and shave their heads. She advised him: “Go out and don't say a word to anybody till you have slaughtered your sacrifice and call your barber to shave your head” (<a href=\"https://sunnah.com/bukhari:2731\">Sahih al-Bukhari 2731</a>). He did so, and they rose and followed him."
+  ],
+  "misread": "",
+  "sources": [
+   "She died after the other Mothers of the Believers, having lived to hear of the killing of Husayn, and she was counted among the jurists of the women Companions (al-Dhahabi, <em>Siyar aʿlām al-nubalāʾ</em>, <a href=\"https://ar.wikisource.org/wiki/سير_أعلام_النبلاء/أم_سلمة\">Arabic text</a>).",
+   "Her account of the emigrants is in Ibn Ishaq’s life of the Prophet, in the edition of Ibn Hisham (<a href=\"https://shamela.ws/book/23833/357\">Arabic text</a>)."
+  ],
+  "terms": [
+   "hudaybiyya",
+   "abyssinia-migration-to",
+   "negus",
+   "uhud",
+   "marriage"
+  ],
+  "articles": [
+   "women-in-the-prophets-life",
+   "prophets-marriages-zaynab-and-others"
+  ],
+  "aliases": [
+   "Umm Salamah",
+   "Hind bint Abi Umayya"
+  ],
+  "epithet": "رضي الله عنها"
+ },
+ {
+  "slug": "uhud",
+  "title": "Uhud",
+  "type": "event",
+  "ar": "أحد",
+  "tr": "Uḥud",
+  "def": "The battle beside Mount Uhud, north of Medina, in Shawwal 3 AH (625 CE), where Quraysh came to avenge Badr.",
+  "what": [
+   "The Prophet (peace be upon him) set fifty archers on a rise and told them: “Stick to your place, and don't leave it even if you see birds snatching us” (<a href=\"https://sunnah.com/bukhari:3039\">Sahih al-Bukhari 3039</a>). The Meccans broke and ran, most of the archers left for the booty, and the enemy came round behind the Muslims. Seventy were killed, among them his uncle Hamza. The Prophet’s face was wounded and a front tooth broken (<a href=\"https://sunnah.com/bukhari:2911\">Sahih al-Bukhari 2911</a>).",
+   "Quran 3:121–179 goes through the day. It names the fault and forgives it: “ye flinched and fell to disputing about the order, and disobeyed it” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=152\">3:152</a>); “but He forgave you”. It also prepares the believers for a greater loss: “If he died or were slain, will ye then Turn back on your heels?” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=3&amp;verse=144\">3:144</a>)."
+  ],
+  "misread": "That a prophet of God cannot suffer a setback. The Quran calls the day a test and a teaching, and says that God gives such days to people by turns (3:140).",
+  "sources": [
+   "Quraysh marched some three thousand men to the edge of Medina. Seven hundred faced them after Abdullah ibn Ubayy turned back with a third of the Muslim force (<a href=\"https://quran.com/3:121/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 3:121</a>; <a href=\"https://shamela.ws/book/23833/797\">Arabic text</a>).",
+   "The Prophet said of the mountain: “This mountain loves us and we love it” (<a href=\"https://sunnah.com/bukhari:1481\">Sahih al-Bukhari 1481</a>)."
+  ],
+  "terms": [
+   "badr",
+   "hamza",
+   "abdullah-ibn-ubayy",
+   "abu-sufyan",
+   "trench-battle-of-the"
+  ],
+  "articles": [
+   "raids-badr-and-the-conquest-of-mecca"
+  ],
+  "aliases": [
+   "Battle of Uhud",
+   "Uḥud"
+  ]
  }
 ]

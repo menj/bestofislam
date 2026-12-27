@@ -698,3 +698,13 @@ Zubair Ali Zai's gradings, 2026-12-27: his books are not on shamela.ws. The 21 h
 - Ibn Kathir on 2:98, 2:255, 7:54, 19:71, 27:82, 37:62, 83:7 and 83:18, read in the abridged English edition on quran.com.
 - Dictionary notes are from al-Raghib's *al-Mufradat*. Qadi Iyad on the Lote Tree is reported in Lane's *Lexicon* under s-d-r.
 - The name Israfil is not in the Quran, and the sound hadith of the Trumpet say "the one with the horn". The entry says so.
+
+## Glossary entries on people, events and schools, 2026-12-27 (1.243.0)
+
+- Quran quotations were compared word for word with Yusuf Ali's text, and hadith quotations with the English text of the collections. Verse links go to corpus.quran.com and hadith links to sunnah.com.
+- Rulings read on shamela.ws: Abu Dawud 2669 (al-Albani hasan sahih) and 2761 (al-Albani sahih); al-Tirmidhi 3701 (hasan gharib; al-Albani hasan) and 3894 (hasan sahih gharib; al-Albani sahih); Ibn Majah 138 (al-Albani sahih).
+- Ibn Hisham, *al-Sira al-nabawiyya* (al-Saqqa edition, shamela.ws 23833): the four seekers (page 245 of the online text), Zayd (270-271), Abyssinia (344-345, 357-359, 387), the Medina document (524-527), Uhud (797), Muta (1110), Tabuk (1252-1264), Musaylima (1313-1314, 1337). Quotations from the Medina document are our translation.
+- Al-Dhahabi, *Siyar aʿlam al-nubala*, Arabic text on ar.wikisource.org: Khalid, Safiyya, Zaynab, Umm Salama, Zayd, Ibn Masʿud, Ibn Umar and the Negus.
+- Al-Shahrastani, *al-Milal wa-l-nihal* (shamela.ws 11812), pp. 45-51 on the Muʿtazila and p. 162 on the Murjiʾa. *Al-Fiqh al-akbar* (shamela.ws 6388), page 23 of the online text, against the Murjiʾa; our translation. The book is attributed to Abu Hanifa, and the entry says that it carries his name.
+- Al-Tahawi, *Matn al-Aqida al-Tahawiyya*, on human acts and on sin and faith. Al-Zirikli, *al-Aʿlam* (shamela.ws 12286, page 6001), on al-Maturidi.
+- Ibn Kathir on 3:121, 5:82 and 31:12, read in the abridged English edition on quran.com.

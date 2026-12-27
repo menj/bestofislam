@@ -604,7 +604,9 @@
    "quran",
    "hafsa",
    "umar-ibn-al-khattab",
-   "caliph"
+   "caliph",
+   "musaylima",
+   "khalid-ibn-al-walid"
   ],
   "articles": [
    "islam-religion-of-peace",
@@ -721,7 +723,8 @@
    "madhahib-al-khamsah-al",
    "istihsan-al",
    "shafii-al",
-   "ahmad-ibn-hanbal"
+   "ahmad-ibn-hanbal",
+   "maturidi-al"
   ],
   "articles": [
    "jizya",
@@ -1079,7 +1082,9 @@
   "terms": [
    "zakat",
    "orphans-and-guardians",
-   "children"
+   "children",
+   "zayd-ibn-haritha",
+   "zaynab-bint-jahsh"
   ],
   "articles": [],
   "aliases": [
@@ -3333,7 +3338,8 @@
    "riba",
    "wuquf",
    "muzdalifah",
-   "mina"
+   "mina",
+   "farewell-pilgrimage"
   ],
   "articles": [
    "five-pillars-explained",
@@ -3696,7 +3702,9 @@
   "terms": [
    "aqeeda",
    "divine-attributes",
-   "razi-fakhr-al-din-al"
+   "razi-fakhr-al-din-al",
+   "mutazila",
+   "maturidi-al"
   ],
   "articles": [
    "fate-and-free-will",
@@ -6208,7 +6216,8 @@
    "hadith",
    "ibn-qudama",
    "shafii-al",
-   "abu-dawud"
+   "abu-dawud",
+   "mutazila"
   ],
   "articles": [
    "taqiyya-myths",
@@ -6450,5 +6459,38 @@
     }
    ]
   }
+ },
+ {
+  "slug": "abyssinia-migration-to",
+  "title": "Abyssinia, migration to",
+  "type": "event",
+  "ar": "الهجرة إلى الحبشة",
+  "tr": "al-hijra ilā al-Ḥabasha",
+  "def": "The flight of the first Muslims from persecution in Mecca to the Christian kingdom across the Red Sea, about 615 CE.",
+  "what": [
+   "When the persecution grew, the Prophet (peace be upon him) told his Companions to go to Abyssinia, where a king ruled under whom no one was wronged. Ibn Ishaq calls it the first <em>hijra</em> in Islam. Uthman went with his wife Ruqayya, the Prophet’s daughter, and al-Zubayr and Musʿab ibn ʿUmayr were among the first to leave. A larger group followed with Jaʿfar ibn Abi Talib.",
+   "Quraysh sent envoys to bring them back, and the Negus refused. Some returned to Mecca when a false rumour said that the city had accepted Islam. Jaʿfar and the last of them reached Medina in 7 AH (628 CE), as Khaybar fell. The Prophet told those who had sailed with him: “You will have (the reward of) two migrations” (<a href=\"https://sunnah.com/bukhari:3876\">Sahih al-Bukhari 3876</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "Ibn Hisham names the emigrants (<a href=\"https://shamela.ws/book/23833/345\">Arabic text</a>), describes the scene before the king (<a href=\"https://shamela.ws/book/23833/359\">Arabic text</a>) and lists those who returned to Mecca (<a href=\"https://shamela.ws/book/23833/387\">Arabic text</a>).",
+   "Jaʿfar told the king that they had been a people who worshipped idols, broke the ties of kinship and let the strong devour the weak, until God sent them a messenger whose truthfulness they knew."
+  ],
+  "terms": [
+   "hijra",
+   "negus",
+   "umm-salama",
+   "quraysh",
+   "christians"
+  ],
+  "articles": [
+   "first-muslims-kept-the-faith",
+   "race-in-quran-and-hadith"
+  ],
+  "aliases": [
+   "Migration to Abyssinia",
+   "Hijra to Abyssinia",
+   "Emigration to Abyssinia"
+  ]
  }
 ]

@@ -504,7 +504,8 @@
    "qurayza",
    "sira",
    "khaybar",
-   "abu-sufyan"
+   "abu-sufyan",
+   "uhud"
   ],
   "articles": [
    "medina-jewish-tribes-and-qurayza",
@@ -1986,5 +1987,38 @@
     }
    ]
   }
+ },
+ {
+  "slug": "tabuk",
+  "title": "Tabuk",
+  "type": "event",
+  "ar": "غزوة تبوك",
+  "tr": "ghazwat Tabūk",
+  "def": "The Prophet’s last campaign, in Rajab 9 AH (630 CE), a march of hundreds of miles north against the Byzantines that ended without a battle.",
+  "what": [
+   "It was called the Expedition of Hardship. The heat was fierce and the fruit was ripe at home, so the Prophet (peace be upon him) named the goal openly, which he seldom did (<a href=\"https://sunnah.com/bukhari:4418\">Sahih al-Bukhari 4418</a>). Uthman poured a thousand dinars into his lap for the army. At Tabuk he made peace with the ruler of Ayla, stayed more than ten nights and returned.",
+   "Much of Surah 9 speaks of the march. It exposes those who made excuses and comforts the poor for whom no mounts could be found, who turned back “their eyes streaming with tears of grief” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=9&amp;verse=92\">9:92</a>)."
+  ],
+  "misread": "That the campaign was fought to force Christians into Islam. The Christian ruler of Ayla paid the <em>jizya</em> and received a written guarantee of safety for his people.",
+  "sources": [
+   "Kaʿb ibn Malik had no excuse for staying behind, and told the Prophet so. He and two others were shunned until God accepted their repentance (9:118). His own long account is in <a href=\"https://sunnah.com/bukhari:4418\">Sahih al-Bukhari 4418</a>.",
+   "Uthman’s gift: <a href=\"https://sunnah.com/tirmidhi:3701\">al-Tirmidhi 3701</a>, hasan according to al-Albani (<a href=\"https://shamela.ws/book/1435/6122\">Arabic text</a>). Ibn Hisham has the treaty (<a href=\"https://shamela.ws/book/23833/1262\">Arabic text</a>) and the length of the stay (<a href=\"https://shamela.ws/book/23833/1264\">Arabic text</a>)."
+  ],
+  "terms": [
+   "muta-battle-of",
+   "byzantines",
+   "hypocrites",
+   "atonement-and-repentance",
+   "jizya"
+  ],
+  "articles": [
+   "fighting-verses-in-context",
+   "quran-on-christians"
+  ],
+  "aliases": [
+   "Battle of Tabuk",
+   "Expedition of Tabuk",
+   "Tabūk"
+  ]
  }
 ]

@@ -407,5 +407,40 @@
     }
    ]
   }
+ },
+ {
+  "slug": "negus",
+  "title": "Negus, the",
+  "type": "person",
+  "ar": "النجاشي",
+  "tr": "al-Najāshī",
+  "def": "The Christian king of Abyssinia who sheltered the first Muslim emigrants, wept at the Quran and died a Muslim.",
+  "what": [
+   "<em>Al-Najāshī</em>, in English the Negus, was the title of the kings of Abyssinia. This one was called Ashama (<a href=\"https://sunnah.com/bukhari:3879\">Sahih al-Bukhari 3879</a>). Quraysh sent two envoys with gifts to have the emigrants handed over. The king refused to give up people who had chosen his protection until he had heard them. Jaʿfar ibn Abi Talib recited the opening of Surah Maryam, and the king and his bishops wept.",
+   "When Ashama died, the Prophet (peace be upon him) told the people in Medina on the same day and said: “Beg pardon for your brother” (<a href=\"https://sunnah.com/muslim:951b\">Sahih Muslim 951b</a>). Then he lined them up and prayed the funeral prayer for him with four takbirs (<a href=\"https://sunnah.com/bukhari:1245\">Sahih al-Bukhari 1245</a>)."
+  ],
+  "misread": "",
+  "sources": [
+   "The scene at court is told by Umm Salama, who was there, in Ibn Hisham (<a href=\"https://shamela.ws/book/23833/357\">Arabic text</a>). Al-Dhahabi says that the Negus became a sincere Muslim and never saw the Prophet (<em>Siyar aʿlām al-nubalāʾ</em>, <a href=\"https://ar.wikisource.org/wiki/سير_أعلام_النبلاء/النجاشي\">Arabic text</a>).",
+   "Some early commentators connect 5:82–85 with a delegation he sent: “thou wilt see their eyes overflowing with tears, for they recognise the truth” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=5&amp;verse=83\">5:83</a>). Others apply the verses to any Christians who answer the description (<a href=\"https://quran.com/5:82/tafsirs/en-tafisr-ibn-kathir\">Ibn Kathir on Quran 5:82</a>)."
+  ],
+  "terms": [
+   "abyssinia-migration-to",
+   "umm-salama",
+   "christians",
+   "quraysh"
+  ],
+  "articles": [
+   "first-muslims-kept-the-faith",
+   "race-in-quran-and-hadith"
+  ],
+  "aliases": [
+   "Negus",
+   "Najashi",
+   "al-Najashi",
+   "an-Najashi",
+   "al-Najāshī",
+   "Ashama"
+  ]
  }
 ]

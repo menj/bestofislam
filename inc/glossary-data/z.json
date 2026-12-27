@@ -397,5 +397,73 @@
     }
    ]
   }
+ },
+ {
+  "slug": "zaynab-bint-jahsh",
+  "title": "Zaynab bint Jahsh",
+  "type": "person",
+  "ar": "زينب بنت جحش",
+  "tr": "Zaynab bint Jaḥsh",
+  "def": "Wife of the Prophet, his cousin on his father’s side, whose marriage to him is the subject of Quran 33:37.",
+  "what": [
+   "Zaynab was the daughter of the Prophet’s aunt Umayma. He gave her in marriage to Zayd ibn Haritha, the freedman he had once adopted. The marriage failed, and when Zayd came to complain the Prophet (peace be upon him) told him: “Be afraid of Allah and keep your wife” (<a href=\"https://sunnah.com/bukhari:7420\">Sahih al-Bukhari 7420</a>). After the divorce came the verse: “We joined her in marriage to thee: in order that (in future) there may be no difficulty to the Believers in (the matter of) marriage with the wives of their adopted sons” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=37\">33:37</a>).",
+   "She used to tell the other wives that their families had given them in marriage, while God had married her from above the seven heavens (<a href=\"https://sunnah.com/bukhari:7420\">Sahih al-Bukhari 7420</a>). The verse of the screen, 33:53, came down at her wedding feast (<a href=\"https://sunnah.com/bukhari:4793\">Sahih al-Bukhari 4793</a>)."
+  ],
+  "misread": "That the marriage broke a law of kinship. Zayd was not the Prophet’s son: the Quran had ended the fiction that adoption makes a son (33:4–5), and this marriage put the ruling into practice.",
+  "sources": [
+   "Aisha said that if the Prophet had concealed any part of the Quran, he would have concealed this verse (<a href=\"https://sunnah.com/bukhari:7420\">Sahih al-Bukhari 7420</a>).",
+   "He told his wives that the one with the longest hand would be the first to follow him. They measured their hands, and only when Zaynab died, in 20 AH (641 CE), did they see that he had meant charity. She worked with her own hands and gave away what she earned (<a href=\"https://sunnah.com/muslim:2452\">Sahih Muslim 2452</a>; al-Dhahabi, <em>Siyar aʿlām al-nubalāʾ</em>, <a href=\"https://ar.wikisource.org/wiki/سير_أعلام_النبلاء/زينب_بنت_جحش\">Arabic text</a>)."
+  ],
+  "terms": [
+   "zayd-ibn-haritha",
+   "adoption",
+   "marriage",
+   "hijab",
+   "aisha-bint-abi-bakr"
+  ],
+  "articles": [
+   "prophets-marriages-zaynab-and-others",
+   "charges-against-muhammad-answered"
+  ],
+  "aliases": [
+   "Zainab bint Jahsh",
+   "Zaynab bint Jaḥsh"
+  ],
+  "epithet": "رضي الله عنها"
+ },
+ {
+  "slug": "zayd-ibn-haritha",
+  "title": "Zayd ibn Haritha",
+  "type": "person",
+  "ar": "زيد بن حارثة",
+  "tr": "Zayd ibn Ḥāritha",
+  "def": "The Prophet’s freedman, one of the first Muslims and the only Companion whom the Quran names.",
+  "what": [
+   "Zayd was of the tribe of Kalb. He came to Mecca as a slave boy, and Khadija gave him to the Prophet (peace be upon him), who freed him and adopted him before the first revelation. Ibn Ishaq counts him the first male after Ali to accept Islam. People called him Zayd ibn Muhammad until the verse came: “Call them by (the names of) their fathers: that is juster in the sight of Allah” (<a href=\"https://corpus.quran.com/translation.jsp?chapter=33&amp;verse=5\">33:5</a>) (<a href=\"https://sunnah.com/bukhari:4782\">Sahih al-Bukhari 4782</a>).",
+   "His name stands in 33:37, on his divorce from Zaynab bint Jahsh. He led armies often, and when some objected to a freedman in command, the Prophet swore that he had deserved it and was one of the people dearest to him (<a href=\"https://sunnah.com/bukhari:4250\">Sahih al-Bukhari 4250</a>). He was killed carrying the banner at Muʾta in 8 AH (629 CE)."
+  ],
+  "misread": "",
+  "sources": [
+   "Ibn Hisham gives his acceptance of Islam (<a href=\"https://shamela.ws/book/23833/270\">Arabic text</a>) and his adoption (<a href=\"https://shamela.ws/book/23833/271\">Arabic text</a>). When his father came to Mecca to ransom him, Zayd was given the choice and stayed with the Prophet.",
+   "Al-Dhahabi notes that God named no Companion in His Book except Zayd (<em>Siyar aʿlām al-nubalāʾ</em>, <a href=\"https://ar.wikisource.org/wiki/سير_أعلام_النبلاء/زيد_بن_حارثة\">Arabic text</a>)."
+  ],
+  "terms": [
+   "zaynab-bint-jahsh",
+   "adoption",
+   "khadija",
+   "muta-battle-of",
+   "companions-of-the-prophet"
+  ],
+  "articles": [
+   "prophets-marriages-zaynab-and-others",
+   "slavery-in-islam"
+  ],
+  "aliases": [
+   "Zaid ibn Haritha",
+   "Zayd ibn Ḥāritha",
+   "Zayd bin Haritha",
+   "Zaid bin Haritha"
+  ],
+  "epithet": "رضي الله عنه"
  }
 ]
