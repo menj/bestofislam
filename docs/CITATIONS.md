@@ -669,9 +669,21 @@ Written after two articles the owner supplied from Muslim Skeptic (12 June and 7
 The list of missing terms came from comparing the Glossary with the headwords of T. P. Hughes, *A Dictionary of Islam* (1895), which the owner supplied. Nothing in the entries is taken from Hughes. He was a missionary, and the scan is unreliable.
 
 - Quran: A. Yusuf Ali, each quotation compared by script with the text on Quran.com.
-- Hadith: each number and quotation compared by script with the English editions of the six collections. Where the graders differ, the entry says so: Tirmidhi 1519 (hasan, al-Albani; weak, Zubair Ali Zai) and Ibn Majah 3062 (sahih, al-Albani; weak, Shuayb al-Arnaut and Zubair Ali Zai). Abu Dawud 2802, on the blemishes of a sacrifice, is listed as weak under al-Albani's name in the edition used, against sahih from Muhammad Muhyi al-Din Abd al-Hamid and Zubair Ali Zai and hasan sahih from Shuayb al-Arnaut.
+- Hadith: each number and quotation compared by script with the English editions of the six collections. The twelve cited from the four Sunan were then looked up in the printed editions on shamela.ws. Al-Albani grades every one sahih or hasan, except that the edition of al-Nasai prints no ruling under 3057 and 4213. Abu Dawud 2802 is sahih per al-Albani (book 1726, page 3852) and its chain sahih per al-Arnaut (book 117359, page 2316); the English data set had wrongly given al-Albani's grade as weak. On Ibn Majah 3062 the data set gave al-Arnaut's grade as weak, while his edition says that it may be graded hasan (book 98138, page 2164).
 - Differences between the schools: Ibn Rushd, *Bidayat al-mujtahid*, the books of prayer and of the Hajj, read in Arabic on Wikisource.
 - Umar moving the Station of Abraham (2:125) and Abraham throwing pebbles at Satan (37:103): Ibn Kathir, abridged English, Quran.com.
 - Dictionaries: al-Raghib, al-Jawhari, al-Fayyumi and Zayn al-Din al-Razi, copied by script from arabiclexicon.hawramani.com.
 - Minaret: Creswell's words and his date of 673 CE as quoted in "Towers of Islam", *Aramco World*, 1964. His own study was not seen.
 - Kiswah: the change of date from *Arab News*, July 2022.
+
+## Al-Albani's gradings across the site (1.241.0, 2026-12-27)
+
+The owner pointed to shamela.ws for checking gradings. A script collected the 117 citations of the four Sunan that stand near al-Albani's name in the articles and the Glossary, and compared them with the rulings printed in Abu Dawud (book 1726), al-Tirmidhi (1435) and Ibn Majah (1198). Al-Nasai 3221 has no ruling in that edition and keeps its earlier source, and al-Tirmidhi 2915 has none on its page.
+
+- Al-Tirmidhi 3193 and 3194 (`muhammad-false-prophet-claim`): the note said that al-Albani grades both weak. He grades the first sahih and the second hasan. The sentence in the article that called the wager less firmly established is gone.
+- Al-Tirmidhi 3620 (`bahira`): the entry said that he grades the wording munkar. He grades the report sahih and calls only the mention of Bilal munkar.
+- Ibn Majah 3781 (`quran-intercedes-on-judgement-day`): weak, but open to being raised to hasan.
+- Abu Dawud 236 (`before-you-convert-women-and-marriage`): al-Albani excepts the question of Umm Sulaym from his grade of hasan. The words quoted are also in al-Tirmidhi 113, which he grades sahih, and the note now says so.
+- Gradings credited to Ahmad Shakir: he edited only volumes 1 and 2 of al-Tirmidhi (title page, book 1435). The credit is removed from hadith 1119, 1120, 1977, 2954, 3193, 3331, 3620, 3883, 3894 and 3895, in ten texts, and al-Tirmidhi's own verdict is given where the page prints one.
+
+The same reading found numbers that the year sweep of 1.176.0 had turned into dates: *al-Musnad* vol. 43, p. 343 and *Sharh Mushkil al-Athar* vol. 11, p. 486, Vienna inventory 5821/5822, and General Assembly resolution 76/254. All are put back.

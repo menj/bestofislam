@@ -120,6 +120,8 @@ The ledger of checks is `docs/CITATIONS.md`.
 
 Al-Maktaba al-Shamila (owner's rule, 2026-11-29): a page of shamela.ws is linked from the citation, with "Arabic text" as the anchor, and the site is never named in visible text. No "Shamela text", no "verified on Shamela", no bare shamela.ws address.
 
+Hadith gradings (owner's instruction, 2026-12-27): every grading is checked on shamela.ws before it is published, never taken from an English data set alone. Al-Albani's ruling stands under each hadith in Abu Dawud (book 1726), al-Tirmidhi (1435) and Ibn Majah (1198); al-Arnaut's is in the notes of Abu Dawud (117359) and Ibn Majah (98138). Ahmad Shakir edited only volumes 1 and 2 of al-Tirmidhi, so no later grading there is credited to him.
+
 Hadith, Quran and lexicon links (owner's request, 2026-11-30): in the Notes, a hadith cited by collection and number links that citation to its page on sunnah.com (`https://sunnah.com/bukhari:4992`; Muslim with its letter, `muslim:450a`); a Quran reference links to the verse on corpus.quran.com (`translation.jsp?chapter=3&verse=49`, the first verse of a range); a grading from the Dorar encyclopedia links its dorar.net page; an Arabic root links its arabiclexicon.hawramani.com entry. The citation itself is the anchor, and as with Shamela no site is named in visible text: no "checked on sunnah.com", no "numbering of sunnah.com", no bare address. A hadith number is checked against an independent edition before it is linked. Glossary entries follow the same rule (1.171.0): a hadith cited in an entry gives its number, linked the same way.
 
 ## 6. Excerpt and abstract

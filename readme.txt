@@ -167,7 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.241.0 =
-Twenty new Glossary entries on worship and the Hajj, from Witr and Tarawih to Zamzam, Muzdalifah and the Station of Abraham.
+Twenty new Glossary entries on worship and the Hajj, from Witr and Tarawih to Zamzam, Muzdalifah and the Station of Abraham. References and hadith gradings are corrected in thirteen articles and two older Glossary entries.
 
 = 1.240.0 =
 Two new articles. One answers the charge that the Quran lost Bathsheba from the story of David and the ninety-nine ewes. The other answers the claim that a covenant through Isaac shuts out Ishmael and the Muslims.

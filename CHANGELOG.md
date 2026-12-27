@@ -16,6 +16,12 @@ versioning.
 
 - Twenty existing entries, among them Hajj, Salah and Kaaba, list the new ones as related terms. `BOI_GLOSSARY_VERSION` is 48.
 
+### Fixed
+
+- Al-Albani's gradings were checked against the printed editions across the site. Two notes that had them wrong are corrected: the wager on the Byzantine victory (al-Tirmidhi 3193 and 3194) is sahih and hasan, and the report of Bahira (3620) is sahih apart from its mention of Bilal.
+- Ten texts credited Ahmad Shakir with gradings in volumes of al-Tirmidhi that he did not edit. They now give al-Tirmidhi's own verdict or al-Albani's.
+- Volume, inventory and resolution numbers that had been turned into years are restored in three articles.
+
 ## [1.240.0] - 2026-12-26
 
 ### Added
