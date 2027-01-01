@@ -64,7 +64,7 @@ twice.
 
 ## Upgrading to 1.244.0
 
-Replace the theme files. Six Glossary entries show photographs of their own at once, and the shared photographs for Law and Belief are new: the theme reads the picture from its own data, so the Glossary sync has nothing to do. No address or setting changes.
+Replace the theme files. Six Glossary entries show photographs of their own at once, and the shared photographs for Law, Belief and Topic are new: the theme reads the picture from its own data, so the Glossary sync has nothing to do. No address or setting changes.
 
 If you come from an earlier version, follow the notes below as well.
 

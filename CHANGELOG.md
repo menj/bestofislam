@@ -15,6 +15,7 @@ versioning.
 ### Changed
 
 - The shared Glossary photographs for Law and Belief show a Sunni book and a Sunni mosque: a nineteenth-century copy of the *Mukhtasar* of Khalil, a handbook of Maliki law, and the dome of the Süleymaniye Mosque in Istanbul. They replace a manuscript of *Tahdhib al-Ahkam* and the dome of the Sheikh Lotfollah Mosque, which are removed.
+- The shared photograph for Topic shows Sahih Muslim and Fath al-Bari on a shelf, in place of Moroccan tiles in a star pattern, whose file is removed.
 - `docs/CREDITS.md` describes the shared photographs and the entries' own ones as they stand.
 
 ## [1.243.0] - 2026-12-27
