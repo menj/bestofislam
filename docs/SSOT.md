@@ -921,8 +921,9 @@ the theme credits, and every such photograph is credited on the Sources page
 under its entry's title. The record is read from the bundled data on each
 request, so a new photograph needs no Glossary version bump. The banner shows
 the middle third or so of the picture at a ratio of 3 to 1, so a file is
-cropped first until its subject falls in the middle. The shared photographs show
-Sunni books and mosques only (owner's order of 2027-01-01).
+cropped first until its subject falls in the middle. A book or a
+mosque in the shared pool must be a Sunni one: the owner had the two Shia
+pictures, for Law and Belief, replaced on 2027-01-01.
 
 ### D76. The theme sets browser caching, compression and image weight
 
