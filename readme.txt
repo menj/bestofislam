@@ -167,7 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.244.0 =
-Photographs of their own for six Glossary entries: Uhud, Tabuk, the Battle of Muʾta, the Constitution of Medina, the Farewell Pilgrimage and the migration to Abyssinia.
+Photographs of their own for six Glossary entries: Uhud, Tabuk, the Battle of Muʾta, the Constitution of Medina, the Farewell Pilgrimage and the migration to Abyssinia. The shared photographs for Law and Belief show a Maliki law book and the Süleymaniye Mosque.
 
 = 1.243.0 =
 Twenty new Glossary entries on people, events and the early schools of belief, from Khalid ibn al-Walid and Uhud to the Constitution of Medina and the Muʿtazila.
@@ -864,7 +864,7 @@ Earlier releases are in CHANGELOG.md.
 == Upgrade Notice ==
 
 = 1.244.0 =
-Replace the theme files. Six Glossary entries show photographs of their own. Nothing in the database changes.
+Replace the theme files. Six Glossary entries show photographs of their own, and the Law and Belief photographs are new. Nothing in the database changes.
 
 = 1.243.0 =
 Back up the database, replace the theme files, then open any admin page. Twenty new Glossary entries are published, and twenty-eight existing entries gain related terms.
