@@ -167,7 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.244.0 =
-Photographs of their own for six Glossary entries: Uhud, Tabuk, the Battle of Muʾta, the Constitution of Medina, the Farewell Pilgrimage and the migration to Abyssinia. The shared photographs for Law, Belief and Topic show a Maliki law book, the Süleymaniye Mosque and a shelf of hadith books.
+Photographs of their own for six Glossary entries: Uhud, Tabuk, the Battle of Muʾta, the Constitution of Medina, the Farewell Pilgrimage and the migration to Abyssinia. The shared photographs for Law, Belief and Topic show a Maliki law book, the Süleymaniye Mosque and a shelf of hadith books. A long name on a Glossary tile no longer runs over its count.
 
 = 1.243.0 =
 Twenty new Glossary entries on people, events and the early schools of belief, from Khalid ibn al-Walid and Uhud to the Constitution of Medina and the Muʿtazila.

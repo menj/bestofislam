@@ -18,6 +18,10 @@ versioning.
 - The shared photograph for Topic shows Sahih Muslim and Fath al-Bari on a shelf, in place of Moroccan tiles in a star pattern, whose file is removed.
 - `docs/CREDITS.md` describes the shared photographs and the entries' own ones as they stand.
 
+### Fixed
+
+- On the Glossary's tiles a long name, such as Ethics & Society, wraps beside its count and no longer runs over it.
+
 ## [1.243.0] - 2026-12-27
 
 ### Added
