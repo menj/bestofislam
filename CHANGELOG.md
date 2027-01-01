@@ -6,6 +6,12 @@ versioning.
 
 ## [Unreleased]
 
+## [1.244.0] - 2027-01-01
+
+### Added
+
+- Photographs of their own for six Glossary entries on places and events: Uhud, Tabuk, the Battle of Muʾta, the Constitution of Medina, the Farewell Pilgrimage and the migration to Abyssinia. Each shows the place or the country around it, is credited under the picture and on the Sources page, and comes from Pixabay or Pexels.
+
 ## [1.243.0] - 2026-12-27
 
 ### Added

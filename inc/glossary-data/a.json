@@ -6491,6 +6491,15 @@
    "Migration to Abyssinia",
    "Hijra to Abyssinia",
    "Emigration to Abyssinia"
-  ]
+  ],
+  "portrait": {
+   "file": "abyssinia-migration-to.avif",
+   "alt": "Grassland in the Simien highlands of Ethiopia",
+   "artist": "delmee",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/ethiopia-simian-trekking-908842/",
+   "width": 800,
+   "height": 499
+  }
  }
 ]

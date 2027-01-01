@@ -1269,6 +1269,15 @@
    "Charter of Medina",
    "Medina Charter",
    "Pact of Medina"
-  ]
+  ],
+  "portrait": {
+   "file": "constitution-of-medina.avif",
+   "alt": "The Green Dome of the Prophet’s Mosque in Medina",
+   "artist": "Abdullah_Shakoor",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/religious-muhammad-religion-islam-2262785/",
+   "width": 800,
+   "height": 309
+  }
  }
 ]

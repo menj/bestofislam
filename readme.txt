@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.243.0
+Stable tag: 1.244.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.244.0 =
+Photographs of their own for six Glossary entries: Uhud, Tabuk, the Battle of Muʾta, the Constitution of Medina, the Farewell Pilgrimage and the migration to Abyssinia.
 
 = 1.243.0 =
 Twenty new Glossary entries on people, events and the early schools of belief, from Khalid ibn al-Walid and Uhud to the Constitution of Medina and the Muʿtazila.
@@ -859,6 +862,9 @@ The questions link opens the full list. Ten pairs of Glossary entries now share 
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.244.0 =
+Replace the theme files. Six Glossary entries show photographs of their own. Nothing in the database changes.
 
 = 1.243.0 =
 Back up the database, replace the theme files, then open any admin page. Twenty new Glossary entries are published, and twenty-eight existing entries gain related terms.

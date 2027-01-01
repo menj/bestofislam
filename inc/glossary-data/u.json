@@ -396,6 +396,15 @@
   "aliases": [
    "Battle of Uhud",
    "Uḥud"
-  ]
+  ],
+  "portrait": {
+   "file": "uhud.avif",
+   "alt": "The mosque at Uhud with the mountain behind it, Medina",
+   "artist": "Konevi",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/cami-minaret-dome-architectural-4437944/",
+   "width": 800,
+   "height": 507
+  }
  }
 ]

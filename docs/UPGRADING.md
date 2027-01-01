@@ -62,6 +62,12 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.244.0
+
+Replace the theme files. Six Glossary entries show photographs of their own at once: the theme reads the picture from its own data, so the Glossary sync has nothing to do. No address or setting changes.
+
+If you come from an earlier version, follow the notes below as well.
+
 ## Upgrading to 1.243.0
 
 Back up the database, replace the theme files, then open any admin page. The Glossary sync publishes twenty new entries under `/glossary/` and adds related terms to twenty-eight existing ones. An entry edited in WordPress keeps its text. No address or setting changes.

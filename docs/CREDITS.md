@@ -140,4 +140,6 @@ on the Sources and standards page, and the credits are recorded in
 
 ## Glossary photographs
 
-Nine Pixabay photographs (Pixabay licence) open the Glossary index and its entries; each is credited by photographer and source page in `inc/glossary-images.json`, under every use and on the Sources and standards page.
+The 54 photographs of the shared pool, 49 of them from Pixabay and five from Wikimedia Commons, open the Glossary index and its entries; each is credited by photographer, licence and source page in `inc/glossary-images.json`, under every use and on the Sources and standards page.
+
+Some entries have a photograph of their own, from Wikimedia Commons, Pexels or Pixabay. Its photographer, licence and source page are in the `portrait` field of the entry in `inc/glossary-data/`, under the picture and on the same page.
