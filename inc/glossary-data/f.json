@@ -1639,6 +1639,15 @@
   "aliases": [
    "Farewell Hajj",
    "Hajjat al-Wada"
-  ]
+  ],
+  "portrait": {
+   "file": "farewell-pilgrimage.avif",
+   "alt": "Pilgrims on the Mount of Mercy at Arafat",
+   "artist": "Yasir Gürbüz",
+   "licence": "Pexels licence",
+   "source": "https://www.pexels.com/photo/muslim-pilgrims-on-the-hill-12765575/",
+   "width": 800,
+   "height": 427
+  }
  }
 ]

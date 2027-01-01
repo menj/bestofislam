@@ -2019,6 +2019,15 @@
    "Battle of Tabuk",
    "Expedition of Tabuk",
    "Tabūk"
-  ]
+  ],
+  "portrait": {
+   "file": "tabuk.avif",
+   "alt": "The sandstone cliffs of Wadi Disah in the region of Tabuk",
+   "artist": "Abdulhalim Mudag",
+   "licence": "Pexels licence",
+   "source": "https://www.pexels.com/photo/view-of-the-wadi-disah-canyon-in-tabuk-saudi-arabia-24415233/",
+   "width": 800,
+   "height": 534
+  }
  }
 ]

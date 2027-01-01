@@ -403,13 +403,13 @@
   ],
   "topic": [
    {
-    "file": "topic-1.avif",
-    "alt": "A pattern of Moroccan tiles",
-    "artist": "2427999",
-    "licence": "Pixabay licence",
-    "source": "https://pixabay.com/photos/morocco-essaouira-tile-pattern-4792752/",
+    "file": "topic-7.avif",
+    "alt": "Sahih Muslim and Fath al-Bari, the commentary on Sahih al-Bukhari, on a library shelf",
+    "artist": "Betül",
+    "licence": "Pexels licence",
+    "source": "https://www.pexels.com/photo/arabic-language-books-on-a-library-shelf-37494171/",
     "width": 800,
-    "height": 533
+    "height": 267
    },
    {
     "file": "topic-2.avif",
@@ -470,23 +470,23 @@
   ],
   "law": [
    {
-    "alt": "A manuscript of Tahdhib al-Ahkam, a book of rulings",
-    "artist": "Library, Museum and Document Center of the Iranian Parliament",
-    "file": "law-1.avif",
-    "height": 533,
+    "alt": "A nineteenth-century copy of the Mukhtasar of Khalil, a handbook of Maliki law, from Kano",
+    "artist": "Ali bin Abi Bakr (scribe)",
+    "file": "law-2.avif",
+    "height": 492,
     "licence": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Tahdhib_al-Ahkam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_19th_century_copy_of_the_Mukhtasar_Khalil_from_Kano,_Sokoto_Caliphate.png",
     "width": 800
    }
   ],
   "belief": [
    {
-    "alt": "The inner dome of the Sheikh Lotfollah Mosque in Isfahan",
-    "artist": "Phillip Maiwald (Nikopol)",
-    "file": "belief-1.avif",
-    "height": 533,
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Isfahan_Lotfollah_mosque_ceiling_symmetric.jpg",
+    "alt": "The dome of the Süleymaniye Mosque in Istanbul from within",
+    "artist": "Hüsna Karataş",
+    "file": "belief-2.avif",
+    "height": 352,
+    "licence": "Pexels licence",
+    "source": "https://www.pexels.com/photo/interior-of-the-suleymaniye-mosque-8572366/",
     "width": 800
    }
   ],

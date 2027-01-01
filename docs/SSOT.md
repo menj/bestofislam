@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.243.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.244.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -919,7 +919,11 @@ fitting to show keeps the pool photograph. `bin/check-content.py` fails a record
 lacks a field, names a missing file or carries a licence outside the free ones
 the theme credits, and every such photograph is credited on the Sources page
 under its entry's title. The record is read from the bundled data on each
-request, so a new photograph needs no Glossary version bump.
+request, so a new photograph needs no Glossary version bump. The banner shows
+the middle third or so of the picture at a ratio of 3 to 1, so a file is
+cropped first until its subject falls in the middle. A book or a
+mosque in the shared pool must be a Sunni one: the owner had the two Shia
+pictures, for Law and Belief, replaced on 2027-01-01.
 
 ### D76. The theme sets browser caching, compression and image weight
 

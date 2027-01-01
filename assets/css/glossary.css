@@ -1006,11 +1006,16 @@
 	align-items: stretch;
 }
 
+/* The name and the count share one row, so a long name wraps beside its count
+   rather than running over it. */
 .boi-chip.boi-kind {
 	position: relative;
-	display: block;
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 0.25rem;
 	overflow: hidden;
-	padding: 0;
+	padding: 0.55rem 0.6rem;
 	min-block-size: 6.5rem;
 	color: #fff;
 	text-align: start;
@@ -1038,20 +1043,22 @@
 
 .boi-kind__label,
 .boi-kind__n {
-	position: absolute;
+	position: relative;
 	z-index: 1;
-	inset-block-end: 0.55rem;
 	font-weight: 600;
 }
 
 .boi-kind__label {
-	inset-inline-start: 0.75rem;
+	min-inline-size: 0;
+	line-height: 1.2;
+	overflow-wrap: normal;
+	hyphens: manual;
 	font-family: var(--wp--preset--font-family--platypi, serif);
 	font-size: 1.05rem;
 }
 
 .boi-kind__n {
-	inset-inline-end: 0.75rem;
+	flex: none;
 	font-size: 0.85rem;
 	opacity: 0.85;
 }

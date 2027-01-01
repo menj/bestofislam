@@ -2839,7 +2839,16 @@
    "Battle of Muʾta",
    "Battle of Mu'ta",
    "Battle of Mutah"
-  ]
+  ],
+  "portrait": {
+   "file": "muta-battle-of.avif",
+   "alt": "Wadi Mujib in Jordan, the gorge north of Karak and Muʾta",
+   "artist": "ChiemSeherin",
+   "licence": "Pixabay licence",
+   "source": "https://pixabay.com/photos/jordan-wadi-mudschib-canyon-5003583/",
+   "width": 800,
+   "height": 601
+  }
  },
  {
   "slug": "mutazila",
