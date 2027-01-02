@@ -332,8 +332,9 @@ function boi_create_listicles( $topics ) {
 			continue;
 		}
 
-		if ( isset( $topics[ $listicle['topic'] ] ) ) {
-			wp_set_object_terms( $post_id, array( $topics[ $listicle['topic'] ] ), 'listicle-topic' );
+		$sections = array_values( array_intersect_key( $topics, array_flip( boi_listicle_sections( $listicle ) ) ) );
+		if ( $sections ) {
+			wp_set_object_terms( $post_id, $sections, 'listicle-topic' );
 		}
 
 		// A new post holds only the default category, so it takes its own.
@@ -421,8 +422,9 @@ function boi_topic_for_category( $term ) {
 
 /**
  * Creates the seeded categories and tags that are missing, with their
- * descriptions, and fills in a description only where the term has none, so
- * a description the owner wrote stays. Nothing is ever deleted. Runs under
+ * descriptions, and writes a description only where the term has none or still
+ * has the theme's earlier one ("description_v1"), so a description the owner
+ * wrote stays. Nothing is ever deleted. Runs under
  * the seeding flag, so the spam gate in inc/security.php treats it as the
  * theme's own write.
  *
@@ -449,16 +451,16 @@ function boi_ensure_seed_terms() {
 	$wanted = array( 'category' => array(), 'post_tag' => array() );
 
 	foreach ( boi_seed_categories() as $slug => $cat ) {
-		$wanted['category'][ $slug ] = array( $cat['name'], isset( $cat['description'] ) ? $cat['description'] : '', $slug, isset( $cat['parent'] ) ? (string) $cat['parent'] : '' );
+		$wanted['category'][ $slug ] = array( $cat['name'], isset( $cat['description'] ) ? $cat['description'] : '', $slug, isset( $cat['parent'] ) ? (string) $cat['parent'] : '', isset( $cat['description_v1'] ) ? (string) $cat['description_v1'] : '' );
 	}
 
 	foreach ( boi_seed_tags() as $name => $description ) {
-		$wanted['post_tag'][ $name ] = array( $name, (string) $description, sanitize_title( $name ), '' );
+		$wanted['post_tag'][ $name ] = array( $name, (string) $description, sanitize_title( $name ), '', '' );
 	}
 
 	foreach ( $wanted as $taxonomy => $terms ) {
 		foreach ( $terms as $key => $term ) {
-			list( $name, $description, $slug, $parent_slug ) = $term;
+			list( $name, $description, $slug, $parent_slug, $former ) = $term;
 
 			// A subcategory waits for its parent; without it, it is a failure.
 			$parent_id = 0;
@@ -473,7 +475,8 @@ function boi_ensure_seed_terms() {
 			$existing                          = get_term_by( 'slug', $slug, $taxonomy );
 
 			if ( $existing && ! is_wp_error( $existing ) ) {
-				if ( '' === trim( $existing->description ) && '' !== $description ) {
+				$stored = trim( html_entity_decode( $existing->description, ENT_QUOTES, 'UTF-8' ) );
+				if ( '' !== $description && ( '' === $stored || ( '' !== $former && $stored === $former ) ) ) {
 					wp_update_term( $existing->term_id, $taxonomy, array( 'description' => $description ) );
 				}
 				// Tag names are lowercase (owner's rule of 2026-12-19); a tag made
@@ -530,8 +533,8 @@ function boi_seed_terms_v1_categories( $listicle, $maps ) {
 }
 
 /**
- * Gives a seeded post its category and tags, respecting the owner's edits.
- * The category is set while the post sits in the default category
+ * Gives a seeded post its categories and tags, respecting the owner's edits.
+ * The categories are set, and the primary one recorded, while the post sits in the default category
  * (Uncategorized) alone, or while its categories are still exactly the set
  * the theme last gave it (post meta _boi_seed_categories; for a post seeded
  * by 1.89.0, which kept no record, the flat category of that release). A
@@ -545,18 +548,19 @@ function boi_seed_terms_v1_categories( $listicle, $maps ) {
  */
 function boi_assign_seed_terms( $post_id, $listicle ) {
 	$maps     = boi_ensure_seed_terms();
-	$category = ! empty( $listicle['category'] ) ? $listicle['category'] : boi_category_for_topic( isset( $listicle['topic'] ) ? $listicle['topic'] : '' );
+	$slugs    = boi_listicle_categories( $listicle );
+	$target   = array_map( 'intval', array_values( array_intersect_key( $maps['categories'], array_flip( $slugs ) ) ) );
 	$previous = ! empty( $GLOBALS['boi_seeding'] );
 	$ok       = true;
 
 	$GLOBALS['boi_seeding'] = true;
 
-	if ( '' !== $category && ! isset( $maps['categories'][ $category ] ) ) {
+	if ( count( $target ) < count( $slugs ) ) {
 		$ok = false;
 	}
 
-	if ( isset( $maps['categories'][ $category ] ) ) {
-		$target   = array( (int) $maps['categories'][ $category ] );
+	if ( $slugs && count( $target ) === count( $slugs ) ) {
+		$primary  = (int) $maps['categories'][ $slugs[0] ];
 		$current  = array_map( 'intval', wp_get_post_categories( $post_id ) );
 		$default  = (int) get_option( 'default_category' );
 		$plain    = get_term_by( 'slug', 'uncategorized', 'category' );
@@ -566,40 +570,60 @@ function boi_assign_seed_terms( $post_id, $listicle ) {
 
 		sort( $current );
 		sort( $seeded );
+		sort( $target );
 
 		if ( $current === $target ) {
 			update_post_meta( $post_id, '_boi_seed_categories', $target );
+			boi_record_primary_category( $post_id, $primary, $target );
 		} elseif ( ! $current || ! array_diff( $current, $fallback ) || ( $seeded && $current === $seeded ) ) {
 			$set = wp_set_post_categories( $post_id, $target, false );
 
 			if ( is_array( $set ) ) {
 				update_post_meta( $post_id, '_boi_seed_categories', $target );
+				boi_record_primary_category( $post_id, $primary, $target );
 			} else {
 				$ok = false;
 			}
 		}
 	}
 
-	// The section (listicle-topic) follows the same rule: it is set while the
-	// post has none, or still holds exactly the section the theme gave it
-	// (post meta _boi_seed_topic; before that record existed, the "topic_v1"
-	// of an article that has since moved, or its current "topic").
-	if ( ! empty( $listicle['topic'] ) ) {
-		$term = get_term_by( 'slug', $listicle['topic'], 'listicle-topic' );
+	// The sections (listicle-topic) follow the same rule: they are set while the
+	// post has none, or still holds exactly the sections the theme gave it
+	// (post meta _boi_seed_topic, one identifier until 1.246.0 and a list since;
+	// before that record existed, the "topic_v1" of an article that has since
+	// moved, or its current "topic").
+	$sections = boi_listicle_sections( $listicle );
 
-		if ( $term ) {
-			$target   = (int) $term->term_id;
+	if ( $sections ) {
+		$target = array();
+
+		foreach ( $sections as $slug ) {
+			$term = get_term_by( 'slug', $slug, 'listicle-topic' );
+
+			if ( $term ) {
+				$target[] = (int) $term->term_id;
+			}
+		}
+
+		if ( count( $target ) === count( $sections ) ) {
 			$current  = wp_get_object_terms( $post_id, 'listicle-topic', array( 'fields' => 'ids' ) );
 			$current  = is_wp_error( $current ) ? array() : array_map( 'intval', $current );
-			$recorded = (int) get_post_meta( $post_id, '_boi_seed_topic', true );
-			$previous_slug = ! empty( $listicle['topic_v1'] ) ? $listicle['topic_v1'] : $listicle['topic'];
-			$previous_term = $recorded ? null : get_term_by( 'slug', $previous_slug, 'listicle-topic' );
-			$seeded        = $recorded ? $recorded : ( $previous_term ? (int) $previous_term->term_id : 0 );
+			$recorded = array_filter( array_map( 'intval', (array) get_post_meta( $post_id, '_boi_seed_topic', true ) ) );
 
-			if ( array( $target ) === $current ) {
+			if ( ! $recorded ) {
+				$previous_slug = ! empty( $listicle['topic_v1'] ) ? $listicle['topic_v1'] : $listicle['topic'];
+				$previous_term = get_term_by( 'slug', $previous_slug, 'listicle-topic' );
+				$recorded      = $previous_term ? array( (int) $previous_term->term_id ) : array();
+			}
+
+			sort( $target );
+			sort( $current );
+			sort( $recorded );
+
+			if ( $current === $target ) {
 				update_post_meta( $post_id, '_boi_seed_topic', $target );
-			} elseif ( ! $current || ( $seeded && array( $seeded ) === $current ) ) {
-				$set = wp_set_object_terms( $post_id, array( $target ), 'listicle-topic', false );
+			} elseif ( ! $current || $current === $recorded ) {
+				$set = wp_set_object_terms( $post_id, $target, 'listicle-topic', false );
 
 				if ( is_wp_error( $set ) ) {
 					$ok = false;
@@ -640,9 +664,10 @@ function boi_assign_seed_terms( $post_id, $listicle ) {
  * or tags change, and the migration below runs once more. 2: the
  * subcategories of 1.90.0. 3: the rebalanced sections and categories of
  * 1.141.0, with the section now migrated as well. 4: the lowercase tag
- * names of 1.219.0.
+ * names of 1.219.0. 5: one primary category and any number of others, from the
+ * review of every article for 1.247.0.
  */
-const BOI_TERMS_VERSION = 4;
+const BOI_TERMS_VERSION = 5;
 
 /**
  * Once per term-map version: gives every seeded post that a site already
@@ -1104,8 +1129,9 @@ function boi_migrate_seed( $topics ) {
 			}
 		}
 
-		if ( isset( $topics[ $listicle['topic'] ] ) ) {
-			wp_set_object_terms( $post->ID, array( $topics[ $listicle['topic'] ] ), 'listicle-topic' );
+		$sections = array_values( array_intersect_key( $topics, array_flip( boi_listicle_sections( $listicle ) ) ) );
+		if ( $sections ) {
+			wp_set_object_terms( $post->ID, $sections, 'listicle-topic' );
 		}
 
 		if ( $args ) {

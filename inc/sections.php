@@ -82,7 +82,7 @@ function boi_render_sections() {
 		$latest = get_posts(
 			array(
 				'post_type'      => 'post',
-				'posts_per_page' => 1,
+				'posts_per_page' => 20,
 				'tax_query'      => array(
 					array(
 						'taxonomy' => 'listicle-topic',
@@ -92,6 +92,15 @@ function boi_render_sections() {
 				),
 			)
 		);
+
+		// The newest whose primary section this is, so two cards do not name the
+		// same article.
+		foreach ( $latest as $piece ) {
+			if ( boi_is_primary_section( $piece, $ids ) ) {
+				$latest = array( $piece );
+				break;
+			}
+		}
 
 		$latest_html = $latest
 			? sprintf(

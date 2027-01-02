@@ -372,8 +372,8 @@ for _kind, _s in _all_slugs:
 # mirror the article's section, so the canonical section archive holds it.
 # Every leaf holds at least 5 articles, except those in SMALL.
 DIRECT = {
-    'faith-and-reason': ('universe-demands-creator', 'morality-without-god'),
-    'history': ('quran-preservation-reddit', 'quranic-stories-and-history', 'quran-mysteries-in-the-stories'),
+    'faith-and-reason': ('universe-demands-creator', 'morality-without-god', 'why-does-god-allow-suffering', 'from-atheism-to-islam'),
+    'history': ('library-of-alexandria', 'kaaba-witnesses', 'what-the-pagans-of-mecca-said-about-allah', 'quranic-stories-and-history', 'quran-mysteries-in-the-stories'),
 }
 SMALL = {
     # The Library of Alexandria article went back to History (its section) in
@@ -409,6 +409,7 @@ for slug, cat in categories.items():
         errors.append('categories: "%s" mirrors no section ("%s")' % (slug, cat.get('topic')))
 tag_use = {}
 cat_use = {}
+also_use = {}
 for item in seed_items:
     slug = item.get('slug')
     cat = item.get('category')
@@ -421,6 +422,23 @@ for item in seed_items:
         top = categories.get(top_of(cat), {})
         if top.get('topic') != item.get('topic'):
             errors.append('seed: "%s" is in section "%s" but category "%s" (under section "%s")' % (slug, item.get('topic'), cat, top.get('topic')))
+    # The other categories: real ones, none of them the primary one or the
+    # parent or child of another, and 3 at most, so each still says something.
+    also = item.get('also', [])
+    filed = [cat] + also
+    if len(also) > 3:
+        errors.append('seed: "%s" has %d categories besides its primary one (3 at most)' % (slug, len(also)))
+    if len(set(filed)) != len(filed):
+        errors.append('seed: "%s" lists a category twice' % slug)
+    for other in also:
+        if other not in categories:
+            errors.append('seed: "%s" is also in "%s", which is not in the category list' % (slug, other))
+        elif other in children and other not in DIRECT:
+            errors.append('seed: "%s" is also in "%s", which has subcategories; name one' % (slug, other))
+        also_use[other] = also_use.get(other, 0) + 1
+    for name in filed:
+        if (categories.get(name) or {}).get('parent') in filed:
+            errors.append('seed: "%s" is in "%s" and in its parent category' % (slug, name))
     if item.get('category_v1') and item['category_v1'] not in categories:
         errors.append('seed: "%s" has an unknown category_v1 "%s"' % (slug, item['category_v1']))
     tags = item.get('tags') or []
@@ -461,14 +479,14 @@ if '--summary' in sys.argv or '--kinds' in sys.argv:
         print('  %-22s %d' % (kind, kind_use.get(kind, 0)))
 
 if '--summary' in sys.argv:
-    print('Category -> articles')
+    print('Category -> articles with it as the primary one (+ others filed there too)')
     for cat in categories:
         if categories[cat].get('parent'):
             continue
         sub = children.get(cat, [])
         print('  %-26s %d' % (cat, cat_use.get(cat, 0) + sum(cat_use.get(c, 0) for c in sub)))
         for c in sub:
-            print('    %-24s %d' % (c, cat_use.get(c, 0)))
+            print('    %-24s %d (+%d)' % (c, cat_use.get(c, 0), also_use.get(c, 0)))
         if sub and cat_use.get(cat, 0):
             print('    %-24s %d' % ('(directly)', cat_use.get(cat, 0)))
     print('Tags: %d (%d used once)' % (len(tag_use), sum(1 for v in tag_use.values() if v == 1)))

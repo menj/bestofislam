@@ -84,6 +84,14 @@ function boi_llms_text() {
 				'suppress_filters' => false,
 			)
 		);
+		// Each article once, under its primary category.
+		$posts = array_filter(
+			$posts,
+			static function ( $post ) use ( $cat ) {
+				$cats = get_the_category( $post->ID );
+				return $cats && (int) $cats[0]->term_id === (int) $cat->term_id;
+			}
+		);
 		if ( ! $posts ) {
 			continue;
 		}

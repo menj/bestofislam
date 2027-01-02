@@ -228,7 +228,7 @@ function boi_lead_list_accent_ok( $hex ) {
 const BOI_LEAD_LIST_TAB_COLOURS = 5;
 
 /**
- * The category tab of a piece: a pill that names its first category and
+ * The category tab of a piece: a pill that names its primary category and
  * links to that category's archive. The ten sections have a fixed colour, two
  * to a colour; any other category takes its slug's hash. A category keeps
  * one colour everywhere.

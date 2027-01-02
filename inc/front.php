@@ -488,11 +488,11 @@ function boi_sitemap_groups( $posts ) {
 	foreach ( $posts as $post ) {
 		$term = null;
 
-		foreach ( get_the_category( $post->ID ) as $cat ) {
-			if ( $cat->parent ) {
-				$term = $cat;
-				break;
-			}
+		// The primary category is first (inc/categories.php).
+		$cats = get_the_category( $post->ID );
+
+		if ( $cats && $cats[0]->parent ) {
+			$term = $cats[0];
 		}
 
 		$key = $term ? 't' . $term->term_id : 'none';
@@ -552,8 +552,8 @@ function boi_render_html_sitemap() {
 
 	$index    = '';
 	$sections = '';
-	// Distinct articles: a post filed under two sections is listed in both
-	// but counted once in the summary.
+	// Distinct articles. An article in several sections is listed once, under
+	// its primary one.
 	$seen     = array();
 
 	if ( ! is_wp_error( $terms ) ) {
@@ -572,6 +572,16 @@ function boi_render_html_sitemap() {
 							'include_children' => true,
 						),
 					),
+				)
+			);
+
+			$ids   = array_merge( array( $term->term_id ), (array) get_term_children( $term->term_id, 'listicle-topic' ) );
+			$posts = array_values(
+				array_filter(
+					$posts,
+					static function ( $post ) use ( $ids ) {
+						return boi_is_primary_section( $post, $ids );
+					}
 				)
 			);
 

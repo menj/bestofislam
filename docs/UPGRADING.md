@@ -62,6 +62,14 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.247.0
+
+Replace the theme files and load the dashboard once. The articles take their new categories and sections on that load, and the category Paul and His Letters is created. An article whose categories you changed by hand keeps yours. Clear the page cache of the host or proxy once.
+
+To choose another primary category, open the article and use "Make primary" beside the category in Rank Math's panel.
+
+To go back, put the 1.246.0 files in place. The articles keep their new categories, and the older version shows the first of them by name.
+
 ## Upgrading to 1.246.0
 
 Back up the database, replace the theme files, then open any page. On that first load the theme has Rank Math write its XML sitemaps again and the AI Discovery Files plugin write its files again; neither needs a visit to its settings. No article, address or setting changes, and the author records stay as they were. `/ai.txt` and `/ai.json` now state the FAQ page's terms in place of CC BY 4.0, whatever licence is chosen in the plugin.
