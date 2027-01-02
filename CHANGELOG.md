@@ -28,6 +28,8 @@ versioning.
 - An unlisted or superseded article was not always left out of Rank Math's sitemap: the theme expected a post object where Rank Math passes a plain row.
 - An article's page carried two Article records, one from Rank Math and one from the theme. They are one record now, with the same author and publisher. The standing pages and the Glossary index no longer carry an Article record.
 - `/llms.txt` gave the theme's file or the plugin's by turns, depending on the plugin's cache.
+- A link to an article that is still waiting for its day gave a 404. Its words now stand without the link until the article is out.
+- `/robots-ai.txt` named WordPress's own sitemap, which Rank Math turns off. It names Rank Math's.
 
 ## [1.245.0] - 2027-01-02
 

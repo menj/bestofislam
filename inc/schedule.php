@@ -54,3 +54,35 @@ function boi_seed_post_timing( $listicle, $now ) {
 		'post_date_gmt' => $gmt,
 	);
 }
+
+/**
+ * Takes the link off the name of an article that is still waiting for its
+ * day, so a reader never follows one to a 404. The words stay, and the link
+ * is back by itself once the article is out (1.246.0).
+ *
+ * @param string $content Rendered content.
+ * @return string
+ */
+function boi_hide_scheduled_links( $content ) {
+	$content = (string) $content;
+	$now     = time();
+
+	foreach ( boi_seed_schedule() as $slug => $when ) {
+		if ( $when <= $now || false === strpos( $content, '/' . $slug . '/' ) ) {
+			continue;
+		}
+
+		// The owner may have published it early.
+		$post = get_page_by_path( $slug, OBJECT, 'post' );
+
+		if ( $post && 'publish' === $post->post_status ) {
+			continue;
+		}
+
+		$pattern = '~<a\b[^>]*\shref="(?:' . preg_quote( untrailingslashit( home_url() ), '~' ) . ')?/' . preg_quote( $slug, '~' ) . '/(?:#[^"]*)?"[^>]*>(.*?)</a>~s';
+		$content = preg_replace( $pattern, '$1', $content ) ?? $content;
+	}
+
+	return $content;
+}
+add_filter( 'the_content', 'boi_hide_scheduled_links', 20 );

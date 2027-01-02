@@ -117,6 +117,12 @@ The first reads the sitemaps and the lists of published posts and pages, in a
 minute or two. The second also opens every address and takes up to an hour. It
 exits with 1 when an address is missing, listed twice, retired or broken.
 
+## Links to articles still waiting
+
+An article may link to one that is published later (SSOT D71). Until that day
+`boi_hide_scheduled_links()` in `inc/schedule.php` prints the words without
+the link, so no reader or crawler is sent to a 404.
+
 ## AI files
 
 The AI Discovery Files plugin writes `/llms.txt`, `/llms.html`, `/ai.txt`,
@@ -125,7 +131,7 @@ The AI Discovery Files plugin writes `/llms.txt`, `/llms.html`, `/ai.txt`,
 data through the plugin's `aidf_template_data` filter: the description, the
 list of pages and sections, and the questions, which come from
 `inc/data/questions.json` like the FAQ page. Fields for a business (type,
-staff, customers, hours) are left out. Without the plugin the theme serves its
+staff, customers, hours) are left out. `/robots-ai.txt` names Rank Math's sitemap. Without the plugin the theme serves its
 own `/llms.txt`.
 
 What AI systems may do with the text (the licence, training, the crawlers) is

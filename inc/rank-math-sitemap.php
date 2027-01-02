@@ -34,6 +34,15 @@ const BOI_SITEMAP_ORDER  = 'ORDER BY p.post_modified DESC LIMIT';
 const BOI_SITEMAP_STABLE = 'ORDER BY p.post_modified DESC, p.ID DESC LIMIT';
 
 /**
+ * Whether Rank Math writes the XML sitemap.
+ *
+ * @return bool
+ */
+function boi_rank_math_writes_sitemap() {
+	return is_callable( array( '\RankMath\Helper', 'is_module_active' ) ) && \RankMath\Helper::is_module_active( 'sitemap' );
+}
+
+/**
  * Adds the record ID as the tie-break to the one query it was armed for.
  *
  * @param string $sql Query about to run.

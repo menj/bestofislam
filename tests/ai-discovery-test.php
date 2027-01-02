@@ -42,6 +42,7 @@ function boi_seed_topics() { return $GLOBALS['seed']['topics']; }
 function boi_questions() { return $GLOBALS['faq']; }
 function boi_question_post( $item ) { return 'uthman-copies' === $item['slug'] ? null : new WP_Post( $item['slug'] ); }
 
+function boi_rank_math_writes_sitemap() { return $GLOBALS['rm']; }
 class AIDF_Plugin { public static $files = array( 'llms-txt' ); public static function get_settings() { return array( 'active_files' => self::$files ); } }
 class AIDF_File_Cache { public static $n = 0; public static function on_option_change() { ++self::$n; } }
 
@@ -99,6 +100,11 @@ check( 'no notes elsewhere', $text === boi_ai_page_notes( $text, 'brand-txt' ) )
 check( 'the plugin serves llms.txt', true === boi_ai_plugin_serves_llms() );
 AIDF_Plugin::$files = array( 'ai-txt' );
 check( 'the theme serves it when the plugin does not', false === boi_ai_plugin_serves_llms() );
+
+$rm = true;
+check( 'Rank Math\'s sitemap named', 'https://example.test/sitemap_index.xml' === boi_ai_sitemap_url( 'https://example.test/wp-sitemap.xml' ) );
+$rm = false;
+check( 'core\'s sitemap named', 'https://example.test/wp-sitemap.xml' === boi_ai_sitemap_url( 'https://example.test/wp-sitemap.xml' ) );
 
 boi_ai_on_release();
 boi_ai_on_release();

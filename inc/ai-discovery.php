@@ -207,6 +207,18 @@ function boi_ai_page_notes( $content, $slug = '' ) {
 add_filter( 'aidf_generated_content', 'boi_ai_page_notes', 10, 2 );
 
 /**
+ * The sitemap robots-ai.txt names: Rank Math's where it writes the sitemap.
+ * The plugin names the core one, which Rank Math turns off.
+ *
+ * @param string $url Sitemap address.
+ * @return string
+ */
+function boi_ai_sitemap_url( $url ) {
+	return boi_rank_math_writes_sitemap() ? home_url( '/sitemap_index.xml' ) : $url;
+}
+add_filter( 'aidf_sitemap_url', 'boi_ai_sitemap_url' );
+
+/**
  * Has the plugin write its files again after the theme changes version, since
  * the questions and the texts above arrive with the theme. The plugin does the
  * same by itself when a post, a page or its own settings are saved.
