@@ -6,6 +6,29 @@ versioning.
 
 ## [Unreleased]
 
+## [1.246.0] - 2027-01-02
+
+### Added
+
+- `inc/rank-math-sitemap.php`: a fixed order for the addresses in Rank Math's XML sitemaps, dates in the index that match the files it lists, and one clearing of the cache after the last of a run of changes, however they were made.
+- `inc/ai-discovery.php`: the AI Discovery Files plugin is given the main pages, the eight sections, the 45 questions of the FAQ page and an accurate description of the site. Its permissions are not read or changed.
+- `bin/check-sitemaps.py`: compares the XML sitemaps of a running site with what the site publishes, and writes a CSV and a JSON report.
+- Tests for the sitemaps, the AI files, the descriptions and the page graph with Rank Math.
+
+### Changed
+
+- The About, FAQ, Contact, Privacy, Sources and standards, and Memes pages each have a description written for them, in the description tag and in the Open Graph and Twitter Card tags. A description typed in Rank Math still wins.
+- A page without an excerpt or a description of its own gives its first whole sentences, where it had given its first 22 words with the last sentence cut.
+- The Sitemap and Memes pages are marked as collections, and the Memes page lists its images.
+
+### Fixed
+
+- Articles and Glossary entries were missing from the XML sitemaps while others stood in two of them. Rank Math sorted 876 pages by a date that many of them share, and read them 200 at a time in an order that could change between two readings.
+- Retired addresses stayed in the XML sitemaps, because two sitemap files written at the same moment could drop each other from Rank Math's list of files to clear.
+- An unlisted or superseded article was not always left out of Rank Math's sitemap: the theme expected a post object where Rank Math passes a plain row.
+- An article's page carried two Article records, one from Rank Math and one from the theme. They are one record now, with the same author and publisher. The standing pages and the Glossary index no longer carry an Article record.
+- `/llms.txt` gave the theme's file or the plugin's by turns, depending on the plugin's cache.
+
 ## [1.245.0] - 2027-01-02
 
 ### Added

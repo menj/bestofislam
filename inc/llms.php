@@ -113,6 +113,13 @@ function boi_llms_serve() {
 		return;
 	}
 
+	// The AI Discovery Files plugin has its own /llms.txt. Until 1.246.0 this
+	// one answered whenever the plugin's cache was empty, so the address gave
+	// two different files by turns.
+	if ( function_exists( 'boi_ai_plugin_serves_llms' ) && boi_ai_plugin_serves_llms() ) {
+		return;
+	}
+
 	status_header( 200 );
 	header( 'Content-Type: text/markdown; charset=utf-8' );
 	header( 'X-Robots-Tag: noindex' );

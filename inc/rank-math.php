@@ -83,6 +83,8 @@ function boi_rank_math_json_ld( $data, $jsonld = null ) {
 	// Article. Leave the WebPage, WebSite and Organization nodes alone.
 	if ( is_front_page() ) {
 		$data = boi_rank_math_drop_articles( $data );
+	} elseif ( boi_rank_math_is_standing_page() ) {
+		$data = boi_rank_math_page_not_article( $data );
 	}
 
 	$post = is_singular( 'post' ) ? get_post() : null;
@@ -91,6 +93,7 @@ function boi_rank_math_json_ld( $data, $jsonld = null ) {
 		return boi_schema_one_author( boi_schema_merge_into_rank_math( $data, boi_schema_graph_nodes( true ) ) );
 	}
 
+	$data  = boi_rank_math_fold_article( $data, $post );
 	$image = boi_article_image_object( $post );
 
 	if ( $image ) {
@@ -148,6 +151,110 @@ function boi_rank_math_drop_articles( $data ) {
 	}
 
 	return $data;
+}
+
+/**
+ * Whether this is one of the theme's standing pages (About, Contact, FAQ,
+ * Memes, Privacy, Sitemap, Sources and Standards) or the Glossary's index.
+ * None of them is an article.
+ *
+ * @return bool
+ */
+function boi_rank_math_is_standing_page() {
+	$page = is_singular( 'page' ) ? get_queried_object() : null;
+
+	if ( ! $page instanceof WP_Post || (int) $page->post_parent ) {
+		return false;
+	}
+
+	if ( 'glossary' === $page->post_name ) {
+		return true;
+	}
+
+	foreach ( boi_seed_data( 'pages' ) as $standing ) {
+		if ( $page->post_name === ( isset( $standing['slug'] ) ? $standing['slug'] : sanitize_title( $standing['title'] ) ) ) {
+			return true;
+		}
+	}
+
+	return false;
+}
+
+/**
+ * Takes the article node off a standing page. Rank Math types every page as
+ * an Article unless told otherwise; the description, the one thing that node
+ * says and the page's own node does not, moves to the page.
+ *
+ * @param array $data Rank Math's entities, keyed by name.
+ * @return array
+ */
+function boi_rank_math_page_not_article( $data ) {
+	$text = '';
+
+	foreach ( array_diff_key( $data, boi_rank_math_drop_articles( $data ) ) as $node ) {
+		$text = '' !== $text || empty( $node['description'] ) ? $text : $node['description'];
+	}
+
+	$data = boi_rank_math_drop_articles( $data );
+
+	if ( '' !== $text && isset( $data['WebPage'] ) && is_array( $data['WebPage'] ) && empty( $data['WebPage']['description'] ) ) {
+		$data['WebPage']['description'] = $text;
+	}
+
+	return $data;
+}
+
+/**
+ * Gives Rank Math's article node the identity the theme's own has, so the two
+ * descriptions of one article become one entity. The theme's "#article" is
+ * kept, since other pages already refer to it, and every reference to Rank
+ * Math's "#richSnippet" follows. Where both state a property the theme's value
+ * stands: its headline is the one readers see, and Rank Math's, the search
+ * title, remains the name of the page node. Whatever only Rank Math states
+ * stays on the article.
+ *
+ * @param array   $data Rank Math's entities, keyed by name.
+ * @param WP_Post $post Article.
+ * @return array
+ */
+function boi_rank_math_fold_article( $data, $post ) {
+	$ours = boi_article_entities( $post )[0];
+	$old  = array();
+
+	foreach ( array_diff_key( $data, boi_rank_math_drop_articles( $data ) ) as $key => $node ) {
+		if ( $old ) {
+			unset( $data[ $key ] ); // A second article node, from a template or another plugin.
+		} else {
+			$hero  = array_slice( $ours['image'] ?? array(), 0, isset( $ours['image'][0]['url'] ) ? 1 : 0 );
+			$their = $node['image'] ?? array();
+
+			$data[ $key ] = array_diff_key( $node, $ours );
+			// Both pictures stand: the theme's carries the licence, Rank Math's is
+			// the page's primary image. The pictures in the text are added later.
+			$data[ $key ]['image'] = array_merge( $hero, isset( $their[0] ) || ! $their ? (array) $their : array( $their ) );
+			$data[ $key ]['@id']   = $ours['@id'];
+			$data[ $key ]['name']  = $ours['headline'];
+			$data[ $key ]          = array( '@type' => $ours['@type'] ) + $data[ $key ];
+		}
+
+		if ( ! empty( $node['@id'] ) ) {
+			$old[] = $node['@id'];
+		}
+	}
+
+	$follow = function ( $value ) use ( &$follow, $old, $ours ) {
+		foreach ( $value as $k => $v ) {
+			if ( is_array( $v ) ) {
+				$value[ $k ] = $follow( $v );
+			} elseif ( '@id' === $k && in_array( $v, $old, true ) ) {
+				$value[ $k ] = $ours['@id'];
+			}
+		}
+
+		return $value;
+	};
+
+	return $follow( $data );
 }
 
 /**
@@ -261,7 +368,8 @@ function boi_rank_math_canonical( $canonical ) {
  * @return array|false
  */
 function boi_rank_math_sitemap_entry( $url, $type = '', $object = null ) {
-	if ( 'post' === $type && $object instanceof WP_Post && function_exists( 'boi_is_unlisted_anywhere' ) && boi_is_unlisted_anywhere( $object ) ) {
+	// Rank Math hands over a plain database row, never a WP_Post.
+	if ( 'post' === $type && is_object( $object ) && ! empty( $object->ID ) && function_exists( 'boi_is_unlisted_anywhere' ) && boi_is_unlisted_anywhere( (int) $object->ID ) ) {
 		return false;
 	}
 
@@ -344,7 +452,10 @@ function boi_rank_math_title( $title ) {
 
 if ( boi_rank_math_active() ) {
 	add_filter( 'rank_math/frontend/title', 'boi_rank_math_title', 99 );
-	add_filter( 'rank_math/json_ld', 'boi_rank_math_json_ld', 99, 2 );
+	// After Rank Math's own pass at 99, which gives each node its @id. Until
+	// 1.246.0 both ran at 99, the theme's first, so its article found no @id to
+	// fold into and every article was described twice.
+	add_filter( 'rank_math/json_ld', 'boi_rank_math_json_ld', 100, 2 );
 	add_filter( 'rank_math/frontend/description', 'boi_rank_math_description' );
 	add_filter( 'rank_math/frontend/robots', 'boi_rank_math_robots' );
 	add_filter( 'rank_math/sitemap/entry', 'boi_rank_math_sitemap_entry', 10, 3 );

@@ -275,7 +275,9 @@ function boi_meta_description() {
 		}
 
 		if ( $post ) {
-			return wp_trim_words( wp_strip_all_tags( strip_shortcodes( $post->post_content ) ), 22, '' );
+			$standing = boi_standing_description( $post );
+
+			return '' !== $standing ? $standing : boi_content_description( strip_shortcodes( $post->post_content ) );
 		}
 	}
 
@@ -292,6 +294,66 @@ function boi_meta_description() {
 	}
 
 	return get_bloginfo( 'description', 'display' );
+}
+
+/**
+ * The description written for one of the theme's standing pages (About, FAQ
+ * and the rest), from `description` in inc/data/seed.json. Read from the file
+ * at every request and never saved, so a description the owner types in Rank
+ * Math, or an excerpt, always comes first.
+ *
+ * @param WP_Post $post Page.
+ * @return string Empty for any other page.
+ */
+function boi_standing_description( $post ) {
+	if ( 'page' !== $post->post_type || (int) $post->post_parent ) {
+		return '';
+	}
+
+	foreach ( boi_seed_data( 'pages' ) as $page ) {
+		$slug = isset( $page['slug'] ) ? $page['slug'] : sanitize_title( $page['title'] );
+
+		if ( $slug === $post->post_name ) {
+			return isset( $page['description'] ) ? (string) $page['description'] : '';
+		}
+	}
+
+	return '';
+}
+
+/**
+ * A description drawn from a page's own text when nobody wrote one: its first
+ * whole sentences, as many as fit. Only paragraphs are read, so a heading, a
+ * menu, a contents list, a caption or a form never runs into the text. A first
+ * sentence too long on its own is returned whole, and boi_fit_description()
+ * shortens it with an ellipsis.
+ *
+ * @param string $html Page content.
+ * @return string
+ */
+function boi_content_description( $html ) {
+	$html = preg_replace( '#<(nav|figure|form|table|script|style|aside|details)\b.*?</\1>#is', ' ', (string) $html );
+	$out  = '';
+
+	preg_match_all( '#<p\b[^>]*>(.*?)</p>#is', $html, $found );
+
+	foreach ( $found[1] ? $found[1] : array( $html ) as $text ) {
+		$text = trim( preg_replace( '/\s+/u', ' ', html_entity_decode( wp_strip_all_tags( $text ), ENT_QUOTES, 'UTF-8' ) ) );
+
+		foreach ( preg_split( '/(?<=[.!?])\s+(?=[\p{Lu}\d"“‘(])/u', $text ) as $sentence ) {
+			if ( '' === $sentence ) {
+				continue;
+			}
+
+			if ( '' !== $out && mb_strlen( $out . ' ' . $sentence ) > 160 ) {
+				return $out;
+			}
+
+			$out = trim( $out . ' ' . $sentence );
+		}
+	}
+
+	return $out;
 }
 
 /**

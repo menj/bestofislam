@@ -50,10 +50,12 @@ function boi_fit_title( $t, $b ) { return mb_substr( $t, 0, $b ); }
 function boi_title_max_length() { return 59; }
 function has_action( $hook, $fn ) { return isset( $GLOBALS['actions'][ $hook ][ $fn ] ); }
 function remove_action( $hook, $fn ) { unset( $GLOBALS['actions'][ $hook ][ $fn ] ); return true; }
-class WP_Post { public $ID = 1; public $post_name = 'sawm'; }
+function sanitize_title( $s ) { return strtolower( str_replace( ' ', '-', $s ) ); }
+function boi_seed_data( $k ) { return json_decode( (string) file_get_contents( BOI_DIR . '/inc/data/seed.json' ), true )[ $k ]; }
+class WP_Post { public $ID = 1; public $post_name = 'sawm'; public $post_type = 'page'; public $post_parent = 0; }
 
 foreach ( array(
-	'inc/seo.php'       => array( 'boi_fit_description', 'boi_glossary_description', 'boi_glossary_title_collides', 'boi_glossary_title_tag', 'boi_title_parts' ),
+	'inc/seo.php'       => array( 'boi_fit_description', 'boi_standing_description', 'boi_content_description', 'boi_glossary_description', 'boi_glossary_title_collides', 'boi_glossary_title_tag', 'boi_title_parts' ),
 	'inc/rank-math.php' => array( 'boi_rank_math_description', 'boi_rank_math_owner_description', 'boi_rank_math_single_title' ),
 ) as $file => $fns ) {
 	$src = (string) file_get_contents( BOI_DIR . '/' . $file );
@@ -101,6 +103,20 @@ $index            = new WP_Post();
 $index->post_name = 'glossary';
 $GLOBALS['ctx']['post'] = $index;
 check( 'index keeps its excerpt', boi_glossary_description(), '' );
+
+// The standing pages have whole descriptions of their own.
+foreach ( array( 'about', 'contact', 'frequently-asked-questions', 'privacy', 'sources-and-standards', 'memes' ) as $slug ) {
+	$page            = new WP_Post();
+	$page->post_name = $slug;
+	$text            = boi_standing_description( $page );
+	check( "$slug has a description of a sentence or more", (bool) preg_match( '/^\p{Lu}.{60,159}\.$/u', $text ) && mb_strlen( $text ) <= 160, true );
+	$page->post_parent = 9;
+	check( "$slug under another page does not take it", boi_standing_description( $page ), '' );
+}
+
+// A page with none gives its first whole sentences.
+check( 'whole sentences', boi_content_description( '<nav><p>Skip this.</p></nav><p>One short sentence. ' . str_repeat( 'Word ', 40 ) . 'end.</p>' ), 'One short sentence.' );
+check( 'two that fit', boi_content_description( '<p>First one.</p><p>Second &amp; last.</p>' ), 'First one. Second & last.' );
 
 // Rank Math deference.
 $GLOBALS['ctx'] = array( 'singular' => true, 'rm_desc' => 'Typed by the owner.', 'ours' => 'Theme text.' );

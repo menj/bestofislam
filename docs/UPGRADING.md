@@ -62,6 +62,18 @@ twice.
    on. It is off until switched on, even when an address was imported.
 4. Delete the plugin once the theme's version is working.
 
+## Upgrading to 1.246.0
+
+Back up the database, replace the theme files, then open any page. On that first load the theme has Rank Math write its XML sitemaps again and the AI Discovery Files plugin write its files again; neither needs a visit to its settings. No article, address or setting changes, and the author records stay as they were.
+
+1. Clear the page cache of the host or proxy once, so no old sitemap is served from it.
+2. Open `/sitemap_index.xml` and check that the page sitemaps add up to your published pages. `bin/check-sitemaps.py`, in the repository, does the whole comparison.
+3. Submit `/sitemap_index.xml` again in Search Console and Bing Webmaster Tools.
+
+To go back, put the 1.245.0 files in place and clear Rank Math's sitemap cache by saving its sitemap settings. The theme adds two options, `boi_sitemap_release` and `boi_ai_release`, which the older version ignores.
+
+If you come from an earlier version, follow the notes below as well.
+
 ## Upgrading to 1.245.0
 
 Back up the database, replace the theme files, then open any admin page. The content sync publishes six new articles: `/can-god-become-a-man/`, `/did-jesus-know-the-hour/`, `/deuteronomy-marry-her-rapist/`, `/echad-and-the-shema/`, `/black-seed-hadith/` and `/quran-backbone-and-ribs/`. It also updates seven existing articles that have not been edited in WordPress. An edited article is listed on the Content tab and keeps its old text until it is updated there, unless the site is set to replace edited articles. No address or setting changes.

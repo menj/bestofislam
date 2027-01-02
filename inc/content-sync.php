@@ -868,7 +868,7 @@ function boi_superseded_fallback() {
 	add_filter(
 		'rank_math/sitemap/entry',
 		static function ( $url, $type, $object ) {
-			return 'post' === $type && $object instanceof WP_Post && in_array( (int) $object->ID, boi_superseded_ids(), true ) ? false : $url;
+			return 'post' === $type && is_object( $object ) && ! empty( $object->ID ) && in_array( (int) $object->ID, boi_superseded_ids(), true ) ? false : $url;
 		},
 		10,
 		3

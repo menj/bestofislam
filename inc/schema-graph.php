@@ -872,6 +872,11 @@ function boi_schema_page_type( $faq = false ) {
 			return 'ContactPage';
 		}
 
+		// The Sitemap lists every article and the Memes page every meme.
+		if ( in_array( $slug, array( 'sitemap', 'memes' ), true ) ) {
+			return 'CollectionPage';
+		}
+
 		return 'WebPage';
 	}
 
@@ -880,6 +885,42 @@ function boi_schema_page_type( $faq = false ) {
 	}
 
 	return 'WebPage';
+}
+
+/**
+ * The memes on the Memes page, as an ItemList of images in page order.
+ *
+ * @param string $url Address of the page.
+ * @return array|null
+ */
+function boi_schema_memes_list( $url ) {
+	$items = array();
+
+	foreach ( boi_memes() as $meme ) {
+		$file = '/assets/images/memes/' . sanitize_title( $meme['slug'] ?? '' ) . '.jpg';
+
+		if ( ! is_readable( BOI_DIR . $file ) ) {
+			continue;
+		}
+
+		$items[] = array(
+			'@type'    => 'ListItem',
+			'position' => count( $items ) + 1,
+			'item'     => array(
+				'@type'      => 'ImageObject',
+				'name'       => boi_plain( $meme['title'] ?? '' ),
+				'caption'    => boi_plain( $meme['caption'] ?? '' ),
+				'contentUrl' => BOI_URI . $file,
+			),
+		);
+	}
+
+	return $items ? array(
+		'@type'           => 'ItemList',
+		'@id'             => $url . '#memes',
+		'numberOfItems'   => count( $items ),
+		'itemListElement' => $items,
+	) : null;
 }
 
 /**
@@ -983,6 +1024,15 @@ function boi_schema_graph_nodes( $rank_math = false ) {
 		if ( $list ) {
 			$page['mainEntity'] = array( '@id' => $list['@id'] );
 			$nodes[]            = $list;
+		}
+	}
+
+	if ( is_page( 'memes' ) && function_exists( 'boi_memes' ) ) {
+		$memes = boi_schema_memes_list( $url );
+
+		if ( $memes ) {
+			$page['mainEntity'] = array( '@id' => $memes['@id'] );
+			$nodes[]            = $memes;
 		}
 	}
 
