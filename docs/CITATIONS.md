@@ -708,3 +708,23 @@ Zubair Ali Zai's gradings, 2026-12-27: his books are not on shamela.ws. The 21 h
 - Al-Shahrastani, *al-Milal wa-l-nihal* (shamela.ws 11812), pp. 45-51 on the Muʿtazila and p. 162 on the Murjiʾa. *Al-Fiqh al-akbar* (shamela.ws 6388), page 23 of the online text, against the Murjiʾa; our translation. The book is attributed to Abu Hanifa, and the entry says that it carries his name.
 - Al-Tahawi, *Matn al-Aqida al-Tahawiyya*, on human acts and on sin and faith. Al-Zirikli, *al-Aʿlam* (shamela.ws 12286, page 6001), on al-Maturidi.
 - Ibn Kathir on 3:121, 5:82 and 31:12, read in the abridged English edition on quran.com.
+
+## Six articles on claims from live debates, and seven updates (1.245.0, 2027-01-02)
+
+Written from five debate transcripts the owner supplied. The speakers are left unnamed and only their arguments are answered. Weak replies given by Muslim callers were not taken over.
+
+- **can-god-become-a-man**: the definition of Chalcedon was read on New Advent, Gregory and the other fathers on their own pages there. Every Bible verse was compared by script with the page it links to.
+- **did-jesus-know-the-hour**: Thayer on *oida*; the Received Text of Mark 13:32 has the same verb; 1 Corinthians 2:2 was read in Greek. Athanasius, Gregory of Nazianzus and the others were read on New Advent.
+- **deuteronomy-marry-her-rapist**: Brown, Driver and Briggs on *tāpaś*; the Septuagint has the same verb in 22:25 and 22:28; Ketubot 39a–b on Sefaria. Tirmidhi 1454: al-Albani grades it hasan except the words "Stone him" (Arabic text). Malik, *al-Muwatta* 2:734–735, and Ibn Qudama, *al-Mughni*, section 7166, were read in Arabic and translated by us.
+- **echad-and-the-shema**: Brown, Driver and Briggs on *echad*; Brian Wright on the Christian Research Institute's site; Radak on Jeremiah 23:6 and Bava Batra 75b on Sefaria.
+- **black-seed-hadith**: Ibn Hajar, *Fath al-Bari* 10:143–145, read in Arabic for al-Khattabi, Ibn al-Arabi and Ibn Abi Jamra. Abu Dawud 3855 is graded sahih by al-Albani. The two reviews by Kavyani and others were read as abstracts on PubMed.
+- **quran-backbone-and-ribs**: al-Tabari, Ibn Kathir and al-Qurtubi were read in Arabic on Quran.com, Ibn al-Qayyim on his own commentary's page. The share of the seminal vesicles comes from the US National Cancer Institute's training pages.
+- **is-yahweh-satan**: Irenaeus 3.7.1, Chrysostom's Homily 8 on Second Corinthians and Tertullian's *Against Marcion* 5.11 on New Advent.
+- **relationship-with-god**: Hosea 2:16–17, read on the page it links to.
+- **child-marriage-in-islam**: Protoevangelium of James 8–9 and Aquinas, Supplement 43.2, on New Advent; the table of ages of consent at the Roy Rosenzweig Center, Delaware 7 in 1880.
+- **does-the-quran-allow-wife-beating**: al-Tabari's reports from Ata and Ibn Kathir's rule, read in Arabic and translated by us.
+- **gods-attributes-and-anthropomorphism**: al-Nawawi on Muslim 758, *Sharh Sahih Muslim* 6:36–37, in Arabic; al-Tabari and Ibn Kathir on 17:110.
+- **quran-science-claims-graded**: Lane's entry on the root ʿ-l-q.
+- **muslim-societies-backwardness-claim**: Human Development Report 2025, composite indices table, values for 2023; the statement of al-Azhar as reported by Islam Channel.
+- Left out as not found in a primary source: the consensus reported from Ibn Abd al-Barr on the rapist's penalty.
+- Images: Flickr under CC BY 2.0, CC BY-SA 2.0 and CC0, and Cleveland Museum of Art open access (CC0), 1978.74 and 1927.113. None is used elsewhere on the site.
