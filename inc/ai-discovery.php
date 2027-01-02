@@ -17,9 +17,12 @@
  * - Description: one sentence on what the site publishes, where the plugin
  *   would use the tagline.
  *
- * What AI systems may do with the text (licence, training, crawlers) is the
- * publisher's decision, made in the plugin's Permissions tab. This module
- * never reads or changes it.
+ * - Licence: the files state the terms of the FAQ page, as the owner decided
+ *   on 2027-01-02: quotation with credit and a link, and agreement before a
+ *   whole article is republished.
+ *
+ * Whether the text may train AI models, and which crawlers may come in, is set
+ * in the plugin's Permissions tab. This module never changes either.
  *
  * @package BestOfIslam
  */
@@ -177,6 +180,15 @@ function boi_ai_template_data( $data ) {
 
 	$data['content']['faqs'] = $faqs;
 
+	// The terms of the FAQ page. A stricter choice in the plugin stays.
+	if ( isset( $data['permissions'] ) ) {
+		$data['permissions']['content_licence'] = 'all_rights_reserved';
+
+		if ( 'allow' === ( $data['permissions']['ai_usage'] ?? '' ) ) {
+			$data['permissions']['ai_usage'] = 'allow_with_attribution';
+		}
+	}
+
 	return $data;
 }
 add_filter( 'aidf_template_data', 'boi_ai_template_data' );
@@ -205,6 +217,25 @@ function boi_ai_page_notes( $content, $slug = '' ) {
 	return $content;
 }
 add_filter( 'aidf_generated_content', 'boi_ai_page_notes', 10, 2 );
+
+/**
+ * Spells out the licence in /ai.txt, in the words of the FAQ page.
+ *
+ * @param string $content Generated file.
+ * @param string $slug    The plugin's name for the file.
+ * @return string
+ */
+function boi_ai_licence_terms( $content, $slug = '' ) {
+	if ( 'ai-txt' !== $slug || ! is_string( $content ) ) {
+		return $content;
+	}
+
+	$label = "Licence: All Rights Reserved\n";
+	$terms = __( 'Quotation with credit and a link is welcome. Republishing a whole article needs our agreement first; use the contact page. Photographs carry the licence named beneath each one.', 'bestofislam' );
+
+	return str_replace( $label, $label . "\n" . $terms . "\n", $content );
+}
+add_filter( 'aidf_generated_content', 'boi_ai_licence_terms', 10, 2 );
 
 /**
  * The sitemap robots-ai.txt names: Rank Math's where it writes the sitemap.

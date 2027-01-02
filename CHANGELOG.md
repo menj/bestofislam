@@ -11,7 +11,7 @@ versioning.
 ### Added
 
 - `inc/rank-math-sitemap.php`: a fixed order for the addresses in Rank Math's XML sitemaps, dates in the index that match the files it lists, and one clearing of the cache after the last of a run of changes, however they were made.
-- `inc/ai-discovery.php`: the AI Discovery Files plugin is given the main pages, the eight sections, the 45 questions of the FAQ page and an accurate description of the site. Its permissions are not read or changed.
+- `inc/ai-discovery.php`: the AI Discovery Files plugin is given the main pages, the eight sections, the 45 questions of the FAQ page and an accurate description of the site. Its settings for AI training and crawlers are not changed.
 - `bin/check-sitemaps.py`: compares the XML sitemaps of a running site with what the site publishes, and writes a CSV and a JSON report.
 - Tests for the sitemaps, the AI files, the descriptions and the page graph with Rank Math.
 
@@ -19,6 +19,7 @@ versioning.
 
 - The About, FAQ, Contact, Privacy, Sources and standards, and Memes pages each have a description written for them, in the description tag and in the Open Graph and Twitter Card tags. A description typed in Rank Math still wins.
 - A page without an excerpt or a description of its own gives its first whole sentences, where it had given its first 22 words with the last sentence cut.
+- `/ai.txt` and `/ai.json` state the terms of the FAQ page: quotation with credit and a link, and agreement before a whole article is republished. They had said CC BY 4.0.
 - The Sitemap and Memes pages are marked as collections, and the Memes page lists its images.
 
 ### Fixed

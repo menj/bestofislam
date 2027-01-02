@@ -1055,8 +1055,11 @@ them. Published articles, Glossary entries and standing pages stand in Rank
 Math's XML sitemap once each; Glossary letter pages, categories, tags and the
 author archive stay out. The standing pages keep the descriptions in
 `inc/data/seed.json`, which the owner worded. The files for AI systems take
-their questions from `inc/data/questions.json` and their permissions from the
-plugin's settings, which the theme never changes. `docs/SEO.md` says how each
+their questions from `inc/data/questions.json`. On the same day the owner chose
+that their licence match the FAQ page ("Match the FAQ"): All Rights Reserved,
+quotation with credit and a link, agreement before a whole article is
+republished. AI training and crawler access stay as set in the plugin, and the
+theme never changes them. `docs/SEO.md` says how each
 works.
 
 ### D87. Tag names are lowercase

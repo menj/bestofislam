@@ -134,9 +134,12 @@ list of pages and sections, and the questions, which come from
 staff, customers, hours) are left out. `/robots-ai.txt` names Rank Math's sitemap. Without the plugin the theme serves its
 own `/llms.txt`.
 
-What AI systems may do with the text (the licence, training, the crawlers) is
-set under the plugin's Permissions and is the owner's decision. The theme
-never changes it.
+The licence in `/ai.txt` and `/ai.json` is that of the FAQ page, as the owner
+decided on 2027-01-02: All Rights Reserved, quotation welcome with credit and
+a link, agreement needed before a whole article is republished. The theme
+states it whatever the plugin's own licence field says. AI training and
+crawler access are set under the plugin's Permissions, and the theme never
+changes them.
 
 ## Rank Math's Image SEO
 

@@ -167,7 +167,7 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 == Changelog ==
 
 = 1.246.0 =
-The XML sitemaps list every published article and Glossary entry once, and a change shows in them without clearing the cache by hand. The About, FAQ, Contact, Privacy, Sources and Memes pages have whole descriptions of their own. The structured data names one article on each article page. The files for AI systems list the main pages, the eight sections and the 45 questions.
+The XML sitemaps list every published article and Glossary entry once, and a change shows in them without clearing the cache by hand. The About, FAQ, Contact, Privacy, Sources and Memes pages have whole descriptions of their own. The structured data names one article on each article page. The files for AI systems list the main pages, the eight sections and the 45 questions, and state the same terms of use as the FAQ page.
 
 = 1.245.0 =
 Six new articles: whether God can become a man, whether Jesus knew the hour, the rape law of Deuteronomy 22, echad and the Shema, the black seed hadith, and the backbone and the ribs in Quran 86:7. Seven existing articles gain answers and sources, among them the pages on 4:34, on the attributes of God and on the "god of this world".

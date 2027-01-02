@@ -1,8 +1,8 @@
 <?php
 /**
  * The data given to the AI Discovery Files plugin: pages, questions and the
- * description are the site's own, business fields are gone, and what the owner
- * set under Permissions is untouched.
+ * description are the site's own, business fields are gone, the licence is that
+ * of the FAQ page, and the training and crawler settings are untouched.
  *
  * Run: php tests/ai-discovery-test.php
  *
@@ -59,7 +59,7 @@ function check( $label, $ok ) {
 $in  = array(
 	'identity'    => array( 'name' => 'Best of Islam', 'tagline' => 'Objections to Islam, answered', 'business_type' => 'Sole Trader', 'employees' => 'Solo', 'services' => array( array( 'name' => 'X' ) ), 'contact_url' => 'https://example.test/contact', 'terms_url' => 'https://elsewhere.test/terms', 'email' => 'a@example.test' ),
 	'content'     => array( 'brand_alternates' => array( 'BOI' ), 'faqs' => array( array( 'q' => 'Mine?', 'a' => 'Yes.' ) ) ),
-	'permissions' => array( 'ai_training' => 'allow', 'content_licence' => 'cc_by' ),
+	'permissions' => array( 'ai_usage' => 'allow', 'ai_training' => 'allow', 'crawler_policy' => 'allow_all', 'content_licence' => 'cc_by' ),
 	'pages'       => array(),
 	'settings'    => array( 'x' => 1 ),
 );
@@ -69,7 +69,15 @@ check( 'the description', boi_ai_description() === $out['identity']['tagline'] )
 check( 'business fields', '' === $out['identity']['business_type'] && '' === $out['identity']['employees'] && array() === $out['identity']['services'] );
 check( 'contact details kept', 'a@example.test' === $out['identity']['email'] && 'https://example.test/contact/' === $out['identity']['contact_url'] );
 check( 'an outside address left alone', 'https://elsewhere.test/terms' === $out['identity']['terms_url'] );
-check( 'permissions untouched', $in['permissions'] === $out['permissions'] && $in['settings'] === $out['settings'] );
+check( 'the licence of the FAQ page', 'all_rights_reserved' === $out['permissions']['content_licence'] && 'allow_with_attribution' === $out['permissions']['ai_usage'] );
+check( 'training, crawlers and settings untouched', 'allow' === $out['permissions']['ai_training'] && 'allow_all' === $out['permissions']['crawler_policy'] && $in['settings'] === $out['settings'] );
+$strict                            = $in;
+$strict['permissions']['ai_usage'] = 'prohibit';
+check( 'a stricter choice stays', 'prohibit' === boi_ai_template_data( $strict )['permissions']['ai_usage'] );
+
+$terms = boi_ai_licence_terms( "Licence: All Rights Reserved\n", 'ai-txt' );
+$said  = 'Quotation with credit and a link is welcome. Republishing a whole article needs our agreement first; use the contact page.';
+check( 'ai.txt says what the FAQ page says', false !== strpos( $terms, $said ) && false !== strpos( (string) json_encode( $seed['pages']['faq'], JSON_UNESCAPED_UNICODE ), $said ) );
 
 $mine            = $in;
 $mine['identity']['tagline'] = 'My own words.';

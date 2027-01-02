@@ -64,7 +64,7 @@ twice.
 
 ## Upgrading to 1.246.0
 
-Back up the database, replace the theme files, then open any page. On that first load the theme has Rank Math write its XML sitemaps again and the AI Discovery Files plugin write its files again; neither needs a visit to its settings. No article, address or setting changes, and the author records stay as they were.
+Back up the database, replace the theme files, then open any page. On that first load the theme has Rank Math write its XML sitemaps again and the AI Discovery Files plugin write its files again; neither needs a visit to its settings. No article, address or setting changes, and the author records stay as they were. `/ai.txt` and `/ai.json` now state the FAQ page's terms in place of CC BY 4.0, whatever licence is chosen in the plugin.
 
 1. Clear the page cache of the host or proxy once, so no old sitemap is served from it.
 2. Open `/sitemap_index.xml` and check that the page sitemaps add up to your published pages. `bin/check-sitemaps.py`, in the repository, does the whole comparison.
