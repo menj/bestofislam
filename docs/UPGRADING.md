@@ -70,7 +70,7 @@ Back up the database, replace the theme files, then open any page. On that first
 2. Open `/sitemap_index.xml` and check that the page sitemaps add up to your published pages. `bin/check-sitemaps.py`, in the repository, does the whole comparison.
 3. Submit `/sitemap_index.xml` again in Search Console and Bing Webmaster Tools.
 
-To go back, put the 1.245.0 files in place and clear Rank Math's sitemap cache by saving its sitemap settings. The theme adds two options, `boi_sitemap_release` and `boi_ai_release`, which the older version ignores.
+To go back, put the 1.245.0 files in place and clear Rank Math's sitemap cache by saving its sitemap settings. The theme adds two options, `boi_sitemap_release` and `boi_ai_release`, which the older version ignores. If you install 1.246.0 again after going back, clear that cache by hand once more, since the theme has already done so for this version.
 
 If you come from an earlier version, follow the notes below as well.
 
