@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.245.0
+Stable tag: 1.246.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.246.0 =
+The XML sitemaps list every published article and Glossary entry once, and a change shows in them without clearing the cache by hand. The About, FAQ, Contact, Privacy, Sources and Memes pages have whole descriptions of their own. The structured data names one article on each article page. The files for AI systems list the main pages, the eight sections and the 45 questions, and state the same terms of use as the FAQ page.
 
 = 1.245.0 =
 Six new articles: whether God can become a man, whether Jesus knew the hour, the rape law of Deuteronomy 22, echad and the Shema, the black seed hadith, and the backbone and the ribs in Quran 86:7. Seven existing articles gain answers and sources, among them the pages on 4:34, on the attributes of God and on the "god of this world".
@@ -865,6 +868,9 @@ The questions link opens the full list. Ten pairs of Glossary entries now share 
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.246.0 =
+Back up the database, replace the theme files, then open any page. The sitemaps are written again by themselves. Clear the page cache of your host or proxy once.
 
 = 1.245.0 =
 Back up the database, replace the theme files, then open any admin page. Six new articles are published, and seven existing articles are updated where they have not been edited in WordPress.

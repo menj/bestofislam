@@ -805,7 +805,9 @@ foreach ( $views as $label => $view ) {
 		if ( null === $site_id ) {
 			unset( $rm['WebSite'] );
 		}
-		if ( 'post' === $kind ) {
+		// Rank Math calls a page an Article too, whatever the page is for.
+		$standing = 'page' === $kind && in_array( $label, array( 'faq', 'about', 'contact' ), true );
+		if ( 'post' === $kind || $standing ) {
 			$rm['richSnippet'] = array( '@type' => 'Article', '@id' => $url . '#richSnippet', 'headline' => 'RM', 'datePublished' => 'x', 'dateModified' => 'x', 'author' => array( '@type' => 'Person', 'name' => 'A' ), 'publisher' => array( '@id' => home_url( '/#organization' ) ), 'mainEntityOfPage' => array( '@id' => $url . '#webpage' ) );
 		}
 
@@ -829,6 +831,12 @@ foreach ( $views as $label => $view ) {
 		}
 		if ( 'post' === $kind && 1 !== $articles ) {
 			boi_t_fail( "$label ($rm_label): $articles Article nodes for the page" );
+		}
+		if ( $standing && 0 !== $articles ) {
+			boi_t_fail( "$label ($rm_label): a standing page is still an Article" );
+		}
+		if ( false !== strpos( $enc, '#richSnippet' ) && ( 'post' === $kind || $standing ) ) {
+			boi_t_fail( "$label ($rm_label): something still points to Rank Math's Article" );
 		}
 
 		$rm_page_types = 'author' === $kind ? array( 'ProfilePage' ) : $page_types;

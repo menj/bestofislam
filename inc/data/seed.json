@@ -4512,6 +4512,7 @@
 		},
 		"about": {
 			"title": "About",
+			"description": "Meet Mohd Elfie Nieshaem Juferi and see how Best of Islam examines objections using scripture and historical sources.",
 			"blocks": [
 				[
 					"p",
@@ -4578,6 +4579,7 @@
 		"faq": {
 			"slug": "frequently-asked-questions",
 			"title": "Frequently asked questions",
+			"description": "Find answers to common questions about Islam, the Quran, Jesus and hadith, with links to the evidence for each answer.",
 			"blocks": [
 				[
 					"h",
@@ -4691,6 +4693,7 @@
 		},
 		"contact": {
 			"title": "Contact",
+			"description": "Send the editor a correction, an objection to an argument or a suggestion for a future Best of Islam article.",
 			"blocks": [
 				[
 					"p",
@@ -4716,6 +4719,7 @@
 		},
 		"sources": {
 			"title": "Sources and standards",
+			"description": "See how Best of Islam checks Quran and hadith references, quotes critics, credits images and corrects errors.",
 			"blocks": [
 				[
 					"h",
@@ -4881,6 +4885,7 @@
 		},
 		"memes": {
 			"title": "Memes",
+			"description": "Browse and download Best of Islam memes that answer common objections. Each image comes with a caption and context.",
 			"slug": "memes",
 			"blocks": [
 				[
@@ -4895,6 +4900,7 @@
 		},
 		"privacy": {
 			"title": "Privacy",
+			"description": "Learn what Best of Islam collects through forms and comments, and how the site uses analytics, advertising and cookies.",
 			"blocks": [
 				[
 					"p",

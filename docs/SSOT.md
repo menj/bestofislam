@@ -16,7 +16,7 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.245.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.246.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
@@ -1043,6 +1043,24 @@ which Rank Math does not move into its own block as it moves
 `_wp_render_title_tag()`, so every page carried two title tags; the theme
 drops the block theme's one whenever Rank Math prints its own.
 `tests/seo-description-test.php` covers the rule.
+
+### D90. Every published address is in the XML sitemap once, and the author stays as he is
+
+The owner asked on 2027-01-02 for the faults of an SEO audit to be corrected,
+with one condition above the rest: the visible byline and the author box read
+"Best of Islam", the author in the structured data is Mohd Elfie Nieshaem
+Juferi at `/#author`, the publisher is Best of Islam at `/#organization`, and
+the author archive stays noindex, follow. No change to search markup may touch
+them. Published articles, Glossary entries and standing pages stand in Rank
+Math's XML sitemap once each; Glossary letter pages, categories, tags and the
+author archive stay out. The standing pages keep the descriptions in
+`inc/data/seed.json`, which the owner worded. The files for AI systems take
+their questions from `inc/data/questions.json`. On the same day the owner chose
+that their licence match the FAQ page ("Match the FAQ"): All Rights Reserved,
+quotation with credit and a link, agreement before a whole article is
+republished. AI training and crawler access stay as set in the plugin, and the
+theme never changes them. `docs/SEO.md` says how each
+works.
 
 ### D87. Tag names are lowercase
 

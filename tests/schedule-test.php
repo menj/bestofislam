@@ -21,6 +21,11 @@ define( 'BOI_DIR', dirname( __DIR__ ) );
 
 $GLOBALS['t_seed'] = array();
 function boi_seed_listicles() { return $GLOBALS['t_seed']; }
+function add_filter() {}
+function home_url() { return 'https://example.test'; }
+function untrailingslashit( $u ) { return rtrim( $u, '/' ); }
+function get_page_by_path( $slug ) { return 'early' === $slug ? (object) array( 'post_status' => 'publish' ) : (object) array( 'post_status' => 'future' ); }
+define( 'OBJECT', 'OBJECT' );
 function get_date_from_gmt( $g ) { return $g; }
 
 require BOI_DIR . '/inc/schedule.php';
@@ -65,6 +70,18 @@ $bundled           = boi_seed_schedule();
 check( count( $bundled ) >= 10, 'the bundled seed schedules the new articles' );
 foreach ( $bundled as $slug => $time ) {
 	check( 0 === $time % 3600, "$slug: on the hour" );
+}
+
+// Links to articles still waiting for their day.
+$far               = gmdate( 'Y-m-d\TH:i:s\Z', time() + 86400 );
+$GLOBALS['t_seed'] = array(
+	array( 'slug' => 'waiting', 'publish_on' => $far ),
+	array( 'slug' => 'early', 'publish_on' => $far ),
+	array( 'slug' => 'past', 'publish_on' => '2026-11-01T01:00:00Z' ),
+);
+check( 'See <em>this</em> and that.' === boi_hide_scheduled_links( 'See <a class="x" href="/waiting/"><em>this</em></a> and <a href="https://example.test/waiting/#entry-2">that</a>.' ), 'a waiting article loses its link and keeps its words' );
+foreach ( array( '<a href="/early/">a</a>', '<a href="/past/">a</a>', '<a href="/waiting-room/">a</a>', '<a href="https://other.test/waiting/">a</a>' ) as $keep ) {
+	check( $keep === boi_hide_scheduled_links( $keep ), "kept: $keep" );
 }
 
 echo $fails ? "$fails of $count checks failed\n" : "All $count checks passed\n";
