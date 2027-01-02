@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 1.246.0
+Stable tag: 1.247.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -22,7 +22,7 @@ Twenty Twenty-Five 1.5 or later must stay installed. Best of Islam takes its tem
 
 * Listicle and Listicle Entry blocks, rendered on the server, so rank numbers and vote tallies always match the page. Lists count down or up and renumber themselves when you add, move or remove an entry.
 * A Theme toggle block for the light and dark appearance.
-* A section taxonomy (listicle-topic) at /topic/<section>/, with categories and tags on every seeded article.
+* A section taxonomy (listicle-topic) at /topic/<section>/, with a primary category, any others and tags on every seeded article.
 * A reading order in 7 parts, with a "Read next" card at the foot of every article.
 * 45 questions with short answers, linked to their articles, on the front page and in a panel on each article.
 * A Glossary of 866 entries with Arabic script, a search box and an A to Z index, linked from the first mention of a term in an article.
@@ -165,6 +165,9 @@ Bundled resources keep their owners' licences. docs/CREDITS.md lists each one wi
 * Code carried under GPLv2-or-later and MIT grants: the notices those licences require are kept in docs/CREDITS.md.
 
 == Changelog ==
+
+= 1.247.0 =
+Every article was reviewed and filed again. An article can stand in several categories, and one is always primary: it is the one shown in breadcrumbs, on cards and in search markup. 212 articles have more than one, 40 have a new primary one, and the twelve articles on Paul have a category of their own. A line at the foot of each article shows where it is filed.
 
 = 1.246.0 =
 The XML sitemaps list every published article and Glossary entry once, and a change shows in them without clearing the cache by hand. The About, FAQ, Contact, Privacy, Sources and Memes pages have whole descriptions of their own. The structured data names one article on each article page. The files for AI systems list the main pages, the eight sections and the 45 questions, and state the same terms of use as the FAQ page.
@@ -868,6 +871,9 @@ The questions link opens the full list. Ten pairs of Glossary entries now share 
 Earlier releases are in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 1.247.0 =
+Replace the theme files and open the dashboard once. Articles take their new categories; an article you filed yourself keeps your choice. Clear your page cache once.
 
 = 1.246.0 =
 Back up the database, replace the theme files, then open any page. The sitemaps are written again by themselves. Clear the page cache of your host or proxy once.

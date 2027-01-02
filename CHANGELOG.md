@@ -6,6 +6,25 @@ versioning.
 
 ## [Unreleased]
 
+## [1.247.0] - 2027-01-02
+
+No article changes its address.
+
+### Added
+
+- An article can stand in several categories, one of them primary. 212 of the 303 articles have more than one. `inc/categories.php` puts the primary one first wherever a single category or section is shown, and keeps it in Rank Math's own field, so "Make primary" in the editor changes it.
+- The category Paul and His Letters, with the twelve articles on Paul that stood in The Bible and Its Text.
+- A line "Filed under" at the foot of each article, with the primary category first.
+- `tests/categories-test.php`, and rules in `bin/check-content.py` for the primary category and the others.
+
+### Changed
+
+- All 303 articles were reviewed against the category descriptions, and 40 have a new primary category. Jihad and the fighting verses are under Law and Ethics, the copies of Uthman under The Quran's Text and Revelation, the practices of Jesus under Jesus and the Trinity, and the charges against the Quran under Answering Polemics. `inc/data/seed.json` has the full list.
+- An article stands in the section of each of its categories. Breadcrumbs, the line over the title, the structured data and the social tags name the primary one.
+- The Sitemap page and the theme's own `/llms.txt` list each article once, under its primary section or category. The theme's `/llms.txt` had listed an article under its category and again under the parent.
+- The description of The Bible and Its Text no longer mentions Paul's letters.
+- `BOI_TERMS_VERSION` is 5, so the term migration runs once. An article you filed yourself keeps your choice.
+
 ## [1.246.0] - 2027-01-02
 
 ### Added

@@ -397,6 +397,11 @@
 	color: var(--wp--preset--color--accent-5, #4A5A6E);
 }
 
+/* "Filed under": the primary category is first, in a darker outline. */
+.boi-tags .wp-block-post-terms + .wp-block-post-terms {
+	margin-block-start: 0.75rem;
+}
+
 .boi-tags .wp-block-post-terms__separator {
 	display: none;
 }
@@ -411,6 +416,10 @@
 	border: 1px solid var(--wp--preset--color--accent-6, #D9E3EF);
 	border-radius: var(--wp--custom--radius--pill, 999px);
 	transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.boi-tags .taxonomy-category a:first-of-type {
+	border-color: var(--wp--preset--color--contrast, #0D2B4E);
 }
 
 .boi-tags .wp-block-post-terms a:hover,

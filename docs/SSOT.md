@@ -16,12 +16,12 @@ runs a separate theme.
 | Theme name and folder | Best of Islam, `bestofislam` (lower case on the server) |
 | Parent | Twenty Twenty-Five 1.5 or later (`Template: twentytwentyfive`) |
 | Licence | GNU GPL v3 or later (`style.css`, `readme.txt`, the full text in `LICENSE`) |
-| Version | 1.246.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
+| Version | 1.247.0, in `style.css`, `functions.php` (`BOI_VERSION`), `readme.txt` (Stable tag and changelog) and `CHANGELOG.md` |
 | Requires | WordPress 6.7, PHP 8.4; tested on WordPress 7.1 |
 | Author for schema | Mohd Elfie Nieshaem Juferi (`style.css` Author, the `#author` Person) |
 | Text domain | `bestofislam` |
 | Settings | One option, `boi_settings` (`BOI_OPTION_KEY`); nine tabs under Appearance, Theme Options (`themes.php?page=boi-settings`): Display, Schema, Voting, Content, Search engines, Access, Security, Images, Errors. Contextual Links has its own screen (`boi_cl`) with Domains, Phrases and Rules |
-| Seeded content | 8 sections, 23 categories, 164 tags (lowercase names), 303 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 866 Glossary entries (`inc/glossary-data/`) |
+| Seeded content | 8 sections, 24 categories, 164 tags (lowercase names), 303 articles (`inc/data/seed.json`, `content/`), 8 pages, 45 questions (14 on the front page), 866 Glossary entries (`inc/glossary-data/`) |
 | Data versions | `BOI_GLOSSARY_VERSION` 50, `BOI_TERMS_VERSION` 4 |
 | Votes table | `{prefix}_boi_votes` |
 | Root `.htaccess` markers | `Block xmlrpc.php` (shared marker) and `Best of Islam: block direct file access` (`BOI_SEC_FILES_MARKER`) |
@@ -1061,6 +1061,27 @@ quotation with credit and a link, agreement before a whole article is
 republished. AI training and crawler access stay as set in the plugin, and the
 theme never changes them. `docs/SEO.md` says how each
 works.
+
+### D91. An article has one primary category and may have others
+
+The owner asked on 2027-01-02 for a review of every article and its categories:
+an article may stand in more than one, and one is always primary. All 303 were
+read against the category descriptions in `inc/data/seed.json`. `category` on
+an article is the primary one and `also` lists the others, three at most, and
+only where the article answers a question a reader would look for there. The
+twelve articles on Paul have a category of their own, `paul-and-his-letters`.
+An article's `topic` is the section of its primary category, and it stands in
+the section of every other category too. Where one label is shown, it is the
+primary one: breadcrumbs, cards, structured data, social tags. The Sitemap page
+and `/llms.txt` list an article once, under its primary section or category.
+
+`inc/categories.php` does this with one filter that puts the primary term first.
+The choice is kept in Rank Math's field, `rank_math_primary_category`, so the
+editor shows it and can change it; the theme records its own choice in
+`_boi_seed_primary` and overwrites the field only while the two agree.
+`BOI_TERMS_VERSION` is 5. An article filed by hand keeps its filing.
+`bin/check-content.py` fails an article with no primary category, a category
+listed twice, a category beside its own parent, or more than three others.
 
 ### D87. Tag names are lowercase
 
