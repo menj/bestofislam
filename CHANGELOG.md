@@ -6,6 +6,27 @@ versioning.
 
 ## [Unreleased]
 
+## [1.245.0] - 2027-01-02
+
+### Added
+
+- `can-god-become-a-man`: seven reasons to answer no, from the Bible, the creed of Chalcedon and the Quran.
+- `did-jesus-know-the-hour`: seven points on Mark 13:32, its Greek verb and the church fathers who read it as ignorance.
+- `deuteronomy-marry-her-rapist`: seven points on Deuteronomy 22:28–29 in Hebrew, in the Septuagint and in the Talmud, with the law of Islam on rape.
+- `echad-and-the-shema`: seven points on the Hebrew word for one and on the name given to the king in Jeremiah 23:6.
+- `black-seed-hadith`: seven points on the hadith that black seed heals every disease, from the commentators and from clinical trials.
+- `quran-backbone-and-ribs`: seven points on Quran 86:7 from the classical commentaries.
+
+### Changed
+
+- `is-yahweh-satan` quotes Irenaeus, John Chrysostom and Tertullian on "the god of this world".
+- `relationship-with-god` adds Hosea 2:16, where a title of God is withdrawn.
+- `child-marriage-in-islam` adds the Protoevangelium of James, Thomas Aquinas and the American laws of 1880, and answers the question about boys.
+- `does-the-quran-allow-wife-beating` quotes the reports behind the tooth-stick from al-Tabari and the jurists' rule from Ibn Kathir.
+- `gods-attributes-and-anthropomorphism` explains the descent of God from al-Nawawi and answers the claim that ninety-nine names mean ninety-nine gods.
+- `quran-science-claims-graded` answers the objection to "blood clot" from Lane's lexicon.
+- `muslim-societies-backwardness-claim` adds the Grand Imam of al-Azhar on the education of women in Afghanistan, and the Human Development Index ranks of Saudi Arabia, Brunei and the Maldives.
+
 ## [1.244.0] - 2027-01-01
 
 ### Added
