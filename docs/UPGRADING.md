@@ -64,7 +64,7 @@ twice.
 
 ## Upgrading to 1.245.0
 
-Back up the database, replace the theme files, then open any admin page. The content sync publishes six new articles: `/can-god-become-a-man/`, `/did-jesus-know-the-hour/`, `/deuteronomy-marry-her-rapist/`, `/echad-and-the-shema/`, `/black-seed-hadith/` and `/quran-backbone-and-ribs/`. It also updates seven existing articles that have not been edited in WordPress. An edited article is listed on the Content tab and keeps its old text until it is updated there. No address or setting changes.
+Back up the database, replace the theme files, then open any admin page. The content sync publishes six new articles: `/can-god-become-a-man/`, `/did-jesus-know-the-hour/`, `/deuteronomy-marry-her-rapist/`, `/echad-and-the-shema/`, `/black-seed-hadith/` and `/quran-backbone-and-ribs/`. It also updates seven existing articles that have not been edited in WordPress. An edited article is listed on the Content tab and keeps its old text until it is updated there, unless the site is set to replace edited articles. No address or setting changes.
 
 If you come from an earlier version, follow the notes below as well.
 

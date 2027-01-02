@@ -54,7 +54,7 @@
         "content\/deuteronomy-prophecy-and-the-paraclete.json": "bd30beed7a21a47af3c109405f84df08",
         "content\/did-abraham-build-the-kaaba.json": "44fd2bf4d6d1e9bb97cc583119d71aa4",
         "content\/did-jesus-fast.json": "427336a3503aaa2d5d91762c1405177d",
-        "content\/did-jesus-know-the-hour.json": "c26612e6b715d25a94ef54d90bf39c1f",
+        "content\/did-jesus-know-the-hour.json": "80774cb49f1975f7bfc6d4a0850d1b7b",
         "content\/did-jesus-pray-to-whom.json": "7f37efb2e824d22a932915514234a774",
         "content\/did-jews-before-jesus-believe-in-the-trinity.json": "0f58f6699540cca093c278fa67bd95ed",
         "content\/did-muhammad-perform-miracles.json": "282d7094ce2d3fa5c97549221905db85",
@@ -161,7 +161,7 @@
         "content\/muhammad-and-the-hebrew-prophets.json": "4d6b7372ecb0c39b6b858345cd3853e0",
         "content\/muhammad-false-prophet-claim.json": "9f64f1afb10e10b4df00cff5d1fd1b9a",
         "content\/muhammad-never-wrote-it-down.json": "39f4a0d15ee688f858a8f9e380412733",
-        "content\/muslim-societies-backwardness-claim.json": "216c39521b71faed420ed75785504b26",
+        "content\/muslim-societies-backwardness-claim.json": "56954ca8dc92f56e9203382a79cf5ff6",
         "content\/muslims-by-the-numbers.json": "874b4fff7171e7b816ae7b82df02dede",
         "content\/nabi-and-rasul.json": "8b2e8456f7fb59b95f385d7db49b293b",
         "content\/name-on-the-forehead-borrowing-claim.json": "dc5d36f3fda297a2b2f57b0f6277c5f6",
@@ -306,5 +306,5 @@
         "inc\/data\/seed.json": "f0945e8cfd00598c2fc236d654bec549",
         "inc\/data\/supersedes.json": "4edd782755a3f5717f6d34721f4bf23d"
     },
-    "checksum": "75347ccdc2864f166ee9b1e5b95ad4e6"
+    "checksum": "ac52f1505ca0de00592a96e5bb3ea648"
 }

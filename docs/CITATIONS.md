@@ -720,6 +720,7 @@ Written from five debate transcripts the owner supplied. The speakers are left u
 - **black-seed-hadith**: Ibn Hajar, *Fath al-Bari* 10:143–145, read in Arabic for al-Khattabi, Ibn al-Arabi and Ibn Abi Jamra. Abu Dawud 3855 is graded sahih by al-Albani. The two reviews by Kavyani and others were read as abstracts on PubMed.
 - **quran-backbone-and-ribs**: al-Tabari, Ibn Kathir and al-Qurtubi were read in Arabic on Quran.com, Ibn al-Qayyim on his own commentary's page. The share of the seminal vesicles comes from the US National Cancer Institute's training pages.
 - **is-yahweh-satan**: Irenaeus 3.7.1, Chrysostom's Homily 8 on Second Corinthians and Tertullian's *Against Marcion* 5.11 on New Advent.
+- **relationship-with-god**: Hosea 2:16–17, read on the page it links to.
 - **child-marriage-in-islam**: Protoevangelium of James 8–9 and Aquinas, Supplement 43.2, on New Advent; the table of ages of consent at the Roy Rosenzweig Center, Delaware 7 in 1880.
 - **does-the-quran-allow-wife-beating**: al-Tabari's reports from Ata and Ibn Kathir's rule, read in Arabic and translated by us.
 - **gods-attributes-and-anthropomorphism**: al-Nawawi on Muslim 758, *Sharh Sahih Muslim* 6:36–37, in Arabic; al-Tabari and Ibn Kathir on 17:110.
